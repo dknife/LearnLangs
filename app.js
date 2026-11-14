@@ -2091,7 +2091,7 @@ async function renderLangIntro(langCode) {
 // ------------------------------------------------------------
 // AutoPlay — 듣기 전용 자동재생 회화 학습
 // 시작 레벨부터 레벨을 랜덤하게(중복 없이) 돌며
-//   1) 각 대화 문장(모든 variant)을 외국어 → 한국어 순으로 읽고
+//   1) 각 대화 문장을 비슷한 표현 2개(variant)씩 외국어 → 한국어 순으로 읽고
 //   2) "회화를 들려드립니다..." 후 원문 대화(variant[0])를 외국어로만 재생
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
@@ -2115,6 +2115,15 @@ const SILENT_WAV = (() => {
   str(36, 'data'); dv.setUint32(40, n, true); buf.fill(128, 44);
   return 'data:audio/wav;base64,' + btoa(String.fromCharCode(...buf));
 })();
+
+// 문장 학습에 쓸 표현: 원문(첫 variant) + 나머지 중 무작위 1개 = 2개
+// (원문은 마지막 '회화 듣기'에서도 쓰이므로 항상 포함)
+const AUTOPLAY_VARIANTS_PER_LINE = 2;
+function pickStudyVariants(conv) {
+  const all = conv.variants && conv.variants.length ? conv.variants : [conv];
+  const rest = all.slice(1).sort(() => Math.random() - 0.5);
+  return [all[0], ...rest].slice(0, AUTOPLAY_VARIANTS_PER_LINE);
+}
 
 function findKoreanVoice() {
   const voices = window.speechSynthesis.getVoices();
@@ -2377,7 +2386,7 @@ const AutoPlay = {
       // 1) 문장별 외국어 → 한국어
       for (let i = 0; i < convs.length && alive() && !this._skip; i++) {
         const c = convs[i];
-        const variants = c.variants && c.variants.length ? c.variants : [c];
+        const variants = pickStudyVariants(c);
         for (let v = 0; v < variants.length && alive() && !this._skip; v++) {
           const line = variants[v];
           ui.onLine({ phase: 'study', speaker: c.speaker, foreign: line[ff], pron: line[pf], korean: line.korean,
