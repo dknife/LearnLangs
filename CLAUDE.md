@@ -85,10 +85,11 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
 
 ### 자동재생 회화 학습 (`AutoPlay`)
-- 시작 레벨 선택 → 레벨마다: 문장별(모든 variant) 외국어 → 한국어 TTS → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
+- 시작 레벨 선택 → 레벨마다: 문장별(모든 variant) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
 - 재생은 미리 생성한 mp3(`data/{lang}/audio/*.mp3` + `manifest.json`)를 하나의 `<audio>`로 이어 재생 → 화면 잠금/화면보호기 중에도 계속 재생, 잠금 화면 컨트롤(Media Session) 지원. 클립 끝에 무음 간격이 포함되어 있어 타이머를 쓰지 않음
 - 오디오 생성: `python3 tools/gen_autoplay_audio.py zh` (macOS `say` + ffmpeg 필요). **대화 데이터나 `meta.json` 제목을 바꾸면 다시 실행할 것** — 클립이 없는 문장은 Web Speech API로 대체되며 그 경우 화면 잠금 시 멈출 수 있음
 - 안내 문구는 `app.js`의 `AUTOPLAY_PHRASES`와 생성 스크립트의 문구가 같아야 함
+- 한 번에 한 곳에서만 재생(BroadcastChannel로 다른 탭 재생 중지), 탭을 닫으면(pagehide) 정지
 - 일시정지/재개, 다음 레벨 건너뛰기, 그만하기 지원. 라우트가 바뀌면 `handleRoute()`에서 `AutoPlay.stop()`
 - 다른 언어에도 켜려면 `AUTOPLAY_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 설정 추가 후 오디오 생성
 

@@ -2239,6 +2239,7 @@ const AutoPlay = {
     return new Promise(resolve => {
       const a = this.audio();
       let done = false;
+      let fellBack = false;
       const finish = ok => {
         if (done) return;
         done = true;
@@ -2246,16 +2247,23 @@ const AutoPlay = {
         a.onended = a.onerror = null;
         resolve(ok);
       };
+      // 로드 실패 시 'error' 이벤트와 play() 거부가 둘 다 올 수 있으므로 대체 재생은 한 번만
+      const fallback = () => {
+        if (done || fellBack) return;
+        fellBack = true;
+        a.onended = a.onerror = null;
+        this._clipPlaying = false;
+        a.pause();
+        this._speak(text, role).then(finish);
+      };
       a.onended = () => finish(true);
-      a.onerror = () => { if (!done) { a.onended = a.onerror = null; this._clipPlaying = false; this._speak(text, role).then(finish); } };
+      a.onerror = fallback;
       this._interrupt = () => { a.pause(); finish(false); };
       this._clipPlaying = true;
       a.src = `data/${this._lang}/audio/${id}.mp3`;
       a.play().catch(err => {
-        if (done || err.name === 'AbortError') return; // 일시정지 등으로 중단됨
-        a.onended = a.onerror = null;
-        this._clipPlaying = false;
-        this._speak(text, role).then(finish);           // 재생 불가 → TTS로 대체
+        if (err.name === 'AbortError') return; // 일시정지·건너뛰기 등으로 중단됨
+        fallback();                            // 재생 불가 → TTS로 대체
       });
     });
   },
@@ -2327,6 +2335,8 @@ const AutoPlay = {
   async start(langCode, startLevel, ui) {
     this.stop();
     const session = this._session;
+    // 다른 탭/창에서 재생 중이면 그쪽을 멈춤 (동시에 두 곳에서 재생되어 겹치지 않도록)
+    if (AUTOPLAY_CHANNEL) AUTOPLAY_CHANNEL.postMessage('started');
     const alive = () => session === this._session;
     this.active = true;
     this._lang = langCode;
@@ -2419,6 +2429,19 @@ const AutoPlay = {
     }
   },
 };
+
+// 한 번에 한 곳에서만 재생: 다른 탭/창에서 재생을 시작하면 이 탭의 재생은 멈춤
+const AUTOPLAY_CHANNEL = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('learnlangs-autoplay') : null;
+if (AUTOPLAY_CHANNEL) {
+  AUTOPLAY_CHANNEL.onmessage = e => {
+    if (e.data === 'started' && AutoPlay.active) {
+      if (AutoPlay._ui) AutoPlay._ui.onStoppedElsewhere(); // stop() 이후엔 ui 호출이 무시되므로 먼저 호출
+      AutoPlay.stop();
+    }
+  };
+}
+// 탭을 닫거나 페이지를 떠나면 재생 종료 (화면 잠금·백그라운드 전환은 계속 재생)
+window.addEventListener('pagehide', () => AutoPlay.stop());
 
 // 화면이 다시 켜지면 화면 꺼짐 방지(Wake Lock)를 다시 요청 (브라우저가 숨김 시 자동 해제함)
 document.addEventListener('visibilitychange', () => {
@@ -2524,6 +2547,11 @@ async function renderAutoPlay(langCode) {
     },
     onKorean() {
       $('.ap-korean').classList.add('ap-korean-show');
+    },
+    onStoppedElsewhere() {
+      playerEl.hidden = true;
+      selectEl.hidden = false;
+      $('.ap-desc').textContent = '다른 탭(창)에서 자동재생을 시작해서 이곳의 재생을 멈췄습니다. 레벨을 고르면 여기서 다시 시작합니다.';
     },
     onFinish(count) {
       $('.ap-status-level').textContent = '🎉 모든 레벨 완료';
