@@ -1,44 +1,105 @@
 # LearnLangs - 외국어 생활회화 학습 웹서비스
 
 ## 프로젝트 개요
-다국어 생활회화 학습 SPA. 중국어(25단계), 스페인어(25단계), 프랑스어(25단계), 일본어(25단계) 지원. GitHub Pages 배포, 백엔드 없는 정적 사이트.
+한국어 사용자를 위한 다국어 생활회화 학습 SPA. 10개 언어 × 25단계. GitHub Pages(https://dknife.github.io/LearnLangs/)로 배포되는 백엔드·빌드 없는 정적 사이트.
 
-## 기술 스택 (실제 서비스)
-- **순수 정적 페이지**: `index.html` + `app.js` + `style.css` + `data/` (언어별 JSON)
-- Vite/React (`src/`) 코드도 존재하지만 실제 서비스에는 사용되지 않음
-- localStorage (학습 진도 — 언어별 분리 저장)
-- GitHub Pages 배포 (GitHub Actions)
+| 코드 | 언어 | 외국어 필드 | 발음 필드 | 제목 필드 | TTS |
+|---|---|---|---|---|---|
+| zh | 중국어 | `chinese` | `pinyin` | `titleCn` | zh-CN |
+| es | 스페인어 | `spanish` | `pronunciation` | `titleEs` | es-ES |
+| fr | 프랑스어 | `french` | `pronunciation` | `titleFr` | fr-FR |
+| ja | 일본어 | `japanese` | `reading` | `titleJa` | ja-JP |
+| sw | 스와힐리어 | `swahili` | `pronunciation` | `titleSw` | sw |
+| ar | 아랍어 | `arabic` | `romanization` | `titleAr` | ar-SA |
+| th | 태국어 | `thai` | `pronunciation` | `titleTh` | th-TH |
+| vi | 베트남어 | `vietnamese` | `pronunciation` | `titleVi` | vi-VN |
+| ru | 러시아어 | `russian` | `pronunciation` | `titleRu` | ru-RU |
+| la | 라틴어 | `latin` | `pronunciation` | `titleLa` | la |
 
-## 핵심 파일 구조
+## 기술 스택
+- 순수 HTML/CSS/바닐라 JS (프레임워크·번들러·패키지 매니저 없음)
+- Web Speech API (TTS)
+- localStorage (진도·통계·설정)
+- GitHub Pages + GitHub Actions 배포
+
+## 파일 구조
 ```
-index.html          ← 엔트리 포인트
-app.js              ← 라우팅, 렌더링, 퀴즈 로직 전체 (다국어 지원)
-style.css           ← 전체 스타일
-data/
-  zh/               ← 중국어 데이터 (meta.json + level01~25.json)
-  es/               ← 스페인어 데이터
-  fr/               ← 프랑스어 데이터
-  ja/               ← 일본어 데이터
-src/                ← Vite/React 소스 (서비스 미사용, 참고용)
+index.html           ← 엔트리 포인트 (헤더, <main id="app">, 푸터)
+app.js               ← 설정·라우팅·렌더링·퀴즈 로직 전체
+grammar-data.js      ← 문법 레벨 2~10 데이터 (GRAMMAR_EXTRA, 자동 생성된 한 줄 파일)
+style.css            ← 전체 스타일
+images/              ← 마스코트(Louis.png, Harry.jpg), 페이지 랜덤 사진(img001~031.jpg)
+data/{lang}/
+  meta.json          ← totalLevels, 레벨별 한국어 제목
+  level01~25.json    ← 레벨별 대화·어휘
+  vocab.json         ← 단어장 (한글 초성 색인용)
+  images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
+.github/workflows/deploy.yml
+tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (배포되지 않음)
+DESIGN.md            ← 디자인 가이드
+WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와 다름)
 ```
+`index.html`이 `grammar-data.js` → `app.js` 순서로 로드하며, `app.js`가 `GRAMMAR_EXTRA`를 `GRAMMAR_DATA`에 병합한다.
 
-## 다국어 구조
-- `LANGS` 설정 객체로 언어별 데이터/TTS/필드명 관리
-- 중국어 데이터 필드: `chinese`, `pinyin`, `titleCn`
-- 스페인어 데이터 필드: `spanish`, `pronunciation`, `titleEs`
-- 프랑스어 데이터 필드: `french`, `pronunciation`, `titleFr`
-- 일본어 데이터 필드: `japanese`, `reading`, `titleJa`
-- Progress는 언어별 별도 localStorage 키 사용
+## app.js 구성
+- `LANGS` — 언어별 코드/이름/이모지/progressKey/TTS/필드명/퀴즈 라벨
+- `LANG_INTROS` — 언어 소개 페이지 내용
+- `LANG_ALPHABETS` — 문자·알파벳표
+- `GRAMMAR_TOPICS`, `GRAMMAR_DATA` — 문법 레벨 1 (2~10은 `grammar-data.js`)
+- `DataLoader` — `meta.json`/레벨 JSON fetch 및 캐시
+- `Progress` — 언어별 학습 진도 (`LANGS[lang].progressKey`, 예: `learnChinese_progress`)
+- `Trophies` — 방문/언어별 방문 통계 (`learnLangs_stats`)
+- TTS — `speakForeign`, 자동 읽기 토글 (`learnLangs_autoTTS`)
+- `render*` 함수 — 각 화면 렌더링
+
+## 라우팅 (해시 기반, `handleRoute`)
+| 해시 | 화면 |
+|---|---|
+| `#/` | 언어 선택 (`renderLangSelect`) |
+| `#/{lang}` | 언어 소개 (`renderLangIntro`) |
+| `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh']`만 버튼 노출) |
+| `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
+| `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
+| `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
+| `#/{lang}/result/N?...` | 결과 (`renderResult`) |
+| `#/{lang}/grammar/N` | 문법 (`renderGrammar`) |
+| `#/{lang}/alphabet` | 문자표 (`renderAlphabet`) |
+| `#/{lang}/vocab/{자음}` | 단어장 (`renderVocab`) |
+
+## 레벨 JSON 형식
+```json
+{
+  "level": 1, "title": "인사 & 자기소개", "titleCn": "...", "description": "...",
+  "conversations": [{ "speaker": "A", "variants": [{ "chinese": "...", "pinyin": "...", "korean": "..." }] }],
+  "vocabulary": [{ "chinese": "...", "pinyin": "...", "korean": "..." }],
+  "quiz": [...]
+}
+```
+- 대화 각 줄은 여러 `variants` 중 하나가 랜덤 선택됨
+- 필드명은 언어별로 다름 (위 표 참고)
+- `quiz` 필드는 현재 `app.js`에서 사용하지 않음 (퀴즈는 자동 생성)
 
 ## 핵심 로직
-- 퀴즈: 단어4 + 외국어→한국어3 + 한국어→외국어3 = 10문제
-- 통과 기준: 10문제 중 8문제 이상 (80%)
-- 레벨 해제: 모든 레벨 자유 접근 가능
-- 통과한 레벨: 아이콘 위에 대각선 PASS 리본 표시
-- HashRouter: `#/` 언어선택, `#/zh` 중국어홈, `#/es` 스페인어홈, `#/fr` 프랑스어홈, `#/ja` 일본어홈, `#/{lang}/lesson/N`, `#/{lang}/quiz/N` 등
+- 퀴즈는 레벨 데이터에서 매번 자동 생성: 단어 4 + 외국어→한국어 3 + 한국어→외국어 3 = 10문제
+- 통과 기준: 8문제 이상 (`PASS_THRESHOLD = 8`)
+- 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
+
+### 자동재생 회화 학습 (`AutoPlay`)
+- 시작 레벨 선택 → 레벨마다: 문장별(모든 variant) 외국어 → 한국어 TTS → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
+- 재생은 미리 생성한 mp3(`data/{lang}/audio/*.mp3` + `manifest.json`)를 하나의 `<audio>`로 이어 재생 → 화면 잠금/화면보호기 중에도 계속 재생, 잠금 화면 컨트롤(Media Session) 지원. 클립 끝에 무음 간격이 포함되어 있어 타이머를 쓰지 않음
+- 오디오 생성: `python3 tools/gen_autoplay_audio.py zh` (macOS `say` + ffmpeg 필요). **대화 데이터나 `meta.json` 제목을 바꾸면 다시 실행할 것** — 클립이 없는 문장은 Web Speech API로 대체되며 그 경우 화면 잠금 시 멈출 수 있음
+- 안내 문구는 `app.js`의 `AUTOPLAY_PHRASES`와 생성 스크립트의 문구가 같아야 함
+- 일시정지/재개, 다음 레벨 건너뛰기, 그만하기 지원. 라우트가 바뀌면 `handleRoute()`에서 `AutoPlay.stop()`
+- 다른 언어에도 켜려면 `AUTOPLAY_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 설정 추가 후 오디오 생성
 
 ## 주의사항
-- **변경 시 반드시 `app.js`, `style.css`, `data/` 폴더의 JSON을 직접 수정할 것**
-- `src/` 폴더의 React 코드를 수정해도 배포에 반영되지 않음
-- push하면 GitHub Actions(`.github/workflows/deploy.yml`)가 자동 배포
-- **새 언어 추가 시** `data/{lang}/` 폴더에 meta.json + level JSON 생성, `app.js`의 `LANGS` 객체에 추가
+- 변경은 `app.js`, `style.css`, `grammar-data.js`, `data/` JSON을 직접 수정
+- `main`에 push하면 GitHub Actions가 자동 배포. 배포 시 `index.html`의 `style.css`/`app.js`/`grammar-data.js` 참조에 `?v=타임스탬프`가 붙고, 위 파일들과 `data/`, `images/`만 `_site/`로 복사됨 → 새 최상위 파일을 추가하면 `deploy.yml`의 복사 목록에도 추가할 것
+- 로컬 확인: 저장소 루트에서 `python3 -m http.server` 후 http://localhost:8000 (fetch 때문에 `file://`로는 동작하지 않음)
+
+## 새 언어 추가 시
+1. `data/{lang}/`에 `meta.json`, `level01~25.json`, `vocab.json` 생성
+2. `app.js`의 `LANGS`, `LANG_INTROS`, `LANG_ALPHABETS`, `GRAMMAR_DATA`에 항목 추가
+3. `grammar-data.js`의 `GRAMMAR_EXTRA`에 레벨 2~10 추가
+4. `handleRoute()`의 라우트 정규식들(`(zh|es|fr|...|la)`)에 언어 코드 추가 — 여러 곳에 하드코딩되어 있음
+5. `index.html`의 description 등 언어 수 표기 확인

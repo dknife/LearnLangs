@@ -1427,6 +1427,8 @@ async function handleRoute() {
   const hash = window.location.hash || '#/';
   let match;
 
+  AutoPlay.stop();
+
   // Language-prefixed routes: #/zh/... or #/es/...
   match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/result\/(\d+)\??(.*)?$/);
   if (match) {
@@ -1477,6 +1479,13 @@ async function handleRoute() {
   }
 
   // Language levels page: #/zh/levels, #/es/levels, etc.
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/autoplay$/);
+  if (match) {
+    currentLang = match[1];
+    await renderAutoPlay(match[1]);
+    return;
+  }
+
   match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/levels$/);
   if (match) {
     currentLang = match[1];
@@ -2016,8 +2025,13 @@ async function renderLangIntro(langCode) {
   `;
   }).join('');
 
+  const autoPlayHTML = AUTOPLAY_LANGS.includes(langCode)
+    ? `<a class="intro-autoplay-btn" href="#/${langCode}/autoplay">🎧 자동재생 회화 학습<span class="intro-autoplay-sub">레벨을 고르고 듣기만 하세요</span></a>`
+    : '';
+
   app.innerHTML = `
     <div class="intro-page">
+      ${autoPlayHTML}
       <div class="intro-header">
         <span class="intro-emoji">${lang.emoji}</span>
         <h1 class="intro-title">${lang.name}</h1>
@@ -2072,6 +2086,483 @@ async function renderLangIntro(langCode) {
       if (btn.dataset.tts) speakForeign(btn.dataset.tts);
     });
   });
+}
+
+// ------------------------------------------------------------
+// AutoPlay — 듣기 전용 자동재생 회화 학습
+// 시작 레벨부터 레벨을 랜덤하게(중복 없이) 돌며
+//   1) 각 대화 문장(모든 variant)을 외국어 → 한국어 순으로 읽고
+//   2) "회화를 들려드립니다..." 후 원문 대화(variant[0])를 외국어로만 재생
+//   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
+// ------------------------------------------------------------
+const AUTOPLAY_LANGS = ['zh'];
+
+// tools/gen_autoplay_audio.py 의 문구와 반드시 같아야 함 (다르면 브라우저 TTS로 대체)
+const AUTOPLAY_PHRASES = {
+  level: title => `${title} 상황입니다.`,
+  next: title => `다음 레벨은 ${title} 상황입니다.`,
+  listen: '회화를 들려드립니다. 듣고 이해해 보세요.',
+  done: '모든 레벨의 회화를 마쳤습니다. 수고하셨습니다.',
+};
+
+// 사용자 제스처 안에서 <audio>를 깨우기 위한 0.1초 무음 WAV
+const SILENT_WAV = (() => {
+  const n = 800, buf = new Uint8Array(44 + n), dv = new DataView(buf.buffer);
+  const str = (o, s) => [...s].forEach((c, i) => buf[o + i] = c.charCodeAt(0));
+  str(0, 'RIFF'); dv.setUint32(4, 36 + n, true); str(8, 'WAVEfmt ');
+  dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+  dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true); dv.setUint16(32, 1, true); dv.setUint16(34, 8, true);
+  str(36, 'data'); dv.setUint32(40, n, true); buf.fill(128, 44);
+  return 'data:audio/wav;base64,' + btoa(String.fromCharCode(...buf));
+})();
+
+function findKoreanVoice() {
+  const voices = window.speechSynthesis.getVoices();
+  return voices.find(v => v.lang === 'ko-KR') || voices.find(v => v.lang.startsWith('ko')) || null;
+}
+
+// 재생 방식
+//  - 기본: data/{lang}/audio/ 의 미리 만든 mp3를 하나의 <audio>로 이어 재생.
+//    화면이 잠기거나 화면보호기가 떠도 계속 재생되고, 잠금 화면에 재생 컨트롤(Media Session)이 표시됨.
+//    클립 끝에 무음 간격이 들어 있어 타이머 없이 'ended' 이벤트만으로 다음 클립으로 넘어감
+//    (백그라운드에서는 타이머가 멈추거나 늦어질 수 있기 때문).
+//  - 클립이 없는 문장은 Web Speech API로 대체 (이 경우 화면 잠금 시 멈출 수 있음).
+const AutoPlay = {
+  _session: 0,        // 증가할 때마다 이전 재생 루프가 무효화됨
+  _paused: false,
+  _resume: null,
+  _skip: false,
+  _interrupt: null,   // 현재 재생 중인 문장을 '끊김'으로 끝내는 함수
+  _utterance: null,   // GC로 onend가 사라지는 Chrome 버그 방지용 참조
+  _audio: null,
+  _clipPlaying: false,
+  _manifests: {},
+  _manifest: null,
+  _lang: null,
+  _ui: null,
+  _wakeLock: null,
+  active: false,
+
+  audio() {
+    if (!this._audio) {
+      this._audio = new Audio();
+      this._audio.preload = 'auto';
+    }
+    return this._audio;
+  },
+
+  // 반드시 클릭 핸들러 안에서 동기적으로 호출 (iOS/모바일 자동재생 제한 해제)
+  unlock() {
+    const a = this.audio();
+    a.src = SILENT_WAV;
+    a.play().catch(() => {});
+    if ('speechSynthesis' in window) window.speechSynthesis.speak(new SpeechSynthesisUtterance(''));
+  },
+
+  async _loadManifest(langCode) {
+    if (langCode in this._manifests) return this._manifests[langCode];
+    let m = null;
+    try {
+      const r = await fetch(`data/${langCode}/audio/manifest.json`);
+      if (r.ok) m = await r.json();
+    } catch {}
+    this._manifests[langCode] = m;
+    return m;
+  },
+
+  stop() {
+    this._session++;
+    this.active = false;
+    this._paused = false;
+    this._skip = false;
+    if (this._interrupt) { const f = this._interrupt; this._interrupt = null; f(); }
+    if (this._resume) { const r = this._resume; this._resume = null; r(); }
+    if (this._audio) this._audio.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (this._wakeLock) { this._wakeLock.release().catch(() => {}); this._wakeLock = null; }
+    this._clearMediaSession();
+  },
+
+  async _acquireWakeLock(session) {
+    try {
+      if (!('wakeLock' in navigator) || this._wakeLock) return;
+      const lock = await navigator.wakeLock.request('screen');
+      if (session === this._session && this.active) {
+        this._wakeLock = lock;
+        lock.addEventListener('release', () => { if (this._wakeLock === lock) this._wakeLock = null; });
+      } else lock.release().catch(() => {});
+    } catch {}
+  },
+
+  // ---- Media Session (잠금 화면 / 알림창 컨트롤) ----
+  _setupMediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    const ms = navigator.mediaSession;
+    const set = (action, fn) => { try { ms.setActionHandler(action, fn); } catch {} };
+    set('play', () => this.resume());
+    set('pause', () => this.pause());
+    set('nexttrack', () => this.skipLevel());
+  },
+  _clearMediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    const ms = navigator.mediaSession;
+    ['play', 'pause', 'nexttrack'].forEach(a => { try { ms.setActionHandler(a, null); } catch {} });
+    ms.playbackState = 'none';
+    ms.metadata = null;
+  },
+  _setMediaTitle(title) {
+    if (!('mediaSession' in navigator) || typeof MediaMetadata === 'undefined') return;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title,
+      artist: `LearnLangs · ${LANGS[this._lang].nameKr} 자동재생 회화`,
+      artwork: [{ src: 'images/Louis.png', type: 'image/png' }],
+    });
+    navigator.mediaSession.playbackState = this._paused ? 'paused' : 'playing';
+  },
+
+  // ---- 한 문장 재생 ----
+  // role: 'A' | 'B' (외국어 화자) | 'ko' (한국어)
+  async _say(session, text, role) {
+    if (!text) return;
+    const id = this._manifest && this._manifest[`${role}|${text}`];
+    while (true) {
+      await this._waitIfPaused(session);
+      if (session !== this._session || this._skip) return;
+      const finished = id ? await this._playClip(id, text, role) : await this._speak(text, role);
+      this._interrupt = null;
+      if (finished || session !== this._session || this._skip) return;
+      // TTS가 일시정지로 끊긴 경우 → 재개 후 같은 문장을 다시 읽음
+    }
+  },
+
+  _playClip(id, text, role) {
+    return new Promise(resolve => {
+      const a = this.audio();
+      let done = false;
+      const finish = ok => {
+        if (done) return;
+        done = true;
+        this._clipPlaying = false;
+        a.onended = a.onerror = null;
+        resolve(ok);
+      };
+      a.onended = () => finish(true);
+      a.onerror = () => { if (!done) { a.onended = a.onerror = null; this._clipPlaying = false; this._speak(text, role).then(finish); } };
+      this._interrupt = () => { a.pause(); finish(false); };
+      this._clipPlaying = true;
+      a.src = `data/${this._lang}/audio/${id}.mp3`;
+      a.play().catch(err => {
+        if (done || err.name === 'AbortError') return; // 일시정지 등으로 중단됨
+        a.onended = a.onerror = null;
+        this._clipPlaying = false;
+        this._speak(text, role).then(finish);           // 재생 불가 → TTS로 대체
+      });
+    });
+  },
+
+  _speak(text, role) {
+    if (!('speechSynthesis' in window)) return Promise.resolve(true);
+    return new Promise(resolve => {
+      let done = false;
+      const finish = ok => { if (!done) { done = true; resolve(ok); } };
+      const u = new SpeechSynthesisUtterance(text);
+      if (role === 'ko') {
+        u.lang = 'ko-KR';
+        u.rate = 1.0;
+        const kv = findKoreanVoice();
+        if (kv) u.voice = kv;
+      } else {
+        const lang = LANGS[this._lang];
+        u.lang = lang.ttsLang;
+        u.rate = lang.ttsRate;
+        if (!_ttsVoices[this._lang]) _ttsVoices[this._lang] = findVoice(this._lang);
+        if (_ttsVoices[this._lang]) u.voice = _ttsVoices[this._lang];
+        u.pitch = role === 'B' ? 1.15 : 0.95;
+      }
+      u.onend = () => finish(true);
+      u.onerror = () => finish(true);
+      this._utterance = u;
+      this._interrupt = () => { finish(false); window.speechSynthesis.cancel(); };
+      window.speechSynthesis.speak(u);
+    });
+  },
+
+  // 문장 사이 간격. 오디오 클립에는 간격이 이미 들어 있으므로 타이머를 쓰지 않음.
+  async _gap(session, ms) {
+    if (!this._manifest) await new Promise(r => setTimeout(r, ms));
+    await this._waitIfPaused(session);
+  },
+
+  async _waitIfPaused(session) {
+    while (this._paused && session === this._session) {
+      await new Promise(r => { this._resume = r; });
+    }
+  },
+
+  pause() {
+    if (!this.active || this._paused) return;
+    this._paused = true;
+    if (this._clipPlaying) this._audio.pause();          // 클립은 그 자리에서 멈췄다가 이어 재생
+    else if (this._interrupt) this._interrupt();         // TTS는 끊고 재개 시 다시 읽음
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
+    if (this._ui) this._ui.onPaused(true);
+  },
+
+  resume() {
+    if (!this.active || !this._paused) return;
+    this._paused = false;
+    if (this._clipPlaying) this._audio.play().catch(() => {});
+    if (this._resume) { const r = this._resume; this._resume = null; r(); }
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+    if (this._ui) this._ui.onPaused(false);
+  },
+
+  skipLevel() {
+    if (!this.active || this._skipDisabled) return;
+    this._skip = true;
+    if (this._interrupt) this._interrupt();
+    if (this._paused) this.resume();
+  },
+
+  async start(langCode, startLevel, ui) {
+    this.stop();
+    const session = this._session;
+    const alive = () => session === this._session;
+    this.active = true;
+    this._lang = langCode;
+    // 다른 페이지로 이동해 정지된 뒤에는 (사라진) 화면을 갱신하지 않음
+    ui = new Proxy(ui, { get: (t, k) => (...a) => { if (alive()) t[k](...a); } });
+    this._ui = ui;
+    this._acquireWakeLock(session);
+    this._setupMediaSession();
+
+    const total = await DataLoader.getTotal(langCode);
+    const titles = await DataLoader.getTitles(langCode);
+    this._manifest = await this._loadManifest(langCode);
+    // 화면이 잠긴 뒤 네트워크가 느려져도 끊기지 않도록 모든 레벨 데이터를 미리 받아 둠
+    const levels = {};
+    await Promise.all(Array.from({ length: total }, (_, i) => i + 1).map(async n => {
+      levels[n] = await DataLoader.loadLevel(langCode, n);
+    }));
+    if (!alive()) return;
+
+    const ff = LANGS[langCode].foreignField;
+    const pf = LANGS[langCode].pronField;
+    const roleOf = speaker => (speaker === 'B' ? 'B' : 'A');
+    const visited = new Set();
+
+    let level = startLevel;
+    this._skipDisabled = true;
+    ui.onAnnounce(level, titles[level], 0, total);
+    this._setMediaTitle(`레벨 ${level} · ${titles[level]}`);
+    await this._say(session, AUTOPLAY_PHRASES.level(titles[level]), 'ko');
+
+    while (alive()) {
+      visited.add(level);
+      this._skip = false;
+      this._skipDisabled = false;
+      const convs = levels[level].conversations || [];
+      ui.onLevel(level, titles[level], visited.size, total);
+
+      // 1) 문장별 외국어 → 한국어
+      for (let i = 0; i < convs.length && alive() && !this._skip; i++) {
+        const c = convs[i];
+        const variants = c.variants && c.variants.length ? c.variants : [c];
+        for (let v = 0; v < variants.length && alive() && !this._skip; v++) {
+          const line = variants[v];
+          ui.onLine({ phase: 'study', speaker: c.speaker, foreign: line[ff], pron: line[pf], korean: line.korean,
+            index: i, count: convs.length, variant: v, variantCount: variants.length });
+          await this._say(session, line[ff], roleOf(c.speaker));
+          if (!alive() || this._skip) break;
+          await this._gap(session, 350);
+          ui.onKorean();
+          await this._say(session, line.korean, 'ko');
+          if (!alive() || this._skip) break;
+          await this._gap(session, 700);
+        }
+      }
+
+      // 2) 원문 대화 듣기
+      if (alive() && !this._skip) {
+        ui.onPhase('listen');
+        await this._say(session, AUTOPLAY_PHRASES.listen, 'ko');
+        await this._gap(session, 800);
+        for (let i = 0; i < convs.length && alive() && !this._skip; i++) {
+          const c = convs[i];
+          const line = c.variants && c.variants.length ? c.variants[0] : c;
+          ui.onLine({ phase: 'listen', speaker: c.speaker, foreign: line[ff], pron: line[pf], korean: line.korean,
+            index: i, count: convs.length });
+          await this._say(session, line[ff], roleOf(c.speaker));
+          await this._gap(session, 600);
+        }
+      }
+      if (!alive()) return;
+      this._skip = false;
+      this._skipDisabled = true;
+
+      // 3) 다음 레벨 (방문하지 않은 레벨 중 랜덤)
+      const remaining = [];
+      for (let n = 1; n <= total; n++) if (!visited.has(n)) remaining.push(n);
+      if (remaining.length === 0) {
+        ui.onFinish(visited.size);
+        this._setMediaTitle('모든 레벨 완료');
+        await this._say(session, AUTOPLAY_PHRASES.done, 'ko');
+        if (alive()) this.stop();
+        return;
+      }
+      level = remaining[Math.floor(Math.random() * remaining.length)];
+      ui.onAnnounce(level, titles[level], visited.size, total);
+      this._setMediaTitle(`레벨 ${level} · ${titles[level]}`);
+      await this._gap(session, 800);
+      await this._say(session, AUTOPLAY_PHRASES.next(titles[level]), 'ko');
+      await this._gap(session, 800);
+    }
+  },
+};
+
+// 화면이 다시 켜지면 화면 꺼짐 방지(Wake Lock)를 다시 요청 (브라우저가 숨김 시 자동 해제함)
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && AutoPlay.active) AutoPlay._acquireWakeLock(AutoPlay._session);
+});
+
+async function renderAutoPlay(langCode) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+  const titles = await DataLoader.getTitles(langCode);
+  const total = await DataLoader.getTotal(langCode);
+
+  const levelsHTML = Array.from({ length: total }, (_, i) => i + 1).map(n => `
+    <button class="ap-level" data-level="${n}">
+      <span class="ap-level-num">${n}</span>
+      <span class="ap-level-title">${titles[n]}</span>
+    </button>
+  `).join('');
+
+  app.innerHTML = `
+    <div class="ap-page">
+      <a href="#/${langCode}" class="back-link">← ${lang.nameKr} 홈</a>
+      <h1 class="ap-title">🎧 자동재생 회화 학습</h1>
+      <div class="ap-select">
+        <p class="ap-desc">시작할 레벨을 고르세요. 그 레벨부터 아직 듣지 않은 레벨을 무작위로 이어서 재생합니다.
+          각 문장을 ${lang.nameKr} → 한국어 순으로 읽어 준 뒤, 마지막에 원문 대화를 들려드립니다.
+          화면이 꺼지거나 잠겨도 계속 재생되며, 잠금 화면에서 일시정지·다음 레벨을 조작할 수 있습니다.</p>
+        <div class="ap-levels">${levelsHTML}</div>
+      </div>
+      <div class="ap-player" hidden>
+        <div class="ap-status">
+          <span class="ap-status-level"></span>
+          <span class="ap-status-count"></span>
+        </div>
+        <div class="ap-phase"></div>
+        <div class="ap-card">
+          <span class="ap-speaker"></span>
+          <p class="ap-foreign"></p>
+          <p class="ap-pron"></p>
+          <p class="ap-korean"></p>
+        </div>
+        <div class="ap-progress"><div class="ap-progress-fill"></div></div>
+        <div class="ap-controls">
+          <button class="ap-btn ap-btn-pause">⏸ 일시정지</button>
+          <button class="ap-btn ap-btn-skip">⏭ 다음 레벨</button>
+          <button class="ap-btn ap-btn-stop">⏹ 그만하기</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const $ = sel => app.querySelector(sel);
+  const selectEl = $('.ap-select');
+  const playerEl = $('.ap-player');
+  const pauseBtn = $('.ap-btn-pause');
+  const skipBtn = $('.ap-btn-skip');
+
+  const showCard = (speaker, foreign, pron, korean) => {
+    $('.ap-speaker').textContent = speaker || '';
+    $('.ap-speaker').className = 'ap-speaker' + (speaker ? ` ap-speaker-${speaker}` : '');
+    $('.ap-foreign').textContent = foreign || '';
+    $('.ap-pron').textContent = pron || '';
+    $('.ap-korean').textContent = korean || '';
+    $('.ap-korean').classList.remove('ap-korean-show');
+  };
+
+  const ui = {
+    onAnnounce(level, title, done, totalLv) {
+      $('.ap-status-level').textContent = `다음: 레벨 ${level}`;
+      $('.ap-status-count').textContent = `${done} / ${totalLv} 레벨 완료`;
+      $('.ap-phase').textContent = '다음 상황 안내';
+      showCard('', title, '', '');
+      $('.ap-progress-fill').style.width = '0%';
+      skipBtn.disabled = true;
+    },
+    onLevel(level, title, nth, totalLv) {
+      $('.ap-status-level').textContent = `레벨 ${level} · ${title}`;
+      $('.ap-status-count').textContent = `${nth} / ${totalLv}번째 레벨`;
+      skipBtn.disabled = false;
+    },
+    onPhase(phase) {
+      if (phase === 'listen') {
+        $('.ap-phase').textContent = '회화 듣기 — 듣고 이해해 보세요';
+        showCard('', '🎧', '', '');
+      }
+    },
+    onLine(info) {
+      if (info.phase === 'study') {
+        $('.ap-phase').textContent = `문장 학습 ${info.index + 1} / ${info.count}` +
+          (info.variantCount > 1 ? ` · 표현 ${info.variant + 1} / ${info.variantCount}` : '');
+        showCard(info.speaker, info.foreign, info.pron, info.korean);
+        const step = info.index * info.variantCount + info.variant + 1;
+        $('.ap-progress-fill').style.width = `${(step / (info.count * info.variantCount)) * 100}%`;
+      } else {
+        $('.ap-phase').textContent = `회화 듣기 ${info.index + 1} / ${info.count}`;
+        showCard(info.speaker, info.foreign, '', '');
+        $('.ap-progress-fill').style.width = `${((info.index + 1) / info.count) * 100}%`;
+      }
+    },
+    onPaused(paused) {
+      pauseBtn.textContent = paused ? '▶ 계속 듣기' : '⏸ 일시정지';
+    },
+    onKorean() {
+      $('.ap-korean').classList.add('ap-korean-show');
+    },
+    onFinish(count) {
+      $('.ap-status-level').textContent = '🎉 모든 레벨 완료';
+      $('.ap-status-count').textContent = `${count}개 레벨`;
+      $('.ap-phase').textContent = '수고하셨습니다!';
+      showCard('', '🎉', '', '');
+      pauseBtn.disabled = true;
+      skipBtn.disabled = true;
+    },
+  };
+
+  const backToSelect = () => {
+    AutoPlay.stop();
+    playerEl.hidden = true;
+    selectEl.hidden = false;
+  };
+
+  app.querySelectorAll('.ap-level').forEach(btn => {
+    btn.addEventListener('click', () => {
+      // 모바일 자동재생 제한: 사용자 제스처 안에서 오디오를 한 번 깨워 둠
+      AutoPlay.unlock();
+      selectEl.hidden = true;
+      playerEl.hidden = false;
+      pauseBtn.disabled = false;
+      pauseBtn.textContent = '⏸ 일시정지';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      AutoPlay.start(langCode, parseInt(btn.dataset.level), ui).then(() => {
+        if (!AutoPlay.active) pauseBtn.disabled = true;
+      });
+    });
+  });
+
+  pauseBtn.addEventListener('click', () => {
+    if (AutoPlay._paused) AutoPlay.resume();
+    else AutoPlay.pause();
+  });
+  skipBtn.addEventListener('click', () => AutoPlay.skipLevel());
+  $('.ap-btn-stop').addEventListener('click', backToSelect);
+
 }
 
 // ------------------------------------------------------------
