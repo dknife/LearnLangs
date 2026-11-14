@@ -31,7 +31,6 @@ jobs:
           sed "s/style\.css/style.css?v=$V/;s/app\.js/app.js?v=$V/;s/grammar-data\.js/grammar-data.js?v=$V/" index.html > _site/index.html
           cp style.css app.js grammar-data.js _site/
           cp -r data _site/data
-          cp -r public/* _site/ 2>/dev/null || true
           cp -r images _site/images 2>/dev/null || true
 
       - name: Setup Pages
