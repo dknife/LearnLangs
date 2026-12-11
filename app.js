@@ -1223,6 +1223,7 @@ if (typeof GRAMMAR_EXTRA !== 'undefined') {
 const DataLoader = {
   _metaCache: {},   // { zh: { totalLevels, titles, icons }, es: ... }
   _levelCache: {},  // { 'zh-1': { ... }, 'es-3': { ... } }
+  _patternCache: {}, // { zh: { title, description, patterns: [...] } }
 
   async loadMeta(langCode) {
     if (this._metaCache[langCode]) return this._metaCache[langCode];
@@ -1255,6 +1256,14 @@ const DataLoader = {
   async getIcons(langCode) {
     const meta = await this.loadMeta(langCode);
     return meta.icons;
+  },
+
+  async loadPatterns(langCode) {
+    if (this._patternCache[langCode]) return this._patternCache[langCode];
+    const resp = await fetch(`data/${langCode}/patterns.json`);
+    const data = await resp.json();
+    this._patternCache[langCode] = data;
+    return data;
   },
 };
 
@@ -1311,6 +1320,42 @@ const Progress = {
   getTotalProgress() {
     const { data } = this._getStore(currentLang);
     return data.completedLevels.length;
+  },
+};
+
+// ------------------------------------------------------------
+// 1a. Pattern (유형별 연습) Progress — per-language
+// ------------------------------------------------------------
+const PatternProgress = {
+  _cache: {},
+
+  _key(langCode) { return `learnLangs_patterns_${langCode}`; },
+
+  _load(langCode) {
+    const key = this._key(langCode);
+    if (!this._cache[key]) {
+      let data = null;
+      try {
+        const saved = localStorage.getItem(key);
+        if (saved) data = JSON.parse(saved);
+      } catch {}
+      this._cache[key] = data || { completed: [] };
+    }
+    return this._cache[key];
+  },
+
+  isCompleted(langCode, id) {
+    return this._load(langCode).completed.includes(id);
+  },
+
+  complete(langCode, id) {
+    const data = this._load(langCode);
+    if (!data.completed.includes(id)) data.completed.push(id);
+    try { localStorage.setItem(this._key(langCode), JSON.stringify(data)); } catch {}
+  },
+
+  completedCount(langCode) {
+    return this._load(langCode).completed.length;
   },
 };
 
@@ -1475,6 +1520,22 @@ async function handleRoute() {
     currentLang = match[1];
     const jaumParam = match[2] ? decodeURIComponent(match[2]) : 'ㄱ';
     await renderVocab(jaumParam);
+    return;
+  }
+
+  // Intermediate course home: #/zh/intermediate
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/intermediate$/);
+  if (match) {
+    currentLang = match[1];
+    await renderIntermediate(match[1]);
+    return;
+  }
+
+  // Pattern drill (유형별 연습): #/zh/pattern/1
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/pattern\/(\d+)$/);
+  if (match) {
+    currentLang = match[1];
+    await renderPatternDrill(match[1], parseInt(match[2]));
     return;
   }
 
@@ -2029,9 +2090,14 @@ async function renderLangIntro(langCode) {
     ? `<a class="intro-autoplay-btn" href="#/${langCode}/autoplay">🎧 자동재생 회화 학습<span class="intro-autoplay-sub">레벨을 고르고 듣기만 하세요</span></a>`
     : '';
 
+  const intermediateHTML = INTERMEDIATE_LANGS.includes(langCode)
+    ? `<a class="intro-intermediate-btn" href="#/${langCode}/intermediate">🚀 중급 회화 코스<span class="intro-autoplay-sub">유형별 연습 — 한 유형을 다양한 단어로 변형해 말하기</span></a>`
+    : '';
+
   app.innerHTML = `
     <div class="intro-page">
       ${autoPlayHTML}
+      ${intermediateHTML}
       <div class="intro-header">
         <span class="intro-emoji">${lang.emoji}</span>
         <h1 class="intro-title">${lang.name}</h1>
@@ -2096,6 +2162,9 @@ async function renderLangIntro(langCode) {
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
 const AUTOPLAY_LANGS = ['zh'];
+
+// 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
+const INTERMEDIATE_LANGS = ['zh'];
 
 // tools/gen_autoplay_audio.py 의 문구와 반드시 같아야 함 (다르면 브라우저 TTS로 대체)
 const AUTOPLAY_PHRASES = {
@@ -2741,6 +2810,187 @@ async function renderVocab(jaum) {
 // ------------------------------------------------------------
 // renderHome() — Level grid (language-aware)
 // ------------------------------------------------------------
+// ------------------------------------------------------------
+// 중급 회화 코스 — 유형별 연습
+// 하나의 문장 유형(패턴)을 다양한 단어로 변형하며 연습한다.
+// 데이터: data/{lang}/patterns.json (foreign/pron/korean 공통 필드)
+// ------------------------------------------------------------
+async function renderIntermediate(langCode) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+
+  if (!INTERMEDIATE_LANGS.includes(langCode)) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}">← 돌아가기</a>
+        <p>아직 준비 중인 코스입니다.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const data = await DataLoader.loadPatterns(langCode);
+  const patterns = data.patterns;
+  const completedCount = patterns.filter(p => PatternProgress.isCompleted(langCode, p.id)).length;
+
+  const cardsHTML = patterns.map(p => {
+    const done = PatternProgress.isCompleted(langCode, p.id);
+    return `
+      <a class="pattern-card ${done ? 'pattern-card-done' : ''}" href="#/${langCode}/pattern/${p.id}">
+        <span class="pattern-card-icon">${p.icon}</span>
+        <span class="pattern-card-body">
+          <span class="pattern-card-pattern">${p.pattern}</span>
+          <span class="pattern-card-korean">${p.korean}</span>
+        </span>
+        ${done ? '<span class="pattern-card-badge">✓ 완료</span>' : '<span class="pattern-card-count">' + p.examples.length + '문장</span>'}
+      </a>
+    `;
+  }).join('');
+
+  app.innerHTML = `
+    <div class="pattern-page">
+      <a class="vocab-back-btn" href="#/${langCode}">← ${lang.nameKr} 홈으로</a>
+      <div class="pattern-course-header">
+        <h1 class="pattern-course-title">🚀 ${lang.nameKr} 중급 회화 코스</h1>
+        <p class="pattern-course-sub">${data.title} — ${data.description}</p>
+      </div>
+      ${renderProgressBar(completedCount, patterns.length, `${completedCount} / ${patterns.length} 유형 완료`)}
+      <div class="pattern-list">
+        ${cardsHTML}
+      </div>
+    </div>
+  `;
+}
+
+async function renderPatternDrill(langCode, patternId) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+
+  let data = null;
+  if (INTERMEDIATE_LANGS.includes(langCode)) {
+    data = await DataLoader.loadPatterns(langCode);
+  }
+  const pattern = data && data.patterns.find(p => p.id === patternId);
+  if (!pattern) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}/intermediate">← 돌아가기</a>
+        <p>해당 유형을 찾을 수 없습니다.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const examples = pattern.examples;
+  const nextPattern = data.patterns.find(p => p.id === patternId + 1) || null;
+  let idx = 0;
+  let revealed = false;
+  let finished = false;
+
+  const headerHTML = `
+    <a class="vocab-back-btn" href="#/${langCode}/intermediate">← 유형 목록으로</a>
+    <div class="pattern-drill-header card-game">
+      <div class="pattern-drill-icon">${pattern.icon}</div>
+      <h1 class="pattern-drill-pattern">${pattern.pattern}</h1>
+      <p class="pattern-drill-pinyin">${pattern.pinyin}</p>
+      <p class="pattern-drill-korean">${pattern.korean}</p>
+      <p class="pattern-drill-explanation">${pattern.explanation}</p>
+      <div class="pattern-drill-structure">${pattern.structure}</div>
+    </div>
+  `;
+
+  function render() {
+    if (finished) {
+      PatternProgress.complete(langCode, pattern.id);
+      const listHTML = examples.map(ex => `
+        <div class="pattern-review-row">
+          <span class="pattern-review-foreign">${ex.foreign} ${ttsButton(ex.foreign)}</span>
+          <span class="pattern-review-pron">${ex.pron}</span>
+          <span class="pattern-review-korean">${ex.korean}</span>
+        </div>
+      `).join('');
+      app.innerHTML = `
+        <div class="pattern-page">
+          ${headerHTML}
+          <div class="pattern-done-banner card-game">
+            <div class="pattern-done-emoji">🎉</div>
+            <h2 class="pattern-done-title">이 유형을 모두 연습했어요!</h2>
+            <p class="pattern-done-sub">${examples.length}개의 변형 문장을 복습해 보세요.</p>
+          </div>
+          <div class="pattern-review-list">${listHTML}</div>
+          <div class="pattern-drill-actions">
+            <a class="btn-game btn-primary" href="#/${langCode}/intermediate">유형 목록으로</a>
+            ${nextPattern ? `<a class="btn-game btn-success" href="#/${langCode}/pattern/${nextPattern.id}">다음 유형: ${nextPattern.pattern} →</a>` : ''}
+          </div>
+        </div>
+      `;
+      createConfetti();
+      return;
+    }
+
+    const ex = examples[idx];
+    const isLast = idx === examples.length - 1;
+
+    const cardHTML = revealed
+      ? `
+        <div class="pattern-drill-card card-game">
+          <p class="pattern-drill-step">변형 ${idx + 1} / ${examples.length}</p>
+          <p class="pattern-drill-prompt">${ex.korean}</p>
+          <div class="pattern-drill-answer">
+            <p class="pattern-drill-foreign">${ex.foreign} ${ttsButton(ex.foreign)}</p>
+            <p class="pattern-drill-pron">${ex.pron}</p>
+          </div>
+          <button class="btn-game btn-success pattern-next-btn" id="patternNextBtn">
+            ${isLast ? '연습 완료 🎉' : '다음 변형 →'}
+          </button>
+        </div>
+      `
+      : `
+        <div class="pattern-drill-card card-game">
+          <p class="pattern-drill-step">변형 ${idx + 1} / ${examples.length}</p>
+          <p class="pattern-drill-prompt">${ex.korean}</p>
+          <p class="pattern-drill-hint">🗣️ 위 문장을 ${lang.nameKr}로 말해 보세요</p>
+          <button class="btn-game btn-primary pattern-reveal-btn" id="patternRevealBtn">표현 확인</button>
+        </div>
+      `;
+
+    app.innerHTML = `
+      <div class="pattern-page">
+        ${headerHTML}
+        ${renderProgressBar(idx + (revealed ? 1 : 0), examples.length, `연습 진행: ${idx + (revealed ? 1 : 0)} / ${examples.length}`)}
+        ${cardHTML}
+      </div>
+    `;
+
+    const revealBtn = document.getElementById('patternRevealBtn');
+    if (revealBtn) {
+      revealBtn.addEventListener('click', () => {
+        revealed = true;
+        render();
+        speakForeign(examples[idx].foreign);
+      });
+    }
+
+    const nextBtn = document.getElementById('patternNextBtn');
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        if (isLast) {
+          finished = true;
+        } else {
+          idx += 1;
+          revealed = false;
+        }
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  }
+
+  render();
+}
+
 async function renderHome() {
   hideLessonBg();
   const app = document.getElementById('app');
@@ -2808,6 +3058,13 @@ async function renderHome() {
       <div class="level-grid">
         ${gridHTML}
       </div>
+      ${INTERMEDIATE_LANGS.includes(currentLang) ? `
+      <div class="grammar-home-section">
+        <h2 class="grammar-home-title">중급 회화 코스</h2>
+        <div class="grammar-home-grid">
+          <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/intermediate">🚀 유형별 연습 — 패턴을 바꿔 가며 말하기</a>
+        </div>
+      </div>` : ''}
       <div class="grammar-home-section">
         <h2 class="grammar-home-title">어휘 연습</h2>
         <div class="grammar-home-grid">

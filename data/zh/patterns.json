@@ -1,0 +1,234 @@
+{
+  "title": "유형별 연습",
+  "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+  "patterns": [
+    {
+      "id": 1,
+      "icon": "➕",
+      "pattern": "除了…以外，…",
+      "pinyin": "chúle … yǐwài",
+      "korean": "~를 제외하고 / ~ 외에도",
+      "structure": "除了 + A + 以外，(B) + 还/也/都 …",
+      "explanation": "'~를 제외하고' 또는 '~ 외에도'라는 뜻의 중급 핵심 유형입니다. 뒤에 还·也가 오면 '~외에도 또 ~하다', 都가 오면 '~를 제외하고 모두 ~하다'가 됩니다.",
+      "examples": [
+        { "foreign": "除了我以外，大家都去了。", "pron": "Chúle wǒ yǐwài, dàjiā dōu qù le.", "korean": "나를 제외하고 모두 갔어요." },
+        { "foreign": "除了周末以外，我每天都上班。", "pron": "Chúle zhōumò yǐwài, wǒ měitiān dōu shàngbān.", "korean": "주말을 제외하고 저는 매일 출근해요." },
+        { "foreign": "除了汉语以外，他还会说英语。", "pron": "Chúle Hànyǔ yǐwài, tā hái huì shuō Yīngyǔ.", "korean": "중국어 외에도 그는 영어도 할 줄 알아요." },
+        { "foreign": "除了苹果以外，我还买了香蕉。", "pron": "Chúle píngguǒ yǐwài, wǒ hái mǎi le xiāngjiāo.", "korean": "사과 외에도 바나나도 샀어요." },
+        { "foreign": "除了下雨天以外，我都骑自行车上班。", "pron": "Chúle xiàyǔ tiān yǐwài, wǒ dōu qí zìxíngchē shàngbān.", "korean": "비 오는 날을 제외하고 저는 자전거로 출근해요." },
+        { "foreign": "除了他以外，没有人知道这件事。", "pron": "Chúle tā yǐwài, méiyǒu rén zhīdào zhè jiàn shì.", "korean": "그를 제외하고 아무도 이 일을 몰라요." },
+        { "foreign": "除了游泳以外，我还喜欢爬山。", "pron": "Chúle yóuyǒng yǐwài, wǒ hái xǐhuan páshān.", "korean": "수영 외에도 등산도 좋아해요." },
+        { "foreign": "除了星期一以外，商店每天都开门。", "pron": "Chúle xīngqīyī yǐwài, shāngdiàn měitiān dōu kāimén.", "korean": "월요일을 제외하고 가게는 매일 문을 열어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "icon": "💭",
+      "pattern": "我觉得…",
+      "pinyin": "wǒ juéde …",
+      "korean": "제 생각에는 ~",
+      "structure": "我觉得 + 문장",
+      "explanation": "자신의 생각이나 느낌을 부드럽게 말할 때 쓰는 가장 기본적인 의견 표현입니다. 뒤에 완전한 문장이 옵니다.",
+      "examples": [
+        { "foreign": "我觉得这个菜很好吃。", "pron": "Wǒ juéde zhège cài hěn hǎochī.", "korean": "제 생각에 이 요리는 맛있어요." },
+        { "foreign": "我觉得今天有点儿冷。", "pron": "Wǒ juéde jīntiān yǒudiǎnr lěng.", "korean": "제 생각엔 오늘 좀 추운 것 같아요." },
+        { "foreign": "我觉得汉语不太难。", "pron": "Wǒ juéde Hànyǔ bú tài nán.", "korean": "제 생각에 중국어는 그렇게 어렵지 않아요." },
+        { "foreign": "我觉得这部电影很有意思。", "pron": "Wǒ juéde zhè bù diànyǐng hěn yǒu yìsi.", "korean": "제 생각에 이 영화는 재미있어요." },
+        { "foreign": "我觉得他说得对。", "pron": "Wǒ juéde tā shuō de duì.", "korean": "제 생각에 그의 말이 맞아요." },
+        { "foreign": "我觉得这件衣服太贵了。", "pron": "Wǒ juéde zhè jiàn yīfu tài guì le.", "korean": "제 생각에 이 옷은 너무 비싸요." },
+        { "foreign": "我觉得你应该多休息。", "pron": "Wǒ juéde nǐ yīnggāi duō xiūxi.", "korean": "제 생각에 당신은 더 쉬어야 해요." },
+        { "foreign": "我觉得明天会下雨。", "pron": "Wǒ juéde míngtiān huì xiàyǔ.", "korean": "제 생각에 내일 비가 올 것 같아요." }
+      ]
+    },
+    {
+      "id": 3,
+      "icon": "⚖️",
+      "pattern": "虽然…，但是…",
+      "pinyin": "suīrán …, dànshì …",
+      "korean": "비록 ~이지만 ~",
+      "structure": "虽然 + A，但是 + B",
+      "explanation": "'비록 A이지만 B하다'라는 역접 표현입니다. 한국어와 달리 虽然과 但是를 짝으로 함께 쓰는 것이 자연스럽습니다.",
+      "examples": [
+        { "foreign": "虽然很累，但是很开心。", "pron": "Suīrán hěn lèi, dànshì hěn kāixīn.", "korean": "힘들지만 즐거워요." },
+        { "foreign": "虽然下雨，但是我们还是去了。", "pron": "Suīrán xiàyǔ, dànshì wǒmen háishi qù le.", "korean": "비가 왔지만 우리는 그래도 갔어요." },
+        { "foreign": "虽然他很忙，但是每天都运动。", "pron": "Suīrán tā hěn máng, dànshì měitiān dōu yùndòng.", "korean": "그는 바쁘지만 매일 운동해요." },
+        { "foreign": "虽然这个菜很辣，但是很好吃。", "pron": "Suīrán zhège cài hěn là, dànshì hěn hǎochī.", "korean": "이 요리는 맵지만 맛있어요." },
+        { "foreign": "虽然价格贵，但是质量很好。", "pron": "Suīrán jiàgé guì, dànshì zhìliàng hěn hǎo.", "korean": "가격은 비싸지만 품질이 좋아요." },
+        { "foreign": "虽然我学了一年汉语，但是说得还不好。", "pron": "Suīrán wǒ xué le yì nián Hànyǔ, dànshì shuō de hái bù hǎo.", "korean": "중국어를 1년 배웠지만 아직 잘 못해요." },
+        { "foreign": "虽然天气不好，但是心情很好。", "pron": "Suīrán tiānqì bù hǎo, dànshì xīnqíng hěn hǎo.", "korean": "날씨는 안 좋지만 기분은 좋아요." },
+        { "foreign": "虽然房子很小，但是很舒服。", "pron": "Suīrán fángzi hěn xiǎo, dànshì hěn shūfu.", "korean": "집은 작지만 편안해요." }
+      ]
+    },
+    {
+      "id": 4,
+      "icon": "🔗",
+      "pattern": "因为…，所以…",
+      "pinyin": "yīnwèi …, suǒyǐ …",
+      "korean": "~이기 때문에 그래서 ~",
+      "structure": "因为 + 원인，所以 + 결과",
+      "explanation": "원인과 결과를 이어 주는 대표 유형입니다. 회화에서는 둘 중 하나만 써도 되지만, 짝으로 쓰면 인과 관계가 분명해집니다.",
+      "examples": [
+        { "foreign": "因为下雨，所以我没去。", "pron": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.", "korean": "비가 와서 안 갔어요." },
+        { "foreign": "因为他病了，所以没来上班。", "pron": "Yīnwèi tā bìng le, suǒyǐ méi lái shàngbān.", "korean": "그가 아파서 출근하지 않았어요." },
+        { "foreign": "因为太贵了，所以我没买。", "pron": "Yīnwèi tài guì le, suǒyǐ wǒ méi mǎi.", "korean": "너무 비싸서 안 샀어요." },
+        { "foreign": "因为明天有考试，所以我要学习。", "pron": "Yīnwèi míngtiān yǒu kǎoshì, suǒyǐ wǒ yào xuéxí.", "korean": "내일 시험이 있어서 공부해야 해요." },
+        { "foreign": "因为路上堵车，所以我迟到了。", "pron": "Yīnwèi lùshang dǔchē, suǒyǐ wǒ chídào le.", "korean": "길이 막혀서 지각했어요." },
+        { "foreign": "因为喜欢中国文化，所以我学汉语。", "pron": "Yīnwèi xǐhuan Zhōngguó wénhuà, suǒyǐ wǒ xué Hànyǔ.", "korean": "중국 문화를 좋아해서 중국어를 배워요." },
+        { "foreign": "因为天气很好，所以我们去公园了。", "pron": "Yīnwèi tiānqì hěn hǎo, suǒyǐ wǒmen qù gōngyuán le.", "korean": "날씨가 좋아서 공원에 갔어요." },
+        { "foreign": "因为时间不够，所以我们改天再去。", "pron": "Yīnwèi shíjiān bú gòu, suǒyǐ wǒmen gǎitiān zài qù.", "korean": "시간이 부족해서 다음에 다시 가기로 했어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "icon": "🎲",
+      "pattern": "如果…，就…",
+      "pinyin": "rúguǒ …, jiù …",
+      "korean": "만약 ~라면 ~",
+      "structure": "如果 + 조건，(주어) + 就 + 결과",
+      "explanation": "'만약 ~라면 ~하다'라는 가정 표현입니다. 就는 뒷문장의 주어 뒤에 놓인다는 점에 주의하세요.",
+      "examples": [
+        { "foreign": "如果明天下雨，我们就不去了。", "pron": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù bú qù le.", "korean": "내일 비가 오면 우리는 안 갈 거예요." },
+        { "foreign": "如果你有时间，就来我家吧。", "pron": "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā ba.", "korean": "시간 있으면 우리 집에 와요." },
+        { "foreign": "如果太贵，我就不买。", "pron": "Rúguǒ tài guì, wǒ jiù bù mǎi.", "korean": "너무 비싸면 안 살 거예요." },
+        { "foreign": "如果你累了，就休息一下。", "pron": "Rúguǒ nǐ lèi le, jiù xiūxi yíxià.", "korean": "피곤하면 좀 쉬어요." },
+        { "foreign": "如果有问题，就给我打电话。", "pron": "Rúguǒ yǒu wèntí, jiù gěi wǒ dǎ diànhuà.", "korean": "문제가 있으면 저에게 전화해요." },
+        { "foreign": "如果你喜欢，就买吧。", "pron": "Rúguǒ nǐ xǐhuan, jiù mǎi ba.", "korean": "마음에 들면 사세요." },
+        { "foreign": "如果没有票了，我们就看别的电影。", "pron": "Rúguǒ méiyǒu piào le, wǒmen jiù kàn bié de diànyǐng.", "korean": "표가 없으면 다른 영화를 봐요." },
+        { "foreign": "如果你不舒服，就早点回家。", "pron": "Rúguǒ nǐ bù shūfu, jiù zǎodiǎn huí jiā.", "korean": "몸이 안 좋으면 일찍 집에 가요." }
+      ]
+    },
+    {
+      "id": 6,
+      "icon": "📈",
+      "pattern": "越来越…",
+      "pinyin": "yuè lái yuè …",
+      "korean": "점점 더 ~해지다",
+      "structure": "주어 + 越来越 + 형용사/심리동사 (+ 了)",
+      "explanation": "시간이 지나면서 정도가 점점 심해짐을 나타냅니다. 문장 끝에 了를 붙여 변화의 뉘앙스를 살리는 경우가 많습니다.",
+      "examples": [
+        { "foreign": "天气越来越冷了。", "pron": "Tiānqì yuè lái yuè lěng le.", "korean": "날씨가 점점 추워져요." },
+        { "foreign": "我的汉语越来越好了。", "pron": "Wǒ de Hànyǔ yuè lái yuè hǎo le.", "korean": "제 중국어가 점점 좋아져요." },
+        { "foreign": "物价越来越贵了。", "pron": "Wùjià yuè lái yuè guì le.", "korean": "물가가 점점 비싸져요." },
+        { "foreign": "学汉语的人越来越多了。", "pron": "Xué Hànyǔ de rén yuè lái yuè duō le.", "korean": "중국어를 배우는 사람이 점점 많아져요." },
+        { "foreign": "他跑得越来越快。", "pron": "Tā pǎo de yuè lái yuè kuài.", "korean": "그는 점점 더 빨리 달려요." },
+        { "foreign": "这个城市越来越漂亮了。", "pron": "Zhège chéngshì yuè lái yuè piàoliang le.", "korean": "이 도시는 점점 예뻐져요." },
+        { "foreign": "工作越来越忙了。", "pron": "Gōngzuò yuè lái yuè máng le.", "korean": "일이 점점 바빠져요." },
+        { "foreign": "我越来越喜欢这里了。", "pron": "Wǒ yuè lái yuè xǐhuan zhèlǐ le.", "korean": "저는 이곳이 점점 좋아져요." }
+      ]
+    },
+    {
+      "id": 7,
+      "icon": "🤹",
+      "pattern": "一边…，一边…",
+      "pinyin": "yìbiān …, yìbiān …",
+      "korean": "~하면서 ~하다",
+      "structure": "주어 + 一边 + 동작A，一边 + 동작B",
+      "explanation": "두 가지 동작을 동시에 할 때 쓰는 표현입니다. 두 동작 모두 동사가 와야 합니다.",
+      "examples": [
+        { "foreign": "我一边吃饭，一边看电视。", "pron": "Wǒ yìbiān chīfàn, yìbiān kàn diànshì.", "korean": "밥 먹으면서 TV를 봐요." },
+        { "foreign": "他一边走路，一边听音乐。", "pron": "Tā yìbiān zǒulù, yìbiān tīng yīnyuè.", "korean": "그는 걸으면서 음악을 들어요." },
+        { "foreign": "她一边工作，一边学汉语。", "pron": "Tā yìbiān gōngzuò, yìbiān xué Hànyǔ.", "korean": "그녀는 일하면서 중국어를 배워요." },
+        { "foreign": "我们一边喝咖啡，一边聊天。", "pron": "Wǒmen yìbiān hē kāfēi, yìbiān liáotiān.", "korean": "우리는 커피를 마시면서 수다를 떨어요." },
+        { "foreign": "不要一边开车，一边看手机。", "pron": "Búyào yìbiān kāichē, yìbiān kàn shǒujī.", "korean": "운전하면서 휴대폰을 보지 마세요." },
+        { "foreign": "他一边跑步，一边听播客。", "pron": "Tā yìbiān pǎobù, yìbiān tīng bōkè.", "korean": "그는 달리면서 팟캐스트를 들어요." },
+        { "foreign": "我一边做饭，一边唱歌。", "pron": "Wǒ yìbiān zuòfàn, yìbiān chànggē.", "korean": "저는 요리하면서 노래해요." },
+        { "foreign": "孩子们一边玩，一边学习。", "pron": "Háizimen yìbiān wán, yìbiān xuéxí.", "korean": "아이들은 놀면서 배워요." }
+      ]
+    },
+    {
+      "id": 8,
+      "icon": "✨",
+      "pattern": "不但…，而且…",
+      "pinyin": "búdàn …, érqiě …",
+      "korean": "~일 뿐만 아니라 게다가 ~",
+      "structure": "不但 + A，而且 + B",
+      "explanation": "'A일 뿐만 아니라 B하기까지 하다'라며 내용을 한층 더해 주는 점층 표현입니다. 뒤 절에 也·还를 함께 쓰기도 합니다.",
+      "examples": [
+        { "foreign": "他不但会说汉语，而且说得很好。", "pron": "Tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.", "korean": "그는 중국어를 할 줄 알 뿐만 아니라 아주 잘해요." },
+        { "foreign": "这个菜不但好吃，而且很便宜。", "pron": "Zhège cài búdàn hǎochī, érqiě hěn piányi.", "korean": "이 요리는 맛있을 뿐만 아니라 싸요." },
+        { "foreign": "她不但聪明，而且很努力。", "pron": "Tā búdàn cōngming, érqiě hěn nǔlì.", "korean": "그녀는 똑똑할 뿐만 아니라 노력도 해요." },
+        { "foreign": "这里不但风景好，而且空气很新鲜。", "pron": "Zhèlǐ búdàn fēngjǐng hǎo, érqiě kōngqì hěn xīnxiān.", "korean": "여기는 풍경이 좋을 뿐만 아니라 공기도 신선해요." },
+        { "foreign": "他不但会做中国菜，而且会做韩国菜。", "pron": "Tā búdàn huì zuò Zhōngguó cài, érqiě huì zuò Hánguó cài.", "korean": "그는 중국요리뿐만 아니라 한국요리도 할 줄 알아요." },
+        { "foreign": "这个手机不但便宜，而且质量很好。", "pron": "Zhège shǒujī búdàn piányi, érqiě zhìliàng hěn hǎo.", "korean": "이 휴대폰은 쌀 뿐만 아니라 품질도 좋아요." },
+        { "foreign": "坐地铁不但快，而且方便。", "pron": "Zuò dìtiě búdàn kuài, érqiě fāngbiàn.", "korean": "지하철은 빠를 뿐만 아니라 편리해요." },
+        { "foreign": "运动不但对身体好，而且让人心情好。", "pron": "Yùndòng búdàn duì shēntǐ hǎo, érqiě ràng rén xīnqíng hǎo.", "korean": "운동은 몸에 좋을 뿐만 아니라 기분도 좋게 해요." }
+      ]
+    },
+    {
+      "id": 9,
+      "icon": "🔢",
+      "pattern": "先…，然后…",
+      "pinyin": "xiān …, ránhòu …",
+      "korean": "먼저 ~하고, 그 다음에 ~",
+      "structure": "先 + 동작A，然后 (+ 再) + 동작B",
+      "explanation": "동작의 순서를 나타내는 표현입니다. 然后 뒤에 再를 덧붙여 '그 다음에 다시/이어서'의 느낌을 살릴 수 있습니다.",
+      "examples": [
+        { "foreign": "我先洗手，然后吃饭。", "pron": "Wǒ xiān xǐshǒu, ránhòu chīfàn.", "korean": "먼저 손을 씻고 나서 밥을 먹어요." },
+        { "foreign": "我们先去银行，然后去超市。", "pron": "Wǒmen xiān qù yínháng, ránhòu qù chāoshì.", "korean": "먼저 은행에 갔다가 슈퍼에 가요." },
+        { "foreign": "你先听，然后跟我读。", "pron": "Nǐ xiān tīng, ránhòu gēn wǒ dú.", "korean": "먼저 듣고 나서 저를 따라 읽으세요." },
+        { "foreign": "他先做作业，然后玩游戏。", "pron": "Tā xiān zuò zuòyè, ránhòu wán yóuxì.", "korean": "그는 먼저 숙제를 하고 나서 게임을 해요." },
+        { "foreign": "我先给他打电话，然后再决定。", "pron": "Wǒ xiān gěi tā dǎ diànhuà, ránhòu zài juédìng.", "korean": "먼저 그에게 전화하고 나서 결정할게요." },
+        { "foreign": "先把菜洗干净，然后再切。", "pron": "Xiān bǎ cài xǐ gānjìng, ránhòu zài qiē.", "korean": "먼저 채소를 깨끗이 씻고 나서 썰어요." },
+        { "foreign": "我们先吃饭，然后去看电影。", "pron": "Wǒmen xiān chīfàn, ránhòu qù kàn diànyǐng.", "korean": "먼저 밥 먹고 나서 영화 보러 가요." },
+        { "foreign": "你先休息一下，然后我们再继续。", "pron": "Nǐ xiān xiūxi yíxià, ránhòu wǒmen zài jìxù.", "korean": "먼저 좀 쉬고 나서 계속해요." }
+      ]
+    },
+    {
+      "id": 10,
+      "icon": "❤️",
+      "pattern": "对…感兴趣",
+      "pinyin": "duì … gǎn xìngqù",
+      "korean": "~에 관심이 있다",
+      "structure": "주어 + 对 + 대상 + (很/不太) 感兴趣",
+      "explanation": "관심사를 말할 때 쓰는 고정 표현입니다. 정도를 나타내는 很·特别·不太 등은 感兴趣 앞에 놓습니다.",
+      "examples": [
+        { "foreign": "我对中国历史感兴趣。", "pron": "Wǒ duì Zhōngguó lìshǐ gǎn xìngqù.", "korean": "저는 중국 역사에 관심이 있어요." },
+        { "foreign": "他对音乐很感兴趣。", "pron": "Tā duì yīnyuè hěn gǎn xìngqù.", "korean": "그는 음악에 관심이 많아요." },
+        { "foreign": "你对什么感兴趣？", "pron": "Nǐ duì shénme gǎn xìngqù?", "korean": "당신은 무엇에 관심이 있어요?" },
+        { "foreign": "我对做菜不太感兴趣。", "pron": "Wǒ duì zuòcài bú tài gǎn xìngqù.", "korean": "저는 요리에 별로 관심이 없어요." },
+        { "foreign": "她对画画儿很感兴趣。", "pron": "Tā duì huàhuàr hěn gǎn xìngqù.", "korean": "그녀는 그림 그리기에 관심이 많아요." },
+        { "foreign": "孩子对动物特别感兴趣。", "pron": "Háizi duì dòngwù tèbié gǎn xìngqù.", "korean": "아이는 동물에 특히 관심이 많아요." },
+        { "foreign": "我最近对摄影感兴趣。", "pron": "Wǒ zuìjìn duì shèyǐng gǎn xìngqù.", "korean": "저는 요즘 사진 찍기에 관심이 생겼어요." },
+        { "foreign": "他对这个工作很感兴趣。", "pron": "Tā duì zhège gōngzuò hěn gǎn xìngqù.", "korean": "그는 이 일에 관심이 많아요." }
+      ]
+    },
+    {
+      "id": 11,
+      "icon": "👂",
+      "pattern": "听说…",
+      "pinyin": "tīngshuō …",
+      "korean": "듣자 하니 ~라던데요",
+      "structure": "听说 + 문장",
+      "explanation": "다른 사람에게서 들은 이야기를 전할 때 쓰는 표현입니다. 문장 맨 앞에 붙이기만 하면 됩니다.",
+      "examples": [
+        { "foreign": "听说你要去中国？", "pron": "Tīngshuō nǐ yào qù Zhōngguó?", "korean": "듣자 하니 중국에 간다면서요?" },
+        { "foreign": "听说这家饭馆很有名。", "pron": "Tīngshuō zhè jiā fànguǎn hěn yǒumíng.", "korean": "듣기로는 이 식당이 유명하대요." },
+        { "foreign": "听说明天会下雪。", "pron": "Tīngshuō míngtiān huì xiàxuě.", "korean": "듣기로는 내일 눈이 온대요." },
+        { "foreign": "听说他找到新工作了。", "pron": "Tīngshuō tā zhǎodào xīn gōngzuò le.", "korean": "듣자 하니 그가 새 직장을 구했대요." },
+        { "foreign": "听说那部电影很好看。", "pron": "Tīngshuō nà bù diànyǐng hěn hǎokàn.", "korean": "듣기로는 그 영화가 재미있대요." },
+        { "foreign": "听说坐高铁只要两个小时。", "pron": "Tīngshuō zuò gāotiě zhǐ yào liǎng ge xiǎoshí.", "korean": "듣기로는 고속철도로 두 시간밖에 안 걸린대요." },
+        { "foreign": "听说你们下个月结婚？", "pron": "Tīngshuō nǐmen xià ge yuè jiéhūn?", "korean": "듣자 하니 다음 달에 결혼한다면서요?" },
+        { "foreign": "听说这里的夜景特别漂亮。", "pron": "Tīngshuō zhèlǐ de yèjǐng tèbié piàoliang.", "korean": "듣기로는 여기 야경이 특히 아름답대요." }
+      ]
+    },
+    {
+      "id": 12,
+      "icon": "🎯",
+      "pattern": "为了…，…",
+      "pinyin": "wèile …, …",
+      "korean": "~을 위해서 ~",
+      "structure": "为了 + 목적，+ 행동",
+      "explanation": "목적을 나타내는 표현으로, 为了가 이끄는 목적 부분이 문장 앞에 옵니다.",
+      "examples": [
+        { "foreign": "为了健康，我每天运动。", "pron": "Wèile jiànkāng, wǒ měitiān yùndòng.", "korean": "건강을 위해 매일 운동해요." },
+        { "foreign": "为了学好汉语，他去了中国。", "pron": "Wèile xuéhǎo Hànyǔ, tā qù le Zhōngguó.", "korean": "중국어를 잘 배우기 위해 그는 중국에 갔어요." },
+        { "foreign": "为了省钱，我自己做饭。", "pron": "Wèile shěngqián, wǒ zìjǐ zuòfàn.", "korean": "돈을 아끼기 위해 직접 요리해요." },
+        { "foreign": "为了考试，她每天学习到很晚。", "pron": "Wèile kǎoshì, tā měitiān xuéxí dào hěn wǎn.", "korean": "시험을 위해 그녀는 매일 늦게까지 공부해요." },
+        { "foreign": "为了家人，他努力工作。", "pron": "Wèile jiārén, tā nǔlì gōngzuò.", "korean": "가족을 위해 그는 열심히 일해요." },
+        { "foreign": "为了不迟到，我早点出门了。", "pron": "Wèile bù chídào, wǒ zǎodiǎn chūmén le.", "korean": "지각하지 않으려고 일찍 집을 나섰어요." },
+        { "foreign": "为了减肥，她不吃晚饭。", "pron": "Wèile jiǎnféi, tā bù chī wǎnfàn.", "korean": "다이어트를 위해 그녀는 저녁을 안 먹어요." },
+        { "foreign": "为了孩子的教育，他们搬家了。", "pron": "Wèile háizi de jiàoyù, tāmen bānjiā le.", "korean": "아이 교육을 위해 그들은 이사했어요." }
+      ]
+    }
+  ]
+}

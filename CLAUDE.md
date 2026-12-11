@@ -33,6 +33,7 @@ data/{lang}/
   meta.json          ← totalLevels, 레벨별 한국어 제목
   level01~25.json    ← 레벨별 대화·어휘
   vocab.json         ← 단어장 (한글 초성 색인용)
+  patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh만 있음)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
 tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (배포되지 않음)
@@ -48,6 +49,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - `GRAMMAR_TOPICS`, `GRAMMAR_DATA` — 문법 레벨 1 (2~10은 `grammar-data.js`)
 - `DataLoader` — `meta.json`/레벨 JSON fetch 및 캐시
 - `Progress` — 언어별 학습 진도 (`LANGS[lang].progressKey`, 예: `learnChinese_progress`)
+- `PatternProgress` — 유형별 연습 완료 기록 (`learnLangs_patterns_{lang}`)
 - `Trophies` — 방문/언어별 방문 통계 (`learnLangs_stats`)
 - TTS — `speakForeign`, 자동 읽기 토글 (`learnLangs_autoTTS`)
 - `render*` 함수 — 각 화면 렌더링
@@ -58,6 +60,8 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 | `#/` | 언어 선택 (`renderLangSelect`) |
 | `#/{lang}` | 언어 소개 (`renderLangIntro`) |
 | `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh']`만 버튼 노출) |
+| `#/{lang}/intermediate` | 중급 회화 코스 홈 — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
+| `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
 | `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
 | `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
@@ -83,6 +87,13 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 퀴즈는 레벨 데이터에서 매번 자동 생성: 단어 4 + 외국어→한국어 3 + 한국어→외국어 3 = 10문제
 - 통과 기준: 8문제 이상 (`PASS_THRESHOLD = 8`)
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
+
+### 중급 회화 코스 — 유형별 연습
+- 하나의 문장 유형(예: "除了…以外", "我觉得…")을 다양한 단어로 변형한 문장 8개로 연습
+- 데이터는 `data/{lang}/patterns.json` — 언어와 무관하게 `foreign`/`pron`/`korean` 공통 필드 사용 (문법 데이터와 같은 방식)
+- 드릴 방식: 한국어 문장 제시 → 말해 보기 → "표현 확인"으로 외국어·발음 공개(자동 TTS) → 다음 변형. 전부 끝나면 전체 문장 복습 목록 + 완료 기록
+- 완료한 유형은 `PatternProgress`(localStorage `learnLangs_patterns_{lang}`)에 저장되어 목록에 ✓ 배지 표시
+- 다른 언어에 켜려면 `data/{lang}/patterns.json` 생성 + `INTERMEDIATE_LANGS`에 코드 추가
 
 ### 자동재생 회화 학습 (`AutoPlay`)
 - 시작 레벨 선택 → 레벨마다: 문장별 비슷한 표현 2개(원문 variant[0] + 나머지 중 랜덤 1개, `AUTOPLAY_VARIANTS_PER_LINE`) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
