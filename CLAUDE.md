@@ -34,9 +34,11 @@ data/{lang}/
   level01~25.json    ← 레벨별 대화·어휘
   vocab.json         ← 단어장 (한글 초성 색인용)
   patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh만 있음)
+  pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh만 있음)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
-tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (배포되지 않음)
+tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (macOS 전용, 배포되지 않음)
+tools/gen_pattern_audio.py  ← 유형별 연습용 오디오 생성 스크립트 (edge-tts, OS 무관, 배포되지 않음)
 DESIGN.md            ← 디자인 가이드
 WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와 다름)
 ```
@@ -91,9 +93,11 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 ### 중급 회화 코스 — 유형별 연습
 - 하나의 문장 유형(예: "除了…以外", "我觉得…")을 다양한 단어로 변형한 문장 8개로 연습
 - 데이터는 `data/{lang}/patterns.json` — 언어와 무관하게 `foreign`/`pron`/`korean` 공통 필드 사용 (문법 데이터와 같은 방식)
-- 드릴 방식: 한국어 문장 제시 → 말해 보기 → "표현 확인"으로 외국어·발음 공개(자동 TTS) → 다음 변형. 전부 끝나면 전체 문장 복습 목록 + 완료 기록
+- 드릴 방식: 한국어 문장 제시 → 말해 보기 → "표현 확인"으로 외국어·발음 공개(자동 발음 재생) → 다음 변형. 전부 끝나면 전체 문장 복습 목록 + 완료 기록
+- 발음 재생은 미리 생성한 mp3(`data/{lang}/pattern-audio/*.mp3` + `manifest.json`)를 우선 사용하고, 클립이 없으면 Web Speech API로 대체 (`PatternAudio`) — 기기에 해당 언어 TTS 음성이 없으면 Web Speech가 무음이기 때문
+- 오디오 생성: `pip install edge-tts` 후 `python tools/gen_pattern_audio.py zh`. **patterns.json의 문장을 바꾸면 다시 실행할 것**
 - 완료한 유형은 `PatternProgress`(localStorage `learnLangs_patterns_{lang}`)에 저장되어 목록에 ✓ 배지 표시
-- 다른 언어에 켜려면 `data/{lang}/patterns.json` 생성 + `INTERMEDIATE_LANGS`에 코드 추가
+- 다른 언어에 켜려면 `data/{lang}/patterns.json` 생성 + `INTERMEDIATE_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 추가 후 오디오 생성
 
 ### 자동재생 회화 학습 (`AutoPlay`)
 - 시작 레벨 선택 → 레벨마다: 문장별 비슷한 표현 2개(원문 variant[0] + 나머지 중 랜덤 1개, `AUTOPLAY_VARIANTS_PER_LINE`) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤

@@ -1224,6 +1224,7 @@ const DataLoader = {
   _metaCache: {},   // { zh: { totalLevels, titles, icons }, es: ... }
   _levelCache: {},  // { 'zh-1': { ... }, 'es-3': { ... } }
   _patternCache: {}, // { zh: { title, description, patterns: [...] } }
+  _patternManifestCache: {}, // { zh: { '문장': 'clipId' } | null }
 
   async loadMeta(langCode) {
     if (this._metaCache[langCode]) return this._metaCache[langCode];
@@ -1264,6 +1265,18 @@ const DataLoader = {
     const data = await resp.json();
     this._patternCache[langCode] = data;
     return data;
+  },
+
+  // 유형별 연습 오디오 매니페스트 (없으면 null → 브라우저 TTS로 대체)
+  async loadPatternManifest(langCode) {
+    if (langCode in this._patternManifestCache) return this._patternManifestCache[langCode];
+    let manifest = null;
+    try {
+      const resp = await fetch(`data/${langCode}/pattern-audio/manifest.json`);
+      if (resp.ok) manifest = await resp.json();
+    } catch {}
+    this._patternManifestCache[langCode] = manifest;
+    return manifest;
   },
 };
 
@@ -1473,6 +1486,7 @@ async function handleRoute() {
   let match;
 
   AutoPlay.stop();
+  PatternAudio.stop();
 
   // Language-prefixed routes: #/zh/... or #/es/...
   match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/result\/(\d+)\??(.*)?$/);
@@ -2165,6 +2179,27 @@ const AUTOPLAY_LANGS = ['zh'];
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
 const INTERMEDIATE_LANGS = ['zh'];
+
+// 유형별 연습 오디오 재생: 미리 생성한 mp3 클립을 우선 재생하고,
+// 클립이 없거나 재생에 실패하면 브라우저 TTS(speakForeign)로 대체한다.
+// (기기에 해당 언어 음성이 없으면 Web Speech API가 소리를 내지 못하기 때문)
+const PatternAudio = {
+  _audio: null,
+
+  playUrl(url, fallbackText) {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (!this._audio) this._audio = new Audio();
+    const a = this._audio;
+    a.pause();
+    a.src = url;
+    const p = a.play();
+    if (p && p.catch) p.catch(() => { if (fallbackText) speakForeign(fallbackText); });
+  },
+
+  stop() {
+    if (this._audio) this._audio.pause();
+  },
+};
 
 // tools/gen_autoplay_audio.py 의 문구와 반드시 같아야 함 (다르면 브라우저 TTS로 대체)
 const AUTOPLAY_PHRASES = {
@@ -2885,9 +2920,19 @@ async function renderPatternDrill(langCode, patternId) {
 
   const examples = pattern.examples;
   const nextPattern = data.patterns.find(p => p.id === patternId + 1) || null;
+  const manifest = await DataLoader.loadPatternManifest(langCode);
   let idx = 0;
   let revealed = false;
   let finished = false;
+
+  // mp3 클립 우선, 없으면 브라우저 TTS (레슨과 같은 50ms 지연으로 렌더 직후 끊김 방지)
+  const clipUrl = t => (manifest && manifest[t]) ? `data/${langCode}/pattern-audio/${manifest[t]}.mp3` : '';
+  const audioBtn = t => `<button class="tts-btn" data-tts="${t.replace(/"/g, '&quot;')}"${clipUrl(t) ? ` data-clip="${clipUrl(t)}"` : ''} title="발음 듣기">🔊</button>`;
+  const playExample = t => {
+    const url = clipUrl(t);
+    if (url) PatternAudio.playUrl(url, t);
+    else setTimeout(() => speakForeign(t), 50);
+  };
 
   const headerHTML = `
     <a class="vocab-back-btn" href="#/${langCode}/intermediate">← 유형 목록으로</a>
@@ -2906,7 +2951,7 @@ async function renderPatternDrill(langCode, patternId) {
       PatternProgress.complete(langCode, pattern.id);
       const listHTML = examples.map(ex => `
         <div class="pattern-review-row">
-          <span class="pattern-review-foreign">${ex.foreign} ${ttsButton(ex.foreign)}</span>
+          <span class="pattern-review-foreign">${ex.foreign} ${audioBtn(ex.foreign)}</span>
           <span class="pattern-review-pron">${ex.pron}</span>
           <span class="pattern-review-korean">${ex.korean}</span>
         </div>
@@ -2939,7 +2984,7 @@ async function renderPatternDrill(langCode, patternId) {
           <p class="pattern-drill-step">변형 ${idx + 1} / ${examples.length}</p>
           <p class="pattern-drill-prompt">${ex.korean}</p>
           <div class="pattern-drill-answer">
-            <p class="pattern-drill-foreign">${ex.foreign} ${ttsButton(ex.foreign)}</p>
+            <p class="pattern-drill-foreign">${ex.foreign} ${audioBtn(ex.foreign)}</p>
             <p class="pattern-drill-pron">${ex.pron}</p>
           </div>
           <button class="btn-game btn-success pattern-next-btn" id="patternNextBtn">
@@ -2969,7 +3014,7 @@ async function renderPatternDrill(langCode, patternId) {
       revealBtn.addEventListener('click', () => {
         revealed = true;
         render();
-        speakForeign(examples[idx].foreign);
+        playExample(examples[idx].foreign);
       });
     }
 
@@ -3636,13 +3681,14 @@ function hideLessonBg() {
 document.addEventListener('DOMContentLoaded', () => {
   handleRoute();
 
-  // Global TTS click delegation
+  // Global TTS click delegation — data-clip(mp3)이 있으면 클립 재생, 없으면 브라우저 TTS
   document.addEventListener('click', (e) => {
     const btn = e.target.closest('.tts-btn');
     if (btn) {
       e.preventDefault();
       e.stopPropagation();
-      speakForeign(btn.getAttribute('data-tts'));
+      if (btn.dataset.clip) PatternAudio.playUrl(btn.dataset.clip, btn.getAttribute('data-tts'));
+      else speakForeign(btn.getAttribute('data-tts'));
     }
   });
 });
