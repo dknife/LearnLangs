@@ -2783,6 +2783,248 @@ html { scrollbar-width: thin; scrollbar-color: rgba(34,34,34,0.15) transparent; 
   text-decoration: none;
 }
 
+/* 중급 회화 코스 — 단계 구분 */
+.course-step { margin-top: 1.75rem; }
+.course-step-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+.course-step-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #6c5ce7, #a855f7);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.course-step-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+}
+.course-step-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0 0 0.75rem;
+}
+.course-step-tip {
+  font-size: 0.85rem;
+  color: #6c5ce7;
+  background: #f3f0ff;
+  border-radius: var(--radius-lg);
+  padding: 0.5rem 0.75rem;
+  margin: 0 0 0.75rem;
+}
+
+/* 중급 회화 코스 2단계 — 드라마 대본 읽기 */
+.drama-series {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.4rem;
+}
+.drama-cast {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.drama-cast-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: #f7f7f7;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 0.35rem 0.65rem;
+}
+.drama-cast-chip small {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.drama-section-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 1.75rem 0 0.4rem;
+}
+.drama-guide {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0 0 0.75rem;
+}
+.drama-toolbar {
+  position: sticky;
+  top: 4.75rem; /* 고정 헤더 아래 */
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.75rem;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(6px);
+}
+.drama-play-btn { padding: 0.5rem 1rem; font-size: 0.9rem; }
+.drama-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.drama-script {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.drama-direction {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  background: #f5f5f5;
+  border-left: 3px solid #a855f7;
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  padding: 0.5rem 0.75rem;
+  margin: 0.4rem 0;
+}
+.drama-line {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+.drama-speaker {
+  flex: 0 0 4.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 0.2rem;
+}
+.drama-speaker-icon { font-size: 1.5rem; line-height: 1; }
+.drama-speaker-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0.15rem;
+}
+.drama-speaker-kr { font-size: 0.68rem; color: var(--text-secondary); }
+.drama-bubble {
+  flex: 1;
+  min-width: 0;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 0.65rem 0.8rem;
+  transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.drama-line.playing .drama-bubble {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  box-shadow: var(--shadow-md);
+}
+.drama-foreign {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text-primary);
+  margin: 0;
+}
+.drama-pron {
+  display: none;
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin: 0.2rem 0 0;
+}
+.drama-korean {
+  display: none;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0.2rem 0 0;
+}
+.drama-script.show-pron .drama-pron,
+.drama-line.revealed .drama-pron,
+.drama-script.show-korean .drama-korean,
+.drama-line.revealed .drama-korean {
+  display: block;
+  animation: slideUp 0.25s ease;
+}
+.drama-reveal-btn {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6c5ce7;
+  background: none;
+  border: 1px solid #d8d0ff;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  cursor: pointer;
+}
+.drama-script.show-pron.show-korean .drama-reveal-btn { display: none; }
+
+.drama-expr-korean {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.drama-quiz {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.drama-q { padding: 1rem; }
+.drama-q-text {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.6rem;
+}
+.drama-q-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+.drama-opt {
+  font-size: 0.88rem;
+  text-align: left;
+  color: var(--text-primary);
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 0.55rem 0.7rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.drama-opt:not(:disabled):hover { border-color: var(--accent); }
+.drama-opt:disabled { cursor: default; opacity: 0.6; }
+.drama-opt.correct { opacity: 1; border-color: #16a34a; background: #dcfce7; font-weight: 700; }
+.drama-opt.wrong { opacity: 1; border-color: #dc2626; background: #fee2e2; }
+.drama-bottom-actions { margin-top: 1.5rem; }
+
+@media (max-width: 480px) {
+  .drama-speaker { flex-basis: 3.4rem; }
+  .drama-q-options { grid-template-columns: 1fr; }
+}
+
 .ap-page {
   max-width: 600px;
   margin: 0 auto;

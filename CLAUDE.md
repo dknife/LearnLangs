@@ -35,10 +35,13 @@ data/{lang}/
   vocab.json         ← 단어장 (한글 초성 색인용)
   patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh만 있음)
   pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh만 있음)
+  dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh만 있음)
+  drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh만 있음)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
 tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (macOS 전용, 배포되지 않음)
 tools/gen_pattern_audio.py  ← 유형별 연습용 오디오 생성 스크립트 (edge-tts, OS 무관, 배포되지 않음)
+tools/gen_drama_audio.py    ← 드라마 대본 읽기용 배역별 오디오 생성 스크립트 (edge-tts, 배포되지 않음)
 DESIGN.md            ← 디자인 가이드
 WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와 다름)
 ```
@@ -51,7 +54,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - `GRAMMAR_TOPICS`, `GRAMMAR_DATA` — 문법 레벨 1 (2~10은 `grammar-data.js`)
 - `DataLoader` — `meta.json`/레벨 JSON fetch 및 캐시
 - `Progress` — 언어별 학습 진도 (`LANGS[lang].progressKey`, 예: `learnChinese_progress`)
-- `PatternProgress` — 유형별 연습 완료 기록 (`learnLangs_patterns_{lang}`)
+- `PatternProgress` / `DramaProgress` — 유형별 연습 / 드라마 대본 읽기 완료 기록 (`learnLangs_patterns_{lang}`, `learnLangs_dramas_{lang}`, `makeCourseProgress`로 생성)
 - `Trophies` — 방문/언어별 방문 통계 (`learnLangs_stats`)
 - TTS — `speakForeign`, 자동 읽기 토글 (`learnLangs_autoTTS`)
 - `render*` 함수 — 각 화면 렌더링
@@ -62,8 +65,9 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 | `#/` | 언어 선택 (`renderLangSelect`) |
 | `#/{lang}` | 언어 소개 (`renderLangIntro`) |
 | `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh']`만 버튼 노출) |
-| `#/{lang}/intermediate` | 중급 회화 코스 홈 — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
+| `#/{lang}/intermediate` | 중급 회화 코스 홈 — 1단계 유형 목록 + 2단계 드라마 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
 | `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
+| `#/{lang}/drama/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
 | `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
 | `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
@@ -98,6 +102,13 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 오디오 생성: `pip install edge-tts` 후 `python tools/gen_pattern_audio.py zh`. **patterns.json의 문장을 바꾸면 다시 실행할 것**
 - 완료한 유형은 `PatternProgress`(localStorage `learnLangs_patterns_{lang}`)에 저장되어 목록에 ✓ 배지 표시
 - 다른 언어에 켜려면 `data/{lang}/patterns.json` 생성 + `INTERMEDIATE_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 추가 후 오디오 생성
+
+### 중급 회화 코스 — 드라마 대본 읽기 (2단계)
+- 유형별 연습 다음 단계. 오리지널 미니 드라마 《上海，你好！》 8화 (실제 드라마 대본은 저작권 때문에 쓰지 않음). 1단계 12개 유형이 대사에 녹아 있음
+- 데이터 `data/{lang}/dramas.json`: `characters[]`(id/name/pron/korean/desc/icon) + `episodes[]`(title/titlePron/korean/summary, `lines[]` = `{speaker, foreign, pron, korean}` 또는 지문 `{direction}`, `expressions[]`, `questions[]` = `{q, options, answer(0부터)}`)
+- 화면: 대본은 외국어만 표시 → 줄별 "해석 보기" 또는 "병음/해석 모두 보기" 토글(`learnLangs_dramaView`) → 전체 듣기(배역별 목소리로 차례 재생, 현재 줄 강조) → 핵심 표현 → 내용 이해 문제. 문제를 모두 풀면 `DramaProgress`에 완료 기록
+- 오디오: `python tools/gen_drama_audio.py zh` (edge-tts). 매니페스트 키는 `배역id|대사`, 핵심 표현은 `_expr|표현`(앱의 `DRAMA_EXPR_SPEAKER`와 같아야 함). 배역 목소리는 스크립트의 `VOICES`. **dramas.json의 대사·배역을 바꾸면 다시 실행할 것**
+- `PatternAudio.playUrl(url, fallbackText, onEnd)` / `PatternAudio.speak(text, onEnd)`로 연속 재생. 다른 재생이 시작되거나 `stop()`되면 이전 onEnd는 호출되지 않음
 
 ### 자동재생 회화 학습 (`AutoPlay`)
 - 시작 레벨 선택 → 레벨마다: 문장별 비슷한 표현 2개(원문 variant[0] + 나머지 중 랜덤 1개, `AUTOPLAY_VARIANTS_PER_LINE`) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤

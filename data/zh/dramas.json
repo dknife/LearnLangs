@@ -1,0 +1,292 @@
+{
+  "title": "드라마 대본 읽기",
+  "series": "上海，你好！",
+  "seriesPron": "Shànghǎi, nǐ hǎo!",
+  "seriesKorean": "안녕, 상하이!",
+  "description": "한국인 교환학생 민준의 상하이 생활을 그린 8회짜리 미니 드라마입니다. 유형별 연습에서 배운 표현이 실제 대화 속에서 어떻게 쓰이는지 대본을 읽고 해석하며 익힙니다.",
+  "characters": [
+    { "id": "minjun", "name": "敏俊", "pron": "Mǐnjùn", "korean": "민준", "desc": "한국에서 온 교환학생", "icon": "🧑🏻" },
+    { "id": "xiaoyu", "name": "小雨", "pron": "Xiǎoyǔ", "korean": "샤오위", "desc": "유학생 사무실 자원봉사자, 상하이 토박이", "icon": "👩🏻" },
+    { "id": "wang", "name": "王阿姨", "pron": "Wáng āyí", "korean": "왕 아주머니", "desc": "학교 앞 만둣집 주인", "icon": "👵🏻" },
+    { "id": "dawei", "name": "大伟", "pron": "Dàwèi", "korean": "다웨이", "desc": "샤오위의 사촌오빠, 카페 사장", "icon": "🧔🏻" },
+    { "id": "li", "name": "李老师", "pron": "Lǐ lǎoshī", "korean": "이 선생님", "desc": "민준의 중국어 선생님", "icon": "👨🏻‍🏫" },
+    { "id": "zhang", "name": "张经理", "pron": "Zhāng jīnglǐ", "korean": "장 매니저", "desc": "무역회사 인사 담당자", "icon": "👩🏻‍💼" }
+  ],
+  "episodes": [
+    {
+      "id": 1,
+      "icon": "✈️",
+      "title": "第一集　初到上海",
+      "titlePron": "Dì-yī jí　Chū dào Shànghǎi",
+      "korean": "제1화 상하이에 첫발을",
+      "summary": "상하이에 도착한 첫날, 민준은 학교 앞 만둣집에서 메뉴판을 읽지 못해 쩔쩔맨다. 그때 낮에 유학생 사무실에서 본 샤오위가 말을 건다.",
+      "lines": [
+        { "direction": "학교 앞 작은 만둣집. 민준이 메뉴판을 한참 들여다보고 있다." },
+        { "speaker": "wang", "foreign": "小伙子，想吃点儿什么？", "pron": "Xiǎohuǒzi, xiǎng chī diǎnr shénme?", "korean": "젊은이, 뭐 좀 먹고 싶어요?" },
+        { "speaker": "minjun", "foreign": "阿姨，这些我都看不懂……有什么推荐的吗？", "pron": "Āyí, zhèxiē wǒ dōu kàn bu dǒng…… yǒu shénme tuījiàn de ma?", "korean": "아주머니, 이게 다 무슨 말인지 모르겠어요… 추천해 주실 만한 거 있어요?" },
+        { "speaker": "wang", "foreign": "听说你是新来的留学生吧？第一次来，就吃小笼包吧！", "pron": "Tīngshuō nǐ shì xīn lái de liúxuéshēng ba? Dì-yī cì lái, jiù chī xiǎolóngbāo ba!", "korean": "새로 온 유학생이라면서요? 처음 왔으면 샤오룽바오를 먹어 봐요!" },
+        { "speaker": "minjun", "foreign": "好，那就来一笼小笼包。", "pron": "Hǎo, nà jiù lái yì lóng xiǎolóngbāo.", "korean": "좋아요, 그럼 샤오룽바오 한 판 주세요." },
+        { "direction": "옆 테이블의 여학생이 민준을 알아본다." },
+        { "speaker": "xiaoyu", "foreign": "你是不是今天下午来留学生办公室报到的那个韩国同学？", "pron": "Nǐ shì bu shì jīntiān xiàwǔ lái liúxuéshēng bàngōngshì bàodào de nàge Hánguó tóngxué?", "korean": "너 오늘 오후에 유학생 사무실에 등록하러 온 그 한국 학생 아니야?" },
+        { "speaker": "minjun", "foreign": "对，对！我叫敏俊。你好！", "pron": "Duì, duì! Wǒ jiào Mǐnjùn. Nǐ hǎo!", "korean": "맞아, 맞아! 나는 민준이야. 안녕!" },
+        { "speaker": "xiaoyu", "foreign": "我是办公室的志愿者，我叫小雨。欢迎你来上海！", "pron": "Wǒ shì bàngōngshì de zhìyuànzhě, wǒ jiào Xiǎoyǔ. Huānyíng nǐ lái Shànghǎi!", "korean": "난 사무실 자원봉사자 샤오위야. 상하이에 온 걸 환영해!" },
+        { "speaker": "minjun", "foreign": "谢谢！除了这家店以外，附近还有什么好吃的吗？", "pron": "Xièxie! Chúle zhè jiā diàn yǐwài, fùjìn hái yǒu shénme hǎochī de ma?", "korean": "고마워! 이 가게 말고 근처에 또 맛있는 데 있어?" },
+        { "speaker": "xiaoyu", "foreign": "多着呢！不过我觉得王阿姨家的小笼包是最好吃的。", "pron": "Duō zhe ne! Búguò wǒ juéde Wáng āyí jiā de xiǎolóngbāo shì zuì hǎochī de.", "korean": "엄청 많지! 그래도 내 생각엔 왕 아주머니네 샤오룽바오가 제일 맛있어." },
+        { "speaker": "wang", "foreign": "小雨嘴真甜！来，小笼包好了，小心烫！", "pron": "Xiǎoyǔ zuǐ zhēn tián! Lái, xiǎolóngbāo hǎo le, xiǎoxīn tàng!", "korean": "샤오위는 말도 참 예쁘게 하네! 자, 샤오룽바오 나왔어요. 뜨거우니 조심해요!" },
+        { "speaker": "minjun", "foreign": "哇，真香！", "pron": "Wā, zhēn xiāng!", "korean": "와, 냄새 정말 좋다!" }
+      ],
+      "expressions": [
+        { "foreign": "看不懂", "pron": "kàn bu dǒng", "korean": "(보고) 이해하지 못하다", "note": "동사 + 不 + 결과보어 형태의 가능보어. 들어서 이해하지 못하면 听不懂이라고 합니다." },
+        { "foreign": "听说…", "pron": "tīngshuō…", "korean": "듣자 하니 ~라던데", "note": "유형별 연습에서 배운 표현. 문장 끝의 吧와 함께 쓰면 '~라면서요?' 하고 확인하는 말투가 됩니다." },
+        { "foreign": "是不是…？", "pron": "shì bu shì…?", "korean": "~아니야? / ~맞지?", "note": "짐작한 내용을 상대에게 확인할 때 쓰는 정반의문문입니다." },
+        { "foreign": "嘴甜", "pron": "zuǐ tián", "korean": "말을 듣기 좋게 하다", "note": "직역하면 '입이 달다'. 칭찬이나 듣기 좋은 말을 잘하는 사람에게 씁니다." },
+        { "foreign": "小心烫", "pron": "xiǎoxīn tàng", "korean": "뜨거우니 조심하세요", "note": "음식을 내줄 때 자주 하는 말입니다." }
+      ],
+      "questions": [
+        { "q": "민준이 주문한 음식은 무엇인가요?", "options": ["볶음밥", "샤오룽바오", "국수", "훈툰"], "answer": 1 },
+        { "q": "샤오위는 오늘 어디에서 민준을 처음 봤나요?", "options": ["중국어 수업", "기숙사", "유학생 사무실", "공항"], "answer": 2 },
+        { "q": "왕 아주머니가 말한 '嘴甜'의 뜻으로 알맞은 것은?", "options": ["말을 듣기 좋게 한다", "단 음식을 좋아한다", "말수가 적다", "입맛이 까다롭다"], "answer": 0 }
+      ]
+    },
+    {
+      "id": 2,
+      "icon": "🏠",
+      "title": "第二集　新的房间",
+      "titlePron": "Dì-èr jí　Xīn de fángjiān",
+      "korean": "제2화 새 방",
+      "summary": "시끄러운 기숙사 때문에 잠을 설치는 민준. 샤오위는 카페를 운영하는 사촌오빠 다웨이를 소개해 준다.",
+      "lines": [
+        { "direction": "캠퍼스 벤치. 민준이 피곤한 얼굴로 하품을 한다." },
+        { "speaker": "xiaoyu", "foreign": "你怎么了？看起来很累。", "pron": "Nǐ zěnme le? Kàn qǐlai hěn lèi.", "korean": "너 왜 그래? 엄청 피곤해 보여." },
+        { "speaker": "minjun", "foreign": "别提了。因为宿舍隔壁每天晚上都很吵，所以我一直睡不好。", "pron": "Bié tí le. Yīnwèi sùshè gébì měitiān wǎnshang dōu hěn chǎo, suǒyǐ wǒ yìzhí shuì bu hǎo.", "korean": "말도 마. 기숙사 옆방이 매일 밤 시끄러워서 계속 잠을 못 자." },
+        { "speaker": "xiaoyu", "foreign": "那你想不想搬出去住？", "pron": "Nà nǐ xiǎng bu xiǎng bān chūqu zhù?", "korean": "그럼 나가서 살 생각 없어?" },
+        { "speaker": "minjun", "foreign": "想是想，可是上海的房租太贵了。", "pron": "Xiǎng shì xiǎng, kěshì Shànghǎi de fángzū tài guì le.", "korean": "생각이야 있지. 근데 상하이는 월세가 너무 비싸." },
+        { "speaker": "xiaoyu", "foreign": "我表哥大伟开了一家咖啡店，楼上正好有一个空房间。", "pron": "Wǒ biǎogē Dàwèi kāi le yì jiā kāfēidiàn, lóushàng zhènghǎo yǒu yí ge kōng fángjiān.", "korean": "우리 사촌오빠 다웨이가 카페를 하는데, 위층에 마침 빈방이 하나 있어." },
+        { "direction": "다웨이의 카페. 커피 향이 가득하다." },
+        { "speaker": "dawei", "foreign": "房间虽然不大，但是很安静，而且离学校很近。", "pron": "Fángjiān suīrán bú dà, dànshì hěn ānjìng, érqiě lí xuéxiào hěn jìn.", "korean": "방이 크진 않지만 조용하고, 게다가 학교에서도 가까워요." },
+        { "speaker": "minjun", "foreign": "我觉得挺好的！房租一个月多少钱？", "pron": "Wǒ juéde tǐng hǎo de! Fángzū yí ge yuè duōshao qián?", "korean": "전 아주 좋은 것 같아요! 월세는 한 달에 얼마예요?" },
+        { "speaker": "dawei", "foreign": "两千五。不过如果你周末能在店里帮忙，就算你两千。", "pron": "Liǎngqiān wǔ. Búguò rúguǒ nǐ zhōumò néng zài diàn li bāngmáng, jiù suàn nǐ liǎngqiān.", "korean": "2,500위안이요. 그런데 주말에 가게 일을 도와줄 수 있으면 2,000위안으로 해 줄게요." },
+        { "speaker": "minjun", "foreign": "真的吗？太好了！我什么时候可以搬进来？", "pron": "Zhēn de ma? Tài hǎo le! Wǒ shénme shíhou kěyǐ bān jìnlai?", "korean": "정말요? 잘됐다! 언제 들어올 수 있어요?" },
+        { "speaker": "dawei", "foreign": "随时都可以。欢迎你，新邻居！", "pron": "Suíshí dōu kěyǐ. Huānyíng nǐ, xīn línjū!", "korean": "언제든 돼요. 환영해요, 새 이웃!" },
+        { "speaker": "xiaoyu", "foreign": "表哥，你可别让他太累啊！", "pron": "Biǎogē, nǐ kě bié ràng tā tài lèi a!", "korean": "오빠, 너무 부려 먹으면 안 돼!" }
+      ],
+      "expressions": [
+        { "foreign": "别提了", "pron": "bié tí le", "korean": "말도 마", "note": "좋지 않은 일을 이야기하기 전에 한숨처럼 붙이는 말입니다." },
+        { "foreign": "想是想，可是…", "pron": "xiǎng shì xiǎng, kěshì…", "korean": "~하고 싶긴 한데…", "note": "A是A，可是… 형태로 '~하긴 하지만' 하고 일단 인정한 뒤 반대 사정을 말합니다." },
+        { "foreign": "正好", "pron": "zhènghǎo", "korean": "마침, 때마침", "note": "필요한 것이 딱 맞게 있을 때 씁니다." },
+        { "foreign": "算你…", "pron": "suàn nǐ…", "korean": "(값을) ~로 쳐 줄게", "note": "가격을 깎아 주거나 정해 줄 때 쓰는 구어 표현입니다." },
+        { "foreign": "随时", "pron": "suíshí", "korean": "언제든지", "note": "随时都可以 = 언제든 괜찮다." }
+      ],
+      "questions": [
+        { "q": "민준이 잠을 잘 자지 못한 이유는?", "options": ["시험 걱정 때문에", "기숙사 옆방이 시끄러워서", "커피를 많이 마셔서", "방이 추워서"], "answer": 1 },
+        { "q": "주말에 가게 일을 도우면 월세는 얼마가 되나요?", "options": ["1,500위안", "2,000위안", "2,500위안", "3,000위안"], "answer": 1 },
+        { "q": "다웨이는 샤오위와 어떤 관계인가요?", "options": ["친오빠", "남자친구", "사촌오빠", "같은 반 친구"], "answer": 2 }
+      ]
+    },
+    {
+      "id": 3,
+      "icon": "⏰",
+      "title": "第三集　又迟到了",
+      "titlePron": "Dì-sān jí　Yòu chídào le",
+      "korean": "제3화 또 지각",
+      "summary": "카페 일을 늦게까지 도운 민준은 또 수업에 지각한다. 게다가 오늘은 쪽지 시험이 있는 날이다.",
+      "lines": [
+        { "direction": "아침 9시 5분, 중국어 교실. 민준이 숨을 헐떡이며 문을 연다." },
+        { "speaker": "minjun", "foreign": "李老师，对不起，我迟到了！", "pron": "Lǐ lǎoshī, duìbuqǐ, wǒ chídào le!", "korean": "선생님, 죄송해요. 지각했어요!" },
+        { "speaker": "li", "foreign": "敏俊，你最近怎么老是迟到？", "pron": "Mǐnjùn, nǐ zuìjìn zěnme lǎoshi chídào?", "korean": "민준, 요즘 왜 자꾸 지각하니?" },
+        { "speaker": "minjun", "foreign": "因为昨天晚上在咖啡店帮忙到很晚，所以早上没听见闹钟。", "pron": "Yīnwèi zuótiān wǎnshang zài kāfēidiàn bāngmáng dào hěn wǎn, suǒyǐ zǎoshang méi tīngjiàn nàozhōng.", "korean": "어젯밤에 카페에서 늦게까지 일을 도와서 아침에 알람을 못 들었어요." },
+        { "speaker": "li", "foreign": "打工虽然重要，但是学习更重要啊。", "pron": "Dǎgōng suīrán zhòngyào, dànshì xuéxí gèng zhòngyào a.", "korean": "아르바이트도 중요하지만 공부가 더 중요하잖니." },
+        { "speaker": "minjun", "foreign": "老师说得对。以后我一定早点儿睡。", "pron": "Lǎoshī shuō de duì. Yǐhòu wǒ yídìng zǎo diǎnr shuì.", "korean": "선생님 말씀이 맞아요. 앞으로는 꼭 일찍 잘게요." },
+        { "speaker": "li", "foreign": "好，先坐下吧。我们今天先复习上次的课文，然后做一个小测验。", "pron": "Hǎo, xiān zuò xià ba. Wǒmen jīntiān xiān fùxí shàng cì de kèwén, ránhòu zuò yí ge xiǎo cèyàn.", "korean": "좋아, 일단 앉아라. 오늘은 먼저 지난번 본문을 복습하고, 그다음에 쪽지 시험을 볼 거야." },
+        { "speaker": "minjun", "foreign": "什么？今天有测验？", "pron": "Shénme? Jīntiān yǒu cèyàn?", "korean": "네? 오늘 시험이 있어요?" },
+        { "speaker": "li", "foreign": "上个星期我就说过了。你是不是又没听见？", "pron": "Shàng ge xīngqī wǒ jiù shuō guo le. Nǐ shì bu shì yòu méi tīngjiàn?", "korean": "지난주에 이미 말했잖니. 또 못 들은 거 아니야?" },
+        { "direction": "반 친구들이 웃음을 터뜨린다. 수업이 끝난 뒤, 복도에서 샤오위와 마주친다." },
+        { "speaker": "xiaoyu", "foreign": "听说你今天又迟到了？", "pron": "Tīngshuō nǐ jīntiān yòu chídào le?", "korean": "너 오늘 또 지각했다며?" },
+        { "speaker": "minjun", "foreign": "消息传得真快……为了不再迟到，我决定设三个闹钟！", "pron": "Xiāoxi chuán de zhēn kuài…… Wèile bú zài chídào, wǒ juédìng shè sān ge nàozhōng!", "korean": "소문 진짜 빠르네… 다시는 지각하지 않으려고 알람을 세 개 맞추기로 했어!" },
+        { "speaker": "xiaoyu", "foreign": "三个？我看你还是先少打点儿工吧！", "pron": "Sān ge? Wǒ kàn nǐ háishi xiān shǎo dǎ diǎnr gōng ba!", "korean": "세 개? 내가 보기엔 아르바이트부터 좀 줄이는 게 낫겠어!" }
+      ],
+      "expressions": [
+        { "foreign": "老是", "pron": "lǎoshi", "korean": "늘, 자꾸", "note": "같은 일이 반복되어 못마땅할 때 주로 씁니다." },
+        { "foreign": "说得对", "pron": "shuō de duì", "korean": "말이 맞다", "note": "동사 + 得 + 평가: 정도보어. 说得很好(말을 잘한다)처럼 씁니다." },
+        { "foreign": "先…，然后…", "pron": "xiān…, ránhòu…", "korean": "먼저 ~하고, 그다음에 ~", "note": "유형별 연습에서 배운 순서 표현입니다." },
+        { "foreign": "我看…", "pron": "wǒ kàn…", "korean": "내가 보기엔…", "note": "我觉得와 비슷하게 자기 판단이나 제안을 말할 때 씁니다." },
+        { "foreign": "还是…吧", "pron": "háishi… ba", "korean": "그래도 ~하는 게 낫겠다", "note": "여러 방법 중 하나를 권할 때 쓰는 구조입니다." }
+      ],
+      "questions": [
+        { "q": "민준이 지각한 이유는?", "options": ["길을 잃어서", "늦게까지 카페 일을 도와 알람을 못 들어서", "버스를 놓쳐서", "몸이 아파서"], "answer": 1 },
+        { "q": "오늘 수업 순서로 알맞은 것은?", "options": ["쪽지 시험 → 본문 복습", "새 본문 → 숙제 검사", "본문 복습 → 쪽지 시험", "듣기 연습 → 회화 연습"], "answer": 2 },
+        { "q": "민준이 지각하지 않으려고 결심한 것은?", "options": ["알람을 세 개 맞춘다", "아르바이트를 그만둔다", "기숙사로 돌아간다", "커피를 끊는다"], "answer": 0 }
+      ]
+    },
+    {
+      "id": 4,
+      "icon": "🎬",
+      "title": "第四集　周末的约会",
+      "titlePron": "Dì-sì jí　Zhōumò de yuēhuì",
+      "korean": "제4화 주말 약속",
+      "summary": "샤오위가 민준에게 영화제에 같이 가자고 한다. 자막이 걱정되는 민준, 그리고 끼고 싶은 다웨이.",
+      "lines": [
+        { "direction": "금요일 저녁, 다웨이의 카페. 민준이 컵을 닦고 있다." },
+        { "speaker": "xiaoyu", "foreign": "敏俊，这个周末你有空吗？", "pron": "Mǐnjùn, zhège zhōumò nǐ yǒu kòng ma?", "korean": "민준, 이번 주말에 시간 있어?" },
+        { "speaker": "minjun", "foreign": "星期六要在店里帮忙，星期天有空。怎么了？", "pron": "Xīngqīliù yào zài diàn li bāngmáng, xīngqītiān yǒu kòng. Zěnme le?", "korean": "토요일엔 가게 일을 도와야 하고, 일요일엔 시간 있어. 왜?" },
+        { "speaker": "xiaoyu", "foreign": "你对中国电影感兴趣吗？外滩附近有一个电影节。", "pron": "Nǐ duì Zhōngguó diànyǐng gǎn xìngqù ma? Wàitān fùjìn yǒu yí ge diànyǐngjié.", "korean": "너 중국 영화에 관심 있어? 와이탄 근처에서 영화제가 열리거든." },
+        { "speaker": "minjun", "foreign": "当然感兴趣！可是没有字幕的话，我可能听不懂。", "pron": "Dāngrán gǎn xìngqù! Kěshì méiyǒu zìmù de huà, wǒ kěnéng tīng bu dǒng.", "korean": "당연히 관심 있지! 그런데 자막이 없으면 못 알아들을지도 몰라." },
+        { "speaker": "xiaoyu", "foreign": "放心，有中英文字幕。如果你听不懂，就看字幕。", "pron": "Fàngxīn, yǒu Zhōng-Yīngwén zìmù. Rúguǒ nǐ tīng bu dǒng, jiù kàn zìmù.", "korean": "걱정 마, 중국어·영어 자막이 있어. 못 알아들으면 자막을 보면 돼." },
+        { "speaker": "dawei", "foreign": "你们俩要去看电影？那我给你们做两杯咖啡带走。", "pron": "Nǐmen liǎ yào qù kàn diànyǐng? Nà wǒ gěi nǐmen zuò liǎng bēi kāfēi dài zǒu.", "korean": "너희 둘 영화 보러 가? 그럼 내가 테이크아웃 커피 두 잔 만들어 줄게." },
+        { "speaker": "xiaoyu", "foreign": "太好了！我们可以一边看电影一边喝咖啡。", "pron": "Tài hǎo le! Wǒmen kěyǐ yìbiān kàn diànyǐng yìbiān hē kāfēi.", "korean": "좋다! 영화 보면서 커피 마시면 되겠다." },
+        { "speaker": "minjun", "foreign": "看完电影以后，我们再去吃王阿姨的小笼包，怎么样？", "pron": "Kàn wán diànyǐng yǐhòu, wǒmen zài qù chī Wáng āyí de xiǎolóngbāo, zěnmeyàng?", "korean": "영화 다 보고 나서 왕 아주머니네 샤오룽바오 먹으러 가는 거 어때?" },
+        { "speaker": "xiaoyu", "foreign": "你真是越来越像上海人了！那就这么定了，星期天下午两点，店门口见！", "pron": "Nǐ zhēn shì yuèláiyuè xiàng Shànghǎi rén le! Nà jiù zhème dìng le, xīngqītiān xiàwǔ liǎng diǎn, diàn ménkǒu jiàn!", "korean": "너 진짜 점점 상하이 사람 같아진다! 그럼 그렇게 정하자. 일요일 오후 두 시, 가게 앞에서 만나!" },
+        { "speaker": "dawei", "foreign": "喂喂，那我呢？没人请我吗？", "pron": "Wèi wèi, nà wǒ ne? Méi rén qǐng wǒ ma?", "korean": "어이어이, 나는? 아무도 나는 안 불러?" }
+      ],
+      "expressions": [
+        { "foreign": "有空", "pron": "yǒu kòng", "korean": "시간(짬)이 있다", "note": "약속을 잡을 때 가장 많이 쓰는 표현입니다. 반대는 没空." },
+        { "foreign": "对…感兴趣", "pron": "duì… gǎn xìngqù", "korean": "~에 관심(흥미)이 있다", "note": "유형별 연습에서 배운 표현입니다." },
+        { "foreign": "…的话", "pron": "…de huà", "korean": "~라면", "note": "如果 없이 문장 끝에 붙여도 가정의 뜻이 됩니다." },
+        { "foreign": "带走", "pron": "dài zǒu", "korean": "가지고 가다, 테이크아웃", "note": "가게에서 '포장해 갈게요'는 我带走라고 합니다." },
+        { "foreign": "就这么定了", "pron": "jiù zhème dìng le", "korean": "그렇게 정하자", "note": "약속이나 계획을 확정할 때 쓰는 말입니다." }
+      ],
+      "questions": [
+        { "q": "민준이 시간이 있는 날은?", "options": ["금요일", "토요일", "일요일", "주말 내내"], "answer": 2 },
+        { "q": "민준이 영화에 대해 걱정한 것은?", "options": ["표가 비싸다", "대사를 못 알아들을 수 있다", "영화관이 멀다", "영화가 너무 길다"], "answer": 1 },
+        { "q": "두 사람은 언제 어디서 만나기로 했나요?", "options": ["일요일 오후 2시, 가게 앞", "토요일 오후 2시, 와이탄", "일요일 저녁 7시, 만둣집", "금요일 오후 2시, 학교 앞"], "answer": 0 }
+      ]
+    },
+    {
+      "id": 5,
+      "icon": "🤒",
+      "title": "第五集　生病了",
+      "titlePron": "Dì-wǔ jí　Shēngbìng le",
+      "korean": "제5화 아프다",
+      "summary": "약속한 일요일, 민준은 감기에 걸려 일어나지 못한다. 샤오위와 왕 아주머니가 민준을 찾아온다.",
+      "lines": [
+        { "direction": "일요일 낮, 민준의 방. 민준이 이불을 덮고 누워 있다. 전화벨이 울린다." },
+        { "speaker": "xiaoyu", "foreign": "喂，敏俊，你出发了吗？我已经到店门口了。", "pron": "Wéi, Mǐnjùn, nǐ chūfā le ma? Wǒ yǐjīng dào diàn ménkǒu le.", "korean": "여보세요, 민준아, 출발했어? 난 벌써 가게 앞에 왔어." },
+        { "speaker": "minjun", "foreign": "小雨，对不起……我好像感冒了，头越来越疼。", "pron": "Xiǎoyǔ, duìbuqǐ…… wǒ hǎoxiàng gǎnmào le, tóu yuèláiyuè téng.", "korean": "샤오위, 미안해… 감기에 걸린 것 같아. 머리가 점점 더 아파." },
+        { "speaker": "xiaoyu", "foreign": "你发烧了吗？量体温了没有？", "pron": "Nǐ fāshāo le ma? Liáng tǐwēn le méiyǒu?", "korean": "열 나? 체온은 재 봤어?" },
+        { "speaker": "minjun", "foreign": "三十八度五。不但发烧，而且嗓子也很疼。", "pron": "Sānshíbā dù wǔ. Búdàn fāshāo, érqiě sǎngzi yě hěn téng.", "korean": "38.5도야. 열도 나고 목도 많이 아파." },
+        { "speaker": "xiaoyu", "foreign": "那电影别看了，我马上上去看你。", "pron": "Nà diànyǐng bié kàn le, wǒ mǎshàng shàngqu kàn nǐ.", "korean": "그럼 영화는 보지 말자. 내가 바로 올라가 볼게." },
+        { "direction": "잠시 후, 샤오위와 왕 아주머니가 방에 들어온다." },
+        { "speaker": "wang", "foreign": "听说你病了，阿姨给你煮了一碗鸡汤。趁热喝吧。", "pron": "Tīngshuō nǐ bìng le, āyí gěi nǐ zhǔ le yì wǎn jītāng. Chèn rè hē ba.", "korean": "아프다면서, 아줌마가 닭고기 수프 한 그릇 끓여 왔어. 따뜻할 때 마셔." },
+        { "speaker": "minjun", "foreign": "阿姨，太麻烦您了。", "pron": "Āyí, tài máfan nín le.", "korean": "아주머니, 너무 폐를 끼쳤네요." },
+        { "speaker": "wang", "foreign": "客气什么！一个人在外面，生病的时候最想家了吧？", "pron": "Kèqi shénme! Yí ge rén zài wàimiàn, shēngbìng de shíhou zuì xiǎng jiā le ba?", "korean": "뭘 그런 걸로! 혼자 타지에 있으면 아플 때 집 생각이 제일 나지?" },
+        { "speaker": "minjun", "foreign": "是啊……不过有你们在，我觉得上海就像我的第二个家。", "pron": "Shì a…… Búguò yǒu nǐmen zài, wǒ juéde Shànghǎi jiù xiàng wǒ de dì-èr ge jiā.", "korean": "네… 그래도 두 분이 있어서 상하이가 제 두 번째 집 같아요." },
+        { "speaker": "xiaoyu", "foreign": "好了，别说话了。先吃药，然后好好儿睡一觉。", "pron": "Hǎo le, bié shuōhuà le. Xiān chī yào, ránhòu hǎohāor shuì yí jiào.", "korean": "자, 이제 말하지 마. 먼저 약 먹고 푹 한숨 자." }
+      ],
+      "expressions": [
+        { "foreign": "好像", "pron": "hǎoxiàng", "korean": "~인 것 같다", "note": "확실하지 않은 짐작을 말할 때 씁니다." },
+        { "foreign": "量体温", "pron": "liáng tǐwēn", "korean": "체온을 재다", "note": "量은 '재다, 측정하다'. 量血压(혈압을 재다)처럼도 씁니다." },
+        { "foreign": "趁热", "pron": "chèn rè", "korean": "뜨거울 때, 식기 전에", "note": "趁 + 상황: '~한 틈을 타서'. 趁热吃(식기 전에 먹어)." },
+        { "foreign": "太麻烦您了", "pron": "tài máfan nín le", "korean": "너무 폐를 끼쳤네요", "note": "도움을 받았을 때 고마움과 미안함을 함께 전하는 말입니다." },
+        { "foreign": "客气什么", "pron": "kèqi shénme", "korean": "뭘 그런 걸 가지고 (사양하지 마)", "note": "상대가 고마워하거나 미안해할 때 친근하게 받는 말입니다." }
+      ],
+      "questions": [
+        { "q": "민준의 증상으로 대본에 나오지 않는 것은?", "options": ["열이 난다", "목이 아프다", "배가 아프다", "머리가 아프다"], "answer": 2 },
+        { "q": "왕 아주머니가 가져온 것은?", "options": ["샤오룽바오", "닭고기 수프", "감기약", "과일"], "answer": 1 },
+        { "q": "샤오위가 민준에게 마지막으로 한 말의 내용은?", "options": ["병원에 가자", "약을 먹고 푹 자라", "영화는 다음에 보자", "엄마에게 전화해라"], "answer": 1 }
+      ]
+    },
+    {
+      "id": 6,
+      "icon": "💼",
+      "title": "第六集　面试",
+      "titlePron": "Dì-liù jí　Miànshì",
+      "korean": "제6화 면접",
+      "summary": "감기에서 회복한 민준은 한 무역회사의 인턴 면접을 보러 간다. 예상치 못한 마지막 질문은?",
+      "lines": [
+        { "direction": "무역회사 회의실. 민준이 넥타이를 고쳐 매고 앉아 있다." },
+        { "speaker": "zhang", "foreign": "请坐。先简单介绍一下你自己吧。", "pron": "Qǐng zuò. Xiān jiǎndān jièshào yíxià nǐ zìjǐ ba.", "korean": "앉으세요. 먼저 간단하게 자기소개를 해 보세요." },
+        { "speaker": "minjun", "foreign": "您好，我叫金敏俊，来自韩国首尔，现在在上海做交换生。", "pron": "Nín hǎo, wǒ jiào Jīn Mǐnjùn, láizì Hánguó Shǒu'ěr, xiànzài zài Shànghǎi zuò jiāohuànshēng.", "korean": "안녕하세요. 저는 김민준이고, 한국 서울에서 왔으며 지금 상하이에서 교환학생으로 지내고 있습니다." },
+        { "speaker": "zhang", "foreign": "你为什么对我们公司感兴趣？", "pron": "Nǐ wèishénme duì wǒmen gōngsī gǎn xìngqù?", "korean": "왜 우리 회사에 관심을 갖게 되었나요?" },
+        { "speaker": "minjun", "foreign": "贵公司不但和很多韩国企业合作，而且非常重视年轻人的想法。", "pron": "Guì gōngsī búdàn hé hěn duō Hánguó qǐyè hézuò, érqiě fēicháng zhòngshì niánqīngrén de xiǎngfǎ.", "korean": "귀사는 많은 한국 기업과 협력할 뿐만 아니라 젊은 사람들의 생각을 매우 중시하기 때문입니다." },
+        { "speaker": "zhang", "foreign": "除了汉语和韩语以外，你还会什么语言？", "pron": "Chúle Hànyǔ hé Hányǔ yǐwài, nǐ hái huì shénme yǔyán?", "korean": "중국어와 한국어 외에 또 어떤 언어를 할 줄 알아요?" },
+        { "speaker": "minjun", "foreign": "我还会说一点儿英语，日常交流没有问题。", "pron": "Wǒ hái huì shuō yìdiǎnr Yīngyǔ, rìcháng jiāoliú méiyǒu wèntí.", "korean": "영어도 조금 할 줄 압니다. 일상적인 의사소통은 문제없습니다." },
+        { "speaker": "zhang", "foreign": "我们的工作很忙，有时候要加班。你能接受吗？", "pron": "Wǒmen de gōngzuò hěn máng, yǒu shíhou yào jiābān. Nǐ néng jiēshòu ma?", "korean": "우리 일은 바빠서 가끔 야근도 해야 해요. 괜찮겠어요?" },
+        { "speaker": "minjun", "foreign": "没问题。为了积累工作经验，我愿意多学多做。", "pron": "Méi wèntí. Wèile jīlěi gōngzuò jīngyàn, wǒ yuànyì duō xué duō zuò.", "korean": "문제없습니다. 업무 경험을 쌓기 위해서라면 많이 배우고 많이 일하겠습니다." },
+        { "speaker": "zhang", "foreign": "很好。我们每周五下午三点准时开会，千万别迟到。", "pron": "Hěn hǎo. Wǒmen měi zhōuwǔ xiàwǔ sān diǎn zhǔnshí kāihuì, qiānwàn bié chídào.", "korean": "좋아요. 우리는 매주 금요일 오후 3시 정각에 회의를 해요. 절대 늦으면 안 돼요." },
+        { "speaker": "minjun", "foreign": "请放心，我现在有三个闹钟！", "pron": "Qǐng fàngxīn, wǒ xiànzài yǒu sān ge nàozhōng!", "korean": "걱정 마세요. 저 이제 알람이 세 개나 있거든요!" },
+        { "speaker": "zhang", "foreign": "哈哈，那好，下个星期一开始上班吧。", "pron": "Hāha, nà hǎo, xià ge xīngqīyī kāishǐ shàngbān ba.", "korean": "하하, 좋아요. 다음 주 월요일부터 출근하세요." }
+      ],
+      "expressions": [
+        { "foreign": "简单介绍一下", "pron": "jiǎndān jièshào yíxià", "korean": "간단히 소개하다", "note": "동사 + 一下는 '좀 ~해 보다'로 말투를 부드럽게 합니다." },
+        { "foreign": "来自…", "pron": "láizì…", "korean": "~에서 오다, ~출신이다", "note": "자기소개에서 쓰는 격식 있는 표현입니다. 구어로는 我是从…来的." },
+        { "foreign": "贵公司", "pron": "guì gōngsī", "korean": "귀사", "note": "상대 회사를 높여 부르는 말입니다. 면접이나 비즈니스 메일에서 씁니다." },
+        { "foreign": "加班", "pron": "jiābān", "korean": "야근하다, 초과 근무하다", "note": "직장 생활 필수 어휘입니다." },
+        { "foreign": "千万别…", "pron": "qiānwàn bié…", "korean": "절대 ~하지 마라", "note": "千万은 강한 당부를 나타냅니다." }
+      ],
+      "questions": [
+        { "q": "민준이 이 회사에 관심을 가진 이유로 말한 것은?", "options": ["월급이 많아서", "한국 기업과 협력하고 젊은 사람의 생각을 중시해서", "학교에서 가까워서", "샤오위가 추천해서"], "answer": 1 },
+        { "q": "민준이 할 줄 안다고 말한 언어가 아닌 것은?", "options": ["중국어", "한국어", "영어", "일본어"], "answer": 3 },
+        { "q": "장 매니저가 특히 당부한 것은?", "options": ["금요일 회의에 늦지 말 것", "매일 야근할 것", "넥타이를 맬 것", "영어를 더 공부할 것"], "answer": 0 }
+      ]
+    },
+    {
+      "id": 7,
+      "icon": "💬",
+      "title": "第七集　误会",
+      "titlePron": "Dì-qī jí　Wùhuì",
+      "korean": "제7화 오해",
+      "summary": "인턴을 시작한 뒤 연락이 뜸해진 민준 때문에 샤오위는 서운하다. 그런데 민준은 사실 다른 곳에서 무언가를 몰래 준비하고 있었다.",
+      "lines": [
+        { "direction": "다웨이의 카페. 샤오위가 시무룩한 얼굴로 앉아 있다." },
+        { "speaker": "dawei", "foreign": "怎么了？谁惹你不高兴了？", "pron": "Zěnme le? Shéi rě nǐ bù gāoxìng le?", "korean": "왜 그래? 누가 기분 상하게 했어?" },
+        { "speaker": "xiaoyu", "foreign": "还能有谁？敏俊这个星期已经第三次说没空了。", "pron": "Hái néng yǒu shéi? Mǐnjùn zhège xīngqī yǐjīng dì-sān cì shuō méi kòng le.", "korean": "누구겠어? 민준이 이번 주에만 벌써 세 번째 시간 없다고 했어." },
+        { "speaker": "dawei", "foreign": "他刚开始实习，肯定很忙吧。", "pron": "Tā gāng kāishǐ shíxí, kěndìng hěn máng ba.", "korean": "막 인턴을 시작했으니 분명 바쁘겠지." },
+        { "speaker": "xiaoyu", "foreign": "虽然他很忙，但是回个消息的时间总有吧？", "pron": "Suīrán tā hěn máng, dànshì huí ge xiāoxi de shíjiān zǒng yǒu ba?", "korean": "바쁘긴 해도 메시지 답장할 시간은 있을 거 아냐?" },
+        { "speaker": "dawei", "foreign": "我觉得你们应该好好儿谈一谈。", "pron": "Wǒ juéde nǐmen yīnggāi hǎohāor tán yi tán.", "korean": "내 생각엔 너희 둘이 제대로 얘기를 좀 해 봐야 할 것 같아." },
+        { "direction": "같은 시각, 왕 아주머니의 만둣집 주방. 민준이 밀가루를 뒤집어쓰고 있다." },
+        { "speaker": "wang", "foreign": "不对不对，要一边捏一边转，褶子才好看。", "pron": "Bú duì bú duì, yào yìbiān niē yìbiān zhuàn, zhězi cái hǎokàn.", "korean": "아니 아니, 빚으면서 돌려야 주름이 예쁘게 잡혀." },
+        { "speaker": "minjun", "foreign": "阿姨，我已经包了三天了，还是包不好……", "pron": "Āyí, wǒ yǐjīng bāo le sān tiān le, háishi bāo bu hǎo……", "korean": "아주머니, 벌써 사흘째 빚는데 아직도 잘 안 돼요…" },
+        { "speaker": "wang", "foreign": "别着急，熟能生巧。小雨的生日是明天吧？", "pron": "Bié zháojí, shú néng shēng qiǎo. Xiǎoyǔ de shēngrì shì míngtiān ba?", "korean": "조급해하지 마, 하다 보면 손에 익어. 샤오위 생일이 내일이지?" },
+        { "speaker": "minjun", "foreign": "对。为了给她一个惊喜，这几天我一直没告诉她。", "pron": "Duì. Wèile gěi tā yí ge jīngxǐ, zhè jǐ tiān wǒ yìzhí méi gàosu tā.", "korean": "네. 깜짝 놀라게 해 주려고 요 며칠 계속 말을 안 했어요." },
+        { "speaker": "wang", "foreign": "傻孩子，她可能误会了。快给她回个消息吧！", "pron": "Shǎ háizi, tā kěnéng wùhuì le. Kuài gěi tā huí ge xiāoxi ba!", "korean": "이 녀석아, 오해했을 수도 있어. 얼른 답장이라도 해 줘!" }
+      ],
+      "expressions": [
+        { "foreign": "惹…不高兴", "pron": "rě… bù gāoxìng", "korean": "~의 기분을 상하게 하다", "note": "惹는 '(나쁜 감정이나 일을) 일으키다'라는 뜻입니다." },
+        { "foreign": "还能有谁？", "pron": "hái néng yǒu shéi?", "korean": "누구겠어? (뻔하잖아)", "note": "답이 뻔하다는 반어 표현입니다." },
+        { "foreign": "总…吧", "pron": "zǒng… ba", "korean": "그래도 ~은 하겠지", "note": "최소한 이 정도는 당연하다는 추측·불만을 나타냅니다." },
+        { "foreign": "熟能生巧", "pron": "shú néng shēng qiǎo", "korean": "익숙해지면 요령이 생긴다", "note": "연습을 격려할 때 자주 쓰는 성어입니다." },
+        { "foreign": "惊喜", "pron": "jīngxǐ", "korean": "깜짝 선물, 서프라이즈", "note": "给某人一个惊喜 = ~를 깜짝 놀라게 해 주다." }
+      ],
+      "questions": [
+        { "q": "샤오위가 서운한 이유는?", "options": ["민준이 생일을 잊어서", "민준이 계속 시간이 없다며 답장도 잘 안 해서", "민준이 이사를 가서", "민준이 약속에 늦어서"], "answer": 1 },
+        { "q": "민준이 사흘째 만둣집 주방에서 하고 있는 일은?", "options": ["아르바이트", "샤오룽바오 빚는 연습", "설거지", "중국어 숙제"], "answer": 1 },
+        { "q": "'熟能生巧'의 뜻으로 알맞은 것은?", "options": ["익숙해지면 요령이 생긴다", "빨리 하면 실수한다", "재료가 좋아야 맛있다", "친구가 많으면 좋다"], "answer": 0 }
+      ]
+    },
+    {
+      "id": 8,
+      "icon": "🎂",
+      "title": "第八集　生日快乐",
+      "titlePron": "Dì-bā jí　Shēngrì kuàilè",
+      "korean": "제8화 생일 축하해",
+      "summary": "샤오위의 생일 저녁, 불 꺼진 카페에서 깜짝 파티가 열린다. 민준이 준비한 선물은?",
+      "lines": [
+        { "direction": "다음 날 저녁, 다웨이의 카페. 불이 꺼져 있다. 샤오위가 문을 열자 불이 켜진다." },
+        { "speaker": "dawei", "foreign": "一、二、三——小雨，生日快乐！", "pron": "Yī, èr, sān —— Xiǎoyǔ, shēngrì kuàilè!", "korean": "하나, 둘, 셋— 샤오위, 생일 축하해!" },
+        { "speaker": "xiaoyu", "foreign": "哇！你们……这是怎么回事？", "pron": "Wā! Nǐmen…… zhè shì zěnme huí shì?", "korean": "와! 너희… 이게 어떻게 된 거야?" },
+        { "speaker": "minjun", "foreign": "小雨，这几天对不起。这是我亲手包的小笼包，送给你。", "pron": "Xiǎoyǔ, zhè jǐ tiān duìbuqǐ. Zhè shì wǒ qīnshǒu bāo de xiǎolóngbāo, sòng gěi nǐ.", "korean": "샤오위, 요 며칠 미안했어. 이건 내가 직접 빚은 샤오룽바오야. 너한테 주는 선물이야." },
+        { "speaker": "xiaoyu", "foreign": "你亲手包的？原来你这几天不是在忙实习啊！", "pron": "Nǐ qīnshǒu bāo de? Yuánlái nǐ zhè jǐ tiān bú shì zài máng shíxí a!", "korean": "네가 직접 빚었다고? 알고 보니 요 며칠 인턴 때문에 바빴던 게 아니었구나!" },
+        { "speaker": "wang", "foreign": "他呀，在我厨房里练了整整三天，面粉都用完了两袋！", "pron": "Tā ya, zài wǒ chúfáng li liàn le zhěngzhěng sān tiān, miànfěn dōu yòng wán le liǎng dài!", "korean": "얘가 글쎄, 우리 주방에서 꼬박 사흘을 연습했어. 밀가루를 두 포대나 다 썼다니까!" },
+        { "direction": "샤오위가 샤오룽바오를 하나 맛본다." },
+        { "speaker": "xiaoyu", "foreign": "嗯……虽然样子不太好看，但是味道真不错！", "pron": "Ńg…… suīrán yàngzi bú tài hǎokàn, dànshì wèidao zhēn búcuò!", "korean": "음… 모양은 별로지만 맛은 정말 괜찮다!" },
+        { "speaker": "minjun", "foreign": "刚来上海的时候，我连菜单都看不懂。", "pron": "Gāng lái Shànghǎi de shíhou, wǒ lián càidān dōu kàn bu dǒng.", "korean": "처음 상하이에 왔을 때는 메뉴판조차 못 읽었는데." },
+        { "speaker": "xiaoyu", "foreign": "现在你不但会点菜，而且会包小笼包了。", "pron": "Xiànzài nǐ búdàn huì diǎn cài, érqiě huì bāo xiǎolóngbāo le.", "korean": "이제는 주문할 줄 알 뿐 아니라 샤오룽바오까지 빚을 줄 알게 됐네." },
+        { "speaker": "dawei", "foreign": "我看啊，他的汉语越来越好，上海话也快学会了！", "pron": "Wǒ kàn a, tā de Hànyǔ yuèláiyuè hǎo, Shànghǎihuà yě kuài xuéhuì le!", "korean": "내가 보기엔 중국어는 점점 늘고, 상하이 말도 곧 배우겠어!" },
+        { "speaker": "minjun", "foreign": "那还差得远呢。不过，除了汉语以外，我在这儿还收获了你们这些朋友。", "pron": "Nà hái chà de yuǎn ne. Búguò, chúle Hànyǔ yǐwài, wǒ zài zhèr hái shōuhuò le nǐmen zhèxiē péngyou.", "korean": "아직 멀었어요. 그래도 여기서 중국어 말고도 여러분 같은 친구들을 얻었어요." },
+        { "speaker": "xiaoyu", "foreign": "谢谢你，敏俊。这是我过得最开心的一个生日！", "pron": "Xièxie nǐ, Mǐnjùn. Zhè shì wǒ guò de zuì kāixīn de yí ge shēngrì!", "korean": "고마워, 민준아. 지금까지 보낸 생일 중에 제일 행복한 생일이야!" }
+      ],
+      "expressions": [
+        { "foreign": "怎么回事", "pron": "zěnme huí shì", "korean": "어떻게 된 일이야", "note": "놀라거나 상황을 이해하지 못할 때 씁니다." },
+        { "foreign": "亲手", "pron": "qīnshǒu", "korean": "직접, 손수", "note": "亲手做的 = 직접 만든 것." },
+        { "foreign": "原来…", "pron": "yuánlái…", "korean": "알고 보니 ~였구나", "note": "몰랐던 사실을 깨달았을 때 씁니다." },
+        { "foreign": "连…都…", "pron": "lián… dōu…", "korean": "~조차도", "note": "극단적인 예를 들어 강조하는 구조입니다." },
+        { "foreign": "差得远", "pron": "chà de yuǎn", "korean": "아직 멀었다", "note": "칭찬을 받았을 때 겸손하게 대답하는 말입니다." }
+      ],
+      "questions": [
+        { "q": "민준이 샤오위에게 준 생일 선물은?", "options": ["케이크", "직접 빚은 샤오룽바오", "영화표", "커피"], "answer": 1 },
+        { "q": "샤오위가 샤오룽바오를 먹고 한 평가는?", "options": ["모양도 맛도 완벽하다", "모양은 별로지만 맛은 괜찮다", "너무 짜다", "왕 아주머니 것보다 맛있다"], "answer": 1 },
+        { "q": "민준이 상하이에서 중국어 말고 얻었다고 한 것은?", "options": ["인턴 경험", "친구들", "요리 자격증", "상하이 말 실력"], "answer": 1 }
+      ]
+    }
+  ]
+}
