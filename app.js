@@ -1520,6 +1520,7 @@ async function handleRoute() {
 
   AutoPlay.stop();
   PatternAudio.stop();
+  stopDramaWatch();
 
   // Language-prefixed routes: #/zh/... or #/es/...
   match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/result\/(\d+)\??(.*)?$/);
@@ -1583,6 +1584,14 @@ async function handleRoute() {
   if (match) {
     currentLang = match[1];
     await renderPatternDrill(match[1], parseInt(match[2]));
+    return;
+  }
+
+  // Drama watch mode (자막 재생): #/zh/drama/1/watch, 다음 화 자동 진행 시 ?auto=1
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/(\d+)\/watch(?:\?.*)?$/);
+  if (match) {
+    currentLang = match[1];
+    await renderDramaWatch(match[1], parseInt(match[2]));
     return;
   }
 
@@ -2229,7 +2238,7 @@ const PatternAudio = {
   _audio: null,
   _token: 0,
 
-  playUrl(url, fallbackText, onEnd) {
+  playUrl(url, fallbackText, onEnd, rate = 1) {
     const token = ++this._token;
     const done = () => { if (token === this._token && onEnd) onEnd(); };
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
@@ -2238,6 +2247,8 @@ const PatternAudio = {
     a.pause();
     a.onended = done;
     a.src = url;
+    a.defaultPlaybackRate = rate;
+    a.playbackRate = rate;
     const p = a.play();
     if (p && p.catch) p.catch(() => {
       if (token !== this._token) return;
@@ -2251,6 +2262,11 @@ const PatternAudio = {
     const token = ++this._token;
     if (this._audio) { this._audio.pause(); this._audio.onended = null; }
     speakForeign(text, () => { if (token === this._token && onEnd) onEnd(); });
+  },
+
+  // 재생 중인 클립의 속도 변경 (드라마 자막 재생 모드)
+  setRate(rate) {
+    if (this._audio) { this._audio.defaultPlaybackRate = rate; this._audio.playbackRate = rate; }
   },
 
   stop() {
@@ -2971,6 +2987,7 @@ async function renderIntermediate(langCode) {
         <p class="course-step-desc"><strong>${dramas.series}</strong> (${dramas.seriesKorean}) — ${dramas.description}</p>
         ${completedCount < patterns.length && dramaDone === 0 ? '<p class="course-step-tip">💡 1단계 유형별 연습을 먼저 마치면 대본이 훨씬 잘 읽혀요.</p>' : ''}
         ${renderProgressBar(dramaDone, eps.length, `${dramaDone} / ${eps.length} 화 완료`)}
+        <a class="dw-entry-btn" href="#/${langCode}/drama/${eps[0].id}/watch">🎬 자막 보며 1화부터 자동 재생<span>대사가 자막과 함께 이어서 재생되고, 다음 화로 자동으로 넘어가요</span></a>
         <div class="pattern-list">${epCards}</div>
       </section>
     `;
@@ -3240,6 +3257,8 @@ async function renderDramaEpisode(langCode, epId) {
         <div class="drama-cast">${castHTML}</div>
       </div>
 
+      <a class="dw-entry-btn" href="#/${langCode}/drama/${ep.id}/watch">🎬 자막 보며 자동 재생<span>대본을 처음부터 끝까지 자막과 함께 들어요</span></a>
+
       <h2 class="drama-section-title">📜 대본 읽기</h2>
       <p class="drama-guide">먼저 ${lang.nameKr}만 보고 뜻을 생각해 보세요. 각 대사의 <b>해석 보기</b>로 발음과 해석을 확인할 수 있어요.</p>
       <div class="drama-toolbar">
@@ -3356,6 +3375,285 @@ async function renderDramaEpisode(langCode, epId) {
       }
     });
   });
+}
+
+// ------------------------------------------------------------
+// 드라마 자막 재생 모드: 대본을 자동으로 이어 재생하며 현재 대사를 자막으로 크게 보여 준다.
+// 지문은 장면 카드로 잠시 보여 주고 넘어가며, 끝나면 (설정 시) 다음 화로 자동 진행한다.
+// ------------------------------------------------------------
+const DRAMA_WATCH_VIEW_KEY = 'learnLangs_dramaWatchView';
+const DRAMA_WATCH_RATES = [0.75, 1, 1.25];
+const DRAMA_WATCH_LINE_GAP = 700;      // 대사 사이 간격(ms)
+const DRAMA_WATCH_DIRECTION_MS = 2600; // 지문 표시 시간(ms)
+const DRAMA_WATCH_NEXT_EP_SEC = 5;     // 다음 화 자동 진행 카운트다운(초)
+let _dramaWatchCleanup = null;         // 라우트가 바뀌면 handleRoute()에서 호출
+
+function stopDramaWatch() {
+  if (_dramaWatchCleanup) { const f = _dramaWatchCleanup; _dramaWatchCleanup = null; f(); }
+}
+
+async function renderDramaWatch(langCode, epId) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+
+  const data = INTERMEDIATE_LANGS.includes(langCode) ? await DataLoader.loadDramas(langCode) : null;
+  const ep = data && data.episodes.find(e => e.id === epId);
+  if (!ep) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}/intermediate">← 돌아가기</a>
+        <p>해당 에피소드를 찾을 수 없습니다.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const manifest = await DataLoader.loadDramaManifest(langCode);
+  const chars = Object.fromEntries(data.characters.map(c => [c.id, c]));
+  const nextEp = data.episodes.find(e => e.id === epId + 1) || null;
+  const lines = ep.lines;
+  const spokenTotal = lines.filter(l => l.foreign).length;
+  const clipUrl = l => {
+    const id = manifest && manifest[`${l.speaker}|${l.foreign}`];
+    return id ? `data/${langCode}/drama-audio/${id}.mp3` : '';
+  };
+
+  // 자막 설정: 외국어/발음/한국어 표시, 재생 속도, 다음 화 자동 진행
+  let view = { foreign: true, pron: true, korean: true, rate: 1, autoNext: true };
+  try { view = { ...view, ...JSON.parse(localStorage.getItem(DRAMA_WATCH_VIEW_KEY) || '{}') }; } catch {}
+  if (!DRAMA_WATCH_RATES.includes(view.rate)) view.rate = 1;
+  const saveView = () => { try { localStorage.setItem(DRAMA_WATCH_VIEW_KEY, JSON.stringify(view)); } catch {} };
+
+  app.innerHTML = `
+    <div class="pattern-page dw-page">
+      <div class="dw-topbar">
+        <a class="vocab-back-btn" href="#/${langCode}/drama/${ep.id}">← 대본으로</a>
+        <a class="vocab-back-btn" href="#/${langCode}/intermediate">코스 목록</a>
+      </div>
+      <div class="dw-screen" id="dwScreen">
+        <div class="dw-bg-icon">${ep.icon}</div>
+        <div class="dw-head">
+          <span class="dw-series">${data.series}</span>
+          <span class="dw-ep">${ep.title}</span>
+        </div>
+        <div class="dw-stage" id="dwStage"></div>
+        <div class="dw-progress"><div class="dw-progress-fill" id="dwProgress"></div></div>
+      </div>
+      <div class="dw-controls">
+        <button class="dw-ctrl" id="dwPrev" title="이전 대사">⏮</button>
+        <button class="dw-ctrl dw-ctrl-main" id="dwPlay" title="재생/일시정지">▶</button>
+        <button class="dw-ctrl" id="dwNext" title="다음 대사">⏭</button>
+        <button class="dw-ctrl dw-rate" id="dwRate" title="재생 속도">${view.rate}x</button>
+      </div>
+      <div class="dw-options">
+        <span class="dw-options-label">자막</span>
+        <label class="drama-toggle"><input type="checkbox" data-opt="foreign" ${view.foreign ? 'checked' : ''}> 중국어</label>
+        <label class="drama-toggle"><input type="checkbox" data-opt="pron" ${view.pron ? 'checked' : ''}> 병음</label>
+        <label class="drama-toggle"><input type="checkbox" data-opt="korean" ${view.korean ? 'checked' : ''}> 한국어</label>
+        <label class="drama-toggle dw-autonext"><input type="checkbox" data-opt="autoNext" ${view.autoNext ? 'checked' : ''}> 다음 화 자동 재생</label>
+      </div>
+      <p class="dw-hint">스페이스: 재생/일시정지 · ←/→: 이전/다음 대사</p>
+    </div>
+  `;
+
+  const screen = document.getElementById('dwScreen');
+  const stage = document.getElementById('dwStage');
+  const progressEl = document.getElementById('dwProgress');
+  const playBtn = document.getElementById('dwPlay');
+  const rateBtn = document.getElementById('dwRate');
+
+  let idx = 0;           // 현재 lines 인덱스
+  let playing = false;
+  let ended = false;
+  let token = 0;         // 진행 중인 타이머/콜백 무효화용
+  let timer = null;
+  let countdown = null;
+  let wakeLock = null;
+
+  const applyView = () => {
+    screen.classList.toggle('hide-foreign', !view.foreign);
+    screen.classList.toggle('hide-pron', !view.pron);
+    screen.classList.toggle('hide-korean', !view.korean);
+  };
+  applyView();
+
+  const spokenIndex = i => lines.slice(0, i + 1).filter(l => l.foreign).length;
+
+  function showLine(i) {
+    const l = lines[i];
+    progressEl.style.width = `${(spokenIndex(i) / spokenTotal) * 100}%`;
+    if (!l.foreign) {
+      stage.innerHTML = `<div class="dw-direction">🎬 ${l.direction}</div>`;
+      return;
+    }
+    const c = chars[l.speaker] || { icon: '🗣️', name: l.speaker, korean: '' };
+    // 바로 앞 대사를 흐리게 함께 보여 주어 흐름을 잡기 쉽게 (앞이 지문이면 장면이 바뀐 것이므로 생략)
+    const prev = lines[i - 1];
+    let prevHTML = '';
+    if (prev && prev.foreign) {
+      const pc = chars[prev.speaker] || { name: prev.speaker };
+      prevHTML = `<div class="dw-prev"><b>${pc.name}</b> ${prev.foreign}<span class="dw-sub-korean"> · ${prev.korean}</span></div>`;
+    }
+    stage.innerHTML = `
+      ${prevHTML}
+      <div class="dw-line">
+        <div class="dw-speaker"><span class="dw-speaker-icon">${c.icon}</span>${c.name}<small>${c.korean}</small></div>
+        <p class="dw-sub-foreign">${l.foreign}</p>
+        <p class="dw-sub-pron">${l.pron}</p>
+        <p class="dw-sub-korean">${l.korean}</p>
+      </div>
+      <div class="dw-counter">${spokenIndex(i)} / ${spokenTotal}</div>
+    `;
+  }
+
+  function showEnd() {
+    ended = true;
+    setPlaying(false);
+    progressEl.style.width = '100%';
+    stage.innerHTML = `
+      <div class="dw-end">
+        <div class="dw-end-title">— ${ep.korean} 끝 —</div>
+        ${nextEp && view.autoNext ? `<p class="dw-end-sub" id="dwCountdown">${DRAMA_WATCH_NEXT_EP_SEC}초 후 다음 화: ${nextEp.korean}</p>` : ''}
+        <div class="dw-end-actions">
+          <button class="btn-game btn-primary" id="dwReplay">↺ 다시 보기</button>
+          ${nextEp ? `<a class="btn-game btn-success" href="#/${langCode}/drama/${nextEp.id}/watch">다음 화 ▶</a>` : ''}
+          <a class="btn-game btn-primary" href="#/${langCode}/drama/${ep.id}">대본·문제 풀기</a>
+        </div>
+      </div>
+    `;
+    document.getElementById('dwReplay').addEventListener('click', () => { clearCountdown(); start(0); });
+    if (nextEp && view.autoNext) {
+      let left = DRAMA_WATCH_NEXT_EP_SEC;
+      countdown = setInterval(() => {
+        left -= 1;
+        const el = document.getElementById('dwCountdown');
+        if (!el || !el.isConnected) { clearCountdown(); return; }
+        if (left <= 0) { clearCountdown(); window.location.hash = `#/${langCode}/drama/${nextEp.id}/watch?auto=1`; return; }
+        el.textContent = `${left}초 후 다음 화: ${nextEp.korean}`;
+      }, 1000);
+    }
+  }
+
+  const clearCountdown = () => { if (countdown) { clearInterval(countdown); countdown = null; } };
+  const clearTimer = () => { if (timer) { clearTimeout(timer); timer = null; } };
+
+  function setPlaying(v) {
+    playing = v;
+    playBtn.textContent = v ? '⏸' : '▶';
+    screen.classList.toggle('paused', !v && !ended);
+    if (v) requestWakeLock(); else releaseWakeLock();
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = v ? 'playing' : 'paused';
+  }
+
+  // i번째 줄을 보여 주고(재생 중이면) 소리를 낸 뒤 다음 줄로
+  function step(i) {
+    const my = ++token;
+    clearTimer();
+    PatternAudio.stop();
+    if (i >= lines.length) { showEnd(); return; }
+    idx = i;
+    ended = false;
+    showLine(i);
+    if (!playing) return;
+    const l = lines[i];
+    const advance = delay => {
+      if (my !== token || !screen.isConnected) return;
+      timer = setTimeout(() => { if (my === token && playing && screen.isConnected) step(i + 1); }, delay);
+    };
+    if (!l.foreign) { advance(DRAMA_WATCH_DIRECTION_MS / view.rate); return; }
+    const url = clipUrl(l);
+    const done = () => advance(DRAMA_WATCH_LINE_GAP / view.rate);
+    if (url) PatternAudio.playUrl(url, l.foreign, done, view.rate);
+    else PatternAudio.speak(l.foreign, done);
+  }
+
+  function start(i) { clearCountdown(); setPlaying(true); step(i); }
+  function pause() { token++; clearTimer(); PatternAudio.stop(); setPlaying(false); }
+  function togglePlay() {
+    if (ended) { start(0); return; }
+    if (playing) pause(); else start(idx); // 재개 시 현재 대사를 처음부터 다시
+  }
+  // 이전/다음: 지문은 건너뛰고 대사 단위로 이동
+  function jump(dir) {
+    clearCountdown();
+    let i = ended ? lines.length : idx;
+    do { i += dir; } while (i >= 0 && i < lines.length && !lines[i].foreign);
+    if (i < 0) i = lines.findIndex(l => l.foreign);
+    if (i >= lines.length) { if (dir > 0) { pause(); showEnd(); } return; }
+    ended = false;
+    step(i);
+  }
+
+  async function requestWakeLock() {
+    try {
+      if (!('wakeLock' in navigator) || wakeLock) return;
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock = null; });
+    } catch {}
+  }
+  function releaseWakeLock() { if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; } }
+
+  playBtn.addEventListener('click', togglePlay);
+  document.getElementById('dwPrev').addEventListener('click', () => jump(-1));
+  document.getElementById('dwNext').addEventListener('click', () => jump(1));
+  screen.addEventListener('click', e => { if (!e.target.closest('a, button')) togglePlay(); });
+  rateBtn.addEventListener('click', () => {
+    view.rate = DRAMA_WATCH_RATES[(DRAMA_WATCH_RATES.indexOf(view.rate) + 1) % DRAMA_WATCH_RATES.length];
+    rateBtn.textContent = `${view.rate}x`;
+    PatternAudio.setRate(view.rate);
+    saveView();
+  });
+  app.querySelectorAll('.dw-options input').forEach(cb => cb.addEventListener('change', () => {
+    view[cb.dataset.opt] = cb.checked;
+    applyView();
+    saveView();
+    if (cb.dataset.opt === 'autoNext' && !cb.checked) {
+      clearCountdown();
+      const el = document.getElementById('dwCountdown');
+      if (el) el.remove();
+    }
+  }));
+
+  const onKey = e => {
+    if (e.target.closest && e.target.closest('input, textarea')) return;
+    if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
+    else if (e.key === 'ArrowLeft') jump(-1);
+    else if (e.key === 'ArrowRight') jump(1);
+  };
+  document.addEventListener('keydown', onKey);
+
+  if ('mediaSession' in navigator) {
+    const ms = navigator.mediaSession;
+    try {
+      ms.metadata = new MediaMetadata({ title: `${ep.title} ${ep.korean}`, artist: data.series, album: 'LearnLangs 드라마 대본 읽기' });
+      ms.setActionHandler('play', () => { if (!playing) togglePlay(); });
+      ms.setActionHandler('pause', () => { if (playing) pause(); });
+      ms.setActionHandler('previoustrack', () => jump(-1));
+      ms.setActionHandler('nexttrack', () => jump(1));
+    } catch {}
+  }
+
+  _dramaWatchCleanup = () => {
+    token++;
+    clearTimer();
+    clearCountdown();
+    releaseWakeLock();
+    document.removeEventListener('keydown', onKey);
+    if ('mediaSession' in navigator) {
+      try {
+        ['play', 'pause', 'previoustrack', 'nexttrack'].forEach(a => navigator.mediaSession.setActionHandler(a, null));
+        navigator.mediaSession.metadata = null;
+      } catch {}
+    }
+  };
+
+  // 다음 화 자동 진행(?auto=1)으로 들어왔으면 바로 재생, 아니면 첫 줄을 보여 주고 대기
+  if (window.location.hash.includes('auto=1')) start(0);
+  else {
+    showLine(0);
+    stage.insertAdjacentHTML('beforeend', `<div class="dw-start-hint">▶ 를 누르면 자막과 함께 재생됩니다</div>`);
+    screen.classList.add('paused');
+  }
 }
 
 async function renderHome() {

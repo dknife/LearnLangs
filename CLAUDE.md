@@ -68,6 +68,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 | `#/{lang}/intermediate` | 중급 회화 코스 홈 — 1단계 유형 목록 + 2단계 드라마 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
 | `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
 | `#/{lang}/drama/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
+| `#/{lang}/drama/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
 | `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
 | `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
@@ -108,7 +109,8 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 데이터 `data/{lang}/dramas.json`: `characters[]`(id/name/pron/korean/desc/icon) + `episodes[]`(title/titlePron/korean/summary, `lines[]` = `{speaker, foreign, pron, korean}` 또는 지문 `{direction}`, `expressions[]`, `questions[]` = `{q, options, answer(0부터)}`)
 - 화면: 대본은 외국어만 표시 → 줄별 "해석 보기" 또는 "병음/해석 모두 보기" 토글(`learnLangs_dramaView`) → 전체 듣기(배역별 목소리로 차례 재생, 현재 줄 강조) → 핵심 표현 → 내용 이해 문제. 문제를 모두 풀면 `DramaProgress`에 완료 기록
 - 오디오: `python tools/gen_drama_audio.py zh` (edge-tts). 매니페스트 키는 `배역id|대사`, 핵심 표현은 `_expr|표현`(앱의 `DRAMA_EXPR_SPEAKER`와 같아야 함). 배역 목소리는 스크립트의 `VOICES`. **dramas.json의 대사·배역을 바꾸면 다시 실행할 것**
-- `PatternAudio.playUrl(url, fallbackText, onEnd)` / `PatternAudio.speak(text, onEnd)`로 연속 재생. 다른 재생이 시작되거나 `stop()`되면 이전 onEnd는 호출되지 않음
+- 자막 재생 모드(`renderDramaWatch`): 대본을 처음부터 자동 재생하며 현재 대사를 자막(중국어/병음/한국어 각각 켜고 끄기)으로 크게 표시, 바로 앞 대사는 흐리게 함께 표시. 지문은 장면 카드로 `DRAMA_WATCH_DIRECTION_MS` 동안 보여 줌. 일시정지/이전·다음 대사/속도(0.75·1·1.25x)/키보드(스페이스, ←→)/Media Session 지원. 끝나면 "다음 화 자동 재생" 설정 시 카운트다운 후 `#/{lang}/drama/N+1/watch?auto=1`로 이동. 설정은 `learnLangs_dramaWatchView`. 타이머·키 리스너·wake lock 정리는 `handleRoute()`의 `stopDramaWatch()`
+- `PatternAudio.playUrl(url, fallbackText, onEnd, rate)` / `PatternAudio.speak(text, onEnd)`로 연속 재생. 다른 재생이 시작되거나 `stop()`되면 이전 onEnd는 호출되지 않음
 
 ### 자동재생 회화 학습 (`AutoPlay`)
 - 시작 레벨 선택 → 레벨마다: 문장별 비슷한 표현 2개(원문 variant[0] + 나머지 중 랜덤 1개, `AUTOPLAY_VARIANTS_PER_LINE`) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
