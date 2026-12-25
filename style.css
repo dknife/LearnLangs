@@ -2524,45 +2524,170 @@ html { scrollbar-width: thin; scrollbar-color: rgba(34,34,34,0.15) transparent; 
 /* ----------------------------------------------------------
    AutoPlay — 자동재생 회화 학습
    ---------------------------------------------------------- */
-.intro-autoplay-btn {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.2rem;
+/* 학습 모드 롤링 픽커 (언어 소개 페이지) — 항목 높이 56px는 app.js COURSE_PICK_ITEM_H와 같아야 함 */
+.course-picker {
   margin: 0 0 1.75rem;
-  padding: 1rem 1.5rem;
+  padding: 1rem 1rem 1.1rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+.cp-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  margin: 0 0 0.5rem;
+}
+.cp-wheel-wrap { position: relative; }
+.cp-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 56px;
+  height: 56px;
+  background: var(--accent-light);
+  border-top: 1px solid rgba(250, 93, 41, 0.35);
+  border-bottom: 1px solid rgba(250, 93, 41, 0.35);
+  border-radius: var(--radius-lg);
+  pointer-events: none;
+}
+.cp-wheel {
+  position: relative;
+  height: 168px;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+  perspective: 500px;
+  outline: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 28%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 28%, #000 72%, transparent 100%);
+}
+.cp-wheel::-webkit-scrollbar { display: none; }
+.cp-pad { height: 56px; }
+.cp-item {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  scroll-snap-align: center;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+  transform-origin: center center;
+  will-change: transform, opacity;
+}
+.cp-item[aria-selected="true"] { color: var(--accent); font-weight: 800; }
+.cp-item-icon { font-size: 1.35rem; }
+.cp-wheel:focus-visible + .cp-band,
+.cp-wheel-wrap:focus-within .cp-band { border-color: var(--accent); }
+.cp-desc {
+  min-height: 2.6em;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0.6rem 0 0.75rem;
+}
+.cp-go {
+  display: block;
+  padding: 0.85rem 1.25rem;
   background: var(--accent);
   color: #fff;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 800;
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-lg);
   text-decoration: none;
-  box-shadow: var(--shadow-md);
   transition: background var(--transition), transform var(--transition);
 }
-.intro-autoplay-btn:hover { background: var(--accent-hover); transform: translateY(-2px); }
-.intro-autoplay-sub { font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.cp-go:hover { background: var(--accent-hover); transform: translateY(-2px); }
 
 /* ----------------------------------------------------------
-   중급 회화 코스 — 유형별 연습
+   중급 회화 코스 — 유형별 / 대본
    ---------------------------------------------------------- */
-.intro-intermediate-btn {
+.course-kind {
+  font-size: 0.85rem;
+  font-weight: 800;
+  vertical-align: middle;
+  color: #fff;
+  background: linear-gradient(135deg, #6c5ce7, #a855f7);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+.course-cross-link {
+  display: block;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  background: #f3f0ff;
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+}
+.course-cross-link:hover { background: #ebe5ff; }
+.course-step-tip a { color: inherit; font-weight: 700; }
+
+.series-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.2rem;
-  margin: 0 0 1.75rem;
-  padding: 1rem 1.5rem;
-  background: linear-gradient(135deg, #6c5ce7, #a855f7);
-  color: #fff;
-  font-size: 1.1rem;
-  font-weight: 800;
-  border-radius: var(--radius-xl);
-  text-decoration: none;
-  box-shadow: var(--shadow-md);
-  transition: opacity var(--transition), transform var(--transition);
+  gap: 0.85rem;
+  margin-top: 1.25rem;
 }
-.intro-intermediate-btn:hover { opacity: 0.9; transform: translateY(-2px); }
+.series-card { padding: 0; overflow: hidden; }
+.series-card:hover { transform: none; }
+.series-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.series-summary::-webkit-details-marker { display: none; }
+.series-icon { font-size: 2rem; }
+.series-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.series-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+.series-genre {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #6c5ce7;
+  background: #f3f0ff;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+.series-sub { font-size: 0.82rem; color: var(--text-secondary); }
+.series-meta { font-size: 0.78rem; color: var(--text-secondary); }
+.series-chevron {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  transition: transform var(--transition);
+}
+.series-card[open] .series-chevron { transform: rotate(180deg); }
+.series-desc {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+  padding: 0 1.1rem;
+}
+.series-card .dw-entry-btn { margin: 0.75rem 1.1rem 0; }
+.series-card .pattern-list { padding: 0 1.1rem 1.1rem; }
 
 .pattern-page {
   max-width: 600px;

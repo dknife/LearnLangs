@@ -14,7 +14,7 @@
     (핵심 표현은 배역 id 대신 '_expr' 내레이터로 생성)
 
 이미 있는 파일은 건너뛰므로, dramas.json을 고친 뒤 다시 실행하면 바뀐 대사만 생성된다.
-배역의 목소리 설정(VOICES)을 바꾸면 클립 id가 바뀌어 해당 배역 대사가 다시 생성된다.
+배역의 목소리 설정(dramas.json의 characters[].voice)을 바꾸면 클립 id가 바뀌어 해당 배역 대사가 다시 생성된다.
 """
 import asyncio
 import hashlib
@@ -29,17 +29,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # 핵심 표현(expressions)을 읽는 내레이터 — 앱의 DRAMA_EXPR_SPEAKER와 같아야 함
 EXPR_SPEAKER = '_expr'
 
-# 언어별·배역별 edge-tts 음성 설정 (dramas.json의 characters[].id 기준)
-VOICES = {
-    'zh': {
-        'minjun': {'voice': 'zh-CN-YunxiNeural', 'rate': '-10%', 'pitch': '+0Hz'},
-        'xiaoyu': {'voice': 'zh-CN-XiaoyiNeural', 'rate': '-10%', 'pitch': '+0Hz'},
-        'wang':   {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-15%', 'pitch': '-12Hz'},
-        'dawei':  {'voice': 'zh-CN-YunjianNeural', 'rate': '-10%', 'pitch': '+0Hz'},
-        'li':     {'voice': 'zh-CN-YunyangNeural', 'rate': '-15%', 'pitch': '+0Hz'},
-        'zhang':  {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-10%', 'pitch': '+0Hz'},
-        EXPR_SPEAKER: {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
-    },
+# 배역별 음성은 dramas.json의 characters[].voice ({voice, rate, pitch})에서 읽는다.
+# 핵심 표현을 읽는 내레이터 음성만 여기서 언어별로 정한다.
+EXPR_VOICE = {
+    'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
 }
 
 CONCURRENCY = 4
@@ -65,7 +58,6 @@ async def render(sem, cfg, text, out):
 
 
 async def main(lang):
-    voices = VOICES[lang]
     data_dir = os.path.join(ROOT, 'data', lang)
     out_dir = os.path.join(data_dir, 'drama-audio')
     os.makedirs(out_dir, exist_ok=True)
@@ -73,7 +65,16 @@ async def main(lang):
     data = json.load(open(os.path.join(data_dir, 'dramas.json'), encoding='utf-8'))
     manifest = {}
     jobs_spec = []
-    for ep in data['episodes']:
+    voices = {EXPR_SPEAKER: EXPR_VOICE[lang]}
+    episodes = []
+    for series in data['series']:
+        for c in series['characters']:
+            if c['id'] in voices:
+                raise SystemExit(f"배역 id 중복: {c['id']} (시리즈가 달라도 배역 id는 겹치면 안 됨)")
+            voices[c['id']] = {'voice': c['voice']['voice'], 'rate': c['voice'].get('rate', '+0%'),
+                               'pitch': c['voice'].get('pitch', '+0Hz')}
+        episodes += series['episodes']
+    for ep in episodes:
         items = list(ep['lines'])
         items += [{'speaker': EXPR_SPEAKER, 'foreign': ex['foreign']} for ex in ep.get('expressions', [])]
         for line in items:

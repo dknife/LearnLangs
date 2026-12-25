@@ -63,12 +63,14 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 | 해시 | 화면 |
 |---|---|
 | `#/` | 언어 선택 (`renderLangSelect`) |
-| `#/{lang}` | 언어 소개 (`renderLangIntro`) |
+| `#/{lang}` | 언어 소개 (`renderLangIntro`) — 상단 학습 모드 롤링 픽커(`renderCoursePicker`/`initCoursePicker`) |
 | `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh']`만 버튼 노출) |
-| `#/{lang}/intermediate` | 중급 회화 코스 홈 — 1단계 유형 목록 + 2단계 드라마 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
+| `#/{lang}/intermediate` | 중급 회화 코스(유형별) — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh']`만) |
 | `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
-| `#/{lang}/drama/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
-| `#/{lang}/drama/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
+| `#/{lang}/dramas` | 중급 회화 코스(대본) — 작품 목록 (`renderDramaCourse`) |
+| `#/{lang}/drama/{작품id}/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
+| `#/{lang}/drama/{작품id}/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
+| `#/{lang}/drama/N(/watch)` | 예전 주소 → `shanghai` 작품으로 리다이렉트 |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
 | `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
 | `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
@@ -95,6 +97,10 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 통과 기준: 8문제 이상 (`PASS_THRESHOLD = 8`)
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
 
+### 학습 모드 롤링 픽커 (언어 소개 페이지)
+- 🎧 자동재생 회화 학습 / 🧩 중급 회화 코스(유형별) / 🎬 중급 회화 코스(대본)을 휠(스크롤 스냅 + rotateX)로 골라 "시작하기". 항목은 `courseOptions()` (`AUTOPLAY_LANGS`, `INTERMEDIATE_LANGS`에 따라 노출), 마지막 선택은 `learnLangs_coursePick`
+- 항목 높이 56px — `COURSE_PICK_ITEM_H`와 `style.css`의 `.cp-item`/`.cp-pad`/`.cp-band`가 같아야 함
+
 ### 중급 회화 코스 — 유형별 연습
 - 하나의 문장 유형(예: "除了…以外", "我觉得…")을 다양한 단어로 변형한 문장 8개로 연습
 - 데이터는 `data/{lang}/patterns.json` — 언어와 무관하게 `foreign`/`pron`/`korean` 공통 필드 사용 (문법 데이터와 같은 방식)
@@ -104,11 +110,15 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 완료한 유형은 `PatternProgress`(localStorage `learnLangs_patterns_{lang}`)에 저장되어 목록에 ✓ 배지 표시
 - 다른 언어에 켜려면 `data/{lang}/patterns.json` 생성 + `INTERMEDIATE_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 추가 후 오디오 생성
 
-### 중급 회화 코스 — 드라마 대본 읽기 (2단계)
-- 유형별 연습 다음 단계. 오리지널 미니 드라마 《上海，你好！》 8화 (실제 드라마 대본은 저작권 때문에 쓰지 않음). 1단계 12개 유형이 대사에 녹아 있음
-- 데이터 `data/{lang}/dramas.json`: `characters[]`(id/name/pron/korean/desc/icon) + `episodes[]`(title/titlePron/korean/summary, `lines[]` = `{speaker, foreign, pron, korean}` 또는 지문 `{direction}`, `expressions[]`, `questions[]` = `{q, options, answer(0부터)}`)
+### 중급 회화 코스 — 대본 (드라마 대본 읽기)
+- 오리지널 미니 드라마 5편 (실제 드라마 대본은 저작권 때문에 쓰지 않음). 유형별 연습의 12개 유형이 대사에 녹아 있음
+  - `shanghai` 上海，你好！(일상, 8화) · `office` 菜鸟上班记(직장, 5화) · `travel` 云南，出发！(여행, 5화) · `detective` 胡同侦探社(추리, 5화) · `wuxia` 江湖客栈(무협, 5화)
+- 데이터 `data/{lang}/dramas.json`: `series[]` = `{id, title, pron, korean, genre, icon, description, characters[], episodes[]}`
+  - `characters[]` = `{id, name, pron, korean, desc, icon, voice: {voice, rate, pitch}}` — **배역 id는 작품이 달라도 겹치면 안 됨**(오디오 매니페스트 키), 새 작품은 접두어 사용(`of_`, `tr_`, `dt_`, `wx_`)
+  - `episodes[]` = `{id, icon, title, titlePron, korean, summary, lines[], expressions[], questions[]}` — `lines[]` = `{speaker, foreign, pron, korean}` 또는 지문 `{direction}`, `questions[]` = `{q, options, answer(0부터)}`
+- 완료 기록 id는 `작품id:화` (`dramaDoneKey`). 예전 숫자 기록은 `shanghai:N`으로 변환. 작품 마지막 화의 "다음"은 다음 작품 1화 (`findDramaEpisode`)
 - 화면: 대본은 외국어만 표시 → 줄별 "해석 보기" 또는 "병음/해석 모두 보기" 토글(`learnLangs_dramaView`) → 전체 듣기(배역별 목소리로 차례 재생, 현재 줄 강조) → 핵심 표현 → 내용 이해 문제. 문제를 모두 풀면 `DramaProgress`에 완료 기록
-- 오디오: `python tools/gen_drama_audio.py zh` (edge-tts). 매니페스트 키는 `배역id|대사`, 핵심 표현은 `_expr|표현`(앱의 `DRAMA_EXPR_SPEAKER`와 같아야 함). 배역 목소리는 스크립트의 `VOICES`. **dramas.json의 대사·배역을 바꾸면 다시 실행할 것**
+- 오디오: `python tools/gen_drama_audio.py zh` (edge-tts). 매니페스트 키는 `배역id|대사`, 핵심 표현은 `_expr|표현`(앱의 `DRAMA_EXPR_SPEAKER`와 같아야 함). 배역 목소리는 `dramas.json`의 `characters[].voice`, 표현 내레이터는 스크립트의 `EXPR_VOICE`. **dramas.json의 대사·배역을 바꾸면 다시 실행할 것**
 - 자막 재생 모드(`renderDramaWatch`): 대본을 처음부터 자동 재생하며 현재 대사를 자막(중국어/병음/한국어 각각 켜고 끄기)으로 크게 표시, 바로 앞 대사는 흐리게 함께 표시. 지문은 장면 카드로 `DRAMA_WATCH_DIRECTION_MS` 동안 보여 줌. 일시정지/이전·다음 대사/속도(0.75·1·1.25x)/키보드(스페이스, ←→)/Media Session 지원. 끝나면 "다음 화 자동 재생" 설정 시 카운트다운 후 `#/{lang}/drama/N+1/watch?auto=1`로 이동. 설정은 `learnLangs_dramaWatchView`. 타이머·키 리스너·wake lock 정리는 `handleRoute()`의 `stopDramaWatch()`
 - `PatternAudio.playUrl(url, fallbackText, onEnd, rate)` / `PatternAudio.speak(text, onEnd)`로 연속 재생. 다른 재생이 시작되거나 `stop()`되면 이전 onEnd는 호출되지 않음
 

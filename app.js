@@ -1367,7 +1367,7 @@ const Progress = {
 //   PatternProgress: 유형별 연습 완료 (learnLangs_patterns_{lang})
 //   DramaProgress:   드라마 대본 읽기 완료 (learnLangs_dramas_{lang})
 // ------------------------------------------------------------
-function makeCourseProgress(prefix) {
+function makeCourseProgress(prefix, migrate) {
   return {
     _cache: {},
 
@@ -1382,6 +1382,7 @@ function makeCourseProgress(prefix) {
           if (saved) data = JSON.parse(saved);
         } catch {}
         this._cache[key] = data || { completed: [] };
+        if (migrate) this._cache[key].completed = this._cache[key].completed.map(migrate);
       }
       return this._cache[key];
     },
@@ -1403,7 +1404,8 @@ function makeCourseProgress(prefix) {
 }
 
 const PatternProgress = makeCourseProgress('learnLangs_patterns_');
-const DramaProgress = makeCourseProgress('learnLangs_dramas_');
+// 완료 id는 '작품id:화' (예: 'shanghai:3'). 작품이 하나뿐이던 때의 숫자 기록은 shanghai로 간주
+const DramaProgress = makeCourseProgress('learnLangs_dramas_', id => typeof id === 'number' ? `shanghai:${id}` : id);
 
 // ------------------------------------------------------------
 // 1b. Trophy / Badge System
@@ -1587,19 +1589,35 @@ async function handleRoute() {
     return;
   }
 
-  // Drama watch mode (자막 재생): #/zh/drama/1/watch, 다음 화 자동 진행 시 ?auto=1
-  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/(\d+)\/watch(?:\?.*)?$/);
+  // Drama course home (중급 회화 코스 — 대본): #/zh/dramas
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/dramas$/);
   if (match) {
     currentLang = match[1];
-    await renderDramaWatch(match[1], parseInt(match[2]));
+    await renderDramaCourse(match[1]);
     return;
   }
 
-  // Drama script reading (드라마 대본 읽기): #/zh/drama/1
-  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/(\d+)$/);
+  // Drama watch mode (자막 재생): #/zh/drama/shanghai/1/watch, 다음 화 자동 진행 시 ?auto=1
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)\/watch(?:\?.*)?$/);
   if (match) {
     currentLang = match[1];
-    await renderDramaEpisode(match[1], parseInt(match[2]));
+    await renderDramaWatch(match[1], match[2], parseInt(match[3]));
+    return;
+  }
+
+  // Drama script reading (드라마 대본 읽기): #/zh/drama/shanghai/1
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)$/);
+  if (match) {
+    currentLang = match[1];
+    await renderDramaEpisode(match[1], match[2], parseInt(match[3]));
+    return;
+  }
+
+  // 예전 주소(작품이 하나뿐이던 때): #/zh/drama/1(/watch) → 첫 작품(shanghai)으로
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/drama\/(\d+)(\/watch)?$/);
+  if (match) {
+    history.replaceState(null, '', `#/${match[1]}/drama/shanghai/${match[2]}${match[3] || ''}`);
+    await handleRoute();
     return;
   }
 
@@ -2150,18 +2168,9 @@ async function renderLangIntro(langCode) {
   `;
   }).join('');
 
-  const autoPlayHTML = AUTOPLAY_LANGS.includes(langCode)
-    ? `<a class="intro-autoplay-btn" href="#/${langCode}/autoplay">🎧 자동재생 회화 학습<span class="intro-autoplay-sub">레벨을 고르고 듣기만 하세요</span></a>`
-    : '';
-
-  const intermediateHTML = INTERMEDIATE_LANGS.includes(langCode)
-    ? `<a class="intro-intermediate-btn" href="#/${langCode}/intermediate">🚀 중급 회화 코스<span class="intro-autoplay-sub">1단계 유형별 연습 → 2단계 드라마 대본 읽기</span></a>`
-    : '';
-
   app.innerHTML = `
     <div class="intro-page">
-      ${autoPlayHTML}
-      ${intermediateHTML}
+      ${renderCoursePicker(langCode)}
       <div class="intro-header">
         <span class="intro-emoji">${lang.emoji}</span>
         <h1 class="intro-title">${lang.name}</h1>
@@ -2201,6 +2210,7 @@ async function renderLangIntro(langCode) {
       <a class="intro-skip-btn" href="#/${langCode}/levels">학습 시작하기</a>
     </div>
   `;
+  initCoursePicker(langCode);
 
   // TTS on word card click
   app.querySelectorAll('.intro-word-card[data-tts]').forEach(card => {
@@ -2226,6 +2236,94 @@ async function renderLangIntro(langCode) {
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
 const AUTOPLAY_LANGS = ['zh'];
+
+// ------------------------------------------------------------
+// 학습 모드 롤링 픽커 (언어 소개 페이지)
+// 휠을 굴려(스크롤·스와이프·방향키) 모드를 고르고 "시작하기"로 이동. 마지막 선택은 기억한다.
+// ------------------------------------------------------------
+const COURSE_PICK_KEY = 'learnLangs_coursePick';
+const COURSE_PICK_ITEM_H = 56; // .cp-item 높이(px) — style.css와 같아야 함
+
+function courseOptions(langCode) {
+  const opts = [];
+  if (AUTOPLAY_LANGS.includes(langCode)) {
+    opts.push({ id: 'autoplay', icon: '🎧', label: '자동재생 회화 학습', desc: '레벨을 고르고 듣기만 하세요. 화면이 꺼져도 계속 재생돼요.', href: `#/${langCode}/autoplay` });
+  }
+  if (INTERMEDIATE_LANGS.includes(langCode)) {
+    opts.push({ id: 'patterns', icon: '🧩', label: '중급 회화 코스 (유형별)', desc: '핵심 문장 유형 하나를 다양한 단어로 바꿔 가며 말해 봐요.', href: `#/${langCode}/intermediate` });
+    opts.push({ id: 'dramas', icon: '🎬', label: '중급 회화 코스 (대본)', desc: '여러 장르의 드라마 대본을 읽고 해석해요. 자막 재생도 할 수 있어요.', href: `#/${langCode}/dramas` });
+  }
+  return opts;
+}
+
+function renderCoursePicker(langCode) {
+  const opts = courseOptions(langCode);
+  if (!opts.length) return '';
+  return `
+    <div class="course-picker">
+      <p class="cp-label">학습 모드 선택</p>
+      <div class="cp-wheel-wrap">
+        <div class="cp-band"></div>
+        <div class="cp-wheel" id="cpWheel" tabindex="0" role="listbox" aria-label="학습 모드">
+          <div class="cp-pad"></div>
+          ${opts.map((o, i) => `<div class="cp-item" role="option" data-i="${i}"><span class="cp-item-icon">${o.icon}</span>${o.label}</div>`).join('')}
+          <div class="cp-pad"></div>
+        </div>
+      </div>
+      <p class="cp-desc" id="cpDesc"></p>
+      <a class="cp-go" id="cpGo" href="${opts[0].href}">시작하기 →</a>
+    </div>
+  `;
+}
+
+function initCoursePicker(langCode) {
+  const wheel = document.getElementById('cpWheel');
+  if (!wheel) return;
+  const opts = courseOptions(langCode);
+  const items = [...wheel.querySelectorAll('.cp-item')];
+  const desc = document.getElementById('cpDesc');
+  const go = document.getElementById('cpGo');
+  let selected = -1;
+
+  const select = i => {
+    if (i === selected) return;
+    selected = i;
+    items.forEach((el, j) => el.setAttribute('aria-selected', j === i ? 'true' : 'false'));
+    desc.textContent = opts[i].desc;
+    go.href = opts[i].href;
+    try { localStorage.setItem(COURSE_PICK_KEY, opts[i].id); } catch {}
+  };
+
+  // 휠처럼 보이도록 가운데에서 멀어질수록 기울이고 흐리게
+  const update = () => {
+    const pos = wheel.scrollTop / COURSE_PICK_ITEM_H;
+    items.forEach((el, j) => {
+      const d = Math.max(-2, Math.min(2, j - pos));
+      el.style.transform = `rotateX(${-d * 28}deg) scale(${1 - Math.abs(d) * 0.08})`;
+      el.style.opacity = String(1 - Math.min(1, Math.abs(d)) * 0.55);
+    });
+    select(Math.max(0, Math.min(items.length - 1, Math.round(pos))));
+  };
+  const scrollToItem = (i, smooth) => wheel.scrollTo({ top: i * COURSE_PICK_ITEM_H, behavior: smooth ? 'smooth' : 'auto' });
+
+  wheel.addEventListener('scroll', update, { passive: true });
+  items.forEach((el, i) => el.addEventListener('click', () => {
+    if (i === selected) window.location.hash = opts[i].href;
+    else scrollToItem(i, true);
+  }));
+  wheel.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); scrollToItem(Math.min(items.length - 1, selected + 1), true); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); scrollToItem(Math.max(0, selected - 1), true); }
+    else if (e.key === 'Enter') { window.location.hash = opts[selected].href; }
+  });
+
+  let saved = null;
+  try { saved = localStorage.getItem(COURSE_PICK_KEY); } catch {}
+  const start = Math.max(0, opts.findIndex(o => o.id === saved));
+  scrollToItem(start, false);
+  update();
+  select(start); // 스크롤 위치가 아직 반영되지 않은 경우 대비
+}
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
 const INTERMEDIATE_LANGS = ['zh'];
@@ -2939,10 +3037,7 @@ async function renderIntermediate(langCode) {
     return;
   }
 
-  const [data, dramas] = await Promise.all([
-    DataLoader.loadPatterns(langCode),
-    DataLoader.loadDramas(langCode),
-  ]);
+  const data = await DataLoader.loadPatterns(langCode);
   const patterns = data.patterns;
   const completedCount = patterns.filter(p => PatternProgress.isCompleted(langCode, p.id)).length;
 
@@ -2960,58 +3055,89 @@ async function renderIntermediate(langCode) {
     `;
   }).join('');
 
-  let dramaHTML = '';
-  if (dramas) {
-    const eps = dramas.episodes;
-    const dramaDone = eps.filter(e => DramaProgress.isCompleted(langCode, e.id)).length;
-    const epCards = eps.map(e => {
-      const done = DramaProgress.isCompleted(langCode, e.id);
+  app.innerHTML = `
+    <div class="pattern-page">
+      <a class="vocab-back-btn" href="#/${langCode}">← ${lang.nameKr} 홈으로</a>
+      <div class="pattern-course-header">
+        <h1 class="pattern-course-title">🧩 중급 회화 코스 <span class="course-kind">유형별</span></h1>
+        <p class="pattern-course-sub">${data.title} — ${data.description}</p>
+      </div>
+      ${renderProgressBar(completedCount, patterns.length, `${completedCount} / ${patterns.length} 유형 완료`)}
+      <div class="pattern-list">
+        ${cardsHTML}
+      </div>
+      <a class="course-cross-link" href="#/${langCode}/dramas">🎬 익힌 유형을 드라마 대본에서 확인해 보세요 — 중급 회화 코스(대본) →</a>
+    </div>
+  `;
+}
+
+// 중급 회화 코스(대본): 작품(시리즈) 목록 → 에피소드
+async function renderDramaCourse(langCode) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+
+  const data = INTERMEDIATE_LANGS.includes(langCode) ? await DataLoader.loadDramas(langCode) : null;
+  if (!data) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}">← 돌아가기</a>
+        <p>아직 준비 중인 코스입니다.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const allEps = data.series.flatMap(s => s.episodes.map(e => ({ s, e })));
+  const totalDone = allEps.filter(({ s, e }) => DramaProgress.isCompleted(langCode, dramaDoneKey(s, e))).length;
+  // 처음 펼쳐 둘 작품: 아직 다 끝내지 않은 첫 작품
+  const openId = (data.series.find(s => s.episodes.some(e => !DramaProgress.isCompleted(langCode, dramaDoneKey(s, e)))) || data.series[0]).id;
+
+  const seriesHTML = data.series.map(s => {
+    const done = s.episodes.filter(e => DramaProgress.isCompleted(langCode, dramaDoneKey(s, e))).length;
+    const cast = s.characters.map(c => c.icon).join('');
+    const epCards = s.episodes.map(e => {
+      const epDone = DramaProgress.isCompleted(langCode, dramaDoneKey(s, e));
       const lineCount = e.lines.filter(l => l.foreign).length;
       return `
-        <a class="pattern-card ${done ? 'pattern-card-done' : ''}" href="#/${langCode}/drama/${e.id}">
+        <a class="pattern-card ${epDone ? 'pattern-card-done' : ''}" href="${dramaHref(langCode, s, e)}">
           <span class="pattern-card-icon">${e.icon}</span>
           <span class="pattern-card-body">
             <span class="pattern-card-pattern">${e.title}</span>
             <span class="pattern-card-korean">${e.korean}</span>
           </span>
-          ${done ? '<span class="pattern-card-badge">✓ 완료</span>' : '<span class="pattern-card-count">대사 ' + lineCount + '줄</span>'}
+          ${epDone ? '<span class="pattern-card-badge">✓ 완료</span>' : '<span class="pattern-card-count">대사 ' + lineCount + '줄</span>'}
         </a>
       `;
     }).join('');
-    dramaHTML = `
-      <section class="course-step">
-        <div class="course-step-head">
-          <span class="course-step-badge">2단계</span>
-          <h2 class="course-step-title">🎬 ${dramas.title}</h2>
-        </div>
-        <p class="course-step-desc"><strong>${dramas.series}</strong> (${dramas.seriesKorean}) — ${dramas.description}</p>
-        ${completedCount < patterns.length && dramaDone === 0 ? '<p class="course-step-tip">💡 1단계 유형별 연습을 먼저 마치면 대본이 훨씬 잘 읽혀요.</p>' : ''}
-        ${renderProgressBar(dramaDone, eps.length, `${dramaDone} / ${eps.length} 화 완료`)}
-        <a class="dw-entry-btn" href="#/${langCode}/drama/${eps[0].id}/watch">🎬 자막 보며 1화부터 자동 재생<span>대사가 자막과 함께 이어서 재생되고, 다음 화로 자동으로 넘어가요</span></a>
+    return `
+      <details class="series-card card-game" ${s.id === openId ? 'open' : ''}>
+        <summary class="series-summary">
+          <span class="series-icon">${s.icon}</span>
+          <span class="series-body">
+            <span class="series-title">${s.title} <span class="series-genre">${s.genre}</span></span>
+            <span class="series-sub">${s.pron} · ${s.korean}</span>
+            <span class="series-meta">${cast} · 전 ${s.episodes.length}화 · ${done}화 완료</span>
+          </span>
+          <span class="series-chevron">▾</span>
+        </summary>
+        <p class="series-desc">${s.description}</p>
+        <a class="dw-entry-btn" href="${dramaHref(langCode, s, s.episodes[0], true)}">🎬 자막 보며 1화부터 자동 재생<span>대사가 자막과 함께 이어서 재생되고, 다음 화로 자동으로 넘어가요</span></a>
         <div class="pattern-list">${epCards}</div>
-      </section>
+      </details>
     `;
-  }
+  }).join('');
 
   app.innerHTML = `
     <div class="pattern-page">
       <a class="vocab-back-btn" href="#/${langCode}">← ${lang.nameKr} 홈으로</a>
       <div class="pattern-course-header">
-        <h1 class="pattern-course-title">🚀 ${lang.nameKr} 중급 회화 코스</h1>
-        <p class="pattern-course-sub">1단계에서 핵심 문장 유형을 익히고, 2단계에서 드라마 대본을 읽고 해석하며 실제 대화 속 쓰임을 확인합니다.</p>
+        <h1 class="pattern-course-title">🎬 중급 회화 코스 <span class="course-kind">대본</span></h1>
+        <p class="pattern-course-sub">${data.description}</p>
       </div>
-      <section class="course-step">
-        <div class="course-step-head">
-          <span class="course-step-badge">1단계</span>
-          <h2 class="course-step-title">🧩 ${data.title}</h2>
-        </div>
-        <p class="course-step-desc">${data.description}</p>
-        ${renderProgressBar(completedCount, patterns.length, `${completedCount} / ${patterns.length} 유형 완료`)}
-        <div class="pattern-list">
-          ${cardsHTML}
-        </div>
-      </section>
-      ${dramaHTML}
+      <p class="course-step-tip">💡 <a href="#/${langCode}/intermediate">중급 회화 코스(유형별)</a>를 먼저 연습하면 대본이 훨씬 잘 읽혀요.</p>
+      ${renderProgressBar(totalDone, allEps.length, `${totalDone} / ${allEps.length} 화 완료 · 작품 ${data.series.length}편`)}
+      <div class="series-list">${seriesHTML}</div>
     </div>
   `;
 }
@@ -3163,17 +3289,38 @@ async function renderPatternDrill(langCode, patternId) {
 const DRAMA_EXPR_SPEAKER = '_expr'; // tools/gen_drama_audio.py 의 EXPR_SPEAKER와 같아야 함
 const DRAMA_VIEW_KEY = 'learnLangs_dramaView';
 
-async function renderDramaEpisode(langCode, epId) {
+// 시리즈·에피소드 찾기. next: 같은 시리즈 다음 화, 마지막 화면 다음 작품의 1화
+function findDramaEpisode(data, seriesId, epId) {
+  if (!data) return null;
+  const si = data.series.findIndex(s => s.id === seriesId);
+  if (si < 0) return null;
+  const series = data.series[si];
+  const ep = series.episodes.find(e => e.id === epId);
+  if (!ep) return null;
+  let next = null;
+  const n = series.episodes.find(e => e.id === epId + 1);
+  if (n) next = { series, ep: n, label: `다음 화: ${n.korean}` };
+  else if (data.series[si + 1]) {
+    const ns = data.series[si + 1];
+    next = { series: ns, ep: ns.episodes[0], label: `다음 작품: ${ns.title} ${ns.episodes[0].korean}` };
+  }
+  return { series, ep, next };
+}
+const dramaHref = (langCode, series, ep, watch) => `#/${langCode}/drama/${series.id}/${ep.id}${watch ? '/watch' : ''}`;
+const dramaDoneKey = (series, ep) => `${series.id}:${ep.id}`;
+
+async function renderDramaEpisode(langCode, seriesId, epId) {
   hideLessonBg();
   const app = document.getElementById('app');
   const lang = LANGS[langCode];
 
   const data = INTERMEDIATE_LANGS.includes(langCode) ? await DataLoader.loadDramas(langCode) : null;
-  const ep = data && data.episodes.find(e => e.id === epId);
+  const found = findDramaEpisode(data, seriesId, epId);
+  const ep = found && found.ep;
   if (!ep) {
     app.innerHTML = `
       <div class="pattern-page">
-        <a class="alpha-back" href="#/${langCode}/intermediate">← 돌아가기</a>
+        <a class="alpha-back" href="#/${langCode}/dramas">← 돌아가기</a>
         <p>해당 에피소드를 찾을 수 없습니다.</p>
       </div>
     `;
@@ -3181,8 +3328,8 @@ async function renderDramaEpisode(langCode, epId) {
   }
 
   const manifest = await DataLoader.loadDramaManifest(langCode);
-  const chars = Object.fromEntries(data.characters.map(c => [c.id, c]));
-  const nextEp = data.episodes.find(e => e.id === epId + 1) || null;
+  const { series, next: nextEp } = found;
+  const chars = Object.fromEntries(series.characters.map(c => [c.id, c]));
   const lines = ep.lines;
   const attr = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
@@ -3246,9 +3393,9 @@ async function renderDramaEpisode(langCode, epId) {
 
   app.innerHTML = `
     <div class="pattern-page drama-page">
-      <a class="vocab-back-btn" href="#/${langCode}/intermediate">← 코스 목록으로</a>
+      <a class="vocab-back-btn" href="#/${langCode}/dramas">← 작품 목록으로</a>
       <div class="pattern-drill-header card-game">
-        <p class="drama-series">${data.series} · ${data.seriesKorean}</p>
+        <p class="drama-series">${series.title} · ${series.korean}</p>
         <div class="pattern-drill-icon">${ep.icon}</div>
         <h1 class="pattern-drill-pattern">${ep.title}</h1>
         <p class="pattern-drill-pinyin">${ep.titlePron}</p>
@@ -3257,7 +3404,7 @@ async function renderDramaEpisode(langCode, epId) {
         <div class="drama-cast">${castHTML}</div>
       </div>
 
-      <a class="dw-entry-btn" href="#/${langCode}/drama/${ep.id}/watch">🎬 자막 보며 자동 재생<span>대본을 처음부터 끝까지 자막과 함께 들어요</span></a>
+      <a class="dw-entry-btn" href="${dramaHref(langCode, series, ep, true)}">🎬 자막 보며 자동 재생<span>대본을 처음부터 끝까지 자막과 함께 들어요</span></a>
 
       <h2 class="drama-section-title">📜 대본 읽기</h2>
       <p class="drama-guide">먼저 ${lang.nameKr}만 보고 뜻을 생각해 보세요. 각 대사의 <b>해석 보기</b>로 발음과 해석을 확인할 수 있어요.</p>
@@ -3280,8 +3427,8 @@ async function renderDramaEpisode(langCode, epId) {
       <div id="dramaResult"></div>
 
       <div class="pattern-drill-actions drama-bottom-actions" id="dramaNav">
-        <a class="btn-game btn-primary" href="#/${langCode}/intermediate">코스 목록으로</a>
-        ${nextEp ? `<a class="btn-game btn-success" href="#/${langCode}/drama/${nextEp.id}">다음 화: ${nextEp.korean} →</a>` : ''}
+        <a class="btn-game btn-primary" href="#/${langCode}/dramas">작품 목록으로</a>
+        ${nextEp ? `<a class="btn-game btn-success" href="${dramaHref(langCode, nextEp.series, nextEp.ep)}">${nextEp.label} →</a>` : ''}
       </div>
     </div>
   `;
@@ -3362,7 +3509,7 @@ async function renderDramaEpisode(langCode, epId) {
       if (answers.every(a => a !== null)) {
         const score = answers.filter((a, i) => a === questions[i].answer).length;
         const perfect = score === questions.length;
-        DramaProgress.complete(langCode, ep.id);
+        DramaProgress.complete(langCode, dramaDoneKey(series, ep));
         document.getElementById('dramaResult').innerHTML = `
           <div class="pattern-done-banner card-game">
             <div class="pattern-done-emoji">${perfect ? '🎉' : '👏'}</div>
@@ -3392,16 +3539,17 @@ function stopDramaWatch() {
   if (_dramaWatchCleanup) { const f = _dramaWatchCleanup; _dramaWatchCleanup = null; f(); }
 }
 
-async function renderDramaWatch(langCode, epId) {
+async function renderDramaWatch(langCode, seriesId, epId) {
   hideLessonBg();
   const app = document.getElementById('app');
 
   const data = INTERMEDIATE_LANGS.includes(langCode) ? await DataLoader.loadDramas(langCode) : null;
-  const ep = data && data.episodes.find(e => e.id === epId);
+  const found = findDramaEpisode(data, seriesId, epId);
+  const ep = found && found.ep;
   if (!ep) {
     app.innerHTML = `
       <div class="pattern-page">
-        <a class="alpha-back" href="#/${langCode}/intermediate">← 돌아가기</a>
+        <a class="alpha-back" href="#/${langCode}/dramas">← 돌아가기</a>
         <p>해당 에피소드를 찾을 수 없습니다.</p>
       </div>
     `;
@@ -3409,8 +3557,8 @@ async function renderDramaWatch(langCode, epId) {
   }
 
   const manifest = await DataLoader.loadDramaManifest(langCode);
-  const chars = Object.fromEntries(data.characters.map(c => [c.id, c]));
-  const nextEp = data.episodes.find(e => e.id === epId + 1) || null;
+  const { series, next: nextEp } = found;
+  const chars = Object.fromEntries(series.characters.map(c => [c.id, c]));
   const lines = ep.lines;
   const spokenTotal = lines.filter(l => l.foreign).length;
   const clipUrl = l => {
@@ -3427,13 +3575,13 @@ async function renderDramaWatch(langCode, epId) {
   app.innerHTML = `
     <div class="pattern-page dw-page">
       <div class="dw-topbar">
-        <a class="vocab-back-btn" href="#/${langCode}/drama/${ep.id}">← 대본으로</a>
-        <a class="vocab-back-btn" href="#/${langCode}/intermediate">코스 목록</a>
+        <a class="vocab-back-btn" href="${dramaHref(langCode, series, ep)}">← 대본으로</a>
+        <a class="vocab-back-btn" href="#/${langCode}/dramas">작품 목록</a>
       </div>
       <div class="dw-screen" id="dwScreen">
         <div class="dw-bg-icon">${ep.icon}</div>
         <div class="dw-head">
-          <span class="dw-series">${data.series}</span>
+          <span class="dw-series">${series.title}</span>
           <span class="dw-ep">${ep.title}</span>
         </div>
         <div class="dw-stage" id="dwStage"></div>
@@ -3513,11 +3661,11 @@ async function renderDramaWatch(langCode, epId) {
     stage.innerHTML = `
       <div class="dw-end">
         <div class="dw-end-title">— ${ep.korean} 끝 —</div>
-        ${nextEp && view.autoNext ? `<p class="dw-end-sub" id="dwCountdown">${DRAMA_WATCH_NEXT_EP_SEC}초 후 다음 화: ${nextEp.korean}</p>` : ''}
+        ${nextEp && view.autoNext ? `<p class="dw-end-sub" id="dwCountdown">${DRAMA_WATCH_NEXT_EP_SEC}초 후 ${nextEp.label}</p>` : ''}
         <div class="dw-end-actions">
           <button class="btn-game btn-primary" id="dwReplay">↺ 다시 보기</button>
-          ${nextEp ? `<a class="btn-game btn-success" href="#/${langCode}/drama/${nextEp.id}/watch">다음 화 ▶</a>` : ''}
-          <a class="btn-game btn-primary" href="#/${langCode}/drama/${ep.id}">대본·문제 풀기</a>
+          ${nextEp ? `<a class="btn-game btn-success" href="${dramaHref(langCode, nextEp.series, nextEp.ep, true)}">${nextEp.series === series ? '다음 화' : '다음 작품'} ▶</a>` : ''}
+          <a class="btn-game btn-primary" href="${dramaHref(langCode, series, ep)}">대본·문제 풀기</a>
         </div>
       </div>
     `;
@@ -3528,8 +3676,8 @@ async function renderDramaWatch(langCode, epId) {
         left -= 1;
         const el = document.getElementById('dwCountdown');
         if (!el || !el.isConnected) { clearCountdown(); return; }
-        if (left <= 0) { clearCountdown(); window.location.hash = `#/${langCode}/drama/${nextEp.id}/watch?auto=1`; return; }
-        el.textContent = `${left}초 후 다음 화: ${nextEp.korean}`;
+        if (left <= 0) { clearCountdown(); window.location.hash = `${dramaHref(langCode, nextEp.series, nextEp.ep, true)}?auto=1`; return; }
+        el.textContent = `${left}초 후 ${nextEp.label}`;
       }, 1000);
     }
   }
@@ -3625,7 +3773,7 @@ async function renderDramaWatch(langCode, epId) {
   if ('mediaSession' in navigator) {
     const ms = navigator.mediaSession;
     try {
-      ms.metadata = new MediaMetadata({ title: `${ep.title} ${ep.korean}`, artist: data.series, album: 'LearnLangs 드라마 대본 읽기' });
+      ms.metadata = new MediaMetadata({ title: `${ep.title} ${ep.korean}`, artist: series.title, album: 'LearnLangs 드라마 대본 읽기' });
       ms.setActionHandler('play', () => { if (!playing) togglePlay(); });
       ms.setActionHandler('pause', () => { if (playing) pause(); });
       ms.setActionHandler('previoustrack', () => jump(-1));
@@ -3727,7 +3875,8 @@ async function renderHome() {
       <div class="grammar-home-section">
         <h2 class="grammar-home-title">중급 회화 코스</h2>
         <div class="grammar-home-grid">
-          <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/intermediate">🚀 1단계 유형별 연습 → 2단계 드라마 대본 읽기</a>
+          <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/intermediate">🧩 중급 회화 코스 (유형별)</a>
+          <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/dramas">🎬 중급 회화 코스 (대본)</a>
         </div>
       </div>` : ''}
       <div class="grammar-home-section">
