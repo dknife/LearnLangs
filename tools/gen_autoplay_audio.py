@@ -41,6 +41,12 @@ LANG_CONFIG = {
                    'B': {'voice': 'es-ES-AlvaroNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
+    'ja': {
+        'field': 'japanese',
+        'voices': {'A': {'voice': 'ja-JP-NanamiNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'ja-JP-KeitaNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
 }
 KO_VOICE = 'Yuna'
 KO_RATE = 185

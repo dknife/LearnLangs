@@ -28,6 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANG_CONFIG = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-15%'},
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%'},
+    'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-10%'},
 }
 
 CONCURRENCY = 4

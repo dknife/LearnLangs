@@ -34,6 +34,7 @@ EXPR_SPEAKER = '_expr'
 EXPR_VOICE = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
 }
 
 CONCURRENCY = 4

@@ -2278,7 +2278,7 @@ async function renderLangIntro(langCode) {
 //   2) "회화를 들려드립니다..." 후 원문 대화(variant[0])를 외국어로만 재생
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
-const AUTOPLAY_LANGS = ['zh', 'es'];
+const AUTOPLAY_LANGS = ['zh', 'es', 'ja'];
 
 // ------------------------------------------------------------
 // 학습 모드 롤링 픽커 (언어 소개 페이지)
@@ -2372,9 +2372,9 @@ function initCoursePicker(langCode) {
 }
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
-const INTERMEDIATE_LANGS = ['zh', 'es'];
+const INTERMEDIATE_LANGS = ['zh', 'es', 'ja'];
 // 고급 회화 코스(뉴스 보도)가 준비된 언어 — data/{lang}/news.json 필요
-const ADVANCED_LANGS = ['zh', 'es'];
+const ADVANCED_LANGS = ['zh', 'es', 'ja'];
 // 중급·고급 코스 화면의 발음 표기 이름 (중국어만 병음)
 const pronLabel = langCode => langCode === 'zh' ? '병음' : '발음';
 
@@ -3885,7 +3885,7 @@ function newsAudioBtn(langCode, manifest, speaker, text) {
 // 띄어쓰기가 있는 언어는 단어 경계에서만 찾는다 (예: 'red'가 'redes' 안에서 걸리지 않게)
 function newsFindWord(text, w) {
   const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const re = /[\u3400-\u9fff]/.test(w) ? new RegExp(esc, 'g') : new RegExp(`(?<![\\p{L}\\p{M}])${esc}(?![\\p{L}\\p{M}])`, 'gu');
+  const re = /[\u3040-\u30ff\u3400-\u9fff]/.test(w) ? new RegExp(esc, 'g') : new RegExp(`(?<![\\p{L}\\p{M}])${esc}(?![\\p{L}\\p{M}])`, 'gu');
   return re;
 }
 function newsMarkVocab(text, vocab) {
