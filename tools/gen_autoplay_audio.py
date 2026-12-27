@@ -34,6 +34,13 @@ LANG_CONFIG = {
         'voices': {'A': 'Tingting', 'B': {'voice': 'zh-CN-YunxiNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
+    # 스페인어: 여자(A)·남자(B) 모두 edge-tts. 남자는 스페인어 드라마 남자 주인공과 같은 목소리
+    'es': {
+        'field': 'spanish',
+        'voices': {'A': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'es-ES-AlvaroNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
 }
 KO_VOICE = 'Yuna'
 KO_RATE = 185

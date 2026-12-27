@@ -33,6 +33,7 @@ EXPR_SPEAKER = '_expr'
 # 핵심 표현을 읽는 내레이터 음성만 여기서 언어별로 정한다.
 EXPR_VOICE = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
+    'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
 }
 
 CONCURRENCY = 4

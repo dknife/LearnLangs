@@ -2278,7 +2278,7 @@ async function renderLangIntro(langCode) {
 //   2) "회화를 들려드립니다..." 후 원문 대화(variant[0])를 외국어로만 재생
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
-const AUTOPLAY_LANGS = ['zh'];
+const AUTOPLAY_LANGS = ['zh', 'es'];
 
 // ------------------------------------------------------------
 // 학습 모드 롤링 픽커 (언어 소개 페이지)
@@ -2372,9 +2372,11 @@ function initCoursePicker(langCode) {
 }
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
-const INTERMEDIATE_LANGS = ['zh'];
+const INTERMEDIATE_LANGS = ['zh', 'es'];
 // 고급 회화 코스(뉴스 보도)가 준비된 언어 — data/{lang}/news.json 필요
-const ADVANCED_LANGS = ['zh'];
+const ADVANCED_LANGS = ['zh', 'es'];
+// 중급·고급 코스 화면의 발음 표기 이름 (중국어만 병음)
+const pronLabel = langCode => langCode === 'zh' ? '병음' : '발음';
 
 // 유형별 연습 오디오 재생: 미리 생성한 mp3 클립을 우선 재생하고,
 // 클립이 없거나 재생에 실패하면 브라우저 TTS(speakForeign)로 대체한다.
@@ -3231,7 +3233,7 @@ async function renderPatternDrill(langCode, patternId) {
     <div class="pattern-drill-header card-game">
       <div class="pattern-drill-icon">${pattern.icon}</div>
       <h1 class="pattern-drill-pattern">${pattern.pattern}</h1>
-      <p class="pattern-drill-pinyin">${pattern.pinyin}</p>
+      <p class="pattern-drill-pinyin">${pattern.pron || pattern.pinyin}</p>
       <p class="pattern-drill-korean">${pattern.korean}</p>
       <p class="pattern-drill-explanation">${pattern.explanation}</p>
       <div class="pattern-drill-structure">${pattern.structure}</div>
@@ -3458,7 +3460,7 @@ async function renderDramaEpisode(langCode, seriesId, epId) {
       <p class="drama-guide">먼저 ${lang.nameKr}만 보고 뜻을 생각해 보세요. 각 대사의 <b>해석 보기</b>로 발음과 해석을 확인할 수 있어요.</p>
       <div class="drama-toolbar">
         <button class="btn-game btn-primary drama-play-btn" id="dramaPlayAll">▶ 전체 듣기</button>
-        <label class="drama-toggle"><input type="checkbox" id="dramaShowPron" ${view.pron ? 'checked' : ''}> 병음 모두 보기</label>
+        <label class="drama-toggle"><input type="checkbox" id="dramaShowPron" ${view.pron ? 'checked' : ''}> ${pronLabel(langCode)} 모두 보기</label>
         <label class="drama-toggle"><input type="checkbox" id="dramaShowKorean" ${view.korean ? 'checked' : ''}> 해석 모두 보기</label>
       </div>
       <div class="drama-script ${view.pron ? 'show-pron' : ''} ${view.korean ? 'show-korean' : ''}" id="dramaScript">
@@ -3643,8 +3645,8 @@ async function renderDramaWatch(langCode, seriesId, epId) {
       </div>
       <div class="dw-options">
         <span class="dw-options-label">자막</span>
-        <label class="drama-toggle"><input type="checkbox" data-opt="foreign" ${view.foreign ? 'checked' : ''}> 중국어</label>
-        <label class="drama-toggle"><input type="checkbox" data-opt="pron" ${view.pron ? 'checked' : ''}> 병음</label>
+        <label class="drama-toggle"><input type="checkbox" data-opt="foreign" ${view.foreign ? 'checked' : ''}> ${LANGS[langCode].nameKr}</label>
+        <label class="drama-toggle"><input type="checkbox" data-opt="pron" ${view.pron ? 'checked' : ''}> ${pronLabel(langCode)}</label>
         <label class="drama-toggle"><input type="checkbox" data-opt="korean" ${view.korean ? 'checked' : ''}> 한국어</label>
         <label class="drama-toggle dw-autonext"><input type="checkbox" data-opt="autoNext" ${view.autoNext ? 'checked' : ''}> 다음 화 자동 재생</label>
       </div>
@@ -3880,6 +3882,12 @@ function newsAudioBtn(langCode, manifest, speaker, text) {
 }
 
 // 문장 안의 주요 단어 강조 (긴 단어부터, 이미 감싼 부분은 건너뜀)
+// 띄어쓰기가 있는 언어는 단어 경계에서만 찾는다 (예: 'red'가 'redes' 안에서 걸리지 않게)
+function newsFindWord(text, w) {
+  const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = /[\u3400-\u9fff]/.test(w) ? new RegExp(esc, 'g') : new RegExp(`(?<![\\p{L}\\p{M}])${esc}(?![\\p{L}\\p{M}])`, 'gu');
+  return re;
+}
 function newsMarkVocab(text, vocab) {
   const words = vocab.map((v, i) => ({ w: v.word, i })).sort((a, b) => b.w.length - a.w.length);
   let parts = [{ t: text }];
@@ -3887,11 +3895,14 @@ function newsMarkVocab(text, vocab) {
     const out = [];
     for (const p of parts) {
       if (p.i != null) { out.push(p); continue; }
-      const segs = p.t.split(w);
-      segs.forEach((s, k) => {
-        if (s) out.push({ t: s });
-        if (k < segs.length - 1) out.push({ t: w, i });
-      });
+      const re = newsFindWord(p.t, w);
+      let last = 0, m;
+      while ((m = re.exec(p.t))) {
+        if (m.index > last) out.push({ t: p.t.slice(last, m.index) });
+        out.push({ t: m[0], i });
+        last = m.index + m[0].length;
+      }
+      if (last < p.t.length) out.push({ t: p.t.slice(last) });
     }
     parts = out;
   }
@@ -4026,10 +4037,10 @@ async function renderNewsArticle(langCode, artId) {
         <div class="drama-toolbar news-toolbar">
           <button class="btn-game btn-primary drama-play-btn" id="newsPlay">▶ 전체 듣기</button>
           <button class="news-rate-btn" id="newsRate" title="재생 속도">${view.rate}x</button>
-          <label class="drama-toggle"><input type="checkbox" id="newsShowPron" ${view.pron ? 'checked' : ''}> 병음 모두</label>
+          <label class="drama-toggle"><input type="checkbox" id="newsShowPron" ${view.pron ? 'checked' : ''}> ${pronLabel(langCode)} 모두</label>
           <label class="drama-toggle"><input type="checkbox" id="newsShowKorean" ${view.korean ? 'checked' : ''}> 해석 모두</label>
         </div>
-        <p class="drama-guide">${lang.nameKr} 기사를 먼저 읽어 보고, <b>문장을 누르면</b> 병음과 해석이 나타나요. 전체 듣기 중에는 읽고 있는 문장의 해석이 자동으로 보여요. <mark class="news-word">밑줄 단어</mark>는 주요 단어예요.</p>
+        <p class="drama-guide">${lang.nameKr} 기사를 먼저 읽어 보고, <b>문장을 누르면</b> ${pronLabel(langCode)}과 해석이 나타나요. 전체 듣기 중에는 읽고 있는 문장의 해석이 자동으로 보여요. <mark class="news-word">밑줄 단어</mark>는 주요 단어예요.</p>
         <div class="news-body ${view.pron ? 'show-pron' : ''} ${view.korean ? 'show-korean' : ''}" id="newsBody">
           ${bodyHTML}
         </div>
@@ -4229,7 +4240,7 @@ async function renderNewsVocab(langCode, artId) {
             <p class="nv-back-korean">${v.korean}</p>
             ${v.example ? `
             <div class="nv-example">
-              <p>${v.example.foreign.split(v.word).join(`<mark class="news-word">${v.word}</mark>`)} ${btn(v.example.foreign)}</p>
+              <p>${newsMarkVocab(v.example.foreign, [v]).replace(/ data-v="0"/g, '')} ${btn(v.example.foreign)}</p>
               <p class="nv-ex-pron">${v.example.pron}</p>
               <p class="nv-ex-korean">${v.example.korean}</p>
             </div>` : ''}

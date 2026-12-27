@@ -1,0 +1,618 @@
+{
+ "title": "유형별 연습",
+ "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+ "patterns": [
+  {
+   "id": 1,
+   "icon": "🙏",
+   "pattern": "Me gustaría + 동사원형",
+   "pron": "메 구스따리아",
+   "korean": "~하고 싶습니다 (정중한 희망)",
+   "structure": "Me/Te/Le gustaría + 동사원형",
+   "explanation": "gustar의 조건법(gustaría)을 써서 '~하고 싶습니다'라고 정중하게 바람을 말하는 표현입니다. quiero보다 부드럽고 예의 바른 느낌이라 가게·식당·호텔에서 자주 씁니다. 상대의 희망을 물을 때는 ¿Te gustaría…? / ¿Le gustaría…?(~하시겠어요?)라고 합니다.",
+   "examples": [
+    {
+     "foreign": "Me gustaría reservar una mesa para dos personas.",
+     "pron": "메 구스따리아 레세르바르 우나 메사 빠라 도스 뻬르소나스.",
+     "korean": "두 사람 자리를 예약하고 싶습니다."
+    },
+    {
+     "foreign": "Me gustaría probar el plato del día, por favor.",
+     "pron": "메 구스따리아 쁘로바르 엘 쁠라또 델 디아, 뽀르 파보르.",
+     "korean": "오늘의 요리를 먹어 보고 싶어요."
+    },
+    {
+     "foreign": "Me gustaría cambiar esta camisa por una talla más grande.",
+     "pron": "메 구스따리아 깜비아르 에스따 까미사 뽀르 우나 따야 마스 그란데.",
+     "korean": "이 셔츠를 한 치수 큰 것으로 바꾸고 싶어요."
+    },
+    {
+     "foreign": "Me gustaría aprender a tocar la guitarra este año.",
+     "pron": "메 구스따리아 아쁘렌데르 아 또까르 라 기따라 에스떼 아뇨.",
+     "korean": "올해는 기타 치는 법을 배우고 싶어요."
+    },
+    {
+     "foreign": "¿Te gustaría venir a cenar a mi casa el sábado?",
+     "pron": "떼 구스따리아 베니르 아 세나르 아 미 까사 엘 사바도?",
+     "korean": "토요일에 우리 집에 저녁 먹으러 올래요?"
+    },
+    {
+     "foreign": "Me gustaría hablar con el director, si es posible.",
+     "pron": "메 구스따리아 아블라르 꼰 엘 디렉또르, 시 에스 뽀시블레.",
+     "korean": "가능하다면 책임자분과 이야기하고 싶습니다."
+    },
+    {
+     "foreign": "Me gustaría vivir cerca del mar algún día.",
+     "pron": "메 구스따리아 비비르 세르까 델 마르 알군 디아.",
+     "korean": "언젠가 바다 가까이에 살고 싶어요."
+    },
+    {
+     "foreign": "¿Le gustaría tomar algo mientras espera?",
+     "pron": "레 구스따리아 또마르 알고 미엔뜨라스 에스뻬라?",
+     "korean": "기다리시는 동안 뭐 좀 드시겠어요?"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "📌",
+   "pattern": "Tener que + 동사원형",
+   "pron": "떼네르 께",
+   "korean": "~해야 한다",
+   "structure": "tener(인칭 변화) + que + 동사원형",
+   "explanation": "'~해야 한다'는 의무·필요를 나타내는 가장 흔한 표현입니다. tener는 tengo, tienes, tiene, tenemos, tenéis, tienen으로 불규칙 변화하고, que 뒤에는 항상 동사원형이 옵니다. 부정형 no tener que는 '~할 필요가 없다'라는 뜻입니다.",
+   "examples": [
+    {
+     "foreign": "Tengo que levantarme temprano mañana.",
+     "pron": "뗑고 께 레반따르메 뗌쁘라노 마냐나.",
+     "korean": "내일 일찍 일어나야 해요."
+    },
+    {
+     "foreign": "Tienes que probar la paella de este restaurante.",
+     "pron": "띠에네스 께 쁘로바르 라 빠에야 데 에스떼 레스따우란떼.",
+     "korean": "이 식당 빠에야는 꼭 먹어 봐야 해."
+    },
+    {
+     "foreign": "Tenemos que comprar leche y pan antes de volver.",
+     "pron": "떼네모스 께 꼼쁘라르 레체 이 빤 안떼스 데 볼베르.",
+     "korean": "돌아가기 전에 우유랑 빵을 사야 해요."
+    },
+    {
+     "foreign": "No tienes que pagar nada, la entrada es gratis.",
+     "pron": "노 띠에네스 께 빠가르 나다, 라 엔뜨라다 에스 그라띠스.",
+     "korean": "아무것도 낼 필요 없어, 입장은 무료야."
+    },
+    {
+     "foreign": "Mi hermano tiene que estudiar para el examen.",
+     "pron": "미 에르마노 띠에네 께 에스뚜디아르 빠라 엘 엑사멘.",
+     "korean": "제 남동생은 시험공부를 해야 해요."
+    },
+    {
+     "foreign": "Tenéis que llegar a la estación antes de las ocho.",
+     "pron": "떼네이스 께 예가르 아 라 에스따시온 안떼스 데 라스 오초.",
+     "korean": "너희는 8시 전에 역에 도착해야 해."
+    },
+    {
+     "foreign": "Tengo que llamar al médico para pedir cita.",
+     "pron": "뗑고 께 야마르 알 메디꼬 빠라 뻬디르 시따.",
+     "korean": "진료 예약을 하려면 병원에 전화해야 해요."
+    },
+    {
+     "foreign": "Los niños tienen que acostarse a las nueve.",
+     "pron": "로스 니뇨스 띠에넨 께 아꼬스따르세 아 라스 누에베.",
+     "korean": "아이들은 9시에 자야 해요."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "⏱️",
+   "pattern": "Acabar de + 동사원형",
+   "pron": "아까바르 데",
+   "korean": "방금 ~했다",
+   "structure": "acabar(현재형) + de + 동사원형",
+   "explanation": "현재형 acabar 뒤에 de + 동사원형을 붙이면 '방금 막 ~했다'라는 뜻이 됩니다. 형태는 현재형이지만 의미는 바로 직전에 끝난 일입니다. acabo, acabas, acaba, acabamos, acabáis, acaban으로 규칙 변화합니다.",
+   "examples": [
+    {
+     "foreign": "Acabo de llegar a casa.",
+     "pron": "아까보 데 예가르 아 까사.",
+     "korean": "방금 집에 도착했어요."
+    },
+    {
+     "foreign": "Acabamos de comer en casa, gracias.",
+     "pron": "아까바모스 데 꼬메르 엔 까사, 그라시아스.",
+     "korean": "저희 방금 집에서 먹었어요, 고마워요."
+    },
+    {
+     "foreign": "El tren acaba de salir de la estación.",
+     "pron": "엘 뜨렌 아까바 데 살리르 데 라 에스따시온.",
+     "korean": "기차가 방금 역을 떠났어요."
+    },
+    {
+     "foreign": "Acabo de ver a tu hermana en el supermercado.",
+     "pron": "아까보 데 베르 아 뚜 에르마나 엔 엘 수뻬르메르까도.",
+     "korean": "방금 슈퍼에서 네 여동생을 봤어."
+    },
+    {
+     "foreign": "¿Acabas de despertarte? Ya son las once.",
+     "pron": "아까바스 데 데스뻬르따르떼? 야 손 라스 온세.",
+     "korean": "너 방금 일어났어? 벌써 11시야."
+    },
+    {
+     "foreign": "Mis padres acaban de comprar un piso nuevo.",
+     "pron": "미스 빠드레스 아까반 데 꼼쁘라르 운 삐소 누에보.",
+     "korean": "부모님이 막 새 아파트를 사셨어요."
+    },
+    {
+     "foreign": "Acabo de recibir tu mensaje.",
+     "pron": "아까보 데 레시비르 뚜 멘사헤.",
+     "korean": "방금 네 메시지 받았어."
+    },
+    {
+     "foreign": "La película acaba de empezar, siéntate rápido.",
+     "pron": "라 뻴리꿀라 아까바 데 엠뻬사르, 시엔따떼 라삐도.",
+     "korean": "영화가 막 시작했어, 빨리 앉아."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "📅",
+   "pattern": "Hace + 기간 + que …",
+   "pron": "아세 … 께",
+   "korean": "~한 지 (기간)이 되었다",
+   "structure": "Hace + 기간 + que + 현재형",
+   "explanation": "'~한 지 (얼마) 되었다'라는 뜻으로, hace는 항상 3인칭 단수 형태 그대로 씁니다. que 뒤에 현재형을 쓰면 그 일이 지금까지 계속되고 있다는 뜻이고, 부정문(no + 동사)은 '~하지 않은 지 오래되었다'가 됩니다. 물을 때는 ¿Cuánto tiempo hace que…?라고 합니다.",
+   "examples": [
+    {
+     "foreign": "Hace tres años que vivo en Madrid.",
+     "pron": "아세 뜨레스 아뇨스 께 비보 엔 마드릳.",
+     "korean": "마드리드에 산 지 3년 됐어요."
+    },
+    {
+     "foreign": "Hace dos meses que estudio español.",
+     "pron": "아세 도스 메세스 께 에스뚜디오 에스빠뇰.",
+     "korean": "스페인어를 공부한 지 두 달 됐어요."
+    },
+    {
+     "foreign": "¿Cuánto tiempo hace que trabajas aquí?",
+     "pron": "꽌또 띠엠뽀 아세 께 뜨라바하스 아끼?",
+     "korean": "여기서 일한 지 얼마나 됐어요?"
+    },
+    {
+     "foreign": "Hace mucho tiempo que no veo a mis abuelos.",
+     "pron": "아세 무초 띠엠뽀 께 노 베오 아 미스 아부엘로스.",
+     "korean": "조부모님을 못 뵌 지 오래됐어요."
+    },
+    {
+     "foreign": "Hace una hora que esperamos el autobús.",
+     "pron": "아세 우나 오라 께 에스뻬라모스 엘 아우또부스.",
+     "korean": "버스를 기다린 지 한 시간 됐어요."
+    },
+    {
+     "foreign": "Hace diez años que nos conocemos.",
+     "pron": "아세 디에스 아뇨스 께 노스 꼬노세모스.",
+     "korean": "우리가 알고 지낸 지 10년 됐어요."
+    },
+    {
+     "foreign": "Hace una semana que no llueve en la ciudad.",
+     "pron": "아세 우나 세마나 께 노 유에베 엔 라 시우닫.",
+     "korean": "도시에 비가 안 온 지 일주일 됐어요."
+    },
+    {
+     "foreign": "Hace casi un año que juego al tenis los domingos.",
+     "pron": "아세 까시 운 아뇨 께 후에고 알 떼니스 로스 도밍고스.",
+     "korean": "일요일마다 테니스를 친 지 거의 1년 됐어요."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🔀",
+   "pattern": "Si + 현재, …",
+   "pron": "시",
+   "korean": "만약 ~하면 …",
+   "structure": "Si + 현재형, + 현재형 / 미래형 / 명령형",
+   "explanation": "실현 가능성이 있는 조건을 말할 때는 si 뒤에 현재형을 씁니다. 결과 부분에는 현재형, 미래형(iré, tendrás 등), 명령형이 올 수 있습니다. 주의할 점은 si 뒤에 미래형을 쓰지 않는다는 것입니다.",
+   "examples": [
+    {
+     "foreign": "Si llueve mañana, nos quedamos en casa.",
+     "pron": "시 유에베 마냐나, 노스 께다모스 엔 까사.",
+     "korean": "내일 비가 오면 우리는 집에 있을 거예요."
+    },
+    {
+     "foreign": "Si tienes hambre, hay fruta en la cocina.",
+     "pron": "시 띠에네스 암브레, 아이 프루따 엔 라 꼬시나.",
+     "korean": "배고프면 부엌에 과일 있어."
+    },
+    {
+     "foreign": "Si quieres, te acompaño al hospital.",
+     "pron": "시 끼에레스, 떼 아꼼빠뇨 알 오스삐딸.",
+     "korean": "원하면 병원에 같이 가 줄게."
+    },
+    {
+     "foreign": "Si llegas tarde, llámame por teléfono.",
+     "pron": "시 예가스 따르데, 야마메 뽀르 뗄레포노.",
+     "korean": "늦으면 전화해 줘."
+    },
+    {
+     "foreign": "Si estudias todos los días, aprobarás el examen.",
+     "pron": "시 에스뚜디아스 또도스 로스 디아스, 아쁘로바라스 엘 엑사멘.",
+     "korean": "매일 공부하면 시험에 합격할 거야."
+    },
+    {
+     "foreign": "Si hace buen tiempo, iremos a la playa.",
+     "pron": "시 아세 부엔 띠엠뽀, 이레모스 아 라 쁠라야.",
+     "korean": "날씨가 좋으면 해변에 갈 거예요."
+    },
+    {
+     "foreign": "Si no te gusta la sopa, puedes pedir otra cosa.",
+     "pron": "시 노 떼 구스따 라 소빠, 뿌에데스 뻬디르 오뜨라 꼬사.",
+     "korean": "수프가 마음에 안 들면 다른 걸 주문해도 돼."
+    },
+    {
+     "foreign": "Si ves a Carmen, dale recuerdos de mi parte.",
+     "pron": "시 베스 아 까르멘, 달레 레꾸에르도스 데 미 빠르떼.",
+     "korean": "까르멘을 보면 내 안부 전해 줘."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "⚖️",
+   "pattern": "Aunque …",
+   "pron": "아운께",
+   "korean": "비록 ~지만 / ~하더라도",
+   "structure": "Aunque + 직설법(사실) / 접속법(가정)",
+   "explanation": "'비록 ~지만'이라는 양보의 뜻입니다. 이미 사실인 일을 말할 때는 aunque 뒤에 직설법을 쓰고(Aunque llueve = 비가 오지만), 아직 모르는 일이나 가정을 말할 때는 접속법을 씁니다(Aunque llueva = 비가 오더라도). 문장 앞이나 중간 어디에나 둘 수 있습니다.",
+   "examples": [
+    {
+     "foreign": "Aunque estoy cansado, voy a terminar el trabajo.",
+     "pron": "아운께 에스또이 깐사도, 보이 아 떼르미나르 엘 뜨라바호.",
+     "korean": "피곤하지만 일을 끝낼 거예요."
+    },
+    {
+     "foreign": "Aunque hace frío, salimos a pasear.",
+     "pron": "아운께 아세 프리오, 살리모스 아 빠세아르.",
+     "korean": "추웠지만 우리는 산책하러 나가요."
+    },
+    {
+     "foreign": "Aunque es caro, este restaurante vale la pena.",
+     "pron": "아운께 에스 까로, 에스떼 레스따우란떼 발레 라 뻬나.",
+     "korean": "비싸긴 하지만 이 식당은 가 볼 만해요."
+    },
+    {
+     "foreign": "Aunque llueva, iremos al concierto.",
+     "pron": "아운께 유에바, 이레모스 알 꼰시에르또.",
+     "korean": "비가 오더라도 우리는 콘서트에 갈 거예요."
+    },
+    {
+     "foreign": "Mi abuela camina mucho aunque tiene ochenta años.",
+     "pron": "미 아부엘라 까미나 무초 아운께 띠에네 오첸따 아뇨스.",
+     "korean": "우리 할머니는 여든이신데도 많이 걸으세요."
+    },
+    {
+     "foreign": "Aunque no hablo bien español, lo entiendo bastante.",
+     "pron": "아운께 노 아블로 비엔 에스빠뇰, 로 엔띠엔도 바스딴떼.",
+     "korean": "스페인어를 잘 말하지는 못하지만 꽤 알아들어요."
+    },
+    {
+     "foreign": "Aunque me lo pidas mil veces, no voy a cambiar de idea.",
+     "pron": "아운께 메 로 삐다스 밀 베세스, 노 보이 아 깜비아르 데 이데아.",
+     "korean": "네가 천 번 부탁해도 나는 생각을 바꾸지 않을 거야."
+    },
+    {
+     "foreign": "Aunque el piso es pequeño, tiene mucha luz.",
+     "pron": "아운께 엘 삐소 에스 뻬께뇨, 띠에네 무차 루스.",
+     "korean": "아파트가 작긴 하지만 햇빛이 잘 들어요."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "📈",
+   "pattern": "Cada vez más …",
+   "pron": "까다 베스 마스",
+   "korean": "점점 더 ~",
+   "structure": "cada vez más + 형용사/부사/명사 (반대: cada vez menos)",
+   "explanation": "'점점 더 ~'라는 변화를 나타내는 표현입니다. 형용사·부사 앞에 두거나(cada vez más caro), 동사 뒤에 두어(trabajo cada vez más) 쓸 수 있습니다. 반대로 '점점 덜'은 cada vez menos라고 합니다.",
+   "examples": [
+    {
+     "foreign": "Hace cada vez más calor en verano.",
+     "pron": "아세 까다 베스 마스 깔로르 엔 베라노.",
+     "korean": "여름에 점점 더 더워져요."
+    },
+    {
+     "foreign": "Mi español es cada vez mejor.",
+     "pron": "미 에스빠뇰 에스 까다 베스 메호르.",
+     "korean": "제 스페인어가 점점 나아지고 있어요."
+    },
+    {
+     "foreign": "La vida en esta ciudad es cada vez más cara.",
+     "pron": "라 비다 엔 에스따 시우닫 에스 까다 베스 마스 까라.",
+     "korean": "이 도시의 생활비가 점점 더 비싸져요."
+    },
+    {
+     "foreign": "Cada vez más gente trabaja desde casa.",
+     "pron": "까다 베스 마스 헨떼 뜨라바하 데스데 까사.",
+     "korean": "점점 더 많은 사람들이 재택근무를 해요."
+    },
+    {
+     "foreign": "Mi hijo está cada vez más alto.",
+     "pron": "미 이호 에스따 까다 베스 마스 알또.",
+     "korean": "우리 아들은 점점 키가 커져요."
+    },
+    {
+     "foreign": "Tengo cada vez menos tiempo libre.",
+     "pron": "뗑고 까다 베스 메노스 띠엠뽀 리브레.",
+     "korean": "자유 시간이 점점 줄어들어요."
+    },
+    {
+     "foreign": "El tráfico de la mañana es cada vez peor.",
+     "pron": "엘 뜨라피꼬 데 라 마냐나 에스 까다 베스 뻬오르.",
+     "korean": "아침 교통이 점점 더 나빠져요."
+    },
+    {
+     "foreign": "Me gusta cada vez más la comida picante.",
+     "pron": "메 구스따 까다 베스 마스 라 꼬미다 삐깐떼.",
+     "korean": "매운 음식이 점점 더 좋아져요."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🔄",
+   "pattern": "Estar + 현재분사",
+   "pron": "에스따르 + 헤룬디오",
+   "korean": "~하는 중이다",
+   "structure": "estar(인칭 변화) + 현재분사(-ando / -iendo)",
+   "explanation": "지금 이 순간 진행 중인 동작을 나타냅니다. 현재분사는 -ar 동사는 -ando(hablando), -er/-ir 동사는 -iendo(comiendo, viviendo)로 만들고, leer→leyendo, dormir→durmiendo처럼 불규칙도 있습니다. estar는 estoy, estás, está, estamos, estáis, están으로 변화합니다.",
+   "examples": [
+    {
+     "foreign": "Estoy cocinando, ¿puedes llamarme más tarde?",
+     "pron": "에스또이 꼬시난도, 뿌에데스 야마르메 마스 따르데?",
+     "korean": "지금 요리하는 중이야, 이따 전화해 줄래?"
+    },
+    {
+     "foreign": "Los niños están jugando en el parque.",
+     "pron": "로스 니뇨스 에스딴 후간도 엔 엘 빠르께.",
+     "korean": "아이들이 공원에서 놀고 있어요."
+    },
+    {
+     "foreign": "¿Qué libro estás leyendo ahora?",
+     "pron": "께 리브로 에스따스 레옌도 아오라?",
+     "korean": "지금 무슨 책 읽고 있어?"
+    },
+    {
+     "foreign": "Mi padre está durmiendo en el sofá.",
+     "pron": "미 빠드레 에스따 두르미엔도 엔 엘 소파.",
+     "korean": "아버지가 소파에서 주무시고 계세요."
+    },
+    {
+     "foreign": "Estamos buscando un piso con terraza.",
+     "pron": "에스따모스 부스깐도 운 삐소 꼰 떼라사.",
+     "korean": "우리는 테라스가 있는 아파트를 찾고 있어요."
+    },
+    {
+     "foreign": "Está lloviendo mucho, lleva paraguas.",
+     "pron": "에스따 요비엔도 무초, 예바 빠라과스.",
+     "korean": "비가 많이 오고 있어, 우산 가져가."
+    },
+    {
+     "foreign": "Mi hermana está estudiando medicina en Sevilla.",
+     "pron": "미 에르마나 에스따 에스뚜디안도 메디시나 엔 세비야.",
+     "korean": "제 언니는 세비야에서 의학을 공부하고 있어요."
+    },
+    {
+     "foreign": "¿Me estás escuchando o estás mirando el móvil?",
+     "pron": "메 에스따스 에스꾸찬도 오 에스따스 미란도 엘 모빌?",
+     "korean": "내 말 듣고 있어, 아니면 휴대폰 보고 있어?"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "🔁",
+   "pattern": "Volver a + 동사원형",
+   "pron": "볼베르 아",
+   "korean": "다시 ~하다",
+   "structure": "volver(인칭 변화) + a + 동사원형",
+   "explanation": "'다시 ~하다, 또 ~하다'라는 반복의 뜻입니다. volver는 vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven으로 o→ue 불규칙 변화합니다. 과거형은 volví, volvió 등을 씁니다.",
+   "examples": [
+    {
+     "foreign": "¿Puedes volver a explicarlo, por favor?",
+     "pron": "뿌에데스 볼베르 아 엑스쁠리까를로, 뽀르 파보르?",
+     "korean": "다시 설명해 줄 수 있어요?"
+    },
+    {
+     "foreign": "Nunca vuelvo a comer en ese restaurante.",
+     "pron": "눙까 부엘보 아 꼬메르 엔 에세 레스따우란떼.",
+     "korean": "그 식당에서는 다시는 안 먹어요."
+    },
+    {
+     "foreign": "Me gustaría volver a visitar Granada.",
+     "pron": "메 구스따리아 볼베르 아 비시따르 그라나다.",
+     "korean": "그라나다에 다시 가 보고 싶어요."
+    },
+    {
+     "foreign": "El ascensor se volvió a romper ayer.",
+     "pron": "엘 아센소르 세 볼비오 아 롬뻬르 아예르.",
+     "korean": "어제 엘리베이터가 또 고장 났어요."
+    },
+    {
+     "foreign": "Vuelvo a llamarte en cinco minutos.",
+     "pron": "부엘보 아 야마르떼 엔 신꼬 미누또스.",
+     "korean": "5분 뒤에 다시 전화할게."
+    },
+    {
+     "foreign": "Si pierdes la contraseña, tienes que volver a registrarte.",
+     "pron": "시 삐에르데스 라 꼰뜨라세냐, 띠에네스 께 볼베르 아 레히스뜨라르떼.",
+     "korean": "비밀번호를 잃어버리면 다시 가입해야 해."
+    },
+    {
+     "foreign": "Mi amigo volvió a llegar tarde a la reunión.",
+     "pron": "미 아미고 볼비오 아 예가르 따르데 아 라 레우니온.",
+     "korean": "제 친구가 회의에 또 늦었어요."
+    },
+    {
+     "foreign": "Este verano volvemos a ir a la playa de siempre.",
+     "pron": "에스떼 베라노 볼베모스 아 이르 아 라 쁠라야 데 시엠쁘레.",
+     "korean": "이번 여름에도 늘 가던 해변에 다시 가요."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "💭",
+   "pattern": "Creo que / Me parece que …",
+   "pron": "끄레오 께 / 메 빠레세 께",
+   "korean": "내 생각엔 ~인 것 같다",
+   "structure": "Creo que / Me parece que + 직설법 (부정: No creo que + 접속법)",
+   "explanation": "자기 의견을 부드럽게 말할 때 쓰는 표현입니다. 긍정문에서는 que 뒤에 직설법을 쓰지만, 부정문 no creo que / no me parece que 뒤에는 접속법이 옵니다(No creo que venga). 상대 의견을 물을 때는 ¿Qué te parece…?라고 합니다.",
+   "examples": [
+    {
+     "foreign": "Creo que va a llover esta tarde.",
+     "pron": "끄레오 께 바 아 요베르 에스따 따르데.",
+     "korean": "오늘 오후에 비가 올 것 같아요."
+    },
+    {
+     "foreign": "Me parece que este vestido te queda muy bien.",
+     "pron": "메 빠레세 께 에스떼 베스띠도 떼 께다 무이 비엔.",
+     "korean": "이 원피스 너한테 정말 잘 어울리는 것 같아."
+    },
+    {
+     "foreign": "Creo que el museo cierra los lunes.",
+     "pron": "끄레오 께 엘 무세오 시에라 로스 루네스.",
+     "korean": "박물관은 월요일에 문을 닫는 것 같아요."
+    },
+    {
+     "foreign": "Me parece que nos hemos equivocado de calle.",
+     "pron": "메 빠레세 께 노스 에모스 에끼보까도 데 까예.",
+     "korean": "우리가 길을 잘못 든 것 같아요."
+    },
+    {
+     "foreign": "No creo que Pablo venga a la fiesta.",
+     "pron": "노 끄레오 께 빠블로 벵가 아 라 피에스따.",
+     "korean": "빠블로는 파티에 안 올 것 같아요."
+    },
+    {
+     "foreign": "Creo que es mejor ir en metro.",
+     "pron": "끄레오 께 에스 메호르 이르 엔 메뜨로.",
+     "korean": "지하철로 가는 게 더 나을 것 같아요."
+    },
+    {
+     "foreign": "Me parece que tienes un poco de fiebre.",
+     "pron": "메 빠레세 께 띠에네스 운 뽀꼬 데 피에브레.",
+     "korean": "너 열이 좀 있는 것 같아."
+    },
+    {
+     "foreign": "Creo que dejé las llaves en la oficina.",
+     "pron": "끄레오 께 데헤 라스 야베스 엔 라 오피시나.",
+     "korean": "열쇠를 사무실에 두고 온 것 같아요."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "🎯",
+   "pattern": "Para + 동사원형 / Para que + 접속법",
+   "pron": "빠라 / 빠라 께",
+   "korean": "~하기 위해 / ~하도록",
+   "structure": "para + 동사원형 (주어 같음) / para que + 접속법 (주어 다름)",
+   "explanation": "목적을 나타내는 표현입니다. 행동하는 사람과 목적의 주어가 같으면 para + 동사원형을 쓰고, 주어가 다르면 para que + 접속법을 씁니다. 예: Ahorro para viajar(내가 여행하려고) / Te lo digo para que lo sepas(네가 알도록).",
+   "examples": [
+    {
+     "foreign": "Estudio español para viajar por Sudamérica.",
+     "pron": "에스뚜디오 에스빠뇰 빠라 비아하르 뽀르 수다메리까.",
+     "korean": "남미를 여행하려고 스페인어를 공부해요."
+    },
+    {
+     "foreign": "Me levanto temprano para correr en el parque.",
+     "pron": "메 레반또 뗌쁘라노 빠라 꼬레르 엔 엘 빠르께.",
+     "korean": "공원에서 달리려고 일찍 일어나요."
+    },
+    {
+     "foreign": "Ahorro dinero para comprar una bicicleta.",
+     "pron": "아오로 디네로 빠라 꼼쁘라르 우나 비시끌레따.",
+     "korean": "자전거를 사려고 돈을 모으고 있어요."
+    },
+    {
+     "foreign": "Te lo explico otra vez para que lo entiendas.",
+     "pron": "떼 로 엑스쁠리꼬 오뜨라 베스 빠라 께 로 엔띠엔다스.",
+     "korean": "네가 이해하도록 다시 설명해 줄게."
+    },
+    {
+     "foreign": "Abre la ventana para que entre aire fresco.",
+     "pron": "아브레 라 벤따나 빠라 께 엔뜨레 아이레 프레스꼬.",
+     "korean": "시원한 바람이 들어오게 창문 좀 열어."
+    },
+    {
+     "foreign": "Voy al mercado para comprar fruta fresca.",
+     "pron": "보이 알 메르까도 빠라 꼼쁘라르 프루따 프레스까.",
+     "korean": "신선한 과일을 사러 시장에 가요."
+    },
+    {
+     "foreign": "Hablo despacio para que me entiendan los niños.",
+     "pron": "아블로 데스빠시오 빠라 께 메 엔띠엔단 로스 니뇨스.",
+     "korean": "아이들이 알아듣도록 천천히 말해요."
+    },
+    {
+     "foreign": "Te dejo mi número para que me llames.",
+     "pron": "떼 데호 미 누메로 빠라 께 메 야메스.",
+     "korean": "전화할 수 있게 내 번호 남겨 줄게."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🌟",
+   "pattern": "Ojalá + 접속법",
+   "pron": "오할라",
+   "korean": "~하면 좋겠다",
+   "structure": "Ojalá (que) + 접속법 현재",
+   "explanation": "'~하면 좋겠다, ~이기를'이라는 바람을 나타내는 표현으로, 원래 아랍어에서 온 말입니다. 뒤에는 반드시 접속법이 오며 que는 생략할 수 있습니다. 접속법 현재는 -ar 동사는 -e(llegue), -er/-ir 동사는 -a(llueva, venga)로 어미가 바뀝니다.",
+   "examples": [
+    {
+     "foreign": "Ojalá haga buen tiempo el fin de semana.",
+     "pron": "오할라 아가 부엔 띠엠뽀 엘 핀 데 세마나.",
+     "korean": "주말에 날씨가 좋으면 좋겠어요."
+    },
+    {
+     "foreign": "Ojalá apruebes el examen de conducir.",
+     "pron": "오할라 아쁘루에베스 엘 엑사멘 데 꼰두시르.",
+     "korean": "운전면허 시험에 합격하길 바라."
+    },
+    {
+     "foreign": "Ojalá que no llueva durante la boda.",
+     "pron": "오할라 께 노 유에바 두란떼 라 보다.",
+     "korean": "결혼식 동안 비가 안 오면 좋겠어요."
+    },
+    {
+     "foreign": "Ojalá encuentres pronto un buen trabajo.",
+     "pron": "오할라 엔꾸엔뜨레스 쁘론또 운 부엔 뜨라바호.",
+     "korean": "곧 좋은 일자리를 찾길 바라."
+    },
+    {
+     "foreign": "Ojalá tengamos tiempo para visitar el castillo.",
+     "pron": "오할라 뗑가모스 띠엠뽀 빠라 비시따르 엘 까스띠요.",
+     "korean": "성을 구경할 시간이 있으면 좋겠어요."
+    },
+    {
+     "foreign": "Ojalá mi abuelo se mejore pronto.",
+     "pron": "오할라 미 아부엘로 세 메호레 쁘론또.",
+     "korean": "할아버지가 빨리 나으시면 좋겠어요."
+    },
+    {
+     "foreign": "Ojalá el tren no llegue tarde hoy.",
+     "pron": "오할라 엘 뜨렌 노 예게 따르데 오이.",
+     "korean": "오늘은 기차가 늦지 않으면 좋겠어요."
+    },
+    {
+     "foreign": "Ojalá podamos vernos otra vez el año que viene.",
+     "pron": "오할라 뽀다모스 베르노스 오뜨라 베스 엘 아뇨 께 비에네.",
+     "korean": "내년에 다시 만날 수 있으면 좋겠어요."
+    }
+   ]
+  }
+ ]
+}

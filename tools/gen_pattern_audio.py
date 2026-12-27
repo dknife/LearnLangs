@@ -27,6 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # 언어별 edge-tts 음성 설정
 LANG_CONFIG = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-15%'},
+    'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%'},
 }
 
 CONCURRENCY = 4

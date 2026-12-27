@@ -1,0 +1,4824 @@
+{
+ "title": "드라마 대본 읽기",
+ "description": "스페인과 중남미를 배경으로 한 오리지널 미니 드라마 5편의 대본을 읽고 해석해요. 배역마다 다른 목소리로 듣고, 자막 재생으로 이어서 볼 수도 있어요.",
+ "series": [
+  {
+   "id": "madrid",
+   "title": "¡Hola, Madrid!",
+   "pron": "올라, 마드리드!",
+   "korean": "안녕, 마드리드!",
+   "genre": "일상",
+   "icon": "🏙️",
+   "description": "한국인 교환학생 민준의 좌충우돌 마드리드 생활기. 셰어하우스, 언어 교환, 타파스 바, 시장과 동네 축제까지 스페인의 일상 회화를 생생하게 익힙니다.",
+   "characters": [
+    {
+     "id": "md_minjun",
+     "name": "Minjun",
+     "pron": "민준",
+     "korean": "민준",
+     "desc": "마드리드에 막 도착한 한국인 교환학생. 성실하지만 아직 스페인어가 서툴다",
+     "icon": "🎒",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "md_carmen",
+     "name": "Carmen",
+     "pron": "까르멘",
+     "korean": "카르멘",
+     "desc": "민준이 사는 집의 집주인. 마음씨 좋고 동네 일은 모르는 게 없는 마드리드 토박이",
+     "icon": "👵",
+     "voice": {
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "md_pablo",
+     "name": "Pablo",
+     "pron": "빠블로",
+     "korean": "파블로",
+     "desc": "민준의 스페인 룸메이트. 서점에서 일하며 요리사를 꿈꾸는 장난꾸러기",
+     "icon": "🚲",
+     "voice": {
+      "voice": "es-CO-GonzaloNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "md_lucia",
+     "name": "Lucía",
+     "pron": "루시아",
+     "korean": "루시아",
+     "desc": "한국 드라마로 한국어를 배우는 대학생. 민준의 언어 교환 파트너",
+     "icon": "📚",
+     "voice": {
+      "voice": "es-ES-XimenaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "md_manolo",
+     "name": "Manolo",
+     "pron": "마놀로",
+     "korean": "마놀로",
+     "desc": "동네 타파스 바 '엘 링꼰시또'의 주인. 할머니 레시피 또르띠야가 자랑",
+     "icon": "🍳",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-15%",
+      "pitch": "-12Hz"
+     }
+    },
+    {
+     "id": "md_rosa",
+     "name": "Rosa",
+     "pron": "로사",
+     "korean": "로사",
+     "desc": "동네 약국의 친절한 약사",
+     "icon": "💊",
+     "voice": {
+      "voice": "es-CO-SalomeNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🧳",
+     "title": "Episodio 1: Bienvenido a casa",
+     "titlePron": "에삐소디오 우노: 비엔베니도 아 까사",
+     "korean": "제1화 우리 집에 온 걸 환영해",
+     "summary": "마드리드에 도착한 교환학생 민준. 집주인 카르멘의 안내로 새 방을 둘러보고, 옆방에 사는 룸메이트 파블로를 처음 만난다.",
+     "lines": [
+      {
+       "direction": "마드리드의 오래된 아파트 현관. 커다란 여행 가방을 든 민준이 초인종을 누른다."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "¡Hola! Tú debes de ser Minjun, el estudiante coreano. Bienvenido a Madrid.",
+       "pron": "올라! 뚜 데베스 데 세르 민준, 엘 에스뚜디안떼 꼬레아노. 비엔베니도 아 마드리드.",
+       "korean": "안녕! 네가 민준이구나, 한국에서 온 학생. 마드리드에 온 걸 환영해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Encantado, señora. Acabo de llegar del aeropuerto y estoy un poco cansado.",
+       "pron": "엔깐따도, 세뇨라. 아까보 데 예가르 델 아에로뿌에르또 이 에스또이 운 뽀꼬 깐사도.",
+       "korean": "반갑습니다, 부인. 방금 공항에서 도착해서 좀 피곤해요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Llámame Carmen, por favor. Pasa, pasa, que te enseño el piso.",
+       "pron": "야마메 까르멘, 뽀르 파보르. 빠사, 빠사, 께 떼 엔세뇨 엘 삐소.",
+       "korean": "그냥 카르멘이라고 불러. 들어와, 어서, 집 구경시켜 줄게."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Esta es tu habitación. Es pequeña, pero tiene mucha luz por la mañana.",
+       "pron": "에스따 에스 뚜 아비따시온. 에스 뻬께냐, 뻬로 띠에네 무차 루스 뽀르 라 마냐나.",
+       "korean": "여기가 네 방이야. 작지만 아침에 햇빛이 아주 잘 들어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Qué bonita! Me gustaría poner mi escritorio al lado de la ventana.",
+       "pron": "께 보니따! 메 구스따리아 뽀네르 미 에스끄리또리오 알 라도 데 라 벤따나.",
+       "korean": "정말 예쁘네요! 책상을 창문 옆에 두고 싶어요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Claro. Y si tienes cualquier problema con la calefacción, me llamas a mí.",
+       "pron": "끌라로. 이 시 띠에네스 꾸알끼에르 쁘로블레마 꼰 라 깔레팍시온, 메 야마스 아 미.",
+       "korean": "그럼. 그리고 난방에 무슨 문제가 생기면 나한테 전화해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Muchas gracias. ¿Hay alguna regla que tenga que saber?",
+       "pron": "무차스 그라시아스. 아이 알구나 레글라 께 뗑가 께 사베르?",
+       "korean": "정말 감사해요. 제가 알아야 할 규칙이 있나요?"
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Solo una: tienes que sacar la basura los lunes y los jueves por la noche.",
+       "pron": "솔로 우나: 띠에네스 께 사까르 라 바수라 로스 루네스 이 로스 후에베스 뽀르 라 노체.",
+       "korean": "딱 하나야. 월요일과 목요일 밤에 쓰레기를 내놔야 해."
+      },
+      {
+       "direction": "그때 현관문이 열리고, 곱슬머리 청년이 자전거 헬멧을 든 채 들어온다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Buenas! ¿Tú eres el nuevo? Soy Pablo, vivo en la habitación de al lado.",
+       "pron": "부에나스! 뚜 에레스 엘 누에보? 소이 빠블로, 비보 엔 라 아비따시온 데 알 라도.",
+       "korean": "안녕! 네가 새로 온 친구야? 난 파블로, 옆방에 살아."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Hola, Pablo. Soy Minjun. Hace dos años que estudio español, pero hablo despacio.",
+       "pron": "올라, 빠블로. 소이 민준. 아세 도스 아뇨스 께 에스뚜디오 에스빠뇰, 뻬로 아블로 데스빠시오.",
+       "korean": "안녕, 파블로. 난 민준이야. 스페인어 공부한 지 2년 됐는데 말이 좀 느려."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Pues hablas muy bien! Creo que vamos a llevarnos genial.",
+       "pron": "뿌에스 아블라스 무이 비엔! 끄레오 께 바모스 아 예바르노스 헤니알.",
+       "korean": "잘하기만 하는데 뭘! 우리 정말 잘 지낼 것 같아."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Bueno, chicos, os dejo solos. Minjun, descansa, que mañana empiezas las clases.",
+       "pron": "부에노, 치꼬스, 오스 데호 솔로스. 민준, 데스깐사, 께 마냐나 엠삐에사스 라스 끌라세스.",
+       "korean": "자, 얘들아, 난 이만 갈게. 민준, 푹 쉬어. 내일부터 수업 시작이잖아."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Ojalá todo sea tan fácil como hoy. ¡Hasta mañana, Carmen!",
+       "pron": "오할라 또도 세아 딴 파실 꼬모 오이. 아스따 마냐나, 까르멘!",
+       "korean": "모든 게 오늘처럼 순조로우면 좋겠어요. 내일 봬요, 카르멘!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Acabo de llegar del aeropuerto",
+       "pron": "아까보 데 예가르 델 아에로뿌에르또",
+       "korean": "방금 공항에서 도착했어요",
+       "note": "유형 'acabar de + 동사원형'(방금 ~했다). acabo de comer(방금 먹었다)처럼 막 끝난 일을 말할 때 씁니다."
+      },
+      {
+       "foreign": "Me gustaría poner mi escritorio",
+       "pron": "메 구스따리아 뽀네르 미 에스끄리또리오",
+       "korean": "제 책상을 두고 싶어요",
+       "note": "유형 'me gustaría + 동사원형'. quiero보다 부드럽고 정중하게 바람을 말하는 표현입니다."
+      },
+      {
+       "foreign": "tienes que sacar la basura",
+       "pron": "띠에네스 께 사까르 라 바수라",
+       "korean": "쓰레기를 내놔야 해",
+       "note": "유형 'tener que + 동사원형'(~해야 한다). sacar la basura는 '쓰레기를 내다 버리다'라는 생활 표현입니다."
+      },
+      {
+       "foreign": "Hace dos años que estudio español",
+       "pron": "아세 도스 아뇨스 께 에스뚜디오 에스빠뇰",
+       "korean": "스페인어를 공부한 지 2년 됐어요",
+       "note": "유형 'hace + 기간 + que + 현재형'. 지금도 계속되는 일이므로 동사는 현재형을 씁니다."
+      },
+      {
+       "foreign": "Creo que vamos a llevarnos genial",
+       "pron": "끄레오 께 바모스 아 예바르노스 헤니알",
+       "korean": "우리 정말 잘 지낼 것 같아",
+       "note": "유형 'creo que …'(~인 것 같다). llevarse bien/genial con alguien은 '~와 사이좋게 지내다'라는 뜻입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준이 피곤한 이유는 무엇인가요?",
+       "options": [
+        "수업이 많아서",
+        "방금 공항에서 도착해서",
+        "짐을 옮기느라",
+        "밤새 공부해서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "카르멘이 말한 집의 규칙은 무엇인가요?",
+       "options": [
+        "밤 10시 이후에는 조용히 하기",
+        "부엌을 매일 청소하기",
+        "월·목요일 밤에 쓰레기 내놓기",
+        "손님을 데려오지 않기"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "파블로는 어디에 사나요?",
+       "options": [
+        "민준의 옆방",
+        "아파트 위층",
+        "카르멘의 집",
+        "학교 기숙사"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "☕",
+     "title": "Episodio 2: Mi compañero de piso",
+     "titlePron": "에삐소디오 도스: 미 꼼빠녜로 데 삐소",
+     "korean": "제2화 나의 룸메이트",
+     "summary": "다음 날 아침, 부엌에서 커피를 마시며 파블로와 가까워지는 민준. 김치 만들기를 약속하지만 청소 당번표에서 뜻밖의 장난이 기다린다.",
+     "lines": [
+      {
+       "direction": "다음 날 아침, 부엌. 파블로가 커피를 내리고 있고 민준이 졸린 눈으로 들어온다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Buenos días! Estoy haciendo café. ¿Quieres una taza?",
+       "pron": "부에노스 디아스! 에스또이 아시엔도 까페. 끼에레스 우나 따사?",
+       "korean": "좋은 아침! 커피 내리는 중이야. 한 잔 줄까?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Sí, por favor. No he dormido bien por el cambio de hora.",
+       "pron": "시, 뽀르 파보르. 노 에 도르미도 비엔 뽀르 엘 깜비오 데 오라.",
+       "korean": "응, 부탁해. 시차 때문에 잠을 잘 못 잤어."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Es normal. Si tomas el sol esta mañana, te acostumbrarás antes.",
+       "pron": "에스 노르말. 시 또마스 엘 솔 에스따 마냐나, 떼 아꼬스뚬브라라스 안떼스.",
+       "korean": "당연하지. 오늘 아침에 햇볕을 쬐면 더 빨리 적응할 거야."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Oye, Pablo, ¿tú qué estudias? ¿También vas a la universidad?",
+       "pron": "오예, 빠블로, 뚜 께 에스뚜디아스? 땀비엔 바스 아 라 우니베르시다드?",
+       "korean": "저기, 파블로, 넌 뭘 공부해? 너도 대학 다녀?"
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "No, ya terminé. Trabajo en una librería del centro, pero mi sueño es ser cocinero.",
+       "pron": "노, 야 떼르미네. 뜨라바호 엔 우나 리브레리아 델 센뜨로, 뻬로 미 수에뇨 에스 세르 꼬시네로.",
+       "korean": "아니, 벌써 졸업했어. 시내 서점에서 일하는데, 내 꿈은 요리사야."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Qué interesante! A mí también me gusta cocinar, sobre todo comida coreana.",
+       "pron": "께 인떼레산떼! 아 미 땀비엔 메 구스따 꼬시나르, 소브레 또도 꼬미다 꼬레아나.",
+       "korean": "재미있다! 나도 요리하는 거 좋아해, 특히 한국 음식."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¿De verdad? Me gustaría aprender a hacer kimchi. Está cada vez más de moda aquí.",
+       "pron": "데 베르다드? 메 구스따리아 아쁘렌데르 아 아세르 김치. 에스따 까다 베스 마스 데 모다 아끼.",
+       "korean": "정말? 김치 만드는 법 배우고 싶었어. 여기서 점점 더 유행이거든."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Vale, te enseño este fin de semana. Pero tenemos que comprar col china.",
+       "pron": "발레, 떼 엔세뇨 에스떼 핀 데 세마나. 뻬로 떼네모스 께 꼼쁘라르 꼴 치나.",
+       "korean": "좋아, 이번 주말에 가르쳐 줄게. 근데 배추를 사야 해."
+      },
+      {
+       "direction": "파블로가 냉장고 문에 붙은 종이를 가리킨다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Por cierto, esta es la lista de limpieza. Cada semana le toca a uno.",
+       "pron": "뽀르 시에르또, 에스따 에스 라 리스따 데 림삐에사. 까다 세마나 레 또까 아 우노.",
+       "korean": "그건 그렇고, 이건 청소 당번표야. 매주 한 명씩 돌아가면서 해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Entendido. ¿Y esta semana a quién le toca limpiar el baño?",
+       "pron": "엔뗀디도. 이 에스따 세마나 아 끼엔 레 또까 림삐아르 엘 바뇨?",
+       "korean": "알겠어. 그럼 이번 주 욕실 청소는 누구 차례야?"
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Pues... me parece que te toca a ti. ¡Bienvenido al piso!",
+       "pron": "뿌에스... 메 빠레세 께 떼 또까 아 띠. 비엔베니도 알 삐소!",
+       "korean": "음... 네 차례인 것 같은데. 우리 집에 온 걸 환영해!"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Qué morro tienes! Bueno, aunque estoy cansado, lo haré esta tarde.",
+       "pron": "께 모로 띠에네스! 부에노, 아운께 에스또이 깐사도, 로 아레 에스따 따르데.",
+       "korean": "뻔뻔하긴! 뭐, 피곤하긴 해도 오늘 오후에 할게."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Jaja, es broma. Yo lo limpio hoy, y tú haces la cena. ¿Trato hecho?",
+       "pron": "하하, 에스 브로마. 요 로 림삐오 오이, 이 뚜 아세스 라 세나. 뜨라또 에초?",
+       "korean": "하하, 농담이야. 오늘은 내가 청소할 테니 넌 저녁을 해. 그럼 됐지?"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Estoy haciendo café",
+       "pron": "에스또이 아시엔도 까페",
+       "korean": "커피를 만드는 중이야",
+       "note": "유형 'estar + 현재분사'(~하는 중이다). hacer의 현재분사는 haciendo입니다."
+      },
+      {
+       "foreign": "Si tomas el sol esta mañana",
+       "pron": "시 또마스 엘 솔 에스따 마냐나",
+       "korean": "오늘 아침에 햇볕을 쬐면",
+       "note": "유형 'si + 현재형'(만약 ~하면). 뒤 절에는 미래형이나 현재형이 옵니다. tomar el sol은 '햇볕을 쬐다'."
+      },
+      {
+       "foreign": "Está cada vez más de moda aquí",
+       "pron": "에스따 까다 베스 마스 데 모다 아끼",
+       "korean": "여기서 점점 더 유행이야",
+       "note": "유형 'cada vez más'(점점 더). estar de moda는 '유행하다'라는 뜻입니다."
+      },
+      {
+       "foreign": "me parece que te toca a ti",
+       "pron": "메 빠레세 께 떼 또까 아 띠",
+       "korean": "네 차례인 것 같아",
+       "note": "유형 'me parece que …'. tocarle a alguien은 '~의 차례다'라는 뜻으로 당번·순서를 말할 때 자주 씁니다."
+      },
+      {
+       "foreign": "¿Trato hecho?",
+       "pron": "뜨라또 에초?",
+       "korean": "그렇게 하기로 할까?, 거래 성사?",
+       "note": "제안을 마무리하며 동의를 구하는 구어 표현입니다. 대답도 '¡Trato hecho!(좋아, 그렇게 하자!)'라고 합니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "파블로의 꿈은 무엇인가요?",
+       "options": [
+        "서점 주인",
+        "대학 교수",
+        "축구 선수",
+        "요리사"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "민준과 파블로가 김치를 만들려면 무엇을 사야 하나요?",
+       "options": [
+        "배추",
+        "고춧가루",
+        "마늘",
+        "쌀"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "결국 오늘 욕실 청소는 누가 하기로 했나요?",
+       "options": [
+        "민준",
+        "카르멘",
+        "파블로",
+        "아무도 안 하기로 했다"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🗣️",
+     "title": "Episodio 3: Intercambio de idiomas",
+     "titlePron": "에삐소디오 뜨레스: 인떼르깜비오 데 이디오마스",
+     "korean": "제3화 언어 교환",
+     "summary": "대학 앞 카페에서 언어 교환 파트너 루시아를 만난 민준. 서로의 언어로 실수담을 나누며 금세 친해진다.",
+     "lines": [
+      {
+       "direction": "대학 근처의 작은 카페. 민준이 언어 교환 상대를 기다리며 시계를 본다."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Perdona, ¿eres Minjun? Soy Lucía, la del intercambio. Siento llegar tarde.",
+       "pron": "뻬르도나, 에레스 민준? 소이 루시아, 라 델 인떼르깜비오. 시엔또 예가르 따르데.",
+       "korean": "실례지만, 민준이야? 난 루시아, 언어 교환 상대야. 늦어서 미안해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "No pasa nada, yo también acabo de llegar. ¿Qué quieres tomar?",
+       "pron": "노 빠사 나다, 요 땀비엔 아까보 데 예가르. 께 끼에레스 또마르?",
+       "korean": "괜찮아, 나도 방금 왔어. 뭐 마실래?"
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Un café con leche. Oye, ¿empezamos con media hora de español y media de coreano?",
+       "pron": "운 까페 꼰 레체. 오예, 엠뻬사모스 꼰 메디아 오라 데 에스빠뇰 이 메디아 데 꼬레아노?",
+       "korean": "카페 콘 레체. 그럼 스페인어 30분, 한국어 30분으로 시작할까?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Perfecto. ¿Por qué estudias coreano? Hay muy pocos españoles que lo hablen.",
+       "pron": "뻬르펙또. 뽀르 께 에스뚜디아스 꼬레아노? 아이 무이 뽀꼬스 에스빠뇰레스 께 로 아블렌.",
+       "korean": "좋아. 넌 왜 한국어를 공부해? 한국어 하는 스페인 사람은 정말 드물잖아."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Hace tres años que veo series coreanas. Al principio leía los subtítulos, pero ahora entiendo bastante.",
+       "pron": "아세 뜨레스 아뇨스 께 베오 세리에스 꼬레아나스. 알 쁘린시삐오 레이아 로스 숩띠뚤로스, 뻬로 아오라 엔띠엔도 바스딴떼.",
+       "korean": "한국 드라마를 본 지 3년 됐어. 처음엔 자막을 읽었는데 지금은 꽤 알아들어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Qué bien! Pues para mí lo más difícil del español son los verbos.",
+       "pron": "께 비엔! 뿌에스 빠라 미 로 마스 디피실 델 에스빠뇰 손 로스 베르보스.",
+       "korean": "대단하다! 나한테 스페인어에서 제일 어려운 건 동사야."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Te entiendo. Si quieres, te corrijo cuando te equivoques, pero sin agobiarte.",
+       "pron": "떼 엔띠엔도. 시 끼에레스, 떼 꼬리호 꾸안도 떼 에끼보께스, 뻬로 신 아고비아르떼.",
+       "korean": "이해해. 원하면 네가 틀릴 때 고쳐 줄게. 부담 안 되게."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Sí, por favor. Ayer en clase dije 'estoy embarazado' en vez de 'avergonzado'.",
+       "pron": "시, 뽀르 파보르. 아예르 엔 끌라세 디헤 '에스또이 엠바라사도' 엔 베스 데 '아베르곤사도'.",
+       "korean": "응, 부탁해. 어제 수업에서 '부끄러워'라고 하려다가 '임신했어'라고 말했어."
+      },
+      {
+       "direction": "루시아가 웃음을 참지 못하고 커피를 쏟을 뻔한다."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "¡Jajaja! Tranquilo, eso le pasa a todo el mundo. Es un error muy famoso.",
+       "pron": "하하하! 뜨랑낄로, 에소 레 빠사 아 또도 엘 문도. 에스 운 에로르 무이 파모소.",
+       "korean": "하하하! 걱정 마, 다들 한 번씩 그래. 아주 유명한 실수야."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Bueno, ahora te toca a ti. ¿Cómo se dice 'encantada' en coreano?",
+       "pron": "부에노, 아오라 떼 또까 아 띠. 꼬모 세 디세 '엔깐따다' 엔 꼬레아노?",
+       "korean": "자, 이제 네 차례야. 'encantada'를 한국어로 어떻게 말해?"
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "'Mannaseo bangawoyo'. ¿Lo he dicho bien? Me parece que mi pronunciación es un desastre.",
+       "pron": "'만나서 반가워요'. 로 에 디초 비엔? 메 빠레세 께 미 쁘로눈시아시온 에스 운 데사스뜨레.",
+       "korean": "'만나서 반가워요'. 제대로 말했어? 내 발음 엉망인 것 같아."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Para nada! Lo dices cada vez mejor. ¿Quedamos otra vez el jueves?",
+       "pron": "빠라 나다! 로 디세스 까다 베스 메호르. 께다모스 오뜨라 베스 엘 후에베스?",
+       "korean": "전혀! 갈수록 더 잘하는데. 목요일에 또 만날까?"
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "¡Claro! Ojalá podamos hablar sin diccionario antes del verano.",
+       "pron": "끌라로! 오할라 뽀다모스 아블라르 신 딕시오나리오 안떼스 델 베라노.",
+       "korean": "물론이지! 여름이 오기 전에 사전 없이 대화할 수 있으면 좋겠다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "No pasa nada",
+       "pron": "노 빠사 나다",
+       "korean": "괜찮아, 별일 아니야",
+       "note": "상대가 사과하거나 걱정할 때 '괜찮다'고 안심시키는 아주 흔한 표현입니다."
+      },
+      {
+       "foreign": "Hace tres años que veo series coreanas",
+       "pron": "아세 뜨레스 아뇨스 께 베오 세리에스 꼬레아나스",
+       "korean": "한국 드라마를 본 지 3년 됐어",
+       "note": "유형 'hace + 기간 + que'. ¿Cuánto tiempo hace que…?로 물어보면 됩니다."
+      },
+      {
+       "foreign": "Si quieres, te corrijo",
+       "pron": "시 끼에레스, 떼 꼬리호",
+       "korean": "원하면 고쳐 줄게",
+       "note": "유형 'si + 현재형'. si quieres(원하면)는 부드럽게 제안할 때 쓰는 단골 표현입니다."
+      },
+      {
+       "foreign": "Lo dices cada vez mejor",
+       "pron": "로 디세스 까다 베스 메호르",
+       "korean": "갈수록 더 잘 말하네",
+       "note": "유형 'cada vez más'의 변형. 비교급 mejor(더 잘), peor(더 못하게)와도 'cada vez mejor'처럼 씁니다."
+      },
+      {
+       "foreign": "Ojalá podamos hablar sin diccionario",
+       "pron": "오할라 뽀다모스 아블라르 신 딕시오나리오",
+       "korean": "사전 없이 대화할 수 있으면 좋겠다",
+       "note": "유형 'ojalá + 접속법'. poder의 접속법 1인칭 복수는 podamos입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "루시아가 한국어를 공부하게 된 계기는 무엇인가요?",
+       "options": [
+        "한국 친구가 있어서",
+        "한국 드라마를 보다가",
+        "한국에 여행을 가려고",
+        "대학 전공이라서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준이 수업에서 한 실수는 무엇인가요?",
+       "options": [
+        "'부끄럽다'를 '임신했다'로 말했다",
+        "선생님 이름을 틀렸다",
+        "숫자를 잘못 말했다",
+        "'안녕'을 '잘 가'로 말했다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "두 사람은 언제 다시 만나기로 했나요?",
+       "options": [
+        "다음 주 월요일",
+        "주말",
+        "목요일",
+        "여름 방학"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🍷",
+     "title": "Episodio 4: En el bar de tapas",
+     "titlePron": "에삐소디오 꾸아뜨로: 엔 엘 바르 데 따빠스",
+     "korean": "제4화 타파스 바에서",
+     "summary": "금요일 밤, 파블로와 루시아를 따라 동네 타파스 바에 간 민준. 주인 마놀로의 또르띠야에 반하고 스페인식 계산 문화도 배운다.",
+     "lines": [
+      {
+       "direction": "금요일 밤, 사람들로 북적이는 작은 타파스 바 '엘 링꼰시또'. 파블로, 루시아, 민준이 카운터 앞에 선다."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Buenas noches, chavales! ¿Qué os pongo? Hoy la tortilla está recién hecha.",
+       "pron": "부에나스 노체스, 차발레스! 께 오스 뽕고? 오이 라 또르띠야 에스따 레시엔 에차.",
+       "korean": "어서 와, 젊은이들! 뭘 줄까? 오늘 또르띠야는 방금 만들었어."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Manolo, este es Minjun, mi compañero de piso. Es su primera vez aquí.",
+       "pron": "마놀로, 에스떼 에스 민준, 미 꼼빠녜로 데 삐소. 에스 수 쁘리메라 베스 아끼.",
+       "korean": "마놀로, 이쪽은 민준, 내 룸메이트예요. 여기 처음 왔어요."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Bienvenido! Si vienes con Pablo, la primera caña te la invito yo.",
+       "pron": "비엔베니도! 시 비에네스 꼰 빠블로, 라 쁘리메라 까냐 떼 라 인비또 요.",
+       "korean": "환영해! 파블로랑 같이 왔으면 첫 맥주는 내가 사지."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Qué amable! Entonces me gustaría probar la tortilla y unas croquetas.",
+       "pron": "께 아마블레! 엔똔세스 메 구스따리아 쁘로바르 라 또르띠야 이 우나스 끄로께따스.",
+       "korean": "친절하시네요! 그럼 또르띠야랑 크로켓을 먹어 보고 싶어요."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Y para mí unas patatas bravas, pero que no piquen mucho, por favor.",
+       "pron": "이 빠라 미 우나스 빠따따스 브라바스, 뻬로 께 노 삐껜 무초, 뽀르 파보르.",
+       "korean": "저는 파타타스 브라바스 주세요. 너무 맵지 않게요."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "Marchando. Oye, Minjun, ¿cuánto tiempo hace que estás en Madrid?",
+       "pron": "마르찬도. 오예, 민준, 꾸안또 띠엠뽀 아세 께 에스따스 엔 마드리드?",
+       "korean": "바로 나갑니다. 그런데 민준, 마드리드에 온 지 얼마나 됐어?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Hace solo dos semanas, pero ya me siento como en casa.",
+       "pron": "아세 솔로 도스 세마나스, 뻬로 야 메 시엔또 꼬모 엔 까사.",
+       "korean": "겨우 2주 됐는데, 벌써 집처럼 편해요."
+      },
+      {
+       "direction": "잠시 후, 따끈한 또르띠야가 나오고 민준이 한 입 먹어 본다."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Madre mía, está buenísima! Creo que es la mejor tortilla del mundo.",
+       "pron": "마드레 미아, 에스따 부에니시마! 끄레오 께 에스 라 메호르 또르띠야 델 문도.",
+       "korean": "세상에, 정말 맛있어요! 세계 최고의 또르띠야 같아요."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "Es la receta de mi abuela. Cada vez viene más gente a probarla.",
+       "pron": "에스 라 레세따 데 미 아부엘라. 까다 베스 비에네 마스 헨떼 아 쁘로바를라.",
+       "korean": "우리 할머니 레시피야. 먹어 보러 오는 사람이 점점 늘고 있지."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Minjun, aquí en España no se paga cada cosa por separado. Se paga todo al final.",
+       "pron": "민준, 아끼 엔 에스빠냐 노 세 빠가 까다 꼬사 뽀르 세빠라도. 세 빠가 또도 알 피날.",
+       "korean": "민준, 스페인에선 하나하나 따로 계산하지 않아. 마지막에 한꺼번에 내."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Ah, vale. En Corea a veces pagamos antes de comer. Tengo que acostumbrarme.",
+       "pron": "아, 발레. 엔 꼬레아 아 베세스 빠가모스 안떼스 데 꼬메르. 뗑고 께 아꼬스뚬브라르메.",
+       "korean": "아, 그렇구나. 한국에선 먹기 전에 계산할 때도 있거든. 익숙해져야겠다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Y no te preocupes, que esta noche invito yo. ¡La próxima, pagas tú!",
+       "pron": "이 노 떼 쁘레오꾸뻬스, 께 에스따 노체 인비또 요. 라 쁘록시마, 빠가스 뚜!",
+       "korean": "그리고 걱정 마, 오늘 밤은 내가 쏠게. 다음엔 네가 내!"
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Así me gusta! Volved a visitarnos pronto, chavales.",
+       "pron": "아시 메 구스따! 볼베드 아 비시따르노스 쁘론또, 차발레스.",
+       "korean": "그래야지! 또 놀러 와, 젊은이들."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "¿Qué os pongo?",
+       "pron": "께 오스 뽕고?",
+       "korean": "뭘 드릴까요? (너희에게)",
+       "note": "스페인 바에서 종업원이 주문을 받을 때 쓰는 말. 손님은 'Me pone una caña, por favor'처럼 답합니다."
+      },
+      {
+       "foreign": "me gustaría probar la tortilla",
+       "pron": "메 구스따리아 쁘로바르 라 또르띠야",
+       "korean": "또르띠야를 먹어 보고 싶어요",
+       "note": "유형 'me gustaría + 동사원형'. probar는 '맛보다, 시도해 보다'라는 뜻입니다."
+      },
+      {
+       "foreign": "¿cuánto tiempo hace que estás en Madrid?",
+       "pron": "꾸안또 띠엠뽀 아세 께 에스따스 엔 마드리드?",
+       "korean": "마드리드에 온 지 얼마나 됐어?",
+       "note": "유형 'hace + 기간 + que'의 의문형. 대답은 'Hace dos semanas.'처럼 짧게 합니다."
+      },
+      {
+       "foreign": "Tengo que acostumbrarme",
+       "pron": "뗑고 께 아꼬스뚬브라르메",
+       "korean": "익숙해져야겠다",
+       "note": "유형 'tener que + 동사원형'. 재귀동사 acostumbrarse(익숙해지다)는 대명사를 동사원형 뒤에 붙입니다."
+      },
+      {
+       "foreign": "Volved a visitarnos pronto",
+       "pron": "볼베드 아 비시따르노스 쁘론또",
+       "korean": "곧 다시 들러 줘",
+       "note": "유형 'volver a + 동사원형'(다시 ~하다). volved는 vosotros에게 하는 명령형입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "마놀로가 첫 맥주를 사 주겠다고 한 이유는?",
+       "options": [
+        "민준의 생일이라서",
+        "파블로와 같이 와서",
+        "가게 개업 기념이라서",
+        "민준이 한국인이라서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "마놀로의 또르띠야는 누구의 레시피인가요?",
+       "options": [
+        "어머니",
+        "할머니",
+        "아내",
+        "유명 요리사"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "루시아가 설명한 스페인 바의 계산 방식은?",
+       "options": [
+        "주문할 때마다 계산한다",
+        "먹기 전에 먼저 낸다",
+        "마지막에 한꺼번에 낸다",
+        "각자 따로 낸다"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🧺",
+     "title": "Episodio 5: Un sábado en el mercado",
+     "titlePron": "에삐소디오 싱꼬: 운 사바도 엔 엘 메르까도",
+     "korean": "제5화 시장에서 보낸 토요일",
+     "summary": "김치 재료를 사러 카르멘과 동네 시장에 간 민준. 우연히 마놀로를 만나고, 처음 보는 과일도 맛본다.",
+     "lines": [
+      {
+       "direction": "토요일 아침, 동네 시장. 카르멘이 장바구니를 들고 민준에게 시장 구경을 시켜 준다."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Minjun, para hacer buena comida hay que comprar en el mercado, no en el supermercado.",
+       "pron": "민준, 빠라 아세르 부에나 꼬미다 아이 께 꼼쁘라르 엔 엘 메르까도, 노 엔 엘 수뻬르메르까도.",
+       "korean": "민준, 맛있는 음식을 만들려면 슈퍼가 아니라 시장에서 사야 해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Lo sé. Pablo y yo estamos preparando kimchi, así que necesitamos verduras frescas.",
+       "pron": "로 세. 빠블로 이 요 에스따모스 쁘레빠란도 김치, 아시 께 네세시따모스 베르두라스 프레스까스.",
+       "korean": "알아요. 파블로랑 김치를 준비하고 있어서 신선한 채소가 필요해요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "¡Mira quién está ahí! Es Manolo, el del bar. Siempre compra aquí.",
+       "pron": "미라 끼엔 에스따 아이! 에스 마놀로, 엘 델 바르. 시엠쁘레 꼼쁘라 아끼.",
+       "korean": "저기 누가 있나 봐! 바 주인 마놀로야. 늘 여기서 장을 봐."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Carmen, guapa! Y el coreano de las croquetas. ¿Qué hacéis por aquí?",
+       "pron": "까르멘, 구아빠! 이 엘 꼬레아노 데 라스 끄로께따스. 께 아세이스 뽀르 아끼?",
+       "korean": "카르멘, 반가워요! 크로켓 좋아하던 한국 친구도 있네. 여기서 뭐 해요?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Buscamos col china. ¿Sabe usted dónde la venden?",
+       "pron": "부스까모스 꼴 치나. 사베 우스떼드 돈데 라 벤덴?",
+       "korean": "배추를 찾고 있어요. 어디서 파는지 아세요?"
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "En el puesto de Rafa, al fondo. Pero si vas ahora, te la dejará más barata.",
+       "pron": "엔 엘 뿌에스또 데 라파, 알 폰도. 뻬로 시 바스 아오라, 떼 라 데하라 마스 바라따.",
+       "korean": "안쪽 끝에 있는 라파네 가게. 지금 가면 더 싸게 줄 거야."
+      },
+      {
+       "direction": "채소 가게 앞. 민준이 배추와 파를 고르고, 카르멘이 능숙하게 가격을 흥정한다."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Carmen, los precios aquí son más baratos de lo que pensaba.",
+       "pron": "까르멘, 로스 쁘레시오스 아끼 손 마스 바라또스 데 로 께 뻰사바.",
+       "korean": "카르멘, 여기 가격이 생각보다 싸네요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Y la calidad es mejor. Aunque cuesta un poco más de tiempo, merece la pena.",
+       "pron": "이 라 깔리다드 에스 메호르. 아운께 꾸에스따 운 뽀꼬 마스 데 띠엠뽀, 메레세 라 뻬나.",
+       "korean": "품질도 더 좋아. 시간은 조금 더 걸리지만 그만한 가치가 있지."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¿Y qué es esto, Carmen? Nunca he visto esta fruta en Corea.",
+       "pron": "이 께 에스 에스또, 까르멘? 눙까 에 비스또 에스따 프루따 엔 꼬레아.",
+       "korean": "그런데 이건 뭐예요, 카르멘? 한국에선 이 과일을 본 적이 없어요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Son nísperos. Están de temporada ahora. Toma, prueba uno.",
+       "pron": "손 니스뻬로스. 에스딴 데 뗌뽀라다 아오라. 또마, 쁘루에바 우노.",
+       "korean": "비파야. 지금이 제철이지. 자, 하나 먹어 봐."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Mmm, ¡qué dulce! Tengo que volver a comprarlos la semana que viene.",
+       "pron": "음, 께 둘세! 뗑고 께 볼베르 아 꼼쁘라를로스 라 세마나 께 비에네.",
+       "korean": "음, 달다! 다음 주에 또 사러 와야겠어요."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "Ya hablas como un madrileño de toda la vida. ¡Hasta luego, chicos!",
+       "pron": "야 아블라스 꼬모 운 마드릴레뇨 데 또다 라 비다. 아스따 루에고, 치꼬스!",
+       "korean": "벌써 토박이 마드리드 사람처럼 말하네. 또 봐요!"
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Venga, Minjun, vamos a casa, que se nos hace tarde para la comida.",
+       "pron": "벵가, 민준, 바모스 아 까사, 께 세 노스 아세 따르데 빠라 라 꼬미다.",
+       "korean": "자, 민준, 집에 가자. 점심 준비가 늦겠다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "para hacer buena comida",
+       "pron": "빠라 아세르 부에나 꼬미다",
+       "korean": "맛있는 음식을 만들려면",
+       "note": "유형 'para + 동사원형'(~하기 위해). 목적을 말할 때 문장 앞이나 뒤에 자유롭게 놓습니다."
+      },
+      {
+       "foreign": "estamos preparando kimchi",
+       "pron": "에스따모스 쁘레빠란도 김치",
+       "korean": "김치를 준비하고 있어요",
+       "note": "유형 'estar + 현재분사'. 지금 이 순간뿐 아니라 요즘 진행 중인 일에도 씁니다."
+      },
+      {
+       "foreign": "si vas ahora, te la dejará más barata",
+       "pron": "시 바스 아오라, 떼 라 데하라 마스 바라따",
+       "korean": "지금 가면 더 싸게 줄 거야",
+       "note": "유형 'si + 현재, 미래'. dejar algo más barato는 '값을 깎아 주다'라는 시장 표현입니다."
+      },
+      {
+       "foreign": "Aunque cuesta un poco más de tiempo, merece la pena",
+       "pron": "아운께 꾸에스따 운 뽀꼬 마스 데 띠엠뽀, 메레세 라 뻬나",
+       "korean": "시간이 조금 더 걸리지만 그만한 가치가 있어",
+       "note": "유형 'aunque …'(~지만). merece la pena는 '~할 가치가 있다'는 자주 쓰는 표현입니다."
+      },
+      {
+       "foreign": "Tengo que volver a comprarlos",
+       "pron": "뗑고 께 볼베르 아 꼼쁘라를로스",
+       "korean": "또 사러 와야겠어요",
+       "note": "'tener que'와 'volver a' 두 유형을 겹쳐 쓴 문장. 목적어 대명사 los는 맨 끝 동사원형에 붙입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준이 시장에 간 목적은 무엇인가요?",
+       "options": [
+        "과일을 사려고",
+        "김치 재료를 사려고",
+        "마놀로를 만나려고",
+        "아르바이트를 구하려고"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "마놀로는 배추를 어디서 판다고 했나요?",
+       "options": [
+        "시장 입구",
+        "슈퍼마켓",
+        "안쪽 끝 라파네 가게",
+        "자기 바"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "민준이 처음 먹어 본 과일은 무엇인가요?",
+       "options": [
+        "오렌지",
+        "무화과",
+        "체리",
+        "비파(níspero)"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "icon": "💊",
+     "title": "Episodio 6: En la farmacia",
+     "titlePron": "에삐소디오 세이스: 엔 라 파르마시아",
+     "korean": "제6화 약국에서",
+     "summary": "비를 맞고 감기에 걸린 민준. 파블로와 함께 동네 약국에 가서 약사 로사에게 스페인어로 증상을 설명한다.",
+     "lines": [
+      {
+       "direction": "월요일 아침, 민준이 이불을 뒤집어쓰고 기침을 한다. 파블로가 방문을 두드린다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Minjun, ¿estás bien? Te he oído toser toda la noche.",
+       "pron": "민준, 에스따스 비엔? 떼 에 오이도 또세르 또다 라 노체.",
+       "korean": "민준, 괜찮아? 밤새 기침하는 소리가 들리던데."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Me duele mucho la garganta y creo que tengo fiebre.",
+       "pron": "메 두엘레 무초 라 가르간따 이 끄레오 께 뗑고 피에브레.",
+       "korean": "목이 너무 아프고 열이 있는 것 같아."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Ayer volviste empapado de la lluvia. Tienes que ir a la farmacia.",
+       "pron": "아예르 볼비스떼 엠빠빠도 데 라 유비아. 띠에네스 께 이르 아 라 파르마시아.",
+       "korean": "어제 비에 홀딱 젖어서 왔잖아. 약국에 가야 해."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Pero no sé cómo explicar los síntomas en español.",
+       "pron": "뻬로 노 세 꼬모 엑스쁠리까르 로스 신또마스 엔 에스빠뇰.",
+       "korean": "그런데 증상을 스페인어로 어떻게 설명해야 할지 모르겠어."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Tranquilo, te acompaño. La farmacia está aquí al lado, la de la cruz verde.",
+       "pron": "뜨랑낄로, 떼 아꼼빠뇨. 라 파르마시아 에스따 아끼 알 라도, 라 데 라 끄루스 베르데.",
+       "korean": "걱정 마, 같이 가 줄게. 약국은 바로 옆이야, 초록 십자가 있는 곳."
+      },
+      {
+       "direction": "동네 약국. 흰 가운을 입은 약사 로사가 친절하게 웃으며 맞이한다."
+      },
+      {
+       "speaker": "md_rosa",
+       "foreign": "Buenos días. ¿Qué le pasa? Tiene mala cara.",
+       "pron": "부에노스 디아스. 께 레 빠사? 띠에네 말라 까라.",
+       "korean": "안녕하세요. 어디가 불편하세요? 안색이 안 좋네요."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Hace dos días que me duele la garganta, y ahora tengo tos y fiebre.",
+       "pron": "아세 도스 디아스 께 메 두엘레 라 가르간따, 이 아오라 뗑고 또스 이 피에브레.",
+       "korean": "목이 아픈 지 이틀 됐는데, 지금은 기침도 하고 열도 나요."
+      },
+      {
+       "speaker": "md_rosa",
+       "foreign": "Parece un resfriado fuerte. ¿Es alérgico a algún medicamento?",
+       "pron": "빠레세 운 레스프리아도 푸에르떼. 에스 알레르히꼬 아 알군 메디까멘또?",
+       "korean": "심한 감기 같네요. 혹시 알레르기 있는 약이 있나요?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "No, que yo sepa. ¿Necesito receta para comprar algo?",
+       "pron": "노, 께 요 세빠. 네세시또 레세따 빠라 꼼쁘라르 알고?",
+       "korean": "제가 알기로는 없어요. 약을 사려면 처방전이 필요한가요?"
+      },
+      {
+       "speaker": "md_rosa",
+       "foreign": "Para este jarabe, no. Tómelo tres veces al día, después de comer.",
+       "pron": "빠라 에스떼 하라베, 노. 또멜로 뜨레스 베세스 알 디아, 데스뿌에스 데 꼬메르.",
+       "korean": "이 시럽은 필요 없어요. 하루 세 번, 식후에 드세요."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¿Y para que se recupere antes, qué le recomienda?",
+       "pron": "이 빠라 께 세 레꾸뻬레 안떼스, 께 레 레꼬미엔다?",
+       "korean": "그럼 빨리 낫게 하려면 뭘 권하세요?"
+      },
+      {
+       "speaker": "md_rosa",
+       "foreign": "Que beba mucha agua y descanse. Y si mañana sigue con fiebre, tiene que ir al médico.",
+       "pron": "께 베바 무차 아구아 이 데스깐세. 이 시 마냐나 시게 꼰 피에브레, 띠에네 께 이르 알 메디꼬.",
+       "korean": "물을 많이 마시고 푹 쉬세요. 내일도 열이 계속되면 병원에 가셔야 해요."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Muchas gracias. Ojalá me ponga bien antes del fin de semana.",
+       "pron": "무차스 그라시아스. 오할라 메 뽕가 비엔 안떼스 델 핀 데 세마나.",
+       "korean": "정말 감사합니다. 주말 전에 나으면 좋겠어요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Me duele mucho la garganta",
+       "pron": "메 두엘레 무초 라 가르간따",
+       "korean": "목이 많이 아파요",
+       "note": "'me duele + 신체 부위'로 아픈 곳을 말합니다. 여러 곳이면 'me duelen los pies'처럼 복수형을 씁니다."
+      },
+      {
+       "foreign": "Tienes que ir a la farmacia",
+       "pron": "띠에네스 께 이르 아 라 파르마시아",
+       "korean": "약국에 가야 해",
+       "note": "유형 'tener que + 동사원형'. 스페인 약국은 초록 십자가(cruz verde) 간판으로 쉽게 찾을 수 있습니다."
+      },
+      {
+       "foreign": "Hace dos días que me duele la garganta",
+       "pron": "아세 도스 디아스 께 메 두엘레 라 가르간따",
+       "korean": "목이 아픈 지 이틀 됐어요",
+       "note": "유형 'hace + 기간 + que'. 약국·병원에서 증상이 언제 시작됐는지 말할 때 꼭 필요합니다."
+      },
+      {
+       "foreign": "¿Es alérgico a algún medicamento?",
+       "pron": "에스 알레르히꼬 아 알군 메디까멘또?",
+       "korean": "알레르기 있는 약이 있나요?",
+       "note": "약국에서 자주 듣는 질문. 여성에게는 alérgica라고 합니다. 'No, que yo sepa(제가 알기로는 없어요)'로 답할 수 있습니다."
+      },
+      {
+       "foreign": "Ojalá me ponga bien",
+       "pron": "오할라 메 뽕가 비엔",
+       "korean": "나으면 좋겠어요",
+       "note": "유형 'ojalá + 접속법'. ponerse bien은 '(병이) 낫다'. 상대에게는 '¡Que te mejores!(빨리 나아!)'라고 합니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준이 감기에 걸린 원인은 무엇인가요?",
+       "options": [
+        "에어컨을 켜고 자서",
+        "전날 비에 흠뻑 젖어서",
+        "시장에서 오래 걸어서",
+        "언어 교환에서 옮아서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "로사가 준 시럽은 어떻게 먹어야 하나요?",
+       "options": [
+        "하루 세 번 식후에",
+        "하루 한 번 자기 전에",
+        "아플 때만",
+        "하루 두 번 식전에"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "로사는 어떤 경우에 병원에 가라고 했나요?",
+       "options": [
+        "기침이 나면",
+        "목이 아프면",
+        "시럽이 다 떨어지면",
+        "내일도 열이 계속되면"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "icon": "🎉",
+     "title": "Episodio 7: Fiesta en el barrio",
+     "titlePron": "에삐소디오 시에떼: 피에스따 엔 엘 바리오",
+     "korean": "제7화 동네 축제",
+     "summary": "감기에서 회복한 민준이 친구들과 동네 축제에 간다. 카르멘의 춤 실력, 마놀로의 오징어 샌드위치, 그리고 밤하늘의 불꽃놀이까지.",
+     "lines": [
+      {
+       "direction": "주말 저녁, 골목마다 색색의 깃발과 전구가 걸렸다. 광장에서 음악 소리가 들려온다."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "¡Minjun, por fin estás bien! Te estábamos esperando para las fiestas del barrio.",
+       "pron": "민준, 뽀르 핀 에스따스 비엔! 떼 에스따바모스 에스뻬란도 빠라 라스 피에스따스 델 바리오.",
+       "korean": "민준, 드디어 나았구나! 동네 축제 같이 가려고 기다리고 있었어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Ya estoy mucho mejor. ¡Qué ambiente! Hay cada vez más gente en la plaza.",
+       "pron": "야 에스또이 무초 메호르. 께 암비엔떼! 아이 까다 베스 마스 헨떼 엔 라 쁠라사.",
+       "korean": "이제 훨씬 좋아졌어. 분위기 대단하다! 광장에 사람이 점점 더 많아지네."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "Es que esta noche hay concierto y luego baile. Toda la gente del barrio viene.",
+       "pron": "에스 께 에스따 노체 아이 꼰시에르또 이 루에고 바일레. 또다 라 헨떼 델 바리오 비에네.",
+       "korean": "오늘 밤엔 공연이 있고 그다음엔 춤판이 벌어지거든. 동네 사람들이 다 와."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "¡Chicos, aquí! He traído limonada casera para todos.",
+       "pron": "치꼬스, 아끼! 에 뜨라이도 리모나다 까세라 빠라 또도스.",
+       "korean": "얘들아, 여기야! 다들 마시라고 집에서 만든 레모네이드 가져왔어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Carmen! No sabía que tú también venías a la fiesta.",
+       "pron": "까르멘! 노 사비아 께 뚜 땀비엔 베니아스 아 라 피에스따.",
+       "korean": "카르멘! 카르멘도 축제에 오시는 줄 몰랐어요."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "¡Hombre, claro! Hace cuarenta años que no me pierdo ninguna. Y bailo mejor que vosotros.",
+       "pron": "옴브레, 끌라로! 아세 꾸아렌따 아뇨스 께 노 메 삐에르도 닝구나. 이 바일로 메호르 께 보소뜨로스.",
+       "korean": "당연하지! 40년 동안 한 번도 빠진 적이 없어. 춤도 너희보다 잘 춘다고."
+      },
+      {
+       "direction": "밴드가 신나는 음악을 연주하기 시작하고, 마놀로가 앞치마 차림으로 다가온다."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Buenas! Estoy vendiendo bocadillos de calamares en el puesto del bar. ¿Os animáis?",
+       "pron": "부에나스! 에스또이 벤디엔도 보까디요스 데 깔라마레스 엔 엘 뿌에스또 델 바르. 오스 아니마이스?",
+       "korean": "안녕! 우리 바 부스에서 오징어 튀김 샌드위치 팔고 있어. 먹어 볼래?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "¡Yo sí! Me gustaría probar todo lo típico de Madrid.",
+       "pron": "요 시! 메 구스따리아 쁘로바르 또도 로 띠삐꼬 데 마드리드.",
+       "korean": "저요! 마드리드 전통 음식은 다 먹어 보고 싶어요."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "Minjun, ¿bailas conmigo? Aunque no sepas los pasos, no pasa nada.",
+       "pron": "민준, 바일라스 꼰미고? 아운께 노 세빠스 로스 빠소스, 노 빠사 나다.",
+       "korean": "민준, 나랑 춤출래? 스텝을 몰라도 괜찮아."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Vale, pero si te piso, no te enfades, ¿eh?",
+       "pron": "발레, 뻬로 시 떼 삐소, 노 떼 엔파데스, 에?",
+       "korean": "좋아, 근데 발 밟아도 화내기 없기다?"
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Mirad, mirad! Están empezando los fuegos artificiales encima de la iglesia.",
+       "pron": "미라드, 미라드! 에스딴 엠뻬산도 로스 푸에고스 아르띠피시알레스 엔시마 데 라 이글레시아.",
+       "korean": "저기 봐, 저기! 성당 위로 불꽃놀이가 시작되고 있어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Es precioso. Creo que nunca voy a olvidar esta noche.",
+       "pron": "에스 쁘레시오소. 끄레오 께 눙까 보이 아 올비다르 에스따 노체.",
+       "korean": "정말 아름답다. 오늘 밤은 절대 못 잊을 것 같아."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hay cada vez más gente en la plaza",
+       "pron": "아이 까다 베스 마스 헨떼 엔 라 쁠라사",
+       "korean": "광장에 사람이 점점 많아지네",
+       "note": "유형 'cada vez más + 명사'(점점 더 많은 ~). 'cada vez menos gente'는 '사람이 점점 줄어든다'입니다."
+      },
+      {
+       "foreign": "Hace cuarenta años que no me pierdo ninguna",
+       "pron": "아세 꾸아렌따 아뇨스 께 노 메 삐에르도 닝구나",
+       "korean": "40년 동안 한 번도 빠진 적이 없어",
+       "note": "유형 'hace + 기간 + que'의 부정형. perderse algo는 '(행사 등을) 놓치다, 빠지다'라는 뜻입니다."
+      },
+      {
+       "foreign": "Estoy vendiendo bocadillos de calamares",
+       "pron": "에스또이 벤디엔도 보까디요스 데 깔라마레스",
+       "korean": "오징어 튀김 샌드위치를 팔고 있어",
+       "note": "유형 'estar + 현재분사'. bocadillo de calamares는 마드리드의 대표적인 길거리 음식입니다."
+      },
+      {
+       "foreign": "Aunque no sepas los pasos, no pasa nada",
+       "pron": "아운께 노 세빠스 로스 빠소스, 노 빠사 나다",
+       "korean": "스텝을 몰라도 괜찮아",
+       "note": "유형 'aunque + 접속법'(설령 ~하더라도). 사실이 아닌 가정이나 상대의 상황을 양보할 때 접속법을 씁니다."
+      },
+      {
+       "foreign": "Creo que nunca voy a olvidar esta noche",
+       "pron": "끄레오 께 눙까 보이 아 올비다르 에스따 노체",
+       "korean": "오늘 밤은 절대 잊지 못할 것 같아",
+       "note": "유형 'creo que …'. nunca가 동사 앞에 오면 no 없이 '절대 ~않다'가 됩니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "카르멘은 축제에 무엇을 가져왔나요?",
+       "options": [
+        "직접 만든 레모네이드",
+        "또르띠야",
+        "꽃다발",
+        "샹그리아"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "카르멘은 동네 축제에 몇 년째 오고 있나요?",
+       "options": [
+        "10년",
+        "20년",
+        "30년",
+        "40년"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "마놀로는 축제에서 무엇을 팔고 있나요?",
+       "options": [
+        "크로켓",
+        "오징어 튀김 샌드위치",
+        "파타타스 브라바스",
+        "추로스"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "icon": "🎓",
+     "title": "Episodio 8: Lo que he aprendido",
+     "titlePron": "에삐소디오 오초: 로 께 에 아쁘렌디도",
+     "korean": "제8화 내가 배운 것",
+     "summary": "학기 마지막 날, 친구들이 민준을 위해 작은 파티를 연다. 민준은 마드리드에서 배운 것들을 스페인어로 이야기한다.",
+     "lines": [
+      {
+       "direction": "학기 마지막 날 저녁, 아파트 거실. 친구들이 모여 민준을 위한 작은 파티를 연다."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Atención, todos! Minjun ha preparado kimchi y una cena coreana para nosotros.",
+       "pron": "아뗀시온, 또도스! 민준 아 쁘레빠라도 김치 이 우나 세나 꼬레아나 빠라 노소뜨로스.",
+       "korean": "다들 주목! 민준이 우리를 위해 김치랑 한국식 저녁을 준비했어."
+      },
+      {
+       "speaker": "md_manolo",
+       "foreign": "¡Qué buena pinta! Si está tan rico como parece, lo pongo en la carta del bar.",
+       "pron": "께 부에나 삔따! 시 에스따 딴 리꼬 꼬모 빠레세, 로 뽕고 엔 라 까르따 델 바르.",
+       "korean": "맛있어 보이는데! 보이는 만큼 맛있으면 우리 바 메뉴에 올려야겠어."
+      },
+      {
+       "speaker": "md_rosa",
+       "foreign": "Me alegro de verte tan bien, Minjun. Ya no tienes mala cara.",
+       "pron": "메 알레그로 데 베르떼 딴 비엔, 민준. 야 노 띠에네스 말라 까라.",
+       "korean": "건강해 보여서 다행이야, 민준. 이제 안색이 좋네."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Bueno, Minjun, ¿nos dices unas palabras? Hace seis meses que llegaste con tu maleta.",
+       "pron": "부에노, 민준, 노스 디세스 우나스 빨라브라스? 아세 세이스 메세스 께 예가스떼 꼰 뚜 말레따.",
+       "korean": "자, 민준, 한마디 해 줄래? 네가 여행 가방 들고 온 게 벌써 여섯 달 전이구나."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Uf, estoy un poco nervioso, pero lo voy a intentar en español.",
+       "pron": "우프, 에스또이 운 뽀꼬 네르비오소, 뻬로 로 보이 아 인뗀따르 엔 에스빠뇰.",
+       "korean": "휴, 좀 떨리지만 스페인어로 해 볼게요."
+      },
+      {
+       "direction": "민준이 자리에서 일어나 잔을 들자 모두가 조용해진다."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Cuando llegué, no entendía casi nada y me daba vergüenza hablar.",
+       "pron": "꾸안도 예게, 노 엔뗀디아 까시 나다 이 메 다바 베르구엔사 아블라르.",
+       "korean": "처음 왔을 때는 거의 아무것도 못 알아들었고, 말하는 게 부끄러웠어요."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Pero gracias a vosotros, he aprendido que equivocarse no es un problema.",
+       "pron": "뻬로 그라시아스 아 보소뜨로스, 에 아쁘렌디도 께 에끼보까르세 노 에스 운 쁘로블레마.",
+       "korean": "하지만 여러분 덕분에 틀리는 건 문제가 아니라는 걸 배웠어요."
+      },
+      {
+       "speaker": "md_lucia",
+       "foreign": "¡Y ahora hablas cada vez mejor! Ya casi no tengo que corregirte.",
+       "pron": "이 아오라 아블라스 까다 베스 메호르! 야 까시 노 뗑고 께 꼬레히르떼.",
+       "korean": "그리고 지금은 갈수록 더 잘하잖아! 이제 거의 고쳐 줄 게 없어."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "También he aprendido a comer tarde, a pagar al final y a bailar mal.",
+       "pron": "땀비엔 에 아쁘렌디도 아 꼬메르 따르데, 아 빠가르 알 피날 이 아 바일라르 말.",
+       "korean": "그리고 늦게 밥 먹는 법, 마지막에 계산하는 법, 춤 못 추는 법도 배웠어요."
+      },
+      {
+       "speaker": "md_pablo",
+       "foreign": "¡Eso es ser un auténtico madrileño! ¿Vas a volver a Madrid algún día?",
+       "pron": "에소 에스 세르 운 아우뗀띠꼬 마드릴레뇨! 바스 아 볼베르 아 마드리드 알군 디아?",
+       "korean": "그게 바로 진짜 마드리드 사람이지! 언젠가 마드리드에 다시 올 거지?"
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Claro que sí. Me gustaría volver para estudiar un máster aquí.",
+       "pron": "끌라로 께 시. 메 구스따리아 볼베르 빠라 에스뚜디아르 운 마스떼르 아끼.",
+       "korean": "물론이지. 여기서 석사 공부를 하러 다시 오고 싶어."
+      },
+      {
+       "speaker": "md_carmen",
+       "foreign": "Pues tu habitación te estará esperando. Esta siempre será tu casa.",
+       "pron": "뿌에스 뚜 아비따시온 떼 에스따라 에스뻬란도. 에스따 시엠쁘레 세라 뚜 까사.",
+       "korean": "그럼 네 방이 기다리고 있을 거야. 여긴 언제나 네 집이란다."
+      },
+      {
+       "speaker": "md_minjun",
+       "foreign": "Ojalá volvamos a vernos pronto. ¡Muchas gracias por todo, amigos!",
+       "pron": "오할라 볼바모스 아 베르노스 쁘론또. 무차스 그라시아스 뽀르 또도, 아미고스!",
+       "korean": "곧 다시 만날 수 있으면 좋겠어요. 모두 정말 고마워요, 친구들!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hace seis meses que llegaste con tu maleta",
+       "pron": "아세 세이스 메세스 께 예가스떼 꼰 뚜 말레따",
+       "korean": "네가 여행 가방 들고 온 지 여섯 달이 됐구나",
+       "note": "유형 'hace + 기간 + que'. 끝난 동작(도착)에는 과거형 llegaste를 써서 '~한 지 얼마가 지났다'를 나타냅니다."
+      },
+      {
+       "foreign": "he aprendido que equivocarse no es un problema",
+       "pron": "에 아쁘렌디도 께 에끼보까르세 노 에스 운 쁘로블레마",
+       "korean": "틀리는 건 문제가 아니라는 걸 배웠어요",
+       "note": "현재완료 he aprendido(배웠다) + que절. 'aprender a + 동사원형'은 '~하는 법을 배우다'입니다."
+      },
+      {
+       "foreign": "hablas cada vez mejor",
+       "pron": "아블라스 까다 베스 메호르",
+       "korean": "갈수록 더 잘 말하네",
+       "note": "유형 'cada vez + 비교급'. 외국어를 배우는 친구를 칭찬할 때 딱 좋은 말입니다."
+      },
+      {
+       "foreign": "Me gustaría volver para estudiar un máster aquí",
+       "pron": "메 구스따리아 볼베르 빠라 에스뚜디아르 운 마스떼르 아끼",
+       "korean": "여기서 석사 공부를 하러 다시 오고 싶어",
+       "note": "'me gustaría'와 'para + 동사원형' 두 유형을 함께 쓴 문장. 희망과 목적을 한 번에 말할 수 있습니다."
+      },
+      {
+       "foreign": "Ojalá volvamos a vernos pronto",
+       "pron": "오할라 볼바모스 아 베르노스 쁘론또",
+       "korean": "곧 다시 만날 수 있으면 좋겠어요",
+       "note": "'ojalá + 접속법'과 'volver a + 동사원형'을 합친 작별 인사. volver의 접속법은 volvamos입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 친구들을 위해 무엇을 준비했나요?",
+       "options": [
+        "또르띠야",
+        "김치와 한국식 저녁",
+        "파에야",
+        "케이크"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준이 마드리드에서 배운 가장 중요한 점은 무엇이라고 했나요?",
+       "options": [
+        "춤을 잘 추는 법",
+        "틀리는 것은 문제가 아니라는 것",
+        "시장에서 흥정하는 법",
+        "약국에 가는 법"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준은 언젠가 마드리드에 다시 와서 무엇을 하고 싶다고 했나요?",
+       "options": [
+        "바를 열고 싶다",
+        "여행 가이드를 하고 싶다",
+        "석사 공부를 하고 싶다",
+        "한국어를 가르치고 싶다"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oficina",
+   "title": "Novato en la oficina",
+   "pron": "노바또 엔 라 오피시나",
+   "korean": "바르셀로나 신입 일기",
+   "genre": "직장",
+   "icon": "💼",
+   "description": "바르셀로나의 작은 디자인·마케팅 에이전시에 입사한 신입 디자이너 다니의 좌충우돌 직장 생활. 첫 출근부터 회의, 야근, 까다로운 고객 발표, 크리스마스 회식까지 직장에서 쓰는 스페인어를 배워요.",
+   "characters": [
+    {
+     "id": "of_dani",
+     "name": "Dani",
+     "pron": "다니",
+     "korean": "다니",
+     "desc": "바르셀로나 작은 에이전시의 신입 디자이너. 성실하지만 조금 덜렁댄다",
+     "icon": "🧑‍💻",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "of_marta",
+     "name": "Marta",
+     "pron": "마르따",
+     "korean": "마르타",
+     "desc": "친절하고 든든한 선배 디자이너",
+     "icon": "👩‍🎨",
+     "voice": {
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "of_mateo",
+     "name": "Mateo",
+     "pron": "마떼오",
+     "korean": "마테오",
+     "desc": "멕시코 출신 카피라이터. 사무실의 분위기 메이커",
+     "icon": "✍️",
+     "voice": {
+      "voice": "es-MX-JorgeNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "of_carmen",
+     "name": "Carmen",
+     "pron": "까르멘",
+     "korean": "카르멘",
+     "desc": "에이전시 대표. 깐깐하지만 직원을 아끼는 상사",
+     "icon": "👩‍💼",
+     "voice": {
+      "voice": "es-ES-XimenaNeural",
+      "rate": "-12%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "of_ferrer",
+     "name": "Señor Ferrer",
+     "pron": "세뇨르 페레르",
+     "korean": "페레르 씨",
+     "desc": "100년 된 올리브유 회사 사장. 까다로운 고객",
+     "icon": "🫒",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-18%",
+      "pitch": "-12Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🏢",
+     "title": "Episodio 1: El primer día",
+     "titlePron": "에삐소디오 우노: 엘 쁘리메르 디아",
+     "korean": "제1화 첫 출근",
+     "summary": "바르셀로나의 작은 디자인·마케팅 에이전시 '에스투디오 브리사'에 첫 출근한 다니. 선배 마르타와 카피라이터 마테오, 그리고 깐깐한 대표 카르멘을 만난다.",
+     "lines": [
+      {
+       "direction": "바르셀로나 그라시아 지구의 작은 에이전시 '에스투디오 브리사'. 첫 출근한 다니가 긴장한 얼굴로 문 앞에 서 있다."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "¡Hola! Tú debes de ser Dani, el nuevo diseñador. Yo soy Marta, bienvenido.",
+       "pron": "올라! 뚜 데베스 데 세르 다니, 엘 누에보 디세냐도르. 요 소이 마르따, 비엔베니도.",
+       "korean": "안녕! 네가 새로 온 디자이너 다니구나. 난 마르타야, 환영해."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Encantado, Marta. Acabo de llegar y ya estoy un poco nervioso.",
+       "pron": "엔깐따도, 마르따. 아까보 데 예가르 이 야 에스또이 운 뽀꼬 네르비오소.",
+       "korean": "반가워요, 마르타. 방금 도착했는데 벌써 좀 긴장되네요."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Tranquilo, aquí somos como una familia. ¿Hace mucho que vives en Barcelona?",
+       "pron": "뜨란낄로, 아끼 소모스 꼬모 우나 파밀리아. 아세 무초 께 비베스 엔 바르셀로나?",
+       "korean": "걱정 마, 여긴 가족 같은 곳이야. 바르셀로나에 산 지 오래됐어?"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Hace tres meses que vivo aquí, pero todavía me pierdo en el metro.",
+       "pron": "아세 뜨레스 메세스 께 비보 아끼, 뻬로 또다비아 메 삐에르도 엔 엘 메뜨로.",
+       "korean": "여기 산 지 석 달 됐는데, 아직도 지하철에서 길을 잃어요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Ey, el nuevo! Soy Mateo, de México. Escribo los textos de los anuncios.",
+       "pron": "에이, 엘 누에보! 소이 마떼오, 데 메히꼬. 에스끄리보 로스 떽스또스 데 로스 아눈시오스.",
+       "korean": "어이, 신입! 난 멕시코에서 온 마테오야. 광고 문구를 쓰고 있어."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Mucho gusto, Mateo. Me gustaría aprender mucho de vosotros.",
+       "pron": "무초 구스또, 마떼오. 메 구스따리아 아쁘렌데르 무초 데 보소뜨로스.",
+       "korean": "만나서 반가워요, 마테오. 여러분께 많이 배우고 싶어요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "Pues tienes que conocer a la jefa primero. Ahí viene Carmen.",
+       "pron": "뿌에스 띠에네스 께 꼬노세르 아 라 헤파 쁘리메로. 아이 비에네 까르멘.",
+       "korean": "그럼 먼저 대표님부터 만나야지. 저기 카르멘이 오네."
+      },
+      {
+       "direction": "커피를 든 카르멘 대표가 또각또각 다가온다. 다니가 얼른 자세를 바로 한다."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Buenos días, Daniel. Bienvenido al Estudio Brisa. Aquí empezamos a las nueve en punto.",
+       "pron": "부에노스 디아스, 다니엘. 비엔베니도 알 에스뚜디오 브리사. 아끼 엠뻬사모스 아 라스 누에베 엔 뿐또.",
+       "korean": "좋은 아침이에요, 다니엘. 에스투디오 브리사에 온 걸 환영해요. 여기는 9시 정각에 시작해요."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Buenos días, Carmen. No se preocupe, siempre soy muy puntual.",
+       "pron": "부에노스 디아스, 까르멘. 노 세 쁘레오꾸뻬, 시엠쁘레 소이 무이 뿐뚜알.",
+       "korean": "좋은 아침입니다, 카르멘. 걱정 마세요, 저는 늘 시간을 잘 지켜요."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Me alegro. Si tienes dudas, pregunta a Marta; ella conoce todos los proyectos.",
+       "pron": "메 알레그로. 시 띠에네스 두다스, 쁘레군따 아 마르따; 에야 꼬노세 또도스 로스 쁘로옉또스.",
+       "korean": "다행이네요. 궁금한 게 있으면 마르타에게 물어봐요. 모든 프로젝트를 다 알고 있으니까."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Claro que sí. Ven, te enseño tu mesa y el ordenador nuevo.",
+       "pron": "끌라로 께 시. 벤, 떼 엔세뇨 뚜 메사 이 엘 오르데나도르 누에보.",
+       "korean": "물론이죠. 이리 와, 네 자리랑 새 컴퓨터 보여 줄게."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "Y a las dos vamos a comer juntos. ¡Hay un bar de tapas buenísimo aquí al lado!",
+       "pron": "이 아 라스 도스 바모스 아 꼬메르 훈또스. 아이 운 바르 데 따빠스 부에니시모 아끼 알 라도!",
+       "korean": "그리고 2시에 다 같이 점심 먹으러 가자. 바로 옆에 끝내주는 타파스 바가 있어!"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "¡Genial! Creo que me va a gustar mucho trabajar aquí.",
+       "pron": "헤니알! 끄레오 께 메 바 아 구스따르 무초 뜨라바하르 아끼.",
+       "korean": "좋아요! 여기서 일하는 게 정말 마음에 들 것 같아요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Acabo de llegar",
+       "pron": "아까보 데 예가르",
+       "korean": "방금 도착했어요",
+       "note": "acabar de + 동사원형 = '방금 ~했다'. 막 끝난 일을 말할 때 씁니다."
+      },
+      {
+       "foreign": "Hace tres meses que vivo aquí",
+       "pron": "아세 뜨레스 메세스 께 비보 아끼",
+       "korean": "여기 산 지 석 달 됐어요",
+       "note": "hace + 기간 + que + 현재형 = '~한 지 (기간)이 되었다'. 지금도 계속되는 일에 씁니다."
+      },
+      {
+       "foreign": "Me gustaría aprender mucho de vosotros",
+       "pron": "메 구스따리아 아쁘렌데르 무초 데 보소뜨로스",
+       "korean": "여러분께 많이 배우고 싶어요",
+       "note": "me gustaría + 동사원형은 quiero보다 정중한 희망 표현. 첫 인사에 잘 어울립니다."
+      },
+      {
+       "foreign": "tienes que conocer a la jefa primero",
+       "pron": "띠에네스 께 꼬노세르 아 라 헤파 쁘리메로",
+       "korean": "먼저 대표님을 만나야 해",
+       "note": "tener que + 동사원형 = '~해야 한다'. 사람을 '만나다/알게 되다'는 conocer a를 씁니다."
+      },
+      {
+       "foreign": "Si tienes dudas, pregunta a Marta",
+       "pron": "시 띠에네스 두다스, 쁘레군따 아 마르따",
+       "korean": "궁금한 게 있으면 마르타에게 물어봐",
+       "note": "si + 현재형, 명령형 = '~하면 ~해라'. tener dudas는 '궁금한 점(의문)이 있다'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "다니가 바르셀로나에 산 지 얼마나 되었나요?",
+       "options": [
+        "한 달",
+        "석 달",
+        "1년",
+        "3년"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "마테오는 어느 나라 출신인가요?",
+       "options": [
+        "스페인",
+        "아르헨티나",
+        "멕시코",
+        "콜롬비아"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "카르멘은 궁금한 게 있으면 누구에게 물어보라고 했나요?",
+       "options": [
+        "마르타",
+        "마테오",
+        "카르멘 자신",
+        "고객"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "📊",
+     "title": "Episodio 2: La gran reunión",
+     "titlePron": "에삐소디오 도스: 라 그란 레우니온",
+     "korean": "제2화 중요한 회의",
+     "summary": "올리브유 회사 '올리바레스 페레르'가 새 광고 캠페인을 맡길 에이전시를 찾는다. 회의에서 아이디어를 낸 다니는 뜻밖에 첫 시안 준비를 맡게 된다.",
+     "lines": [
+      {
+       "direction": "월요일 아침, 회의실. 모두 노트북을 펴고 앉아 있고, 카르멘이 화면 앞에 선다."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Bueno, equipo, tenemos una noticia importante. Olivares Ferrer quiere una campaña nueva.",
+       "pron": "부에노, 에끼뽀, 떼네모스 우나 노띠시아 임뽀르딴떼. 올리바레스 페레르 끼에레 우나 깜빠냐 누에바.",
+       "korean": "자, 여러분, 중요한 소식이 있어요. 올리바레스 페레르가 새 캠페인을 원해요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¿Olivares Ferrer? ¿La empresa de aceite de oliva de Tarragona?",
+       "pron": "올리바레스 페레르? 라 엠쁘레사 데 아세이떼 데 올리바 데 따라고나?",
+       "korean": "올리바레스 페레르요? 타라고나에 있는 그 올리브유 회사?"
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Exacto. Quieren llegar a los jóvenes, porque sus clientes son cada vez más mayores.",
+       "pron": "엑삭또. 끼에렌 예가르 아 로스 호베네스, 뽀르께 수스 끌리엔떼스 손 까다 베스 마스 마요레스.",
+       "korean": "맞아요. 고객층이 점점 나이가 많아져서 젊은 층에게 다가가고 싶어 해요."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Me parece que necesitamos algo fresco, con mucho humor y colores vivos.",
+       "pron": "메 빠레세 께 네세시따모스 알고 프레스꼬, 꼰 무초 우모르 이 꼴로레스 비보스.",
+       "korean": "제 생각엔 유머가 많고 색감이 선명한, 신선한 뭔가가 필요할 것 같아요."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Daniel, estás muy callado. ¿Tienes alguna idea?",
+       "pron": "다니엘, 에스따스 무이 까야도. 띠에네스 알구나 이데아?",
+       "korean": "다니엘, 너무 조용하네요. 혹시 아이디어 있어요?"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Bueno... estaba pensando en una serie de vídeos cortos para las redes sociales.",
+       "pron": "부에노... 에스따바 뻰산도 엔 우나 세리에 데 비데오스 꼬르또스 빠라 라스 레데스 소시알레스.",
+       "korean": "저기... SNS용 짧은 영상 시리즈를 생각하고 있었어요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Me encanta! Podríamos mostrar a una abuela que enseña a cocinar a su nieto.",
+       "pron": "메 엔깐따! 뽀드리아모스 모스뜨라르 아 우나 아부엘라 께 엔세냐 아 꼬시나르 아 수 니에또.",
+       "korean": "좋은데! 할머니가 손자한테 요리를 가르쳐 주는 모습을 보여 주면 어때?"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Sí, y aunque es una marca tradicional, el tono puede ser divertido.",
+       "pron": "시, 이 아운께 에스 우나 마르까 뜨라디시오날, 엘 또노 뿌에데 세르 디베르띠도.",
+       "korean": "네, 전통 있는 브랜드이긴 하지만 분위기는 재미있게 할 수 있어요."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Interesante. Para ganar este cliente, tenemos que presentar algo muy original.",
+       "pron": "인떼레산떼. 빠라 가나르 에스떼 끌리엔떼, 떼네모스 께 쁘레센따르 알고 무이 오리히날.",
+       "korean": "흥미롭네요. 이 고객을 따내려면 아주 독창적인 걸 발표해야 해요."
+      },
+      {
+       "direction": "카르멘이 잠시 생각에 잠기더니 다니를 똑바로 바라본다."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Daniel, tú vas a preparar las primeras ideas con Marta. Las quiero el viernes.",
+       "pron": "다니엘, 뚜 바스 아 쁘레빠라르 라스 쁘리메라스 이데아스 꼰 마르따. 라스 끼에로 엘 비에르네스.",
+       "korean": "다니엘, 마르타와 함께 첫 아이디어를 준비해 줘요. 금요일까지 받고 싶어요."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "¿Yo? ¡Pero si acabo de empezar!",
+       "pron": "요? 뻬로 시 아까보 데 엠뻬사르!",
+       "korean": "제가요? 저 이제 막 시작했는데요!"
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "No te preocupes, Dani. Lo hacemos juntos y te ayudo con el diseño.",
+       "pron": "노 떼 쁘레오꾸뻬스, 다니. 로 아세모스 훈또스 이 떼 아유도 꼰 엘 디세뇨.",
+       "korean": "걱정 마, 다니. 같이 하면 되고 디자인은 내가 도와줄게."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Ojalá ganemos este proyecto! Sería el más grande del año.",
+       "pron": "오할라 가네모스 에스떼 쁘로옉또! 세리아 엘 마스 그란데 델 아뇨.",
+       "korean": "이 프로젝트 따내면 좋겠다! 올해 제일 큰 건이 될 거야."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "sus clientes son cada vez más mayores",
+       "pron": "수스 끌리엔떼스 손 까다 베스 마스 마요레스",
+       "korean": "고객들이 점점 나이가 많아지고 있다",
+       "note": "cada vez más + 형용사 = '점점 더 ~하다'. 변화가 계속되는 상황을 말할 때 씁니다."
+      },
+      {
+       "foreign": "Me parece que necesitamos algo fresco",
+       "pron": "메 빠레세 께 네세시따모스 알고 프레스꼬",
+       "korean": "제 생각엔 신선한 뭔가가 필요할 것 같아요",
+       "note": "me parece que ~ = '내 생각엔 ~인 것 같다'. creo que보다 부드럽게 의견을 낼 때 좋습니다."
+      },
+      {
+       "foreign": "estaba pensando en una serie de vídeos cortos",
+       "pron": "에스따바 뻰산도 엔 우나 세리에 데 비데오스 꼬르또스",
+       "korean": "짧은 영상 시리즈를 생각하고 있었어요",
+       "note": "estar + 현재분사 = '~하는 중이다'. 과거형 estaba를 쓰면 아이디어를 조심스럽게 꺼내는 느낌이 납니다."
+      },
+      {
+       "foreign": "aunque es una marca tradicional",
+       "pron": "아운께 에스 우나 마르까 뜨라디시오날",
+       "korean": "전통 브랜드이긴 하지만",
+       "note": "aunque + 직설법 = '비록 ~이지만'. 사실을 인정하면서 반대 의견을 덧붙일 때 씁니다."
+      },
+      {
+       "foreign": "¡Ojalá ganemos este proyecto!",
+       "pron": "오할라 가네모스 에스떼 쁘로옉또!",
+       "korean": "이 프로젝트를 따내면 좋겠다!",
+       "note": "ojalá + 접속법 = '~하면 좋겠다'. ganar의 접속법 ganemos를 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "올리바레스 페레르는 무엇을 파는 회사인가요?",
+       "options": [
+        "와인",
+        "올리브유",
+        "치즈",
+        "커피"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "다니가 낸 아이디어는 무엇인가요?",
+       "options": [
+        "TV 광고",
+        "잡지 광고",
+        "SNS용 짧은 영상 시리즈",
+        "길거리 포스터"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "카르멘은 첫 아이디어를 언제까지 받고 싶어 하나요?",
+       "options": [
+        "오늘 오후",
+        "내일",
+        "다음 주 월요일",
+        "금요일"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🌙",
+     "title": "Episodio 3: Horas extra y un error",
+     "titlePron": "에삐소디오 뜨레스: 오라스 엑스뜨라 이 운 에로르",
+     "korean": "제3화 야근과 실수",
+     "summary": "마감을 앞두고 야근하던 다니가 새 영상 파일 위에 옛 버전을 덮어쓰는 실수를 한다. 절망한 순간, 열쇠를 가지러 돌아온 마테오가 구세주로 나선다.",
+     "lines": [
+      {
+       "direction": "목요일 밤 9시. 사무실에는 다니와 마르타만 남아 모니터 불빛을 마주하고 있다."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Dani, son las nueve. ¿Todavía estás trabajando en el vídeo?",
+       "pron": "다니, 손 라스 누에베. 또다비아 에스따스 뜨라바한도 엔 엘 비데오?",
+       "korean": "다니, 벌써 9시야. 아직도 영상 작업 중이야?"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Sí, tengo que terminar la última escena para mañana.",
+       "pron": "시, 뗑고 께 떼르미나르 라 울띠마 에스세나 빠라 마냐나.",
+       "korean": "네, 내일까지 마지막 장면을 끝내야 해요."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Voy a pedir unas pizzas. Si trabajamos con hambre, no pensamos bien.",
+       "pron": "보이 아 뻬디르 우나스 삐사스. 시 뜨라바하모스 꼰 암브레, 노 뻰사모스 비엔.",
+       "korean": "피자 좀 시킬게. 배고픈 채로 일하면 생각이 잘 안 나거든."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Gracias, Marta... ¡Ay, no! ¡No puede ser!",
+       "pron": "그라시아스, 마르따... 아이, 노! 노 뿌에데 세르!",
+       "korean": "고마워요, 마르타… 아, 안 돼! 말도 안 돼!"
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "¿Qué pasa? Te has puesto blanco como la pared.",
+       "pron": "께 빠사? 떼 아스 뿌에스또 블랑꼬 꼬모 라 빠레드.",
+       "korean": "무슨 일이야? 얼굴이 벽처럼 하얘졌어."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Acabo de guardar la versión antigua encima de la nueva. ¡He perdido tres horas de trabajo!",
+       "pron": "아까보 데 구아르다르 라 베르시온 안띠구아 엔시마 데 라 누에바. 에 뻬르디도 뜨레스 오라스 데 뜨라바호!",
+       "korean": "방금 새 버전 위에 옛 버전을 저장해 버렸어요. 세 시간 작업한 게 날아갔어요!"
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Respira hondo. Creo que el programa guarda copias automáticas.",
+       "pron": "레스삐라 온도. 끄레오 께 엘 쁘로그라마 구아르다 꼬삐아스 아우또마띠까스.",
+       "korean": "숨 깊이 쉬어. 내 생각엔 프로그램이 자동으로 백업을 저장할 거야."
+      },
+      {
+       "direction": "마르타가 폴더를 뒤지는 사이, 퇴근했던 마테오가 헐레벌떡 사무실로 돌아온다."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¿Qué hacen aquí tan tarde? Olvidé mis llaves y tuve que volver.",
+       "pron": "께 아센 아끼 딴 따르데? 올비데 미스 야베스 이 뚜베 께 볼베르.",
+       "korean": "이렇게 늦게 여기서 뭐 해? 난 열쇠를 두고 가서 돌아와야 했어."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "He borrado mi trabajo sin querer. Tengo que volver a hacer todo.",
+       "pron": "에 보라도 미 뜨라바호 신 께레르. 뗑고 께 볼베르 아 아세르 또도.",
+       "korean": "실수로 작업한 걸 날려 버렸어요. 전부 다시 해야 해요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "Tranquilo, amigo. Esta tarde hice una copia en la nube para revisar los textos.",
+       "pron": "뜨란낄로, 아미고. 에스따 따르데 이세 우나 꼬삐아 엔 라 누베 빠라 레비사르 로스 떽스또스.",
+       "korean": "진정해, 친구. 오늘 오후에 문구 검토하려고 클라우드에 복사본을 만들어 뒀어."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "¿En serio? ¡Mateo, eres mi héroe! Te invito a comer mañana.",
+       "pron": "엔 세리오? 마떼오, 에레스 미 에로에! 떼 인비또 아 꼬메르 마냐나.",
+       "korean": "정말요? 마테오, 당신은 제 영웅이에요! 내일 점심은 제가 살게요."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Desde ahora, guarda siempre con otro nombre para que no vuelva a pasar.",
+       "pron": "데스데 아오라, 구아르다 시엠쁘레 꼰 오뜨로 놈브레 빠라 께 노 부엘바 아 빠사르.",
+       "korean": "앞으로는 이런 일이 다시 안 생기도록 항상 다른 이름으로 저장해."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Lo prometo. Aunque estoy cansadísimo, esta noche lo termino.",
+       "pron": "로 쁘로메또. 아운께 에스또이 깐사디시모, 에스따 노체 로 떼르미노.",
+       "korean": "약속할게요. 엄청 피곤하지만 오늘 밤에 끝낼게요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "¿Todavía estás trabajando en el vídeo?",
+       "pron": "또다비아 에스따스 뜨라바한도 엔 엘 비데오?",
+       "korean": "아직도 영상 작업 중이야?",
+       "note": "estar + 현재분사 = '~하는 중이다'. trabajar en ~은 '~ 작업을 하다'."
+      },
+      {
+       "foreign": "Acabo de guardar la versión antigua encima de la nueva",
+       "pron": "아까보 데 구아르다르 라 베르시온 안띠구아 엔시마 데 라 누에바",
+       "korean": "방금 새 버전 위에 옛 버전을 저장해 버렸어요",
+       "note": "acabar de + 동사원형 = '방금 ~했다'. encima de는 '~ 위에'."
+      },
+      {
+       "foreign": "Tengo que volver a hacer todo",
+       "pron": "뗑고 께 볼베르 아 아세르 또도",
+       "korean": "전부 다시 해야 해요",
+       "note": "tener que(~해야 한다)와 volver a + 동사원형(다시 ~하다)을 함께 쓴 표현입니다."
+      },
+      {
+       "foreign": "para que no vuelva a pasar",
+       "pron": "빠라 께 노 부엘바 아 빠사르",
+       "korean": "다시는 그런 일이 없도록",
+       "note": "para que + 접속법 = '~하도록'. volver a pasar는 '(일이) 다시 일어나다'."
+      },
+      {
+       "foreign": "Aunque estoy cansadísimo",
+       "pron": "아운께 에스또이 깐사디시모",
+       "korean": "엄청 피곤하지만",
+       "note": "aunque = '~지만'. -ísimo는 '아주 ~한'이라는 강조 형태입니다(cansado → cansadísimo)."
+      }
+     ],
+     "questions": [
+      {
+       "q": "다니가 한 실수는 무엇인가요?",
+       "options": [
+        "고객에게 잘못된 메일을 보냈다",
+        "새 파일 위에 옛 버전을 저장했다",
+        "노트북을 떨어뜨렸다",
+        "회의에 늦었다"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "마테오가 밤에 사무실로 돌아온 이유는?",
+       "options": [
+        "열쇠를 두고 가서",
+        "피자를 가져다주려고",
+        "카르멘이 불러서",
+        "문구를 고치려고"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "마르타가 다니에게 한 조언은 무엇인가요?",
+       "options": [
+        "매일 일찍 퇴근하라",
+        "마테오에게 일을 맡겨라",
+        "컴퓨터를 바꿔라",
+        "항상 다른 이름으로 저장하라"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🫒",
+     "title": "Episodio 4: El cliente exigente",
+     "titlePron": "에삐소디오 꾸아뜨로: 엘 끌리엔떼 엑시헨떼",
+     "korean": "제4화 까다로운 고객",
+     "summary": "드디어 페레르 사장 앞에서 시안을 발표하는 날. 유행을 싫어하는 깐깐한 고객 앞에서 다니는 가족의 이야기로 마음을 움직이려 한다.",
+     "lines": [
+      {
+       "direction": "금요일 오전, 회의실. 올리브유 회사 사장 페레르 씨가 팔짱을 낀 채 앉아 있다."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Señor Ferrer, gracias por venir. Hoy nuestro equipo le presenta la nueva campaña.",
+       "pron": "세뇨르 페레르, 그라시아스 뽀르 베니르. 오이 누에스뜨로 에끼뽀 레 쁘레센따 라 누에바 깜빠냐.",
+       "korean": "페레르 사장님, 와 주셔서 감사합니다. 오늘 저희 팀이 새 캠페인을 발표해 드리겠습니다."
+      },
+      {
+       "speaker": "of_ferrer",
+       "foreign": "Muy bien, pero les aviso: no me gustan las modas. Mi familia hace aceite desde hace cien años.",
+       "pron": "무이 비엔, 뻬로 레스 아비소: 노 메 구스딴 라스 모다스. 미 파밀리아 아세 아세이떼 데스데 아세 시엔 아뇨스.",
+       "korean": "좋습니다. 하지만 미리 말해 두죠. 난 유행 따위는 싫어요. 우리 집안은 100년 전부터 기름을 만들어 왔어요."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Precisamente por eso, nos gustaría contar la historia de su familia.",
+       "pron": "쁘레시사멘떼 뽀르 에소, 노스 구스따리아 꼰따르 라 이스또리아 데 수 파밀리아.",
+       "korean": "바로 그래서 저희는 사장님 가족의 이야기를 들려 드리고 싶습니다."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "En cada vídeo, una abuela enseña una receta tradicional a su nieto.",
+       "pron": "엔 까다 비데오, 우나 아부엘라 엔세냐 우나 레세따 뜨라디시오날 아 수 니에또.",
+       "korean": "영상마다 할머니가 손자에게 전통 요리법을 하나씩 가르쳐 줍니다."
+      },
+      {
+       "speaker": "of_ferrer",
+       "foreign": "¿Vídeos en las redes? Me parece que eso no es para nosotros.",
+       "pron": "비데오스 엔 라스 레데스? 메 빠레세 께 에소 노 에스 빠라 노소뜨로스.",
+       "korean": "SNS 영상이라고요? 그건 우리 회사랑은 안 맞는 것 같은데요."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Entiendo, pero cada vez más jóvenes buscan productos naturales y de calidad.",
+       "pron": "엔띠엔도, 뻬로 까다 베스 마스 호베네스 부스깐 쁘로둑또스 나뚜랄레스 이 데 깔리다드.",
+       "korean": "이해합니다. 하지만 자연스럽고 품질 좋은 제품을 찾는 젊은이들이 점점 늘고 있습니다."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "Y el lema sería: «Ferrer, el sabor de casa». Sencillo y cálido.",
+       "pron": "이 엘 레마 세리아: «페레르, 엘 사보르 데 까사». 센시요 이 깔리도.",
+       "korean": "그리고 슬로건은 '페레르, 집의 맛'입니다. 단순하고 따뜻하죠."
+      },
+      {
+       "direction": "페레르 씨가 한참 동안 말없이 시안을 들여다본다. 모두 숨을 죽인다."
+      },
+      {
+       "speaker": "of_ferrer",
+       "foreign": "Hmm... Mi madre me enseñaba a cocinar exactamente así.",
+       "pron": "음... 미 마드레 메 엔세냐바 아 꼬시나르 엑삭따멘떼 아시.",
+       "korean": "흠… 우리 어머니가 꼭 이렇게 요리를 가르쳐 주셨죠."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Si le parece bien, podemos grabar el primer vídeo el mes que viene.",
+       "pron": "시 레 빠레세 비엔, 뽀데모스 그라바르 엘 쁘리메르 비데오 엘 메스 께 비에네.",
+       "korean": "괜찮으시다면 다음 달에 첫 영상을 촬영할 수 있습니다."
+      },
+      {
+       "speaker": "of_ferrer",
+       "foreign": "De acuerdo. Pero quiero ver el guion antes de grabar nada.",
+       "pron": "데 아꾸에르도. 뻬로 끼에로 베르 엘 기온 안떼스 데 그라바르 나다.",
+       "korean": "좋아요. 하지만 뭐든 찍기 전에 대본부터 보고 싶군요."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Por supuesto. Se lo enviamos la semana que viene para que pueda revisarlo.",
+       "pron": "뽀르 수뿌에스또. 세 로 엔비아모스 라 세마나 께 비에네 빠라 께 뿌에다 레비사를로.",
+       "korean": "물론입니다. 검토하실 수 있도록 다음 주에 보내 드리겠습니다."
+      },
+      {
+       "speaker": "of_ferrer",
+       "foreign": "Joven, usted habla con pasión. Ojalá todo el equipo trabaje así.",
+       "pron": "호벤, 우스떼드 아블라 꼰 빠시온. 오할라 또도 엘 에끼뽀 뜨라바헤 아시.",
+       "korean": "젊은이, 열정적으로 말하는군요. 팀 전체가 그렇게 일하면 좋겠소."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Le aseguro que sí, señor Ferrer. Bienvenido al Estudio Brisa.",
+       "pron": "레 아세구로 께 시, 세뇨르 페레르. 비엔베니도 알 에스뚜디오 브리사.",
+       "korean": "분명히 그럴 겁니다, 페레르 사장님. 에스투디오 브리사에 오신 걸 환영합니다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "nos gustaría contar la historia de su familia",
+       "pron": "노스 구스따리아 꼰따르 라 이스또리아 데 수 파밀리아",
+       "korean": "사장님 가족의 이야기를 들려 드리고 싶습니다",
+       "note": "nos gustaría + 동사원형 = '저희는 ~하고 싶습니다'. 고객 앞에서 쓰기 좋은 정중한 제안 표현입니다."
+      },
+      {
+       "foreign": "Me parece que eso no es para nosotros",
+       "pron": "메 빠레세 께 에소 노 에스 빠라 노소뜨로스",
+       "korean": "그건 우리와 안 맞는 것 같아요",
+       "note": "me parece que ~ = '~인 것 같다'. no es para mí/nosotros는 '나/우리에게 맞지 않다'."
+      },
+      {
+       "foreign": "cada vez más jóvenes buscan productos naturales",
+       "pron": "까다 베스 마스 호베네스 부스깐 쁘로둑또스 나뚜랄레스",
+       "korean": "자연 제품을 찾는 젊은이들이 점점 늘고 있다",
+       "note": "cada vez más + 명사 = '점점 더 많은 ~'. 추세를 근거로 설득할 때 유용합니다."
+      },
+      {
+       "foreign": "Si le parece bien",
+       "pron": "시 레 빠레세 비엔",
+       "korean": "괜찮으시다면",
+       "note": "si + 현재형 조건문. le는 usted에 대한 정중한 표현으로, 제안 앞에 붙이면 공손해집니다."
+      },
+      {
+       "foreign": "Ojalá todo el equipo trabaje así",
+       "pron": "오할라 또도 엘 에끼뽀 뜨라바헤 아시",
+       "korean": "팀 전체가 그렇게 일하면 좋겠어요",
+       "note": "ojalá + 접속법 = '~하면 좋겠다'. trabajar의 접속법 trabaje를 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "페레르 씨는 처음에 어떤 태도였나요?",
+       "options": [
+        "유행을 좋아하지 않는다고 했다",
+        "매우 만족했다",
+        "가격을 걱정했다",
+        "회의에 늦었다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "페레르 씨의 마음을 움직인 것은 무엇인가요?",
+       "options": [
+        "가격 할인",
+        "어머니가 요리를 가르쳐 주던 기억",
+        "마테오의 농담",
+        "경쟁사의 광고"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "페레르 씨는 촬영 전에 무엇을 보고 싶어 하나요?",
+       "options": [
+        "계약서",
+        "배우 사진",
+        "대본",
+        "촬영 장소"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🎄",
+     "title": "Episodio 5: La cena de Navidad",
+     "titlePron": "에삐소디오 싱꼬: 라 세나 데 나비다드",
+     "korean": "제5화 크리스마스 회식",
+     "summary": "연말 크리스마스 회식 자리. 카르멘이 캠페인의 성공 소식과 함께 다니에게 깜짝 선물 같은 소식을 전한다.",
+     "lines": [
+      {
+       "direction": "12월, 고딕 지구의 아담한 식당. 크리스마스 장식 아래 모두 잔을 들고 있다."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Qué bonito está el restaurante! Hace un año que no salíamos todos juntos.",
+       "pron": "께 보니또 에스따 엘 레스따우란떼! 아세 운 아뇨 께 노 살리아모스 또도스 훈또스.",
+       "korean": "식당 정말 예쁘다! 다 같이 나온 게 1년 만이네."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "Dani, ¿qué tal tus primeros meses con nosotros? ¿Sobreviviste?",
+       "pron": "다니, 께 딸 뚜스 쁘리메로스 메세스 꼰 노소뜨로스? 소브레비비스떼?",
+       "korean": "다니, 우리랑 보낸 첫 몇 달 어땠어? 살아남았어?"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "¡Por poco! Pero cada vez me siento más parte del equipo.",
+       "pron": "뽀르 뽀꼬! 뻬로 까다 베스 메 시엔또 마스 빠르떼 델 에끼뽀.",
+       "korean": "겨우요! 그래도 점점 더 팀의 일원이 된 느낌이에요."
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Un momento, por favor. Me gustaría decir unas palabras.",
+       "pron": "운 모멘또, 뽀르 파보르. 메 구스따리아 데시르 우나스 빨라브라스.",
+       "korean": "잠깐만요. 몇 마디 하고 싶어요."
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Silencio todos, que habla la jefa!",
+       "pron": "실렌시오 또도스, 께 아블라 라 헤파!",
+       "korean": "다들 조용! 대표님 말씀하신다!"
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Este año ha sido difícil, pero el señor Ferrer acaba de llamarme: ¡la campaña es un éxito!",
+       "pron": "에스떼 아뇨 아 시도 디피실, 뻬로 엘 세뇨르 페레르 아까바 데 야마르메: 라 깜빠냐 에스 운 엑시또!",
+       "korean": "올해는 힘들었지만, 방금 페레르 사장님이 전화하셨어요. 캠페인이 대성공이래요!"
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "¡No me digas! ¿Y quiere hacer más vídeos?",
+       "pron": "노 메 디가스! 이 끼에레 아세르 마스 비데오스?",
+       "korean": "설마! 그럼 영상을 더 만들고 싶대요?"
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Sí, quiere volver a trabajar con nosotros el año que viene. Y Daniel...",
+       "pron": "시, 끼에레 볼베르 아 뜨라바하르 꼰 노소뜨로스 엘 아뇨 께 비에네. 이 다니엘...",
+       "korean": "네, 내년에도 우리와 다시 일하고 싶대요. 그리고 다니엘…"
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "¿Sí? ¿He hecho algo mal otra vez?",
+       "pron": "시? 에 에초 알고 말 오뜨라 베스?",
+       "korean": "네? 제가 또 뭘 잘못했나요?"
+      },
+      {
+       "speaker": "of_carmen",
+       "foreign": "Al contrario. A partir de enero, tendrás un contrato fijo. Te lo has ganado.",
+       "pron": "알 꼰뜨라리오. 아 빠르띠르 데 에네로, 뗀드라스 운 꼰뜨라또 피호. 떼 로 아스 가나도.",
+       "korean": "그 반대예요. 1월부터 정규직 계약이에요. 당신이 해낸 거예요."
+      },
+      {
+       "direction": "모두 박수를 친다. 감격한 다니는 잠시 말을 잇지 못하다가 잔을 높이 든다."
+      },
+      {
+       "speaker": "of_dani",
+       "foreign": "Muchas gracias a todos. Aunque cometí muchos errores, siempre me ayudasteis.",
+       "pron": "무차스 그라시아스 아 또도스. 아운께 꼬메띠 무초스 에로레스, 시엠쁘레 메 아유다스떼이스.",
+       "korean": "모두 정말 고맙습니다. 실수를 많이 했는데도 여러분은 늘 저를 도와주셨어요."
+      },
+      {
+       "speaker": "of_marta",
+       "foreign": "¡Pues brindemos por el equipo y por el nuevo fijo!",
+       "pron": "뿌에스 브린데모스 뽀르 엘 에끼뽀 이 뽀르 엘 누에보 피호!",
+       "korean": "그럼 우리 팀과 새 정규직을 위해 건배하자!"
+      },
+      {
+       "speaker": "of_mateo",
+       "foreign": "¡Salud! Y ojalá el año que viene haya menos horas extra.",
+       "pron": "살루드! 이 오할라 엘 아뇨 께 비에네 아야 메노스 오라스 엑스뜨라.",
+       "korean": "건배! 그리고 내년엔 야근이 좀 줄면 좋겠다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hace un año que no salíamos todos juntos",
+       "pron": "아세 운 아뇨 께 노 살리아모스 또도스 훈또스",
+       "korean": "다 같이 나온 게 1년 만이야",
+       "note": "hace + 기간 + que + no ~ = '~하지 않은 지 (기간)이 되었다', 즉 '~만에'라는 뜻이 됩니다."
+      },
+      {
+       "foreign": "cada vez me siento más parte del equipo",
+       "pron": "까다 베스 메 시엔또 마스 빠르떼 델 에끼뽀",
+       "korean": "점점 더 팀의 일원이 된 느낌이에요",
+       "note": "cada vez más = '점점 더'. sentirse parte de ~는 '~의 일원이라고 느끼다'."
+      },
+      {
+       "foreign": "acaba de llamarme",
+       "pron": "아까바 데 야마르메",
+       "korean": "방금 나에게 전화했어요",
+       "note": "acabar de + 동사원형 = '방금 ~했다'. 목적대명사 me를 동사원형 뒤에 붙일 수 있습니다."
+      },
+      {
+       "foreign": "quiere volver a trabajar con nosotros",
+       "pron": "끼에레 볼베르 아 뜨라바하르 꼰 노소뜨로스",
+       "korean": "우리와 다시 일하고 싶어 해요",
+       "note": "volver a + 동사원형 = '다시 ~하다'. 재계약·재방문 등을 말할 때 자주 씁니다."
+      },
+      {
+       "foreign": "ojalá el año que viene haya menos horas extra",
+       "pron": "오할라 엘 아뇨 께 비에네 아야 메노스 오라스 엑스뜨라",
+       "korean": "내년엔 야근이 줄면 좋겠다",
+       "note": "ojalá + 접속법. hay(있다)의 접속법은 haya입니다. horas extra는 '초과 근무, 야근'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "페레르 사장은 카르멘에게 어떤 소식을 전했나요?",
+       "options": [
+        "캠페인을 취소한다",
+        "캠페인이 대성공이다",
+        "가격을 올려 달라",
+        "회식에 오겠다"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "다니는 1월부터 어떻게 되나요?",
+       "options": [
+        "다른 회사로 옮긴다",
+        "팀장으로 승진한다",
+        "마드리드 지사로 간다",
+        "정규직 계약을 맺는다"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "마테오가 내년에 바라는 것은?",
+       "options": [
+        "휴가가 길어지는 것",
+        "월급이 오르는 것",
+        "야근이 줄어드는 것",
+        "새 사무실로 옮기는 것"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viaje",
+   "title": "¡Vámonos, Andalucía!",
+   "pron": "바모노스, 안달루시아!",
+   "korean": "가자, 안달루시아!",
+   "genre": "여행",
+   "icon": "🌞",
+   "description": "한국인 여행자 서연이 스페인 친구 파블로와 함께 렌터카로 안달루시아를 일주한다. 세비야의 플라멩코부터 말라가의 바다까지, 길을 잃고 표를 놓치고 차가 고장 나도 여행은 계속된다.",
+   "characters": [
+    {
+     "id": "vj_seoyeon",
+     "name": "Seoyeon",
+     "pron": "세오연",
+     "korean": "서연",
+     "desc": "스페인어를 배우며 안달루시아를 여행하는 한국인 여행자",
+     "icon": "🎒",
+     "voice": {
+      "voice": "es-ES-XimenaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "vj_pablo",
+     "name": "Pablo",
+     "pron": "빠블로",
+     "korean": "파블로",
+     "desc": "서연의 스페인 친구, 운전과 길 안내 담당(이지만 자주 깜빡함)",
+     "icon": "🧢",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "vj_carmen",
+     "name": "Carmen",
+     "pron": "까르멘",
+     "korean": "카르멘",
+     "desc": "세비야 구시가지의 작은 호스텔 주인",
+     "icon": "🏨",
+     "voice": {
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "vj_rosario",
+     "name": "Rosario",
+     "pron": "로사리오",
+     "korean": "로사리오",
+     "desc": "코르도바 골목에 사는 친절한 할머니",
+     "icon": "🌺",
+     "voice": {
+      "voice": "es-ES-ElviraNeural",
+      "rate": "-18%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "vj_valeria",
+     "name": "Valeria",
+     "pron": "발레리아",
+     "korean": "발레리아",
+     "desc": "그라나다에서 만난 멕시코 과달라하라 출신 여행자",
+     "icon": "🌮",
+     "voice": {
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "vj_manolo",
+     "name": "Manolo",
+     "pron": "마놀로",
+     "korean": "마놀로",
+     "desc": "하얀 마을의 사람 좋은 자동차 정비사",
+     "icon": "🔧",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-15%",
+      "pitch": "-10Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "💃",
+     "title": "Episodio 1: Bienvenida a Sevilla",
+     "titlePron": "에삐소디오 우노: 비엔베니다 아 세비야",
+     "korean": "제1화 세비야에 온 걸 환영해",
+     "summary": "세비야의 작은 호스텔에 체크인한 서연과 파블로. 주인 카르멘이 추천한 타블라오에서 서연은 처음으로 플라멩코를 본다.",
+     "lines": [
+      {
+       "direction": "세비야 구시가지의 작은 호스텔. 캐리어를 끌고 온 서연과 파블로가 땀을 닦으며 안으로 들어선다."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¡Por fin! Hace dos horas que estamos buscando este hostal por el barrio.",
+       "pron": "뽀르 핀! 아세 도스 오라스 께 에스따모스 부스깐도 에스떼 오스딸 뽀르 엘 바리오.",
+       "korean": "드디어! 이 동네에서 이 호스텔 찾아다닌 지 두 시간째야."
+      },
+      {
+       "speaker": "vj_carmen",
+       "foreign": "¡Buenas tardes! Bienvenidos a Sevilla. ¿Tienen una reserva?",
+       "pron": "부에나스 따르데스! 비엔베니도스 아 세비야. 띠에넨 우나 레세르바?",
+       "korean": "안녕하세요! 세비야에 오신 걸 환영해요. 예약하셨나요?"
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Sí, acabo de recibir un correo de confirmación. Está a nombre de Seoyeon Kim.",
+       "pron": "시, 아까보 데 레시비르 운 꼬레오 데 꼰피르마시온. 에스따 아 놈브레 데 세오연 김.",
+       "korean": "네, 방금 확인 메일을 받았어요. 김서연 이름으로 되어 있어요."
+      },
+      {
+       "speaker": "vj_carmen",
+       "foreign": "Aquí está. Dos camas, tres noches. Tengo que ver sus pasaportes, por favor.",
+       "pron": "아끼 에스따. 도스 까마스, 뜨레스 노체스. 뗑고 께 베르 수스 빠사뽀르떼스, 뽀르 파보르.",
+       "korean": "여기 있네요. 침대 두 개, 3박이요. 여권을 좀 봐야 해요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Claro, aquí tiene. Me gustaría saber a qué hora es el desayuno.",
+       "pron": "끌라로, 아끼 띠에네. 메 구스따리아 사베르 아 께 오라 에스 엘 데사유노.",
+       "korean": "물론이죠, 여기 있어요. 아침 식사가 몇 시인지 알고 싶어요."
+      },
+      {
+       "speaker": "vj_carmen",
+       "foreign": "De ocho a diez, en la terraza. Y si necesitan algo, llamen a recepción.",
+       "pron": "데 오초 아 디에스, 엔 라 떼라사. 이 시 네세시딴 알고, 야멘 아 레셉시온.",
+       "korean": "8시부터 10시까지, 테라스에서요. 그리고 필요한 게 있으면 프런트로 연락하세요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Carmen, ¿conoce algún sitio para ver flamenco esta noche? Es su primera vez.",
+       "pron": "까르멘, 꼬노세 알군 시띠오 빠라 베르 플라멩꼬 에스따 노체? 에스 수 쁘리메라 베스.",
+       "korean": "카르멘 씨, 오늘 밤 플라멩코 볼 만한 곳 아세요? 이 친구는 처음이거든요."
+      },
+      {
+       "speaker": "vj_carmen",
+       "foreign": "Creo que el tablao de la esquina es el mejor. Es pequeño, pero muy auténtico.",
+       "pron": "끄레오 께 엘 따블라오 데 라 에스끼나 에스 엘 메호르. 에스 뻬께뇨, 뻬로 무이 아우뗀띠꼬.",
+       "korean": "모퉁이에 있는 타블라오가 제일 좋은 것 같아요. 작지만 진짜 본고장 느낌이에요."
+      },
+      {
+       "direction": "그날 밤, 모퉁이의 작은 타블라오. 기타 소리와 박수 소리 속에서 무희가 힘차게 발을 구른다."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¡Qué increíble! Aunque no entiendo la letra, siento toda la emoción.",
+       "pron": "께 인끄레이블레! 아운께 노 엔띠엔도 라 레뜨라, 시엔또 또다 라 에모시온.",
+       "korean": "정말 굉장하다! 가사는 못 알아듣지만 감정이 전부 느껴져."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Eso es el flamenco. No hace falta entender, hay que sentirlo.",
+       "pron": "에소 에스 엘 플라멩꼬. 노 아세 팔따 엔뗀데르, 아이 께 센띠르로.",
+       "korean": "그게 플라멩코야. 이해할 필요 없어, 느끼면 돼."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Mira, todos están dando palmas. ¿Yo también puedo hacerlo?",
+       "pron": "미라, 또도스 에스딴 단도 빨마스. 요 땀비엔 뿌에도 아세르로?",
+       "korean": "봐, 다들 손뼉을 치고 있어. 나도 해도 돼?"
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¡Claro! Sigue el ritmo de la guitarra, así, uno, dos, tres.",
+       "pron": "끌라로! 시게 엘 리뜨모 데 라 기따라, 아시, 우노, 도스, 뜨레스.",
+       "korean": "당연하지! 기타 리듬을 따라가, 이렇게, 하나, 둘, 셋."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Ojalá podamos volver a Sevilla otro año. ¡Ya me encanta esta ciudad!",
+       "pron": "오할라 뽀다모스 볼베르 아 세비야 오뜨로 아뇨. 야 메 엔깐따 에스따 시우닫!",
+       "korean": "언젠가 세비야에 또 올 수 있으면 좋겠다. 벌써 이 도시가 너무 좋아!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hace dos horas que",
+       "pron": "아세 도스 오라스 께",
+       "korean": "~한 지 두 시간 되었다",
+       "note": "유형별 연습의 'Hace + 기간 + que' 표현. 뒤에 현재형이나 현재진행형을 쓰면 '지금까지 계속 ~하고 있다'는 뜻이 됩니다."
+      },
+      {
+       "foreign": "acabo de recibir",
+       "pron": "아까보 데 레시비르",
+       "korean": "방금 받았다",
+       "note": "'acabar de + 동사원형'은 '방금 ~했다'라는 뜻입니다. 동사 acabar는 주어에 맞춰 활용합니다(acabo, acabas, acaba…)."
+      },
+      {
+       "foreign": "Me gustaría saber",
+       "pron": "메 구스따리아 사베르",
+       "korean": "~을 알고 싶습니다",
+       "note": "'Me gustaría + 동사원형'은 quiero보다 공손한 희망 표현이라 호텔·가게에서 질문할 때 딱 좋습니다."
+      },
+      {
+       "foreign": "Aunque no entiendo",
+       "pron": "아운께 노 엔띠엔도",
+       "korean": "이해하지 못하지만",
+       "note": "aunque 뒤에 직설법을 쓰면 실제 사실을 인정하는 '~지만'의 뜻입니다."
+      },
+      {
+       "foreign": "No hace falta",
+       "pron": "노 아세 팔따",
+       "korean": "~할 필요 없다",
+       "note": "'No hace falta + 동사원형'으로 '굳이 ~하지 않아도 된다'는 뜻. 'No hace falta, gracias(괜찮아요, 고마워요)'처럼 거절할 때도 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "서연과 파블로는 호스텔에서 몇 박을 묵나요?",
+       "options": [
+        "1박",
+        "2박",
+        "3박",
+        "4박"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "아침 식사는 어디에서 하나요?",
+       "options": [
+        "방 안",
+        "테라스",
+        "1층 식당",
+        "근처 카페"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "카르멘이 추천한 타블라오는 어떤 곳인가요?",
+       "options": [
+        "작지만 본고장 느낌이 나는 곳",
+        "크고 화려한 공연장",
+        "강가에 있는 레스토랑",
+        "관광객 전용 극장"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🧭",
+     "title": "Episodio 2: Perdidos en Córdoba",
+     "titlePron": "에삐소디오 도스: 뻬르디도스 엔 꼬르도바",
+     "korean": "제2화 코르도바에서 길을 잃다",
+     "summary": "미로 같은 코르도바 골목에서 휴대폰 배터리까지 떨어진 두 사람. 서연은 동네 할머니 로사리오에게 메스키타 가는 길을 묻는다.",
+     "lines": [
+      {
+       "direction": "코르도바 구시가지. 하얀 벽의 좁은 골목이 미로처럼 이어지고, 파블로가 휴대폰 지도를 들여다보며 고개를 갸웃한다."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Pablo, creo que ya pasamos por esta calle. Las macetas azules son las mismas.",
+       "pron": "빠블로, 끄레오 께 야 빠사모스 뽀르 에스따 까예. 라스 마세따스 아술레스 손 라스 미스마스.",
+       "korean": "파블로, 우리 이 골목 벌써 지나간 것 같아. 파란 화분들이 똑같잖아."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Tienes razón. El móvil se está quedando sin batería y el mapa no carga.",
+       "pron": "띠에네스 라손. 엘 모빌 세 에스따 께단도 신 바떼리아 이 엘 마빠 노 까르가.",
+       "korean": "네 말이 맞아. 휴대폰 배터리는 다 떨어져 가고 지도는 안 떠."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Pues tenemos que preguntar a alguien. Mira, hay una señora en ese patio.",
+       "pron": "뿌에스 떼네모스 께 쁘레군따르 아 알기엔. 미라, 아이 우나 세뇨라 엔 에세 빠띠오.",
+       "korean": "그럼 누구한테 물어봐야겠다. 봐, 저 안뜰에 할머니 한 분이 계셔."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Perdone, señora. ¿Cómo llegamos a la Mezquita? Estamos un poco perdidos.",
+       "pron": "뻬르도네, 세뇨라. 꼬모 예가모스 아 라 메스끼따? 에스따모스 운 뽀꼬 뻬르디도스.",
+       "korean": "실례합니다. 메스키타에 어떻게 가나요? 저희가 길을 좀 잃어서요."
+      },
+      {
+       "speaker": "vj_rosario",
+       "foreign": "¡Ay, hija! Todo el mundo se pierde aquí. Las calles son como un laberinto.",
+       "pron": "아이, 이하! 또도 엘 문도 세 삐에르데 아끼. 라스 까예스 손 꼬모 운 라베린또.",
+       "korean": "아이고, 아가씨! 여기선 다들 길을 잃어요. 골목이 미로 같거든."
+      },
+      {
+       "speaker": "vj_rosario",
+       "foreign": "Sigan todo recto hasta la fuente y luego giren a la izquierda.",
+       "pron": "시간 또도 렉또 아스따 라 푸엔떼 이 루에고 히렌 아 라 이스끼에르다.",
+       "korean": "분수대까지 쭉 직진한 다음 왼쪽으로 꺾어요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¿A la izquierda en la fuente? ¿Y después hay que cruzar alguna plaza?",
+       "pron": "아 라 이스끼에르다 엔 라 푸엔떼? 이 데스뿌에스 아이 께 끄루사르 알구나 쁠라사?",
+       "korean": "분수대에서 왼쪽이요? 그다음엔 광장을 하나 건너야 하나요?"
+      },
+      {
+       "speaker": "vj_rosario",
+       "foreign": "Sí, una plaza pequeña con naranjos. Si ven el río, ya se han pasado.",
+       "pron": "시, 우나 쁠라사 뻬께냐 꼰 나랑호스. 시 벤 엘 리오, 야 세 안 빠사도.",
+       "korean": "그래요, 오렌지나무가 있는 작은 광장이요. 강이 보이면 너무 지나간 거예요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Muchísimas gracias. Hace un rato que estamos dando vueltas sin parar.",
+       "pron": "무치시마스 그라시아스. 아세 운 라또 께 에스따모스 단도 부엘따스 신 빠라르.",
+       "korean": "정말 감사합니다. 아까부터 계속 빙빙 돌고 있었거든요."
+      },
+      {
+       "speaker": "vj_rosario",
+       "foreign": "De nada. Y para que no se pierdan otra vez, pregunten por la calle de las Flores.",
+       "pron": "데 나다. 이 빠라 께 노 세 삐에르단 오뜨라 베스, 쁘레군뗀 뽀르 라 까예 데 라스 플로레스.",
+       "korean": "천만에요. 그리고 또 길을 잃지 않도록 '꽃길'이 어딘지 물어보세요."
+      },
+      {
+       "direction": "잠시 후, 꽃 화분이 가득한 좁은 골목 끝으로 메스키타의 종탑이 모습을 드러낸다."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¡Ahí está! Aunque nos perdimos, ha valido la pena. ¡Qué calle tan bonita!",
+       "pron": "아이 에스따! 아운께 노스 뻬르디모스, 아 발리도 라 뻬나. 께 까예 딴 보니따!",
+       "korean": "저기 있다! 길은 잃었지만 그럴 만한 가치가 있었어. 골목 정말 예쁘다!"
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Mi español está mejorando cada vez más, ¿no? ¡Entendí todas las indicaciones!",
+       "pron": "미 에스빠뇰 에스따 메호란도 까다 베스 마스, 노? 엔뗀디 또다스 라스 인디까시오네스!",
+       "korean": "내 스페인어 점점 더 늘고 있지? 길 안내를 전부 알아들었어!"
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¡Es verdad! La próxima vez tú vas a ser mi GPS.",
+       "pron": "에스 베르닫! 라 쁘록시마 베스 뚜 바스 아 세르 미 헤뻬에세.",
+       "korean": "진짜네! 다음번엔 네가 내 내비게이션이 되겠다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "¿Cómo llegamos a",
+       "pron": "꼬모 예가모스 아",
+       "korean": "~에 어떻게 가나요?",
+       "note": "길을 물을 때 가장 기본적인 표현. 혼자라면 '¿Cómo llego a…?'라고 합니다."
+      },
+      {
+       "foreign": "todo recto",
+       "pron": "또도 렉또",
+       "korean": "쭉 직진",
+       "note": "길 안내에서 가장 자주 듣는 말. 'Siga todo recto(쭉 가세요)'처럼 씁니다."
+      },
+      {
+       "foreign": "giren a la izquierda",
+       "pron": "히렌 아 라 이스끼에르다",
+       "korean": "왼쪽으로 꺾으세요",
+       "note": "girar(돌다)의 명령형(ustedes). 오른쪽은 'a la derecha'입니다."
+      },
+      {
+       "foreign": "para que no se pierdan",
+       "pron": "빠라 께 노 세 삐에르단",
+       "korean": "길을 잃지 않도록",
+       "note": "유형별 연습의 'para que + 접속법'. 목적을 나타내며, 뒤의 동사는 접속법(pierdan)을 씁니다."
+      },
+      {
+       "foreign": "cada vez más",
+       "pron": "까다 베스 마스",
+       "korean": "점점 더",
+       "note": "유형별 연습의 'Cada vez más' 표현. 'Está mejorando cada vez más(점점 더 나아지고 있다)'처럼 진행형과 잘 어울립니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "서연이 같은 골목을 지나갔다고 생각한 이유는?",
+       "options": [
+        "파란 화분들이 똑같아서",
+        "같은 가게가 또 보여서",
+        "같은 사람을 다시 만나서",
+        "지도에 표시되어 있어서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "로사리오 할머니가 알려 준 길은?",
+       "options": [
+        "강을 따라 오른쪽으로",
+        "분수대까지 직진한 뒤 왼쪽",
+        "광장에서 버스를 타고",
+        "다리를 건너 직진"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "강이 보인다면 어떤 상황인가요?",
+       "options": [
+        "제대로 도착한 것",
+        "반대 방향으로 간 것",
+        "목적지를 너무 지나친 것",
+        "지름길로 온 것"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🏰",
+     "title": "Episodio 3: Problemas en la Alhambra",
+     "titlePron": "에삐소디오 뜨레스: 쁘로블레마스 엔 라 알람브라",
+     "korean": "제3화 알람브라 대소동",
+     "summary": "알람브라 입장권이 매진되어 낙담한 서연과 파블로. 같은 처지의 멕시코 여행자 발레리아를 만나 함께 취소표를 기다린다.",
+     "lines": [
+      {
+       "direction": "그라나다 알람브라 입구. 매표소 앞에 '오늘 입장권 매진' 안내판이 붙어 있다."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¿Agotadas? ¡No puede ser! Hace meses que quiero ver la Alhambra.",
+       "pron": "아고따다스? 노 뿌에데 세르! 아세 메세스 께 끼에로 베르 라 알람브라.",
+       "korean": "매진이라고? 말도 안 돼! 몇 달 전부터 알람브라를 보고 싶었는데."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Lo siento mucho. Tenía que comprar las entradas por internet y se me olvidó.",
+       "pron": "로 시엔또 무초. 떼니아 께 꼼쁘라르 라스 엔뜨라다스 뽀르 인떼르넷 이 세 메 올비도.",
+       "korean": "정말 미안해. 인터넷으로 표를 샀어야 했는데 깜빡했어."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "Disculpen, ¿ustedes también se quedaron sin boletos? A mí me pasó lo mismo.",
+       "pron": "디스꿀뻰, 우스떼데스 땀비엔 세 께다론 신 볼레또스? 아 미 메 빠소 로 미스모.",
+       "korean": "실례해요, 두 분도 표를 못 구하셨어요? 저도 똑같은 일을 당했어요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Sí, estamos muy tristes. ¿Eres de México? Me encanta tu acento.",
+       "pron": "시, 에스따모스 무이 뜨리스떼스. 에레스 데 메히꼬? 메 엔깐따 뚜 아센또.",
+       "korean": "네, 너무 속상해요. 멕시코에서 왔어요? 억양이 정말 좋아요."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Sí, de Guadalajara! Soy Valeria. Oye, me dijeron que a veces venden entradas de última hora.",
+       "pron": "시, 데 과달라하라! 소이 발레리아. 오예, 메 디헤론 께 아 베세스 벤덴 엔뜨라다스 데 울띠마 오라.",
+       "korean": "네, 과달라하라에서요! 저는 발레리아예요. 있잖아요, 가끔 막판에 표를 판다고 들었어요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¿En serio? Entonces vamos a preguntar en la taquilla. No perdemos nada.",
+       "pron": "엔 세리오? 엔똔세스 바모스 아 쁘레군따르 엔 라 따끼야. 노 뻬르데모스 나다.",
+       "korean": "정말요? 그럼 매표소에 물어보자. 손해 볼 건 없잖아."
+      },
+      {
+       "direction": "매표소 창구. 직원과 이야기를 마친 파블로가 두 사람에게 돌아온다."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Dice que si esperamos hasta las cinco, a lo mejor alguien cancela su visita.",
+       "pron": "디세 께 시 에스뻬라모스 아스따 라스 신꼬, 아 로 메호르 알기엔 깐셀라 수 비시따.",
+       "korean": "다섯 시까지 기다리면 누군가 방문을 취소할 수도 있대."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "Ojalá haya tres entradas libres. Mientras tanto, ¿tomamos algo en aquel café?",
+       "pron": "오할라 아야 뜨레스 엔뜨라다스 리브레스. 미엔뜨라스 딴또, 또마모스 알고 엔 아껠 까페?",
+       "korean": "빈 표가 세 장 나오면 좋겠다. 그동안 저 카페에서 뭐 좀 마실까요?"
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Buena idea. Aunque tengamos que esperar dos horas, no me voy de aquí.",
+       "pron": "부에나 이데아. 아운께 뗑가모스 께 에스뻬라르 도스 오라스, 노 메 보이 데 아끼.",
+       "korean": "좋은 생각이에요. 두 시간을 기다려야 하더라도 저는 여기서 안 떠날 거예요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¡Chicas, buenas noticias! Acaban de cancelar un grupo y quedan entradas.",
+       "pron": "치까스, 부에나스 노띠시아스! 아까반 데 깐셀라르 운 그루뽀 이 께단 엔뜨라다스.",
+       "korean": "얘들아, 좋은 소식이야! 방금 단체 하나가 취소해서 표가 남았대."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡No manches, qué suerte! Hoy es nuestro día de suerte.",
+       "pron": "노 만체스, 께 수에르떼! 오이 에스 누에스뜨로 디아 데 수에르떼.",
+       "korean": "말도 안 돼, 운 좋다! 오늘은 우리 운수 좋은 날이네요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Valeria, si quieres, podemos visitar los palacios juntas.",
+       "pron": "발레리아, 시 끼에레스, 뽀데모스 비시따르 로스 빨라시오스 훈따스.",
+       "korean": "발레리아, 괜찮으면 궁전들 같이 둘러봐요."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Me encantaría! Viajar sola es bonito, pero con amigos es mucho mejor.",
+       "pron": "메 엔깐따리아! 비아하르 솔라 에스 보니또, 뻬로 꼰 아미고스 에스 무초 메호르.",
+       "korean": "좋아요! 혼자 여행하는 것도 좋지만 친구들이랑 하면 훨씬 좋거든요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Tenía que comprar",
+       "pron": "떼니아 께 꼼쁘라르",
+       "korean": "샀어야 했다",
+       "note": "'tener que + 동사원형'의 과거형(불완료). 해야 했는데 못 한 일을 후회할 때 자주 씁니다."
+      },
+      {
+       "foreign": "se quedaron sin boletos",
+       "pron": "세 께다론 신 볼레또스",
+       "korean": "표를 못 구했다(표가 동났다)",
+       "note": "'quedarse sin + 명사'는 '~이 떨어지다, ~ 없이 남다'. boleto는 중남미, entrada는 스페인에서 주로 쓰는 '입장권'입니다."
+      },
+      {
+       "foreign": "de última hora",
+       "pron": "데 울띠마 오라",
+       "korean": "막판의, 마지막 순간의",
+       "note": "'entradas de última hora(막판 표)', 'cambio de última hora(막판 변경)'처럼 여행에서 자주 들립니다."
+      },
+      {
+       "foreign": "Ojalá haya",
+       "pron": "오할라 아야",
+       "korean": "~이 있으면 좋겠다",
+       "note": "유형별 연습의 'Ojalá + 접속법'. haya는 hay(있다)의 접속법 형태입니다."
+      },
+      {
+       "foreign": "Acaban de cancelar",
+       "pron": "아까반 데 깐셀라르",
+       "korean": "방금 취소했다",
+       "note": "'acabar de + 동사원형'. 주어가 3인칭 복수(그들)라서 acaban으로 활용했습니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "서연이 알람브라를 보고 싶어 한 지 얼마나 되었나요?",
+       "options": [
+        "며칠",
+        "몇 주",
+        "몇 달",
+        "몇 년"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "표를 미리 사지 못한 이유는?",
+       "options": [
+        "돈이 부족해서",
+        "파블로가 인터넷 예매를 깜빡해서",
+        "예매 사이트가 고장 나서",
+        "서연이 날짜를 착각해서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "결국 표가 생긴 이유는?",
+       "options": [
+        "단체 하나가 예약을 취소해서",
+        "발레리아가 여분의 표를 갖고 있어서",
+        "직원이 특별히 표를 줘서",
+        "입장 시간이 연장되어서"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🚗",
+     "title": "Episodio 4: Una avería en el pueblo",
+     "titlePron": "에삐소디오 꾸아뜨로: 우나 아베리아 엔 엘 뿌에블로",
+     "korean": "제4화 하얀 마을에서 생긴 고장",
+     "summary": "발레리아와 함께 말라가로 향하던 중 렌터카가 산골 마을에서 멈춰 버린다. 마을 정비사 마놀로가 세 사람을 도와준다.",
+     "lines": [
+      {
+       "direction": "그라나다를 떠나 말라가로 가는 산길. 하얀 마을 근처에서 렌터카가 덜컹거리더니 속도가 뚝 떨어진다."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¿Qué ha sido ese ruido? El coche está haciendo algo muy raro.",
+       "pron": "께 아 시도 에세 루이도? 엘 꼬체 에스따 아시엔도 알고 무이 라로.",
+       "korean": "방금 그 소리 뭐야? 차가 뭔가 이상해."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Sale humo del motor! Creo que tenemos que parar ahora mismo.",
+       "pron": "살레 우모 델 모또르! 끄레오 께 떼네모스 께 빠라르 아오라 미스모.",
+       "korean": "엔진에서 연기가 나요! 지금 당장 세워야 할 것 같아요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Tranquilos. Acabo de ver un taller al entrar en el pueblo. Está muy cerca.",
+       "pron": "뜨랑낄로스. 아까보 데 베르 운 따예르 알 엔뜨라르 엔 엘 뿌에블로. 에스따 무이 세르까.",
+       "korean": "진정해. 마을에 들어올 때 정비소를 방금 봤어. 아주 가까워."
+      },
+      {
+       "direction": "마을 입구의 오래된 정비소. 기름 묻은 작업복 차림의 마놀로가 보닛을 열어 본다."
+      },
+      {
+       "speaker": "vj_manolo",
+       "foreign": "A ver... El radiador está perdiendo agua. Con este calor, es normal.",
+       "pron": "아 베르... 엘 라디아도르 에스따 뻬르디엔도 아구아. 꼰 에스떼 깔로르, 에스 노르말.",
+       "korean": "어디 보자… 라디에이터에서 물이 새고 있네요. 이 더위엔 흔한 일이에요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "¿Se puede arreglar hoy? Tenemos que llegar a Málaga esta noche.",
+       "pron": "세 뿌에데 아레글라르 오이? 떼네모스 께 예가르 아 말라가 에스따 노체.",
+       "korean": "오늘 고칠 수 있을까요? 오늘 밤에 말라가에 도착해야 하거든요."
+      },
+      {
+       "speaker": "vj_manolo",
+       "foreign": "Me parece que sí, pero necesito unas tres horas para cambiar la pieza.",
+       "pron": "메 빠레세 께 시, 뻬로 네세시또 우나스 뜨레스 오라스 빠라 깜비아르 라 삐에사.",
+       "korean": "될 것 같긴 한데, 부품을 갈려면 세 시간 정도 필요해요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¿Tres horas? Bueno, aunque sea mucho tiempo, no tenemos otra opción.",
+       "pron": "뜨레스 오라스? 부에노, 아운께 세아 무초 띠엠뽀, 노 떼네모스 오뜨라 옵시온.",
+       "korean": "세 시간이요? 뭐, 오래 걸리긴 해도 다른 방법이 없네요."
+      },
+      {
+       "speaker": "vj_manolo",
+       "foreign": "Si quieren, pueden comer en el bar de mi hermana. Hace el mejor gazpacho del pueblo.",
+       "pron": "시 끼에렌, 뿌에덴 꼬메르 엔 엘 바르 데 미 에르마나. 아세 엘 메호르 가스빠초 델 뿌에블로.",
+       "korean": "괜찮으면 제 여동생네 바에서 식사하세요. 마을에서 가스파초를 제일 잘 만들어요."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Perfecto! Me muero de hambre. ¿Cuánto nos va a costar la reparación?",
+       "pron": "뻬르펙또! 메 무에로 데 암브레. 꾸안또 노스 바 아 꼬스따르 라 레빠라시온?",
+       "korean": "딱이네요! 배고파 죽겠어요. 수리비는 얼마나 나올까요?"
+      },
+      {
+       "speaker": "vj_manolo",
+       "foreign": "Unos ciento veinte euros, con la pieza incluida. Les hago un buen precio.",
+       "pron": "우노스 시엔또 베인떼 에우로스, 꼰 라 삐에사 인끌루이다. 레스 아고 운 부엔 쁘레시오.",
+       "korean": "부품 포함해서 120유로쯤이요. 싸게 해 드릴게요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Muchas gracias, Manolo. Nos ha salvado el viaje.",
+       "pron": "무차스 그라시아스, 마놀로. 노스 아 살바도 엘 비아헤.",
+       "korean": "정말 고마워요, 마놀로 씨. 덕분에 여행을 살렸어요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¿Sabes, Pablo? Estas sorpresas también forman parte del viaje. Me gusta este pueblo.",
+       "pron": "사베스, 빠블로? 에스따스 소르쁘레사스 땀비엔 포르만 빠르떼 델 비아헤. 메 구스따 에스떼 뿌에블로.",
+       "korean": "있잖아, 파블로? 이런 뜻밖의 일도 여행의 일부야. 난 이 마을이 좋아."
+      },
+      {
+       "speaker": "vj_manolo",
+       "foreign": "Ojalá vuelvan algún día, pero con un coche en mejor estado, ¿eh?",
+       "pron": "오할라 부엘반 알군 디아, 뻬로 꼰 운 꼬체 엔 메호르 에스따도, 에?",
+       "korean": "언젠가 또 오시면 좋겠네요. 근데 그땐 상태 좋은 차로요, 알았죠?"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "está perdiendo agua",
+       "pron": "에스따 뻬르디엔도 아구아",
+       "korean": "물이 새고 있다",
+       "note": "유형별 연습의 'estar + 현재분사'. perder(잃다)는 액체가 '새다'라는 뜻으로도 씁니다."
+      },
+      {
+       "foreign": "Me parece que sí",
+       "pron": "메 빠레세 께 시",
+       "korean": "그런 것 같아요",
+       "note": "유형별 연습의 'Me parece que…'. 확실하지 않을 때 부드럽게 긍정하는 말이며, 반대는 'Me parece que no'입니다."
+      },
+      {
+       "foreign": "aunque sea mucho tiempo",
+       "pron": "아운께 세아 무초 띠엠뽀",
+       "korean": "오래 걸리더라도",
+       "note": "aunque 뒤에 접속법(sea)을 쓰면 '~하더라도'라는 양보의 뜻이 강해집니다."
+      },
+      {
+       "foreign": "Me muero de hambre",
+       "pron": "메 무에로 데 암브레",
+       "korean": "배고파 죽겠다",
+       "note": "'morirse de + 명사'는 '~해서 죽겠다'는 과장 표현. 'Me muero de sed(목말라 죽겠어)'도 많이 씁니다."
+      },
+      {
+       "foreign": "Les hago un buen precio",
+       "pron": "레스 아고 운 부엔 쁘레시오",
+       "korean": "좋은 가격에 해 드릴게요",
+       "note": "가게 주인이 깎아 줄 때 하는 말. 손님이 'Hágame un buen precio(좀 싸게 해 주세요)'라고 부탁할 수도 있습니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "차의 고장 원인은 무엇이었나요?",
+       "options": [
+        "타이어 펑크",
+        "배터리 방전",
+        "라디에이터 누수",
+        "기름 부족"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "수리에 걸리는 시간은 얼마인가요?",
+       "options": [
+        "하루",
+        "세 시간",
+        "두 시간",
+        "한 시간"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "수리비는 대략 얼마인가요?",
+       "options": [
+        "120유로",
+        "80유로",
+        "200유로",
+        "무료"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🏖️",
+     "title": "Episodio 5: Adiós en Málaga",
+     "titlePron": "에삐소디오 싱꼬: 아디오스 엔 말라가",
+     "korean": "제5화 말라가에서의 작별",
+     "summary": "여행 마지막 날 저녁, 말라가 해변에 앉은 세 사람. 파블로가 준비한 선물을 보며 지난 여행을 돌아보고 다시 만날 날을 약속한다.",
+     "lines": [
+      {
+       "direction": "해 질 무렵 말라가의 해변. 세 사람이 모래사장에 나란히 앉아 바다를 바라보고 있다."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "No puedo creer que el viaje se termine mañana. Se ha pasado volando.",
+       "pron": "노 뿌에도 끄레에르 께 엘 비아헤 세 떼르미네 마냐나. 세 아 빠사도 볼란도.",
+       "korean": "여행이 내일 끝난다니 믿기지 않아요. 시간이 쏜살같이 지나갔네요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Es verdad. Hace solo una semana que llegamos a Sevilla, y parece un mes.",
+       "pron": "에스 베르닫. 아세 솔로 우나 세마나 께 예가모스 아 세비야, 이 빠레세 운 메스.",
+       "korean": "맞아요. 세비야에 도착한 지 겨우 일주일인데 한 달은 된 것 같아요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Y tu español está cada vez mejor. Hoy pediste la cena sin mi ayuda.",
+       "pron": "이 뚜 에스빠뇰 에스따 까다 베스 메호르. 오이 뻬디스떼 라 세나 신 미 아유다.",
+       "korean": "그리고 네 스페인어 점점 좋아지고 있어. 오늘은 내 도움 없이 저녁을 주문했잖아."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Gracias a ti. Me gustaría seguir estudiando cuando vuelva a Seúl.",
+       "pron": "그라시아스 아 띠. 메 구스따리아 세기르 에스뚜디안도 꾸안도 부엘바 아 세울.",
+       "korean": "네 덕분이야. 서울에 돌아가서도 계속 공부하고 싶어."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "Si algún día vas a México, tienes que visitarme en Guadalajara.",
+       "pron": "시 알군 디아 바스 아 메히꼬, 띠에네스 께 비시따르메 엔 과달라하라.",
+       "korean": "언젠가 멕시코에 오면 과달라하라로 꼭 놀러 와야 해요."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¡Prometido! Y tú, Valeria, ¿vas a volver a España pronto?",
+       "pron": "쁘로메띠도! 이 뚜, 발레리아, 바스 아 볼베르 아 에스빠냐 쁘론또?",
+       "korean": "약속할게요! 발레리아는요, 곧 스페인에 다시 올 거예요?"
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "Creo que sí. Estoy pensando en hacer un máster en Barcelona.",
+       "pron": "끄레오 께 시. 에스또이 뻰산도 엔 아세르 운 마스떼르 엔 바르셀로나.",
+       "korean": "그럴 것 같아요. 바르셀로나에서 석사 과정을 할까 생각 중이거든요."
+      },
+      {
+       "direction": "해가 바다 너머로 지기 시작하자 파블로가 가방에서 작은 사진첩을 꺼낸다."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Tomad, os he preparado un regalo para que recordéis este viaje.",
+       "pron": "또맏, 오스 에 쁘레빠라도 운 레갈로 빠라 께 레꼬르데이스 에스떼 비아헤.",
+       "korean": "자, 이번 여행을 기억하라고 선물을 준비했어."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "¡Son nuestras fotos! El hostal de Carmen, el tablao, la avería con Manolo...",
+       "pron": "손 누에스뜨라스 포또스! 엘 오스딸 데 까르멘, 엘 따블라오, 라 아베리아 꼰 마놀로...",
+       "korean": "우리 사진이네! 카르멘 씨네 호스텔, 타블라오, 마놀로 씨네 정비소까지…"
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Y aquí estamos los tres en la Alhambra! Qué bonito recuerdo.",
+       "pron": "이 아끼 에스따모스 로스 뜨레스 엔 라 알람브라! 께 보니또 레꾸에르도.",
+       "korean": "그리고 여기 알람브라에서 셋이 같이 찍은 사진! 정말 좋은 추억이에요."
+      },
+      {
+       "speaker": "vj_pablo",
+       "foreign": "Lo mejor de un viaje no son los lugares, sino las personas que conoces.",
+       "pron": "로 메호르 데 운 비아헤 노 손 로스 루가레스, 시노 라스 뻬르소나스 께 꼬노세스.",
+       "korean": "여행에서 제일 좋은 건 장소가 아니라 그곳에서 만나는 사람들이야."
+      },
+      {
+       "speaker": "vj_seoyeon",
+       "foreign": "Tienes toda la razón. Ojalá podamos hacer otro viaje juntos muy pronto.",
+       "pron": "띠에네스 또다 라 라손. 오할라 뽀다모스 아세르 오뜨로 비아헤 훈또스 무이 쁘론또.",
+       "korean": "네 말이 백번 맞아. 머지않아 또 같이 여행할 수 있으면 좋겠다."
+      },
+      {
+       "speaker": "vj_valeria",
+       "foreign": "¡Por Andalucía y por nuestra amistad! ¡Hasta la próxima, amigos!",
+       "pron": "뽀르 안달루시아 이 뽀르 누에스뜨라 아미스딷! 아스따 라 쁘록시마, 아미고스!",
+       "korean": "안달루시아와 우리의 우정을 위하여! 다음에 또 만나요, 친구들!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Se ha pasado volando",
+       "pron": "세 아 빠사도 볼란도",
+       "korean": "시간이 쏜살같이 지나갔다",
+       "note": "'pasar volando'는 '날아가듯 지나가다'. 즐거운 시간이 금방 끝났을 때 'El tiempo pasa volando'라고도 합니다."
+      },
+      {
+       "foreign": "cada vez mejor",
+       "pron": "까다 베스 메호르",
+       "korean": "점점 더 좋아지는",
+       "note": "유형별 연습의 'Cada vez más' 변형. mejor(더 좋은), peor(더 나쁜)는 más 없이 바로 cada vez 뒤에 붙입니다."
+      },
+      {
+       "foreign": "Me gustaría seguir estudiando",
+       "pron": "메 구스따리아 세기르 에스뚜디안도",
+       "korean": "계속 공부하고 싶다",
+       "note": "'Me gustaría + 동사원형'과 'seguir + 현재분사(계속 ~하다)'를 함께 쓴 표현입니다."
+      },
+      {
+       "foreign": "Estoy pensando en",
+       "pron": "에스또이 뻰산도 엔",
+       "korean": "~할까 생각 중이다",
+       "note": "'estar + 현재분사' 진행형. 'pensar en + 동사원형'은 앞으로의 계획을 말할 때 자주 씁니다."
+      },
+      {
+       "foreign": "para que recordéis",
+       "pron": "빠라 께 레꼬르데이스",
+       "korean": "너희가 기억하도록",
+       "note": "'para que + 접속법'. recordéis는 vosotros(너희)에 대한 접속법으로, 스페인에서만 쓰는 형태입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "세비야에 도착한 지 얼마나 되었나요?",
+       "options": [
+        "사흘",
+        "일주일",
+        "보름",
+        "한 달"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "발레리아는 앞으로 무엇을 할 생각인가요?",
+       "options": [
+        "멕시코에서 취직",
+        "서울에서 어학연수",
+        "바르셀로나에서 석사 과정",
+        "말라가에서 아르바이트"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "파블로가 준비한 선물은 무엇인가요?",
+       "options": [
+        "여행 사진첩",
+        "플라멩코 공연 티켓",
+        "안달루시아 지도",
+        "부채"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "detective",
+   "title": "Los detectives de Salamanca",
+   "pron": "로스 데떽띠베스 데 살라망까",
+   "korean": "살라망카 탐정단",
+   "genre": "추리",
+   "icon": "🔍",
+   "description": "은퇴한 역사 선생님 라몬 할아버지와 열다섯 살 손녀 루시아가 살라망카 구시가지의 작은 수수께끼를 풀어 간다. 사라진 고양이부터 익명의 편지까지, 따뜻한 동네 추리극.",
+   "characters": [
+    {
+     "id": "dt_ramon",
+     "name": "Don Ramón",
+     "pron": "돈 라몬",
+     "korean": "라몬 할아버지",
+     "desc": "은퇴한 역사 선생님. 추리 소설을 좋아하는 일흔다섯 살 할아버지",
+     "icon": "👴",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "-15%",
+      "pitch": "-12Hz"
+     }
+    },
+    {
+     "id": "dt_lucia",
+     "name": "Lucía",
+     "pron": "루시아",
+     "korean": "루시아",
+     "desc": "라몬의 손녀. 호기심 많고 눈치 빠른 열다섯 살 학생",
+     "icon": "👧",
+     "voice": {
+      "voice": "es-ES-ElviraNeural",
+      "rate": "+5%",
+      "pitch": "+4Hz"
+     }
+    },
+    {
+     "id": "dt_carmen",
+     "name": "Doña Carmen",
+     "pron": "도냐 까르멘",
+     "korean": "카르멘 할머니",
+     "desc": "옆집 이웃. 주황색 고양이 비고테스의 주인",
+     "icon": "👵",
+     "voice": {
+      "voice": "es-ES-XimenaNeural",
+      "rate": "-10%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "dt_pablo",
+     "name": "Pablo",
+     "pron": "빠블로",
+     "korean": "파블로",
+     "desc": "멕시코 출신의 동네 빵집 주인. 계피빵이 자랑",
+     "icon": "🥖",
+     "voice": {
+      "voice": "es-MX-JorgeNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_marta",
+     "name": "Marta",
+     "pron": "마르따",
+     "korean": "마르타 선생님",
+     "desc": "루시아 학교의 아르헨티나 출신 미술 선생님",
+     "icon": "🎨",
+     "voice": {
+      "voice": "es-AR-ElenaNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_dani",
+     "name": "Dani",
+     "pron": "다니",
+     "korean": "다니",
+     "desc": "루시아의 같은 반 친구. 조용하고 그림을 잘 그린다",
+     "icon": "🧢",
+     "voice": {
+      "voice": "es-ES-AlvaroNeural",
+      "rate": "+10%",
+      "pitch": "+12Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🐈",
+     "title": "Episodio 1: El gato desaparecido",
+     "titlePron": "에삐소디오 우노: 엘 가또 데사빠레시도",
+     "korean": "제1화 사라진 고양이",
+     "summary": "이웃 카르멘 할머니의 고양이 비고테스가 이틀째 돌아오지 않는다. 루시아와 할아버지는 하얀 발자국을 따라 동네 빵집으로 향한다.",
+     "lines": [
+      {
+       "direction": "살라망카 구시가지의 아침. 라몬 할아버지가 신문을 읽고 있는데 손녀 루시아가 급하게 뛰어 들어온다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¡Abuelo! Acabo de hablar con doña Carmen. Bigotes ha desaparecido.",
+       "pron": "¡아부엘로! 아까보 데 아블라르 꼰 도냐 까르멘. 비고떼스 아 데사빠레시도.",
+       "korean": "할아버지! 방금 카르멘 할머니랑 얘기했는데요. 비고테스가 사라졌대요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "¿Bigotes? ¿Ese gato gordo y naranja que duerme siempre en la ventana?",
+       "pron": "¿비고떼스? ¿에세 가또 고르도 이 나랑하 께 두에르메 시엠쁘레 엔 라 벤따나?",
+       "korean": "비고테스? 늘 창가에서 자는 그 뚱뚱한 주황색 고양이 말이냐?"
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "Sí, don Ramón. Hace dos días que no vuelve a casa, y estoy muy preocupada.",
+       "pron": "시, 돈 라몬. 아세 도스 디아스 께 노 부엘베 아 까사, 이 에스또이 무이 쁘레오꾸빠다.",
+       "korean": "네, 라몬 선생님. 집에 안 돌아온 지 이틀이나 됐어요. 너무 걱정돼요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Tranquila, Carmen. Tenemos que pensar como detectives. ¿Cuándo lo vio por última vez?",
+       "pron": "뜨랑낄라, 까르멘. 떼네모스 께 뻰사르 꼬모 데떽띠베스. ¿꾸안도 로 비오 뽀르 울띠마 베스?",
+       "korean": "진정하세요, 카르멘. 탐정처럼 생각해 봐야 해요. 마지막으로 본 게 언제예요?"
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "El martes por la mañana. Estaba comiendo en el patio, como siempre.",
+       "pron": "엘 마르떼스 뽀르 라 마냐나. 에스따바 꼬미엔도 엔 엘 빠띠오, 꼬모 시엠쁘레.",
+       "korean": "화요일 아침이요. 늘 그렇듯 마당에서 밥을 먹고 있었어요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Mira, abuelo, aquí hay huellas blancas. Parecen de harina.",
+       "pron": "미라, 아부엘로, 아끼 아이 우에야스 블랑까스. 빠레센 데 아리나.",
+       "korean": "할아버지, 여기 보세요. 하얀 발자국이 있어요. 밀가루 같아요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Muy bien visto, Lucía. Creo que nuestro amigo ha ido a la panadería de Pablo.",
+       "pron": "무이 비엔 비스또, 루시아. 끄레오 께 누에스뜨로 아미고 아 이도 아 라 빠나데리아 데 빠블로.",
+       "korean": "잘 봤다, 루시아. 내 생각엔 우리 친구가 파블로네 빵집에 간 것 같구나."
+      },
+      {
+       "direction": "세 사람이 골목 끝 빵집으로 간다. 갓 구운 빵 냄새가 가득하다."
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "¡Buenos días! ¿Un gato naranja? Pues anoche oí ruidos en el almacén.",
+       "pron": "¡부에노스 디아스! ¿운 가또 나랑하? 뿌에스 아노체 오이 루이도스 엔 엘 알마센.",
+       "korean": "안녕하세요! 주황색 고양이요? 그러고 보니 어젯밤 창고에서 소리가 났어요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¿Podemos mirar? Si está ahí, seguro que está durmiendo entre los sacos.",
+       "pron": "¿뽀데모스 미라르? 시 에스따 아이, 세구로 께 에스따 두르미엔도 엔뜨레 로스 사꼬스.",
+       "korean": "봐도 돼요? 거기 있다면 분명 자루 사이에서 자고 있을 거예요."
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "¡Bigotes! ¡Ahí está, lleno de harina y durmiendo tan tranquilo!",
+       "pron": "¡비고떼스! ¡아이 에스따, 예노 데 아리나 이 두르미엔도 딴 뜨랑낄로!",
+       "korean": "비고테스! 저기 있네, 밀가루를 뒤집어쓰고 태평하게 자고 있어!"
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "Ja, ja. Creo que le gusta cada vez más el olor del pan.",
+       "pron": "하, 하. 끄레오 께 레 구스따 까다 베스 마스 엘 올로르 델 빤.",
+       "korean": "하하. 빵 냄새가 점점 더 좋아지나 봐요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Caso resuelto. Ojalá todos los misterios sean tan dulces como este.",
+       "pron": "까소 레수엘또. 오할라 또도스 로스 미스떼리오스 세안 딴 둘세스 꼬모 에스떼.",
+       "korean": "사건 해결이다. 모든 수수께끼가 이번처럼 달콤하면 좋겠구나."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Acabo de hablar con doña Carmen.",
+       "pron": "아까보 데 아블라르 꼰 도냐 까르멘.",
+       "korean": "방금 카르멘 할머니와 이야기했어요.",
+       "note": "acabar de + 동사원형은 '방금 ~했다'라는 뜻이에요. 현재형 acabo로 말해도 바로 직전에 끝난 일을 나타내요."
+      },
+      {
+       "foreign": "Hace dos días que no vuelve a casa",
+       "pron": "아세 도스 디아스 께 노 부엘베 아 까사",
+       "korean": "집에 안 돌아온 지 이틀이 됐다",
+       "note": "hace + 기간 + que + 현재형은 '~한 지 (기간)이 되었다'예요. 부정문이면 '~하지 않은 지'가 돼요."
+      },
+      {
+       "foreign": "Tenemos que pensar como detectives.",
+       "pron": "떼네모스 께 뻰사르 꼬모 데떽띠베스.",
+       "korean": "우리는 탐정처럼 생각해야 해요.",
+       "note": "tener que + 동사원형은 '~해야 한다'는 의무를 나타내요. tener를 주어에 맞게 변화시켜요(tengo, tienes, tenemos…)."
+      },
+      {
+       "foreign": "Muy bien visto",
+       "pron": "무이 비엔 비스또",
+       "korean": "잘 봤어 / 예리한걸",
+       "note": "상대가 무언가를 날카롭게 알아차렸을 때 칭찬하는 표현이에요. 'Bien visto'만 말해도 돼요."
+      },
+      {
+       "foreign": "Ojalá todos los misterios sean tan dulces como este.",
+       "pron": "오할라 또도스 로스 미스떼리오스 세안 딴 둘세스 꼬모 에스떼.",
+       "korean": "모든 수수께끼가 이번처럼 달콤하면 좋겠다.",
+       "note": "ojalá 뒤에는 접속법이 와요(son → sean). '~하면 좋겠다'라는 바람을 나타내요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "비고테스가 집에 돌아오지 않은 지 얼마나 되었나요?",
+       "options": [
+        "하루",
+        "이틀",
+        "사흘",
+        "일주일"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "루시아가 발견한 단서는 무엇인가요?",
+       "options": [
+        "고양이 털",
+        "젖은 발자국",
+        "밀가루가 묻은 하얀 발자국",
+        "빵 부스러기"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "비고테스는 어디에서 발견되었나요?",
+       "options": [
+        "빵집 창고의 자루 사이",
+        "학교 미술실",
+        "플라사 마요르",
+        "카르멘 할머니의 마당"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🥐",
+     "title": "Episodio 2: La receta perdida",
+     "titlePron": "에삐소디오 도스: 라 레세따 뻬르디다",
+     "korean": "제2화 사라진 레시피",
+     "summary": "파블로가 할머니에게 물려받은 계피빵 레시피가 서랍에서 사라졌다. 주황색 털 몇 가닥이 뜻밖의 범인을 가리킨다.",
+     "lines": [
+      {
+       "direction": "다음 날 오후, 빵집. 파블로가 서랍을 모두 열어 놓고 한숨을 쉬고 있다."
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "Don Ramón, Lucía, necesito su ayuda. La receta de mi abuela ha desaparecido.",
+       "pron": "돈 라몬, 루시아, 네세시또 수 아유다. 라 레세따 데 미 아부엘라 아 데사빠레시도.",
+       "korean": "라몬 선생님, 루시아, 도와주세요. 우리 할머니 레시피가 없어졌어요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¿La receta del pan de canela? ¡Pero si es el más famoso del barrio!",
+       "pron": "¿라 레세따 델 빤 데 까넬라? ¡뻬로 시 에스 엘 마스 파모소 델 바리오!",
+       "korean": "계피빵 레시피요? 그거 동네에서 제일 유명한 빵이잖아요!"
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "Exacto. La traje de México hace diez años y siempre la guardo en este cajón.",
+       "pron": "엑삭또. 라 뜨라헤 데 메히꼬 아세 디에스 아뇨스 이 시엠쁘레 라 구아르도 엔 에스떼 까혼.",
+       "korean": "맞아요. 10년 전에 멕시코에서 가져와서 늘 이 서랍에 보관해요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Aunque parezca un robo, no debemos acusar a nadie todavía. Busquemos pistas.",
+       "pron": "아운께 빠레스까 운 로보, 노 데베모스 아꾸사르 아 나디에 또다비아. 부스께모스 삐스따스.",
+       "korean": "도둑맞은 것처럼 보이더라도 아직 아무도 의심하면 안 돼요. 단서를 찾아봅시다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "El cajón estaba abierto, y aquí hay pelos naranjas. ¿Te suena de algo, abuelo?",
+       "pron": "엘 까혼 에스따바 아비에르또, 이 아끼 아이 뻴로스 나랑하스. ¿떼 수에나 데 알고, 아부엘로?",
+       "korean": "서랍이 열려 있었고, 여기 주황색 털이 있어요. 뭔가 떠오르지 않아요, 할아버지?"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "¡Bigotes! Me parece que nuestro amigo ha vuelto a visitar la panadería.",
+       "pron": "¡비고떼스! 메 빠레세 께 누에스뜨로 아미고 아 부엘또 아 비시따르 라 빠나데리아.",
+       "korean": "비고테스! 우리 친구가 또 빵집에 들른 것 같구나."
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "Es verdad, esta mañana entró por la ventana mientras yo estaba amasando.",
+       "pron": "에스 베르다, 에스따 마냐나 엔뜨로 뽀르 라 벤따나 미엔뜨라스 요 에스따바 아마산도.",
+       "korean": "맞아요, 오늘 아침 제가 반죽하고 있을 때 창문으로 들어왔어요."
+      },
+      {
+       "direction": "세 사람은 카르멘 할머니 집으로 간다. 비고테스가 바구니 안에서 무언가를 깔고 앉아 있다."
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "¿Un papel? Pues sí, Bigotes lleva toda la tarde durmiendo encima de algo.",
+       "pron": "¿운 빠뻴? 뿌에스 시, 비고떼스 예바 또다 라 따르데 두르미엔도 엔시마 데 알고.",
+       "korean": "종이요? 그러고 보니 비고테스가 오후 내내 뭘 깔고 자고 있더라고요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¡Aquí está la receta! Huele a mantequilla, por eso le gustaba tanto.",
+       "pron": "¡아끼 에스따 라 레세따! 우엘레 아 만떼끼야, 뽀르 에소 레 구스따바 딴또.",
+       "korean": "여기 레시피가 있어요! 버터 냄새가 나서 그렇게 좋아했나 봐요."
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "¡Gracias! Para que no vuelva a pasar, voy a hacer una copia.",
+       "pron": "¡그라시아스! 빠라 께 노 부엘바 아 빠사르, 보이 아 아세르 우나 꼬삐아.",
+       "korean": "고마워요! 다시는 이런 일이 없도록 복사본을 만들어 둘게요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Muy buena idea. Y si quiere darnos las gracias, un pan de canela no estaría mal.",
+       "pron": "무이 부에나 이데아. 이 시 끼에레 다르노스 라스 그라시아스, 운 빤 데 까넬라 노 에스따리아 말.",
+       "korean": "좋은 생각이에요. 그리고 고마우시다면 계피빵 하나 정도면 나쁘지 않겠네요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¡Abuelo! Siempre estás pensando en comer.",
+       "pron": "¡아부엘로! 시엠쁘레 에스따스 뻰산도 엔 꼬메르.",
+       "korean": "할아버지! 맨날 먹을 생각만 하시네요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Aunque parezca un robo",
+       "pron": "아운께 빠레스까 운 로보",
+       "korean": "도둑맞은 것처럼 보이더라도",
+       "note": "aunque + 접속법은 '설령 ~하더라도'라는 뜻으로, 아직 확실하지 않은 상황을 가정할 때 써요(parece → parezca)."
+      },
+      {
+       "foreign": "ha vuelto a visitar la panadería",
+       "pron": "아 부엘또 아 비시따르 라 빠나데리아",
+       "korean": "또 빵집에 들렀다",
+       "note": "volver a + 동사원형은 '다시 ~하다'예요. ha vuelto는 현재완료로 '또 ~했다'라는 느낌이에요."
+      },
+      {
+       "foreign": "estaba amasando",
+       "pron": "에스따바 아마산도",
+       "korean": "반죽하고 있었다",
+       "note": "estar + 현재분사는 '~하는 중'이에요. estar를 불완료 과거(estaba)로 바꾸면 '~하고 있었다'가 돼요."
+      },
+      {
+       "foreign": "Huele a mantequilla",
+       "pron": "우엘레 아 만떼끼야",
+       "korean": "버터 냄새가 난다",
+       "note": "oler a + 명사는 '~ 냄새가 나다'예요. oler는 불규칙 동사라서 3인칭 단수가 huele예요."
+      },
+      {
+       "foreign": "Para que no vuelva a pasar",
+       "pron": "빠라 께 노 부엘바 아 빠사르",
+       "korean": "다시는 일어나지 않도록",
+       "note": "para que + 접속법은 '~하도록'이라는 목적을 나타내요. 실수를 막겠다고 약속할 때 자주 쓰는 표현이에요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "파블로는 레시피를 언제 멕시코에서 가져왔나요?",
+       "options": [
+        "작년",
+        "5년 전",
+        "20년 전",
+        "10년 전"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "레시피는 어디에서 발견되었나요?",
+       "options": [
+        "빵집 서랍 안",
+        "비고테스가 자던 바구니 안",
+        "파블로의 앞치마 주머니",
+        "창문 밖 골목"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "비고테스가 레시피 위에서 잔 이유로 루시아가 추측한 것은?",
+       "options": [
+        "버터 냄새가 나서",
+        "종이가 따뜻해서",
+        "종이가 부드러워서",
+        "계피 냄새가 나서"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "✉️",
+     "title": "Episodio 3: La carta anónima",
+     "titlePron": "에삐소디오 뜨레스: 라 까르따 아노니마",
+     "korean": "제3화 익명의 편지",
+     "summary": "라몬 할아버지 앞으로 보낸 사람이 없는 수수께끼 편지가 도착한다. 두 사람은 편지의 지시대로 플라사 마요르의 시계 아래로 향한다.",
+     "lines": [
+      {
+       "direction": "토요일 아침, 라몬의 집. 문 아래로 하얀 봉투가 하나 밀려 들어와 있다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Abuelo, acaba de llegar una carta para ti, pero no tiene remitente.",
+       "pron": "아부엘로, 아까바 데 예가르 우나 까르따 빠라 띠, 뻬로 노 띠에네 레미뗀떼.",
+       "korean": "할아버지, 방금 할아버지 앞으로 편지가 왔는데 보낸 사람이 없어요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Léela en voz alta, por favor. Mis ojos ya no son lo que eran.",
+       "pron": "레엘라 엔 보스 알따, 뽀르 파보르. 미스 오호스 야 노 손 로 께 에란.",
+       "korean": "소리 내서 읽어 주렴. 내 눈이 예전 같지 않구나."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "«Querido detective: busca la próxima pista bajo el reloj de la Plaza Mayor.»",
+       "pron": "«께리도 데떽띠베: 부스까 라 쁘록시마 삐스따 바호 엘 렐로흐 데 라 쁠라사 마요르.»",
+       "korean": "«친애하는 탐정님께: 다음 단서는 플라사 마요르의 시계 아래에서 찾으세요.»"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "¡Qué interesante! Hace muchos años que nadie me llama así.",
+       "pron": "¡께 인떼레산떼! 아세 무초스 아뇨스 께 나디에 메 야마 아시.",
+       "korean": "흥미롭구나! 누가 나를 그렇게 불러 준 지 참 오래됐다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Mira la letra: es redonda y bonita. Creo que la ha escrito una mujer.",
+       "pron": "미라 라 레뜨라: 에스 레돈다 이 보니따. 끄레오 께 라 아 에스끄리또 우나 무헤르.",
+       "korean": "글씨 좀 보세요. 둥글고 예뻐요. 여자가 쓴 것 같아요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Puede ser. Y el papel huele un poco a canela, ¿no te parece?",
+       "pron": "뿌에데 세르. 이 엘 빠뻴 우엘레 운 뽀꼬 아 까넬라, ¿노 떼 빠레세?",
+       "korean": "그럴 수도 있지. 그리고 종이에서 계피 냄새가 살짝 나는 것 같지 않니?"
+      },
+      {
+       "direction": "두 사람이 플라사 마요르에 도착한다. 광장은 관광객들로 붐빈다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Tenemos que mirar debajo del reloj... ¡Abuelo, aquí hay otro sobre pegado!",
+       "pron": "떼네모스 께 미라르 데바호 델 렐로흐... ¡아부엘로, 아끼 아이 오뜨로 소브레 뻬가도!",
+       "korean": "시계 아래를 봐야 해요… 할아버지, 여기 봉투가 하나 더 붙어 있어요!"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Ábrelo con cuidado. Si es otra pista, no podemos perderla.",
+       "pron": "아브렐로 꼰 꾸이다도. 시 에스 오뜨라 삐스따, 노 뽀데모스 뻬르데를라.",
+       "korean": "조심해서 열어 보렴. 또 다른 단서라면 잃어버리면 안 되니까."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Solo dice: «Todavía no. Ten paciencia, detective. Nos vemos pronto.»",
+       "pron": "솔로 디세: «또다비아 노. 뗀 빠시엔시아, 데떽띠베. 노스 베모스 쁘론또.»",
+       "korean": "이것만 적혀 있어요. «아직은 아니에요. 조금만 기다리세요, 탐정님. 곧 만나요.»"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Ja, ja. Este misterio me está gustando cada vez más.",
+       "pron": "하, 하. 에스떼 미스떼리오 메 에스따 구스딴도 까다 베스 마스.",
+       "korean": "하하. 이 수수께끼가 점점 더 마음에 드는구나."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "A mí no. ¡Ojalá supiera quién está detrás de todo esto!",
+       "pron": "아 미 노. ¡오할라 수삐에라 끼엔 에스따 데뜨라스 데 또도 에스또!",
+       "korean": "저는 아니에요. 이 모든 일 뒤에 누가 있는지 알면 좋겠어요!"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Paciencia, Lucía. Un buen detective sabe esperar.",
+       "pron": "빠시엔시아, 루시아. 운 부엔 데떽띠베 사베 에스뻬라르.",
+       "korean": "참으렴, 루시아. 좋은 탐정은 기다릴 줄 안단다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "acaba de llegar una carta para ti",
+       "pron": "아까바 데 예가르 우나 까르따 빠라 띠",
+       "korean": "방금 너(할아버지) 앞으로 편지가 왔다",
+       "note": "acabar de + 동사원형(방금 ~했다). 주어 una carta가 동사 뒤에 오는 어순도 자연스러워요."
+      },
+      {
+       "foreign": "Hace muchos años que nadie me llama así.",
+       "pron": "아세 무초스 아뇨스 께 나디에 메 야마 아시.",
+       "korean": "누가 나를 그렇게 부른 지 아주 오래됐다.",
+       "note": "hace + 기간 + que … 구문이에요. 기간 자리에 muchos años(여러 해) 같은 막연한 표현도 쓸 수 있어요."
+      },
+      {
+       "foreign": "Creo que la ha escrito una mujer.",
+       "pron": "끄레오 께 라 아 에스끄리또 우나 무헤르.",
+       "korean": "여자가 쓴 것 같아요.",
+       "note": "creo que …는 '내 생각엔 ~인 것 같다'예요. la는 앞에 나온 la letra/la carta를 받는 목적격 대명사예요."
+      },
+      {
+       "foreign": "me está gustando cada vez más",
+       "pron": "메 에스따 구스딴도 까다 베스 마스",
+       "korean": "점점 더 마음에 든다",
+       "note": "cada vez más는 '점점 더'예요. estar + 현재분사와 함께 쓰면 변화가 지금 진행 중이라는 느낌이 살아나요."
+      },
+      {
+       "foreign": "¡Ojalá supiera quién está detrás de todo esto!",
+       "pron": "¡오할라 수삐에라 끼엔 에스따 데뜨라스 데 또도 에스또!",
+       "korean": "이 모든 일 뒤에 누가 있는지 알면 좋겠다!",
+       "note": "ojalá + 접속법 과거(supiera)는 지금 이루어지기 어려운 바람을 말할 때 써요. estar detrás de는 '~의 배후에 있다'예요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "첫 번째 편지에는 무엇이 빠져 있었나요?",
+       "options": [
+        "날짜",
+        "받는 사람",
+        "우표",
+        "보낸 사람"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "라몬 할아버지는 편지지에서 어떤 냄새를 맡았나요?",
+       "options": [
+        "버터",
+        "커피",
+        "계피",
+        "꽃"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "시계 아래에서 찾은 두 번째 편지의 내용은?",
+       "options": [
+        "아직은 아니니 조금만 기다리라는 내용",
+        "편지를 쓴 사람의 이름",
+        "생일 파티 초대장",
+        "사라진 그림이 있는 곳"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🖼️",
+     "title": "Episodio 4: El cuadro desaparecido",
+     "titlePron": "에삐소디오 꾸아뜨로: 엘 꾸아드로 데사빠레시도",
+     "korean": "제4화 사라진 그림",
+     "summary": "학교 미술 전시회 전날, 루시아가 할아버지를 그린 그림이 사라진다. 파란 물감과 액자 가게 영수증이 같은 반 친구 다니를 가리키는데…",
+     "lines": [
+      {
+       "direction": "금요일 오후, 루시아의 학교 미술실. 내일 열릴 전시회 준비가 한창이다."
+      },
+      {
+       "speaker": "dt_marta",
+       "foreign": "Lucía, lo siento mucho. Tu cuadro no está en la pared donde lo colgamos ayer.",
+       "pron": "루시아, 로 시엔또 무초. 뚜 꾸아드로 노 에스따 엔 라 빠레 돈데 로 꼴가모스 아예르.",
+       "korean": "루시아, 정말 미안해. 어제 걸어 둔 벽에 네 그림이 없어."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¿Mi retrato del abuelo delante de la catedral? ¡Pero si la exposición es mañana!",
+       "pron": "¿미 레뜨라또 델 아부엘로 델란떼 데 라 까떼드랄? ¡뻬로 시 라 엑스뽀시시온 에스 마냐나!",
+       "korean": "대성당 앞에 계신 할아버지 초상화요? 전시회가 내일인데요!"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Calma, hija. Profesora, ¿quién tiene la llave de esta sala?",
+       "pron": "깔마, 이하. 쁘로페소라, ¿끼엔 띠에네 라 야베 데 에스따 살라?",
+       "korean": "진정하렴, 얘야. 선생님, 이 교실 열쇠는 누가 갖고 있나요?"
+      },
+      {
+       "speaker": "dt_marta",
+       "foreign": "Solo yo y los alumnos que me están ayudando con la exposición.",
+       "pron": "솔로 요 이 로스 알룸노스 께 메 에스딴 아유단도 꼰 라 엑스뽀시시온.",
+       "korean": "저하고 전시회 준비를 도와주고 있는 학생들뿐이에요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Dani es uno de ellos. Y hoy está muy raro, no me mira a los ojos.",
+       "pron": "다니 에스 우노 데 에요스. 이 오이 에스따 무이 라로, 노 메 미라 아 로스 오호스.",
+       "korean": "다니가 그중 한 명이에요. 그리고 오늘 좀 이상해요, 제 눈을 안 봐요."
+      },
+      {
+       "direction": "그때 다니가 손가락에 파란 물감을 묻힌 채 미술실로 들어온다."
+      },
+      {
+       "speaker": "dt_dani",
+       "foreign": "Ho-hola, Lucía. ¿Qué pasa? ¿Por qué me miráis todos así?",
+       "pron": "오-올라, 루시아. ¿께 빠사? ¿뽀르 께 메 미라이스 또도스 아시?",
+       "korean": "아, 안녕, 루시아. 무슨 일이야? 왜 다들 날 그렇게 봐?"
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Dani, tienes pintura azul en los dedos. Mi cuadro tiene mucho azul...",
+       "pron": "다니, 띠에네스 삔뚜라 아술 엔 로스 데도스. 미 꾸아드로 띠에네 무초 아술...",
+       "korean": "다니, 손가락에 파란 물감이 묻었네. 내 그림에도 파란색이 많은데…"
+      },
+      {
+       "speaker": "dt_dani",
+       "foreign": "Es que acabo de terminar mi propio cuadro. Tengo que irme, lo siento.",
+       "pron": "에스 께 아까보 데 떼르미나르 미 쁘로삐오 꾸아드로. 뗑고 께 이르메, 로 시엔또.",
+       "korean": "그건 방금 내 그림을 끝내서 그래. 나 가 봐야 해, 미안."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Espera, Lucía. Se le ha caído este papel del bolsillo. Es un recibo.",
+       "pron": "에스뻬라, 루시아. 세 레 아 까이도 에스떼 빠뻴 델 볼시요. 에스 운 레시보.",
+       "korean": "기다려라, 루시아. 저 애 주머니에서 이 종이가 떨어졌구나. 영수증이야."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "«Marcos El Arco». ¿Una tienda de marcos? No entiendo nada.",
+       "pron": "«마르꼬스 엘 아르꼬». ¿우나 띠엔다 데 마르꼬스? 노 엔띠엔도 나다.",
+       "korean": "«엘 아르코 액자점». 액자 가게요? 하나도 모르겠어요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Aunque todo parece apuntar a Dani, me parece que no es un ladrón.",
+       "pron": "아운께 또도 빠레세 아뿐따르 아 다니, 메 빠레세 께 노 에스 운 라드론.",
+       "korean": "모든 게 다니를 가리키는 것 같지만, 내 생각엔 그 애는 도둑이 아닌 것 같구나."
+      },
+      {
+       "speaker": "dt_marta",
+       "foreign": "Yo también lo conozco bien. Ojalá tengáis razón y el cuadro aparezca pronto.",
+       "pron": "요 땀비엔 로 꼬노스꼬 비엔. 오할라 뗑가이스 라손 이 엘 꾸아드로 아빠레스까 쁘론또.",
+       "korean": "저도 그 애를 잘 알아요. 두 분 말씀이 맞고 그림도 빨리 나타나면 좋겠네요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "me están ayudando con la exposición",
+       "pron": "메 에스딴 아유단도 꼰 라 엑스뽀시시온",
+       "korean": "전시회 일을 도와주고 있다",
+       "note": "estar + 현재분사(ayudando)로 지금 진행 중인 일을 말해요. ayudar a alguien con algo는 '~의 …을 도와주다'예요."
+      },
+      {
+       "foreign": "acabo de terminar mi propio cuadro",
+       "pron": "아까보 데 떼르미나르 미 쁘로삐오 꾸아드로",
+       "korean": "방금 내 그림을 끝냈다",
+       "note": "acabar de + 동사원형(방금 ~했다). propio는 '자기 자신의'라는 뜻으로 소유를 강조해요."
+      },
+      {
+       "foreign": "Tengo que irme",
+       "pron": "뗑고 께 이르메",
+       "korean": "가 봐야 해요",
+       "note": "tener que + irse. 자리를 떠나야 할 때 쓰는 아주 흔한 표현이에요. 재귀대명사 me를 동사원형 뒤에 붙여요."
+      },
+      {
+       "foreign": "Aunque todo parece apuntar a Dani",
+       "pron": "아운께 또도 빠레세 아뿐따르 아 다니",
+       "korean": "모든 게 다니를 가리키는 것 같지만",
+       "note": "aunque + 직설법은 이미 사실로 인정하는 내용에 '~이지만'을 붙여요. 2화의 aunque + 접속법(가정)과 비교해 보세요."
+      },
+      {
+       "foreign": "Ojalá tengáis razón",
+       "pron": "오할라 뗑가이스 라손",
+       "korean": "두 분 말이 맞으면 좋겠어요",
+       "note": "tener razón은 '(말이) 옳다'예요. ojalá 뒤라서 접속법 tengáis(vosotros)를 써요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "루시아의 그림은 무엇을 그린 것인가요?",
+       "options": [
+        "카르멘 할머니와 고양이",
+        "대성당 앞의 할아버지",
+        "플라사 마요르의 시계",
+        "파블로의 빵집"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "다니의 손가락에는 무엇이 묻어 있었나요?",
+       "options": [
+        "밀가루",
+        "빨간 물감",
+        "파란 물감",
+        "잉크"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "다니의 주머니에서 떨어진 것은 무엇인가요?",
+       "options": [
+        "미술실 열쇠",
+        "익명의 편지",
+        "빵집 쿠폰",
+        "액자 가게 영수증"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🎂",
+     "title": "Episodio 5: La gran revelación",
+     "titlePron": "에삐소디오 싱꼬: 라 그란 레벨라시온",
+     "korean": "제5화 모든 비밀이 밝혀지다",
+     "summary": "마지막 편지를 따라 빵집에 간 라몬 할아버지를 기다리고 있던 것은 깜짝 생일 파티였다. 편지와 사라진 그림의 비밀이 모두 밝혀진다.",
+     "lines": [
+      {
+       "direction": "토요일 저녁 여섯 시. 세 번째 편지의 지시에 따라 라몬과 루시아가 불 꺼진 빵집 앞에 선다."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "La última carta decía: «A las seis, donde huele a canela». Tiene que ser aquí.",
+       "pron": "라 울띠마 까르따 데시아: «아 라스 세이스, 돈데 우엘레 아 까넬라». 띠에네 께 세르 아끼.",
+       "korean": "마지막 편지에 «여섯 시, 계피 냄새가 나는 곳»이라고 적혀 있었어요. 여기가 틀림없어요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Pero está todo oscuro. Si está cerrado, volveremos mañana.",
+       "pron": "뻬로 에스따 또도 오스꾸로. 시 에스따 세라도, 볼베레모스 마냐나.",
+       "korean": "그런데 온통 깜깜하구나. 문이 닫혀 있으면 내일 다시 오자꾸나."
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "¡Sorpresa! ¡Feliz cumpleaños, don Ramón! ¡Bienvenido a su fiesta!",
+       "pron": "¡소르쁘레사! ¡펠리스 꿈쁠레아뇨스, 돈 라몬! ¡비엔베니도 아 수 피에스따!",
+       "korean": "서프라이즈! 생신 축하드려요, 라몬 선생님! 선생님 파티에 오신 걸 환영해요!"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "¿Carmen? ¿Pablo? ¿Dani? Pero... ¿qué estáis haciendo todos aquí?",
+       "pron": "¿까르멘? ¿빠블로? ¿다니? 뻬로... ¿께 에스따이스 아시엔도 또도스 아끼?",
+       "korean": "카르멘? 파블로? 다니? 아니… 다들 여기서 뭘 하고 있는 거예요?"
+      },
+      {
+       "speaker": "dt_carmen",
+       "foreign": "Yo escribí las cartas. Me gustaría que hoy volviera a ser detective por un día.",
+       "pron": "요 에스끄리비 라스 까르따스. 메 구스따리아 께 오이 볼비에라 아 세르 데떽띠베 뽀르 운 디아.",
+       "korean": "제가 편지를 썼어요. 오늘 하루만큼은 선생님이 다시 탐정이 되셨으면 했어요."
+      },
+      {
+       "speaker": "dt_pablo",
+       "foreign": "Y yo las guardé aquí en la panadería. Por eso olían a canela.",
+       "pron": "이 요 라스 구아르데 아끼 엔 라 빠나데리아. 뽀르 에소 올리안 아 까넬라.",
+       "korean": "그리고 저는 편지를 여기 빵집에 보관했죠. 그래서 계피 냄새가 났던 거예요."
+      },
+      {
+       "direction": "다니가 천으로 덮인 커다란 액자를 들고 앞으로 나온다."
+      },
+      {
+       "speaker": "dt_dani",
+       "foreign": "Lucía, perdóname. Me llevé tu cuadro para ponerle un marco precioso.",
+       "pron": "루시아, 뻬르도나메. 메 예베 뚜 꾸아드로 빠라 뽀네를레 운 마르꼬 쁘레시오소.",
+       "korean": "루시아, 미안해. 멋진 액자를 끼우려고 네 그림을 가져갔어."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "¡Por eso tenías el recibo de la tienda de marcos! ¡Qué bonito ha quedado!",
+       "pron": "¡뽀르 에소 떼니아스 엘 레시보 데 라 띠엔다 데 마르꼬스! ¡께 보니또 아 께다도!",
+       "korean": "그래서 액자 가게 영수증을 갖고 있었구나! 정말 예쁘게 됐다!"
+      },
+      {
+       "speaker": "dt_marta",
+       "foreign": "Y mañana estará en la exposición, justo en el centro de la sala.",
+       "pron": "이 마냐나 에스따라 엔 라 엑스뽀시시온, 후스또 엔 엘 센뜨로 데 라 살라.",
+       "korean": "그리고 내일 전시회에서 전시실 한가운데에 걸릴 거예요."
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Hace setenta y cinco años que vivo en Salamanca, y nunca he tenido unos vecinos tan buenos.",
+       "pron": "아세 세뗀따 이 싱꼬 아뇨스 께 비보 엔 살라망까, 이 눙까 에 떼니도 우노스 베시노스 딴 부에노스.",
+       "korean": "살라망카에 산 지 75년이 됐지만, 이렇게 좋은 이웃들은 처음이에요."
+      },
+      {
+       "speaker": "dt_lucia",
+       "foreign": "Entonces, abuelo, ¿el gran detective no sospechaba nada?",
+       "pron": "엔똔세스, 아부엘로, ¿엘 그란 데떽띠베 노 소스뻬차바 나다?",
+       "korean": "그럼 할아버지, 위대한 탐정님께서 아무것도 눈치 못 채셨어요?"
+      },
+      {
+       "speaker": "dt_ramon",
+       "foreign": "Bueno... creo que lo sabía desde la primera carta. ¡Pero un buen detective sabe callar!",
+       "pron": "부에노... 끄레오 께 로 사비아 데스데 라 쁘리메라 까르따. ¡뻬로 운 부엔 데떽띠베 사베 까야르!",
+       "korean": "글쎄다… 첫 번째 편지 때부터 알았던 것 같구나. 하지만 좋은 탐정은 입을 다물 줄도 알지!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Tiene que ser aquí.",
+       "pron": "띠에네 께 세르 아끼.",
+       "korean": "여기가 틀림없어요.",
+       "note": "tener que는 의무뿐 아니라 '틀림없이 ~일 것이다'라는 강한 추측에도 써요."
+      },
+      {
+       "foreign": "Si está cerrado, volveremos mañana.",
+       "pron": "시 에스따 세라도, 볼베레모스 마냐나.",
+       "korean": "닫혀 있으면 내일 다시 오자.",
+       "note": "si + 현재, 미래 형태로 실제로 일어날 수 있는 조건을 말해요. volver는 여기서 '다시 오다'예요."
+      },
+      {
+       "foreign": "Me gustaría que hoy volviera a ser detective por un día.",
+       "pron": "메 구스따리아 께 오이 볼비에라 아 세르 데떽띠베 뽀르 운 디아.",
+       "korean": "오늘 하루만큼은 다시 탐정이 되셨으면 했어요.",
+       "note": "me gustaría + 동사원형은 '~하고 싶다'지만, 다른 사람이 하길 바랄 때는 me gustaría que + 접속법 과거(volviera)를 써요. volver a ser는 '다시 ~가 되다'예요."
+      },
+      {
+       "foreign": "para ponerle un marco precioso",
+       "pron": "빠라 뽀네를레 운 마르꼬 쁘레시오소",
+       "korean": "멋진 액자를 끼우려고",
+       "note": "para + 동사원형은 '~하기 위해'예요. 주어가 같을 때 쓰고, 주어가 다르면 para que + 접속법을 써요."
+      },
+      {
+       "foreign": "Hace setenta y cinco años que vivo en Salamanca",
+       "pron": "아세 세뗀따 이 싱꼬 아뇨스 께 비보 엔 살라망까",
+       "korean": "살라망카에 산 지 75년이 됐다",
+       "note": "hace + 기간 + que + 현재형은 지금까지 계속되는 일에 써요. 한국어로는 '~한 지 …가 되었다'로 옮기면 자연스러워요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "익명의 편지를 쓴 사람은 누구였나요?",
+       "options": [
+        "파블로",
+        "다니",
+        "카르멘 할머니",
+        "마르타 선생님"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "다니가 루시아의 그림을 가져간 이유는?",
+       "options": [
+        "자기 작품으로 내려고",
+        "멋진 액자를 끼워 주려고",
+        "망가진 부분을 고치려고",
+        "할아버지께 몰래 선물하려고"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "라몬 할아버지는 언제부터 비밀을 알았다고 말하나요?",
+       "options": [
+        "첫 번째 편지 때부터",
+        "플라사 마요르에서",
+        "빵집에 도착했을 때",
+        "전혀 몰랐다"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "telenovela",
+   "title": "El secreto de Las Palomas",
+   "pron": "엘 세끄레또 데 라스 빨로마스",
+   "korean": "라스 팔로마스의 비밀",
+   "genre": "텔레노벨라",
+   "icon": "🌹",
+   "description": "멕시코의 한 농장을 무대로 잃어버린 상속자, 비밀 편지, 질투에 불타는 라이벌이 등장하는 유쾌한 막장(?) 텔레노벨라입니다. '¡No puede ser!', 'Tenemos que hablar' 같은 드라마 명대사와 중남미 스페인어를 함께 익혀 보세요.",
+   "characters": [
+    {
+     "id": "tn_valentina",
+     "name": "Valentina",
+     "pron": "발렌띠나",
+     "korean": "발렌티나",
+     "desc": "농장을 관리하는 씩씩한 아가씨, 결혼을 앞둔 주인공",
+     "icon": "👰",
+     "voice": {
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "tn_diego",
+     "name": "Diego",
+     "pron": "디에고",
+     "korean": "디에고",
+     "desc": "말을 잘 다루는 수수께끼의 청년, 낡은 메달을 지니고 있다",
+     "icon": "🤠",
+     "voice": {
+      "voice": "es-MX-JorgeNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "tn_esperanza",
+     "name": "Doña Esperanza",
+     "pron": "도냐 에스뻬란사",
+     "korean": "도냐 에스페란사",
+     "desc": "농장의 주인이자 발렌티나의 대모, 20년 전 아들을 잃었다",
+     "icon": "👵",
+     "voice": {
+      "voice": "es-US-PalomaNeural",
+      "rate": "-18%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "tn_ricardo",
+     "name": "Ricardo de la Vega",
+     "pron": "리까르도 데 라 베가",
+     "korean": "리카르도",
+     "desc": "발렌티나의 약혼자, 농장 재산을 노리는 허세남",
+     "icon": "🤵",
+     "voice": {
+      "voice": "es-US-AlonsoNeural",
+      "rate": "-8%",
+      "pitch": "+2Hz"
+     }
+    },
+    {
+     "id": "tn_isabela",
+     "name": "Isabela de la Vega",
+     "pron": "이사벨라 데 라 베가",
+     "korean": "이사벨라",
+     "desc": "리카르도의 여동생, 발렌티나를 질투하는 라이벌",
+     "icon": "💅",
+     "voice": {
+      "voice": "es-CO-SalomeNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+     }
+    },
+    {
+     "id": "tn_chuy",
+     "name": "Chuy",
+     "pron": "추이",
+     "korean": "추이",
+     "desc": "수다스럽고 겁 많은 농장의 늙은 일꾼",
+     "icon": "👨‍🌾",
+     "voice": {
+      "voice": "es-CL-LorenzoNeural",
+      "rate": "-12%",
+      "pitch": "-8Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🐎",
+     "title": "Episodio 1: Un forastero en la hacienda",
+     "titlePron": "에삐소디오 우노: 운 포라스떼로 엔 라 아시엔다",
+     "korean": "제1화 농장에 온 이방인",
+     "summary": "결혼식 준비로 바쁜 라스 팔로마스 농장에 낯선 청년 디에고가 일자리를 찾아온다. 도냐 에스페란사는 그의 목에 걸린 낡은 메달을 보고 깜짝 놀란다.",
+     "lines": [
+      {
+       "direction": "멕시코 할리스코의 '라스 팔로마스' 농장. 먼지 날리는 길 끝에서 낯선 청년이 말을 끌고 나타난다."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "¡Ay, Dios mío! ¿Y usted quién es? Aquí no recibimos visitas sin avisar.",
+       "pron": "아이, 디오스 미오! 이 우스뗃 끼엔 에스? 아끼 노 레시비모스 비시따스 신 아비사르.",
+       "korean": "아이고, 세상에! 그런데 댁은 누구슈? 여긴 미리 연락 없이 오는 손님은 안 받는데."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Buenas tardes. Me llamo Diego. Me gustaría hablar con la dueña de la hacienda.",
+       "pron": "부에나스 따르데스. 메 야모 디에고. 메 구스따리아 아블라르 꼰 라 두에냐 데 라 아시엔다.",
+       "korean": "안녕하세요. 저는 디에고라고 합니다. 농장 주인분과 이야기를 나누고 싶습니다."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "La dueña es mi madrina, doña Esperanza. Yo soy Valentina. ¿En qué le puedo ayudar?",
+       "pron": "라 두에냐 에스 미 마드리나, 도냐 에스뻬란사. 요 소이 발렌띠나. 엔 께 레 뿌에도 아유다르?",
+       "korean": "주인은 제 대모님이신 도냐 에스페란사예요. 저는 발렌티나고요. 무엇을 도와드릴까요?"
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Acabo de llegar de Guadalajara. Busco trabajo; sé cuidar caballos muy bien.",
+       "pron": "아까보 데 예가르 데 구아달라하라. 부스꼬 뜨라바호; 세 꾸이다르 까바요스 무이 비엔.",
+       "korean": "과달라하라에서 막 도착했습니다. 일자리를 찾고 있어요. 말은 아주 잘 돌볼 줄 압니다."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Pues llega en buen momento. Tenemos que preparar todo para mi boda.",
+       "pron": "뿌에스 예가 엔 부엔 모멘또. 떼네모스 께 쁘레빠라르 또도 빠라 미 보다.",
+       "korean": "그럼 마침 잘 오셨네요. 제 결혼식 준비를 전부 해야 하거든요."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "¿Su boda? Ah... felicidades, señorita. Su novio es un hombre con suerte.",
+       "pron": "수 보다? 아... 펠리시다데스, 세뇨리따. 수 노비오 에스 운 옴브레 꼰 수에르떼.",
+       "korean": "결혼식이요? 아… 축하드립니다, 아가씨. 신랑분은 운이 좋은 남자네요."
+      },
+      {
+       "direction": "그때 지팡이를 짚은 도냐 에스페란사가 현관으로 나온다. 디에고의 목에 걸린 낡은 메달을 보고 그 자리에 얼어붙는다."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Muchacho, ¿de dónde sacaste esa medalla? ¡Contéstame, por favor!",
+       "pron": "무차초, 데 돈데 사까스떼 에사 메다야? 꼰떼스따메, 뽀르 파보르!",
+       "korean": "젊은이, 그 메달 어디서 났나? 대답해 보게, 어서!"
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Era de mi madre, señora. Hace veinte años que la llevo conmigo.",
+       "pron": "에라 데 미 마드레, 세뇨라. 아세 베인떼 아뇨스 께 라 예보 꼰미고.",
+       "korean": "어머니 것이었어요, 사모님. 이걸 지니고 다닌 지 20년이 됐습니다."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "¡No puede ser! Esta medalla es igualita a la de mi hijo Alejandro.",
+       "pron": "노 뿌에데 세르! 에스따 메다야 에스 이구알리따 아 라 데 미 이호 알레한드로.",
+       "korean": "말도 안 돼! 이 메달은 내 아들 알레한드로의 것과 똑같아."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "Cálmese, patrona. En México hay miles de medallas como esa.",
+       "pron": "깔메세, 빠뜨로나. 엔 메히꼬 아이 밀레스 데 메다야스 꼬모 에사.",
+       "korean": "진정하세요, 마님. 멕시코엔 저런 메달이 수천 개는 있다니까요."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Creo que el destino nos está mandando una señal, Chuy.",
+       "pron": "끄레오 께 엘 데스띠노 노스 에스따 만단도 우나 세냘, 추이.",
+       "korean": "추이, 운명이 우리에게 신호를 보내고 있는 것 같구나."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Diego, quédese con nosotros. Si trabaja bien, mañana le damos un cuarto.",
+       "pron": "디에고, 께데세 꼰 노소뜨로스. 시 뜨라바하 비엔, 마냐나 레 다모스 운 꾸아르또.",
+       "korean": "디에고 씨, 우리랑 지내요. 일을 잘하면 내일 방을 하나 내드릴게요."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Gracias, señorita Valentina. Le prometo que no se va a arrepentir.",
+       "pron": "그라시아스, 세뇨리따 발렌띠나. 레 쁘로메또 께 노 세 바 아 아레뻰띠르.",
+       "korean": "감사합니다, 발렌티나 아가씨. 후회하지 않으시게 하겠다고 약속드려요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "¡No puede ser!",
+       "pron": "노 뿌에데 세르!",
+       "korean": "말도 안 돼! / 그럴 리가!",
+       "note": "텔레노벨라에서 충격적인 비밀이 밝혀질 때 빠지지 않는 대사입니다. 일상에서도 믿기 힘든 소식을 들었을 때 그대로 씁니다."
+      },
+      {
+       "foreign": "Me gustaría hablar con la dueña",
+       "pron": "메 구스따리아 아블라르 꼰 라 두에냐",
+       "korean": "주인분과 이야기하고 싶습니다",
+       "note": "유형 'Me gustaría + 동사원형'. Quiero보다 정중한 희망 표현이라 처음 보는 사람에게 부탁할 때 좋습니다."
+      },
+      {
+       "foreign": "Acabo de llegar",
+       "pron": "아까보 데 예가르",
+       "korean": "방금 도착했어요",
+       "note": "유형 'Acabar de + 동사원형'은 '방금 ~했다'라는 뜻입니다. 과거형을 쓰지 않아도 현재형 acabo만으로 '막 ~했다'가 됩니다."
+      },
+      {
+       "foreign": "Hace veinte años que la llevo conmigo",
+       "pron": "아세 베인떼 아뇨스 께 라 예보 꼰미고",
+       "korean": "그걸 지닌 지 20년 됐어요",
+       "note": "유형 'Hace + 기간 + que + 현재형'은 '~한 지 (기간)이 되었다'입니다. 지금도 계속되는 일이므로 동사는 현재형을 씁니다."
+      },
+      {
+       "foreign": "Tenemos que preparar",
+       "pron": "떼네모스 께 쁘레빠라르",
+       "korean": "준비해야 해요",
+       "note": "유형 'Tener que + 동사원형'(~해야 한다). 주어에 따라 tengo/tienes/tenemos로 바뀝니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "디에고는 어디에서 왔나요?",
+       "options": [
+        "몬테레이",
+        "과달라하라",
+        "멕시코시티",
+        "칸쿤"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "발렌티나에게 도냐 에스페란사는 어떤 사람인가요?",
+       "options": [
+        "대모",
+        "어머니",
+        "이모",
+        "할머니"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "도냐 에스페란사가 깜짝 놀란 이유는 무엇인가요?",
+       "options": [
+        "디에고가 말을 잘 다뤄서",
+        "결혼식이 연기되어서",
+        "추이가 손님을 함부로 들여서",
+        "디에고의 메달이 아들 알레한드로의 것과 똑같아서"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "✉️",
+     "title": "Episodio 2: La carta secreta",
+     "titlePron": "에삐소디오 도스: 라 까르따 세끄레따",
+     "korean": "제2화 비밀 편지",
+     "summary": "도냐 에스페란사와 추이는 다락방에서 사라진 아들 알레한드로의 편지를 찾아낸다. 그런데 이를 엿들은 이사벨라가 편지를 몰래 가로채 오빠 리카르도에게 알린다.",
+     "lines": [
+      {
+       "direction": "그날 밤, 농장의 다락방. 추이와 도냐 에스페란사가 촛불을 들고 낡은 상자들을 뒤지고 있다."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Chuy, estoy buscando la carta que mi hijo me escribió antes de desaparecer.",
+       "pron": "추이, 에스또이 부스깐도 라 까르따 께 미 이호 메 에스끄리비오 안떼스 데 데사빠레세르.",
+       "korean": "추이, 난 내 아들이 사라지기 전에 써 준 편지를 찾고 있어."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "Patrona, aquí hay puro polvo y arañas. ¡Ay, una me acaba de picar!",
+       "pron": "빠뜨로나, 아끼 아이 뿌로 뽈보 이 아라냐스. 아이, 우나 메 아까바 데 삐까르!",
+       "korean": "마님, 여긴 온통 먼지랑 거미뿐이에요. 아야, 방금 한 마리가 물었어요!"
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "No seas exagerado. Mira, ¡esta caja tiene el nombre de Alejandro!",
+       "pron": "노 세아스 엑사헤라도. 미라, 에스따 까하 띠에네 엘 놈브레 데 알레한드로!",
+       "korean": "호들갑 떨지 마. 봐, 이 상자에 알레한드로 이름이 적혀 있어!"
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "Aquí hay un sobre amarillo. Dice: «Para mi madre, solo si no vuelvo».",
+       "pron": "아끼 아이 운 소브레 아마리요. 디세: «빠라 미 마드레, 솔로 시 노 부엘보».",
+       "korean": "여기 누런 봉투가 있어요. '어머니께, 제가 돌아오지 못할 때만'이라고 쓰여 있네요."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "«Mamá, tuve un hijo en Guadalajara y le dejé mi medalla para que algún día lo encuentres.»",
+       "pron": "«마마, 뚜베 운 이호 엔 구아달라하라 이 레 데헤 미 메다야 빠라 께 알군 디아 로 엔꾸엔뜨레스.»",
+       "korean": "'어머니, 저는 과달라하라에서 아들을 얻었어요. 언젠가 어머니가 그 애를 찾으실 수 있도록 제 메달을 남겨 두었습니다.'"
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "¡Santo cielo! Entonces el muchacho de los caballos es su nieto.",
+       "pron": "산또 시엘로! 엔똔세스 엘 무차초 데 로스 까바요스 에스 수 니에또.",
+       "korean": "맙소사! 그럼 말 돌보는 그 청년이 마님의 손자란 말이에요?"
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Ojalá sea verdad, Chuy. Mañana mismo se lo voy a decir a todos.",
+       "pron": "오할라 세아 베르닫, 추이. 마냐나 미스모 세 로 보이 아 데시르 아 또도스.",
+       "korean": "제발 사실이면 좋겠구나, 추이. 내일 당장 모두에게 알리겠어."
+      },
+      {
+       "direction": "두 사람이 계단을 내려가자, 문 뒤에 숨어 있던 이사벨라가 살금살금 들어와 편지를 집어 들고 휴대폰을 꺼낸다."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "¿El caballerango es el nieto? Si esto se sabe, mi hermano pierde la herencia.",
+       "pron": "엘 까바야랑고 에스 엘 니에또? 시 에스또 세 사베, 미 에르마노 삐에르데 라 에렌시아.",
+       "korean": "마부가 손자라고? 이게 알려지면 우리 오빠는 유산을 놓치게 돼."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "¿Ricardo? Tenemos que hablar. Te lo juro, es una emergencia.",
+       "pron": "리까르도? 떼네모스 께 아블라르. 떼 로 후로, 에스 우나 에메르헨시아.",
+       "korean": "리카르도 오빠? 우리 얘기 좀 해. 맹세코 비상사태야."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "Isabela, estoy probándome el traje de novio. ¿Qué pasa ahora?",
+       "pron": "이사벨라, 에스또이 쁘로반도메 엘 뜨라헤 데 노비오. 께 빠사 아오라?",
+       "korean": "이사벨라, 나 지금 신랑 예복 입어 보는 중이야. 또 무슨 일인데?"
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Acabo de encontrar una carta que puede arruinar tu boda con Valentina.",
+       "pron": "아까보 데 엔꼰뜨라르 우나 까르따 께 뿌에데 아루이나르 뚜 보다 꼰 발렌띠나.",
+       "korean": "방금 오빠랑 발렌티나 결혼을 망칠 수 있는 편지를 찾았어."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "¡Escóndela! Aunque sea verdad, nadie debe leerla antes del sábado.",
+       "pron": "에스꼰델라! 아운께 세아 베르닫, 나디에 데베 레에를라 안떼스 델 사바도.",
+       "korean": "숨겨! 그게 사실이라 해도 토요일 전까지는 아무도 읽으면 안 돼."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Tenemos que hablar",
+       "pron": "떼네모스 께 아블라르",
+       "korean": "우리 얘기 좀 해",
+       "note": "텔레노벨라의 단골 대사로, 심각한 이야기를 꺼내기 직전에 씁니다. 연인이나 가족이 이 말을 하면 보통 긴장하게 되죠. 'Tener que + 동사원형' 유형입니다."
+      },
+      {
+       "foreign": "Te lo juro",
+       "pron": "떼 로 후로",
+       "korean": "맹세해 / 진짜야",
+       "note": "jurar(맹세하다)에서 온 말로, 내 말이 사실임을 강조할 때 씁니다. 멕시코 드라마에서 눈물과 함께 자주 등장합니다."
+      },
+      {
+       "foreign": "¡Santo cielo!",
+       "pron": "산또 시엘로!",
+       "korean": "맙소사! / 세상에!",
+       "note": "직역하면 '거룩한 하늘이여!'. 깜짝 놀랐을 때 쓰는 감탄사로, 조금 옛스럽고 극적인 느낌이 있어 어르신 캐릭터에게 잘 어울립니다."
+      },
+      {
+       "foreign": "Ojalá sea verdad",
+       "pron": "오할라 세아 베르닫",
+       "korean": "사실이면 좋겠다",
+       "note": "유형 'Ojalá + 접속법'. ojalá 뒤에는 접속법(sea)이 와서 간절한 바람을 나타냅니다."
+      },
+      {
+       "foreign": "Aunque sea verdad",
+       "pron": "아운께 세아 베르닫",
+       "korean": "사실이라 하더라도",
+       "note": "유형 'Aunque …'. 뒤에 접속법(sea)을 쓰면 '설령 ~라 해도'라는 가정의 뉘앙스가 됩니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "다락방에서 찾은 편지는 누가 쓴 것인가요?",
+       "options": [
+        "알레한드로",
+        "추이",
+        "리카르도",
+        "디에고의 어머니"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "편지에 따르면 알레한드로는 메달을 누구에게 남겼나요?",
+       "options": [
+        "아내",
+        "어머니",
+        "과달라하라에서 얻은 아들",
+        "친구"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "편지 이야기를 들은 리카르도는 이사벨라에게 무엇을 하라고 했나요?",
+       "options": [
+        "에스페란사에게 돌려주라고",
+        "디에고에게 보여 주라고",
+        "태워 버리라고",
+        "숨기라고"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "💔",
+     "title": "Episodio 3: Celos y mentiras",
+     "titlePron": "에삐소디오 뜨레스: 셀로스 이 멘띠라스",
+     "korean": "제3화 질투와 거짓말",
+     "summary": "결혼식을 앞두고 점점 불안해지는 발렌티나는 디에고와 마음을 나눈다. 질투에 불타는 리카르도와, 디에고에 대한 거짓 소문을 퍼뜨리는 이사벨라가 끼어든다.",
+     "lines": [
+      {
+       "direction": "결혼식 이틀 전 아침, 마구간. 디에고가 말을 손질하고 있고, 발렌티나가 커피 두 잔을 들고 들어온다."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Le traje café de olla. Hace tres semanas que trabaja aquí y nunca descansa.",
+       "pron": "레 뜨라헤 까페 데 오야. 아세 뜨레스 세마나스 께 뜨라바하 아끼 이 눈까 데스깐사.",
+       "korean": "카페 데 오야 가져왔어요. 여기서 일한 지 3주나 됐는데 한 번도 안 쉬시네요."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Gracias. Me parece que usted tampoco duerme mucho últimamente.",
+       "pron": "그라시아스. 메 빠레세 께 우스뗃 땀뽀꼬 두에르메 무초 울띠마멘떼.",
+       "korean": "고마워요. 제가 보기엔 아가씨도 요즘 잠을 잘 못 주무시는 것 같은데요."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Es la boda... Cada vez estoy más nerviosa, y no sé por qué.",
+       "pron": "에스 라 보다... 까다 베스 에스또이 마스 네르비오사, 이 노 세 뽀르 께.",
+       "korean": "결혼식 때문이에요… 점점 더 긴장되는데, 왜 그런지 모르겠어요."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Si no está segura, todavía tiene tiempo para pensarlo bien.",
+       "pron": "시 노 에스따 세구라, 또다비아 띠에네 띠엠뽀 빠라 뻰사를로 비엔.",
+       "korean": "확신이 없다면, 아직 잘 생각해 볼 시간이 있어요."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "¿Qué hace mi prometida sola con el caballerango? ¡Esto es un escándalo!",
+       "pron": "께 아세 미 쁘로메띠다 솔라 꼰 엘 까바야랑고? 에스또 에스 운 에스깐달로!",
+       "korean": "내 약혼녀가 마부랑 단둘이 뭘 하는 거지? 이건 스캔들이야!"
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Ricardo, no seas celoso. Solo estamos tomando un café.",
+       "pron": "리까르도, 노 세아스 셀로소. 솔로 에스따모스 또만도 운 까페.",
+       "korean": "리카르도, 질투하지 마. 우린 그냥 커피 마시고 있는 거야."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "Tú, muchacho, aléjate de ella. Ella va a ser mi esposa, ¿entendiste?",
+       "pron": "뚜, 무차초, 알레하떼 데 에야. 에야 바 아 세르 미 에스뽀사, 엔뗀디스떼?",
+       "korean": "이봐, 젊은이, 그녀한테서 떨어져. 곧 내 아내가 될 사람이야, 알아들었어?"
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Con todo respeto, don Ricardo, la señorita puede hablar con quien quiera.",
+       "pron": "꼰 또도 레스뻬또, 돈 리까르도, 라 세뇨리따 뿌에데 아블라르 꼰 끼엔 끼에라.",
+       "korean": "외람된 말씀이지만, 리카르도 씨, 아가씨는 누구와든 원하는 사람과 이야기할 수 있습니다."
+      },
+      {
+       "direction": "리카르도가 씩씩대며 나가자, 이사벨라가 달콤한 미소를 지으며 발렌티나에게 다가온다."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Valentina, querida, ¿no te parece raro ese forastero? Llegó de la nada.",
+       "pron": "발렌띠나, 께리다, 노 떼 빠레세 라로 에세 포라스떼로? 예고 데 라 나다.",
+       "korean": "발렌티나, 자기야, 저 떠돌이 좀 이상하지 않아? 갑자기 어디선가 나타났잖아."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "A mí me parece un hombre honesto. Mi madrina lo quiere mucho.",
+       "pron": "아 미 메 빠레세 운 옴브레 오네스또. 미 마드리나 로 끼에레 무초.",
+       "korean": "내가 보기엔 정직한 사람 같아. 대모님도 그를 무척 아끼셔."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Dicen que solo vino para quedarse con el dinero de doña Esperanza.",
+       "pron": "디센 께 솔로 비노 빠라 께다르세 꼰 엘 디네로 데 도냐 에스뻬란사.",
+       "korean": "사람들이 그러는데, 도냐 에스페란사의 돈을 차지하려고 온 거래."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "¡No lo puedo creer! Isabela, no vuelvas a decir mentiras sobre Diego.",
+       "pron": "노 로 뿌에도 끄레에르! 이사벨라, 노 부엘바스 아 데시르 멘띠라스 소브레 디에고.",
+       "korean": "믿을 수가 없네! 이사벨라, 다시는 디에고에 대해 거짓말하지 마."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Ay, Valentina... cada vez me caes peor. Esa hacienda va a ser nuestra.",
+       "pron": "아이, 발렌띠나... 까다 베스 메 까에스 뻬오르. 에사 아시엔다 바 아 세르 누에스뜨라.",
+       "korean": "아, 발렌티나… 넌 갈수록 더 밉상이야. 저 농장은 우리 것이 될 거라고."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Cada vez estoy más nerviosa",
+       "pron": "까다 베스 에스또이 마스 네르비오사",
+       "korean": "점점 더 긴장돼요",
+       "note": "유형 'Cada vez más …'(점점 더 ~). 'cada vez + 동사 + más + 형용사' 순서로도 자주 씁니다. 반대는 cada vez menos(점점 덜)입니다."
+      },
+      {
+       "foreign": "Me parece que",
+       "pron": "메 빠레세 께",
+       "korean": "~인 것 같아요",
+       "note": "유형 'Creo que / Me parece que …'. 자기 의견을 부드럽게 말할 때 씁니다. ¿No te parece…?처럼 상대의 의견을 물을 때도 쓰입니다."
+      },
+      {
+       "foreign": "¡Esto es un escándalo!",
+       "pron": "에스또 에스 운 에스깐달로!",
+       "korean": "이건 스캔들이야! / 말도 안 되는 일이야!",
+       "note": "텔레노벨라 악역이 과장되게 화낼 때 단골로 나오는 말입니다. 실제로는 소란스럽거나 어이없는 상황에 농담처럼 쓰기도 합니다."
+      },
+      {
+       "foreign": "¡No lo puedo creer!",
+       "pron": "노 로 뿌에도 끄레에르!",
+       "korean": "믿을 수가 없어!",
+       "note": "충격·분노·기쁨 모두에 쓰는 감탄 표현입니다. ¡No puede ser!와 함께 드라마에서 가장 자주 들리는 리액션입니다."
+      },
+      {
+       "foreign": "Con todo respeto",
+       "pron": "꼰 또도 레스뻬또",
+       "korean": "외람된 말씀이지만 / 실례지만",
+       "note": "윗사람이나 상대에게 반대 의견을 말하기 전에 붙이는 정중한 쿠션어입니다. 'Con todo respeto, pero…'처럼 뒤에 반론이 이어집니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "디에고가 농장에서 일한 지 얼마나 되었나요?",
+       "options": [
+        "1주",
+        "2주",
+        "3주",
+        "한 달"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "리카르도가 화를 낸 이유는 무엇인가요?",
+       "options": [
+        "발렌티나가 디에고와 단둘이 있어서",
+        "커피가 식어서",
+        "말이 도망가서",
+        "결혼식이 취소되어서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "이사벨라는 디에고에 대해 어떤 거짓말을 했나요?",
+       "options": [
+        "말 도둑이라고",
+        "이미 결혼했다고",
+        "과달라하라에서 쫓겨났다고",
+        "에스페란사의 돈을 노리고 왔다고"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "💒",
+     "title": "Episodio 4: ¡Detengan la boda!",
+     "titlePron": "에삐소디오 꾸아뜨로: 데뗑간 라 보다!",
+     "korean": "제4화 결혼식을 멈춰라!",
+     "summary": "드디어 결혼식 날, 발렌티나는 망설이고 리카르도는 서두른다. 신부가 대답하려는 순간 디에고가 숨겨졌던 편지를 들고 성당에 뛰어든다.",
+     "lines": [
+      {
+       "direction": "토요일 정오, 농장의 작은 성당. 꽃으로 장식된 제단 앞에 발렌티나와 리카르도가 서 있다."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "Por fin, mi amor. En unos minutos vas a ser la señora de la Vega.",
+       "pron": "뽀르 핀, 미 아모르. 엔 우노스 미누또스 바스 아 세르 라 세뇨라 데 라 베가.",
+       "korean": "드디어야, 자기. 몇 분 후면 당신은 데 라 베가 부인이 되는 거야."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "Ricardo, aunque todos están esperando, me gustaría hablar contigo un momento.",
+       "pron": "리까르도, 아운께 또도스 에스딴 에스뻬란도, 메 구스따리아 아블라르 꼰띠고 운 모멘또.",
+       "korean": "리카르도, 다들 기다리고 있긴 하지만, 잠깐 너랑 얘기하고 싶어."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "¿Ahora? No, no, no. Primero la boda, y después hablamos de lo que quieras.",
+       "pron": "아오라? 노, 노, 노. 쁘리메로 라 보다, 이 데스뿌에스 아블라모스 데 로 께 끼에라스.",
+       "korean": "지금? 안 돼, 안 돼. 결혼식 먼저 하고, 그다음에 뭐든 얘기하자."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Sí, Valentina. ¡Que empiece la ceremonia ya!",
+       "pron": "시, 발렌띠나. 께 엠삐에세 라 세레모니아 야!",
+       "korean": "그래, 발렌티나. 어서 식을 시작하자고!"
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Chuy, ¿dónde está Diego? Ojalá llegue a tiempo.",
+       "pron": "추이, 돈데 에스따 디에고? 오할라 예게 아 띠엠뽀.",
+       "korean": "추이, 디에고는 어디 있지? 제때 와야 할 텐데."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "Está buscando la carta en el cuarto de la señorita Isabela, patrona.",
+       "pron": "에스따 부스깐도 라 까르따 엔 엘 꾸아르또 데 라 세뇨리따 이사벨라, 빠뜨로나.",
+       "korean": "이사벨라 아가씨 방에서 편지를 찾고 있어요, 마님."
+      },
+      {
+       "direction": "신부가 대답하려는 순간, 성당 문이 활짝 열리고 흙투성이가 된 디에고가 편지를 높이 든 채 뛰어 들어온다."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "¡Detengan la boda! ¡Esta boda no puede continuar!",
+       "pron": "데뗑간 라 보다! 에스따 보다 노 뿌에데 꼰띠누아르!",
+       "korean": "결혼식을 멈추세요! 이 결혼식은 계속될 수 없습니다!"
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "¿Otra vez tú? ¡Seguridad! ¡Saquen a este hombre de aquí!",
+       "pron": "오뜨라 베스 뚜? 세구리닫! 사껜 아 에스떼 옴브레 데 아끼!",
+       "korean": "또 너야? 경비! 이 남자를 당장 끌어내!"
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Aquí tengo la carta que ustedes escondieron. Doña Esperanza, léala, por favor.",
+       "pron": "아끼 뗑고 라 까르따 께 우스떼데스 에스꼰디에론. 도냐 에스뻬란사, 레알라, 뽀르 파보르.",
+       "korean": "여기 당신들이 숨긴 편지가 있습니다. 도냐 에스페란사, 이걸 읽어 주세요."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "¡Es la letra de mi Alejandro! Diego... tú eres mi nieto.",
+       "pron": "에스 라 레뜨라 데 미 알레한드로! 디에고... 뚜 에레스 미 니에또.",
+       "korean": "우리 알레한드로의 글씨야! 디에고… 네가 내 손자로구나."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "¡No puede ser! ¡Yo la escondí debajo del colchón!",
+       "pron": "노 뿌에데 세르! 요 라 에스꼰디 데바호 델 꼴촌!",
+       "korean": "말도 안 돼! 내가 분명히 매트리스 밑에 숨겼는데!"
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "¡Ay, Dios mío! ¡Esto es mejor que la telenovela de las nueve!",
+       "pron": "아이, 디오스 미오! 에스또 에스 메호르 께 라 뗄레노벨라 데 라스 누에베!",
+       "korean": "아이고, 세상에! 이거 밤 9시 드라마보다 더 재밌네!"
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "¿Ustedes sabían todo? Ricardo, creo que ya no hay boda.",
+       "pron": "우스떼데스 사비안 또도? 리까르도, 끄레오 께 야 노 아이 보다.",
+       "korean": "너희 다 알고 있었던 거야? 리카르도, 아무래도 결혼식은 없던 일로 해야겠어."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "¡Detengan la boda!",
+       "pron": "데뗑간 라 보다!",
+       "korean": "결혼식을 멈추세요!",
+       "note": "텔레노벨라 최고의 명장면 대사! detener(멈추다)의 ustedes 명령형입니다. 중남미에서는 여러 사람에게 말할 때 vosotros 대신 ustedes를 씁니다."
+      },
+      {
+       "foreign": "Ojalá llegue a tiempo",
+       "pron": "오할라 예게 아 띠엠뽀",
+       "korean": "제때 도착하면 좋겠는데",
+       "note": "유형 'Ojalá + 접속법'. llegar의 접속법 llegue를 씁니다. a tiempo는 '제시간에'라는 뜻입니다."
+      },
+      {
+       "foreign": "me gustaría hablar contigo",
+       "pron": "메 구스따리아 아블라르 꼰띠고",
+       "korean": "너랑 이야기하고 싶어",
+       "note": "유형 'Me gustaría + 동사원형'. 심각한 대화를 정중하게 청할 때 씁니다. con + tú는 contigo로 바뀝니다."
+      },
+      {
+       "foreign": "¿Otra vez tú?",
+       "pron": "오뜨라 베스 뚜?",
+       "korean": "또 너야?",
+       "note": "귀찮은 사람이 다시 나타났을 때 쓰는 말입니다. otra vez는 '또, 다시'로, 'volver a + 동사원형'과 비슷한 뜻입니다."
+      },
+      {
+       "foreign": "creo que ya no hay boda",
+       "pron": "끄레오 께 야 노 아이 보다",
+       "korean": "결혼식은 없던 일인 것 같아",
+       "note": "유형 'Creo que …'. ya no는 '더 이상 ~않다'라는 뜻으로, 상황이 바뀌었음을 나타냅니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "추이에 따르면 디에고는 결혼식 직전에 어디에 있었나요?",
+       "options": [
+        "성당 뒤뜰",
+        "이사벨라의 방",
+        "다락방",
+        "마구간"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "이사벨라는 편지를 어디에 숨겼다고 말했나요?",
+       "options": [
+        "금고 안",
+        "성당 제단 밑",
+        "말 안장 속",
+        "매트리스 밑"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "편지를 읽은 도냐 에스페란사가 알게 된 사실은 무엇인가요?",
+       "options": [
+        "디에고가 자신의 손자라는 것",
+        "리카르도가 자신의 손자라는 것",
+        "발렌티나가 자신의 딸이라는 것",
+        "추이가 편지를 썼다는 것"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🌹",
+     "title": "Episodio 5: Un final feliz",
+     "titlePron": "에삐소디오 싱꼬: 운 피날 펠리스",
+     "korean": "제5화 해피 엔딩",
+     "summary": "한 달 뒤, 농장에서 디에고의 귀향을 축하하는 파티가 열린다. 벌로 마구간 청소를 하는 리카르도 남매 앞에서 디에고는 발렌티나에게 청혼한다.",
+     "lines": [
+      {
+       "direction": "한 달 후, 농장 마당. 마리아치 음악이 울리고 마을 사람들이 모두 모여 축하 파티를 즐기고 있다."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Hace treinta años que no veía esta hacienda tan llena de alegría.",
+       "pron": "아세 뜨레인따 아뇨스 께 노 베이아 에스따 아시엔다 딴 예나 데 알레그리아.",
+       "korean": "이 농장이 이렇게 기쁨으로 가득한 걸 본 지 30년 만이구나."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "Y todo gracias a usted, joven patrón. ¡Perdón, todavía no me acostumbro!",
+       "pron": "이 또도 그라시아스 아 우스뗃, 호벤 빠뜨론. 뻬르돈, 또다비아 노 메 아꼬스뚬브로!",
+       "korean": "이게 다 도련님 덕분이에요. 아이쿠, 죄송해요. 아직도 호칭이 입에 안 붙네요!"
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Chuy, para usted sigo siendo Diego. Y nada de «patrón», por favor.",
+       "pron": "추이, 빠라 우스뗃 시고 시엔도 디에고. 이 나다 데 «빠뜨론», 뽀르 파보르.",
+       "korean": "추이 아저씨, 아저씨한텐 전 여전히 디에고예요. '도련님'은 제발 그만하세요."
+      },
+      {
+       "speaker": "tn_ricardo",
+       "foreign": "Doña Esperanza, perdónenos. Estamos limpiando los establos todos los días.",
+       "pron": "도냐 에스뻬란사, 뻬르도네노스. 에스따모스 림삐안도 로스 에스따블로스 또도스 로스 디아스.",
+       "korean": "도냐 에스페란사, 저희를 용서해 주세요. 매일 마구간 청소를 하고 있습니다."
+      },
+      {
+       "speaker": "tn_isabela",
+       "foreign": "Mis uñas están arruinadas... pero aprendí la lección. No vuelvo a mentir nunca más.",
+       "pron": "미스 우냐스 에스딴 아루이나다스... 뻬로 아쁘렌디 라 렉시온. 노 부엘보 아 멘띠르 눈까 마스.",
+       "korean": "내 손톱이 엉망이 됐어요… 하지만 교훈을 얻었어요. 다시는 거짓말 안 할게요."
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Bueno, si siguen trabajando así, un día los voy a perdonar.",
+       "pron": "부에노, 시 시겐 뜨라바한도 아시, 운 디아 로스 보이 아 뻬르도나르.",
+       "korean": "좋아, 계속 이렇게 일하면 언젠가는 용서해 주지."
+      },
+      {
+       "direction": "디에고가 발렌티나의 손을 잡고 마당 한가운데로 데려간다. 음악이 멈추고 모두가 숨을 죽인다."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Valentina, tenemos que hablar. Pero esta vez es una buena noticia.",
+       "pron": "발렌띠나, 떼네모스 께 아블라르. 뻬로 에스따 베스 에스 우나 부에나 노띠시아.",
+       "korean": "발렌티나, 우리 얘기 좀 해요. 그런데 이번엔 좋은 소식이에요."
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "¡Ay, Diego! Cada vez que dices eso, mi corazón se pone a temblar.",
+       "pron": "아이, 디에고! 까다 베스 께 디세스 에소, 미 꼬라손 세 뽀네 아 뗌블라르.",
+       "korean": "아, 디에고! 당신이 그 말을 할 때마다 내 심장이 떨리기 시작한다고요."
+      },
+      {
+       "speaker": "tn_diego",
+       "foreign": "Desde el primer día te quiero. ¿Te gustaría casarte conmigo?",
+       "pron": "데스데 엘 쁘리메르 디아 떼 끼에로. 떼 구스따리아 까사르떼 꼰미고?",
+       "korean": "첫날부터 당신을 사랑했어요. 나와 결혼해 줄래요?"
+      },
+      {
+       "speaker": "tn_valentina",
+       "foreign": "¡Sí, mil veces sí! Te lo juro, esta vez nadie va a detener la boda.",
+       "pron": "시, 밀 베세스 시! 떼 로 후로, 에스따 베스 나디에 바 아 데떼네르 라 보다.",
+       "korean": "네, 천 번이라도 네! 맹세해요, 이번엔 아무도 결혼식을 막지 못할 거예요."
+      },
+      {
+       "speaker": "tn_chuy",
+       "foreign": "¡Que viva el amor! ¡Mariachis, toquen otra vez!",
+       "pron": "께 비바 엘 아모르! 마리아치스, 또껜 오뜨라 베스!",
+       "korean": "사랑이여 영원하라! 마리아치 여러분, 다시 연주해 주세요!"
+      },
+      {
+       "speaker": "tn_esperanza",
+       "foreign": "Ojalá sean muy felices, hijos. ¡Esta sí es una telenovela con final feliz!",
+       "pron": "오할라 세안 무이 펠리세스, 이호스. 에스따 시 에스 우나 뗄레노벨라 꼰 피날 펠리스!",
+       "korean": "얘들아, 부디 행복하거라. 이거야말로 해피 엔딩 텔레노벨라로구나!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hace treinta años que no veía",
+       "pron": "아세 뜨레인따 아뇨스 께 노 베이아",
+       "korean": "~을 못 본 지 30년이 됐다",
+       "note": "유형 'Hace + 기간 + que …'. 부정문(no)과 함께 쓰면 '~한 지 오래되었다, ~만이다'라는 뜻이 됩니다."
+      },
+      {
+       "foreign": "No vuelvo a mentir nunca más",
+       "pron": "노 부엘보 아 멘띠르 눈까 마스",
+       "korean": "다시는 거짓말하지 않을게요",
+       "note": "유형 'Volver a + 동사원형'(다시 ~하다). 부정문 + nunca más를 붙이면 '두 번 다시 ~않겠다'는 강한 다짐이 됩니다."
+      },
+      {
+       "foreign": "tenemos que hablar",
+       "pron": "떼네모스 께 아블라르",
+       "korean": "우리 얘기 좀 해요",
+       "note": "보통은 긴장되는 말이지만, 여기서는 'buena noticia(좋은 소식)'를 덧붙여 반전의 재미를 줍니다. 'Tener que + 동사원형' 유형입니다."
+      },
+      {
+       "foreign": "¿Te gustaría casarte conmigo?",
+       "pron": "떼 구스따리아 까사르떼 꼰미고?",
+       "korean": "나와 결혼해 줄래요?",
+       "note": "유형 'Me gustaría'를 상대에게 물을 때는 ¿Te gustaría…?(~하고 싶어요?)가 됩니다. ¿Quieres casarte conmigo?보다 부드럽고 로맨틱한 청혼입니다."
+      },
+      {
+       "foreign": "¡Que viva el amor!",
+       "pron": "께 비바 엘 아모르!",
+       "korean": "사랑이여 영원하라!",
+       "note": "'¡Que viva…!'는 축제나 축하 자리에서 외치는 만세 표현입니다. 멕시코에서는 줄여서 ¡Viva México!처럼도 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "리카르도와 이사벨라는 벌로 무엇을 하고 있나요?",
+       "options": [
+        "부엌 설거지",
+        "정원 가꾸기",
+        "마구간 청소",
+        "성당 청소"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "디에고의 청혼에 발렌티나는 어떻게 대답했나요?",
+       "options": [
+        "기쁘게 승낙했다",
+        "생각할 시간을 달라고 했다",
+        "거절했다",
+        "에스페란사의 허락부터 받으라고 했다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "도냐 에스페란사는 농장이 기쁨으로 가득한 모습을 몇 년 만에 보았다고 했나요?",
+       "options": [
+        "10년",
+        "20년",
+        "25년",
+        "30년"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
