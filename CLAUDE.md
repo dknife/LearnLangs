@@ -37,11 +37,14 @@ data/{lang}/
   pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh만 있음)
   dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh만 있음)
   drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh만 있음)
+  news.json          ← 고급 회화 코스 뉴스 보도 읽기 데이터 (zh만 있음)
+  news-audio/        ← 뉴스 문장·주요 단어 mp3 클립 + manifest.json (zh만 있음)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
 tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (macOS 전용, 배포되지 않음)
 tools/gen_pattern_audio.py  ← 유형별 연습용 오디오 생성 스크립트 (edge-tts, OS 무관, 배포되지 않음)
 tools/gen_drama_audio.py    ← 드라마 대본 읽기용 배역별 오디오 생성 스크립트 (edge-tts, 배포되지 않음)
+tools/gen_news_audio.py     ← 뉴스 보도 읽기용 앵커·단어 오디오 생성 스크립트 (edge-tts, 배포되지 않음)
 DESIGN.md            ← 디자인 가이드
 WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와 다름)
 ```
@@ -54,7 +57,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - `GRAMMAR_TOPICS`, `GRAMMAR_DATA` — 문법 레벨 1 (2~10은 `grammar-data.js`)
 - `DataLoader` — `meta.json`/레벨 JSON fetch 및 캐시
 - `Progress` — 언어별 학습 진도 (`LANGS[lang].progressKey`, 예: `learnChinese_progress`)
-- `PatternProgress` / `DramaProgress` — 유형별 연습 / 드라마 대본 읽기 완료 기록 (`learnLangs_patterns_{lang}`, `learnLangs_dramas_{lang}`, `makeCourseProgress`로 생성)
+- `PatternProgress` / `DramaProgress` / `NewsProgress` — 유형별 연습 / 드라마 대본 읽기 / 뉴스 보도 완료 기록 (`learnLangs_patterns_{lang}`, `learnLangs_dramas_{lang}`, `learnLangs_news_{lang}`, `makeCourseProgress`로 생성)
 - `Trophies` — 방문/언어별 방문 통계 (`learnLangs_stats`)
 - TTS — `speakForeign`, 자동 읽기 토글 (`learnLangs_autoTTS`)
 - `render*` 함수 — 각 화면 렌더링
@@ -71,6 +74,9 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 | `#/{lang}/drama/{작품id}/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
 | `#/{lang}/drama/{작품id}/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
 | `#/{lang}/drama/N(/watch)` | 예전 주소 → `shanghai` 작품으로 리다이렉트 |
+| `#/{lang}/advanced` | 고급 회화 코스(뉴스 보도) — 기사 목록 (`renderAdvanced`, `ADVANCED_LANGS = ['zh']`만) |
+| `#/{lang}/news/N` | 뉴스 기사 읽기 (`renderNewsArticle`) |
+| `#/{lang}/news/N/vocab` | 기사 주요 단어 학습: 단어 카드 → 확인 퀴즈 (`renderNewsVocab`) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
 | `#/{lang}/lesson/N` | 대화 학습 (`renderLesson`) |
 | `#/{lang}/quiz/N` | 퀴즈 (`renderQuiz`) |
@@ -98,7 +104,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
 
 ### 학습 모드 롤링 픽커 (언어 소개 페이지)
-- 🎧 자동재생 회화 학습 / 🧩 중급 회화 코스(유형별) / 🎬 중급 회화 코스(대본)을 휠(스크롤 스냅 + rotateX)로 골라 "시작하기". 항목은 `courseOptions()` (`AUTOPLAY_LANGS`, `INTERMEDIATE_LANGS`에 따라 노출), 마지막 선택은 `learnLangs_coursePick`
+- 🎧 자동재생 회화 학습 / 🧩 중급 회화 코스(유형별) / 🎬 중급 회화 코스(대본) / 📰 고급 회화 코스(뉴스)를 휠(스크롤 스냅 + rotateX)로 골라 "시작하기". 항목은 `courseOptions()` (`AUTOPLAY_LANGS`, `INTERMEDIATE_LANGS`, `ADVANCED_LANGS`에 따라 노출), 마지막 선택은 `learnLangs_coursePick`
 - 항목 높이 56px — `COURSE_PICK_ITEM_H`와 `style.css`의 `.cp-item`/`.cp-pad`/`.cp-band`가 같아야 함
 
 ### 중급 회화 코스 — 유형별 연습
@@ -122,10 +128,18 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 자막 재생 모드(`renderDramaWatch`): 대본을 처음부터 자동 재생하며 현재 대사를 자막(중국어/병음/한국어 각각 켜고 끄기)으로 크게 표시, 바로 앞 대사는 흐리게 함께 표시. 지문은 장면 카드로 `DRAMA_WATCH_DIRECTION_MS` 동안 보여 줌. 일시정지/이전·다음 대사/속도(0.75·1·1.25x)/키보드(스페이스, ←→)/Media Session 지원. 끝나면 "다음 화 자동 재생" 설정 시 카운트다운 후 `#/{lang}/drama/N+1/watch?auto=1`로 이동. 설정은 `learnLangs_dramaWatchView`. 타이머·키 리스너·wake lock 정리는 `handleRoute()`의 `stopDramaWatch()`
 - `PatternAudio.playUrl(url, fallbackText, onEnd, rate)` / `PatternAudio.speak(text, onEnd)`로 연속 재생. 다른 재생이 시작되거나 `stop()`되면 이전 onEnd는 호출되지 않음
 
+### 고급 회화 코스 — 뉴스 보도 읽기
+- 학습용으로 만든 가상 뉴스 기사 12편(분야별 1편). 화면에 "학습용 가상 기사" 표시 — 실존 인물·기업 이름은 쓰지 않음
+- 데이터 `data/{lang}/news.json`: `anchors` = `{앵커id: {voice, rate, pitch}}`, `articles[]` = `{id, icon, category, anchor, title, titlePron, korean, summary, paragraphs[[{foreign, pron, korean}]], vocab[], questions[]}`
+  - `vocab[]` = `{word, pron, korean, example: {foreign, pron, korean}}` — `word`는 기사 본문에 그대로 들어 있어야 함(본문에서 밑줄로 강조)
+- 기사 화면: 외국어 본문 → 문장을 누르면 병음·해석 표시, 병음/해석 모두 보기 토글(`learnLangs_newsView`), 전체 듣기(앵커 목소리, 읽는 문장의 해석 자동 표시, 속도 0.8·1·1.2x) → 주요 단어 → 내용 이해 문제. 문제를 모두 풀면 `read:N` 완료
+- 단어 학습 화면: 단어 카드(뜻 확인 → 알아요 / 다시 볼래요) → 단어↔뜻 퀴즈. `NEWS_VOCAB_PASS`(8) 이상이면 `vocab:N` 완료
+- 오디오: `python tools/gen_news_audio.py zh`. 매니페스트 키는 `앵커id|문장`, 단어·예문은 `_vocab|텍스트`(앱의 `NEWS_VOCAB_SPEAKER`와 같아야 함). **news.json을 바꾸면 다시 실행할 것**
+
 ### 자동재생 회화 학습 (`AutoPlay`)
 - 시작 레벨 선택 → 레벨마다: 문장별 비슷한 표현 2개(원문 variant[0] + 나머지 중 랜덤 1개, `AUTOPLAY_VARIANTS_PER_LINE`) 외국어 → 한국어 해석 → "회화를 들려드립니다. 듣고 이해해 보세요." → 원문 대화(variant[0]) 외국어만 → "다음 레벨은 ○○ 상황입니다." → 아직 안 들은 레벨 중 랜덤
 - 재생은 미리 생성한 mp3(`data/{lang}/audio/*.mp3` + `manifest.json`)를 하나의 `<audio>`로 이어 재생 → 화면 잠금/화면보호기 중에도 계속 재생, 잠금 화면 컨트롤(Media Session) 지원. 클립 끝에 무음 간격이 포함되어 있어 타이머를 쓰지 않음
-- 오디오 생성: `python3 tools/gen_autoplay_audio.py zh` (macOS `say` + ffmpeg 필요). **대화 데이터나 `meta.json` 제목을 바꾸면 다시 실행할 것** — 클립이 없는 문장은 Web Speech API로 대체되며 그 경우 화면 잠금 시 멈출 수 있음
+- 오디오 생성: `python3 tools/gen_autoplay_audio.py zh` (macOS `say` + ffmpeg 필요, 남자 화자 B는 edge-tts `zh-CN-YunxiNeural` — 드라마 남자 주인공과 같은 목소리라 edge-tts도 설치 필요). **대화 데이터나 `meta.json` 제목을 바꾸면 다시 실행할 것** — 클립이 없는 문장은 Web Speech API로 대체되며 그 경우 화면 잠금 시 멈출 수 있음
 - 안내 문구는 `app.js`의 `AUTOPLAY_PHRASES`와 생성 스크립트의 문구가 같아야 함
 - 한 번에 한 곳에서만 재생(BroadcastChannel로 다른 탭 재생 중지), 탭을 닫으면(pagehide) 정지
 - 일시정지/재개, 다음 레벨 건너뛰기, 그만하기 지원. 라우트가 바뀌면 `handleRoute()`에서 `AutoPlay.stop()`

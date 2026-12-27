@@ -1,0 +1,2571 @@
+{
+ "title": "뉴스 보도 읽기",
+ "description": "방송·신문 뉴스 형식의 보도문을 읽고 해석해요. 앵커 목소리로 듣고, 기사마다 주요 단어 10개를 카드와 퀴즈로 익힙니다.",
+ "anchors": {
+  "news_m": {
+   "voice": "zh-CN-YunyangNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "news_f": {
+   "voice": "zh-CN-XiaoxiaoNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  }
+ },
+ "articles": [
+  {
+   "id": 1,
+   "icon": "🍲",
+   "category": "사회",
+   "anchor": "news_m",
+   "title": "社区长者食堂覆盖全市 老人在家门口吃上热乎饭",
+   "titlePron": "Shèqū zhǎngzhě shítáng fùgài quán shì lǎorén zài jiāménkǒu chīshang rèhu fàn",
+   "korean": "지역사회 노인 식당 시 전역으로 확대… 노인들 집 앞에서 따뜻한 밥 먹는다",
+   "summary": "청두시에 지역사회 노인 식당 320곳이 들어서 저렴하고 영양 균형 잡힌 식사와 배달 서비스를 제공하고 있다. 운영 비용과 조리사 부족이 과제로 남은 가운데 시는 내년에 100곳을 추가할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "记者从成都市民政局获悉，截至本月底，全市已建成社区长者食堂三百二十家，覆盖九成以上的城市社区。",
+      "pron": "Jìzhě cóng Chéngdū Shì Mínzhèngjú huòxī, jiézhì běn yuè dǐ, quán shì yǐ jiànchéng shèqū zhǎngzhě shítáng sānbǎi èrshí jiā, fùgài jiǔ chéng yǐshàng de chéngshì shèqū.",
+      "korean": "기자가 청두시 민정국에서 확인한 바에 따르면, 이달 말 기준 시 전역에 지역사회 노인 식당 320곳이 들어서 도시 지역사회의 90% 이상을 포괄하고 있다."
+     },
+     {
+      "foreign": "这些食堂主要面向六十岁以上的老年人，提供价格实惠、营养均衡的一日三餐。",
+      "pron": "Zhèxiē shítáng zhǔyào miànxiàng liùshí suì yǐshàng de lǎoniánrén, tígōng jiàgé shíhuì, yíngyǎng jūnhéng de yí rì sān cān.",
+      "korean": "이들 식당은 주로 60세 이상 노인을 대상으로 가격이 저렴하고 영양이 균형 잡힌 하루 세 끼를 제공한다."
+     },
+     {
+      "foreign": "据悉，八十岁以上的老人和低收入家庭的老人还可以享受额外的用餐补贴。",
+      "pron": "Jùxī, bāshí suì yǐshàng de lǎorén hé dī shōurù jiātíng de lǎorén hái kěyǐ xiǎngshòu éwài de yòngcān bǔtiē.",
+      "korean": "알려진 바에 따르면 80세 이상 노인과 저소득 가정의 노인은 추가 식비 보조금도 받을 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "上午十一点刚过，位于城东的一家社区食堂里已经坐满了前来用餐的老人。",
+      "pron": "Shàngwǔ shíyī diǎn gāng guò, wèiyú chéng dōng de yì jiā shèqū shítáng li yǐjīng zuòmǎnle qiánlái yòngcān de lǎorén.",
+      "korean": "오전 11시가 막 지나자 도시 동쪽에 있는 한 지역사회 식당은 이미 식사하러 온 노인들로 가득 찼다."
+     },
+     {
+      "foreign": "今年七十六岁的市民王女士告诉记者，她独自居住，以前常常随便对付一顿。",
+      "pron": "Jīnnián qīshíliù suì de shìmín Wáng nǚshì gàosu jìzhě, tā dúzì jūzhù, yǐqián chángcháng suíbiàn duìfu yí dùn.",
+      "korean": "올해 76세인 시민 왕 씨는 혼자 살고 있어 예전에는 끼니를 대충 때우는 일이 잦았다고 기자에게 말했다."
+     },
+     {
+      "foreign": "“现在走几分钟就能吃上热乎的饭菜，还能和老邻居聊聊天，心里踏实多了。”",
+      "pron": "“Xiànzài zǒu jǐ fēnzhōng jiù néng chīshang rèhu de fàncài, hái néng hé lǎo línjū liáoliáo tiān, xīnli tāshi duō le.”",
+      "korean": "“이제는 몇 분만 걸으면 따뜻한 밥을 먹을 수 있고 오랜 이웃들과 이야기도 나눌 수 있어 마음이 한결 든든하다.”"
+     }
+    ],
+    [
+     {
+      "foreign": "为了保证食品安全，各食堂均实行明厨亮灶，后厨操作情况通过屏幕实时向用餐者公开。",
+      "pron": "Wèile bǎozhèng shípǐn ānquán, gè shítáng jūn shíxíng míng chú liàng zào, hòuchú cāozuò qíngkuàng tōngguò píngmù shíshí xiàng yòngcānzhě gōngkāi.",
+      "korean": "식품 안전을 보장하기 위해 각 식당은 모두 ‘주방 공개’ 제도를 시행하며, 주방 조리 상황을 화면으로 이용객에게 실시간 공개한다."
+     },
+     {
+      "foreign": "有关负责人表示，食堂还针对患有高血压、糖尿病的老人推出了少盐少糖的特色套餐。",
+      "pron": "Yǒuguān fùzérén biǎoshì, shítáng hái zhēnduì huàn yǒu gāoxuèyā, tángniàobìng de lǎorén tuīchūle shǎo yán shǎo táng de tèsè tàocān.",
+      "korean": "관계 책임자는 식당이 고혈압·당뇨병을 앓는 노인을 위해 저염·저당 특선 세트 메뉴도 내놓았다고 밝혔다."
+     },
+     {
+      "foreign": "与此同时，对于行动不便的老人，志愿者会每天按时将饭菜送到家中。",
+      "pron": "Yǔ cǐ tóngshí, duìyú xíngdòng búbiàn de lǎorén, zhìyuànzhě huì měi tiān ànshí jiāng fàncài sòngdào jiā zhōng.",
+      "korean": "이와 함께 거동이 불편한 노인에게는 자원봉사자가 매일 제시간에 식사를 집까지 배달한다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，社区食堂不仅解决了老人的吃饭难题，也为居家养老提供了有力支撑。",
+      "pron": "Yènèi rénshì rènwéi, shèqū shítáng bùjǐn jiějuéle lǎorén de chīfàn nántí, yě wèi jūjiā yǎnglǎo tígōngle yǒulì zhīchēng.",
+      "korean": "업계 관계자들은 지역사회 식당이 노인들의 식사 문제를 해결했을 뿐 아니라 재가 노인 돌봄에도 든든한 버팀목이 되고 있다고 본다."
+     },
+     {
+      "foreign": "不过，部分食堂也面临运营成本较高、专业厨师短缺等现实压力。",
+      "pron": "Búguò, bùfen shítáng yě miànlín yùnyíng chéngběn jiào gāo, zhuānyè chúshī duǎnquē děng xiànshí yālì.",
+      "korean": "다만 일부 식당은 높은 운영 비용, 전문 조리사 부족 등 현실적인 부담에 직면해 있다."
+     },
+     {
+      "foreign": "据了解，当地政府计划在明年再新增一百家食堂，并鼓励社会力量参与运营，推动服务可持续发展。",
+      "pron": "Jù liǎojiě, dāngdì zhèngfǔ jìhuà zài míngnián zài xīnzēng yìbǎi jiā shítáng, bìng gǔlì shèhuì lìliàng cānyù yùnyíng, tuīdòng fúwù kě chíxù fāzhǎn.",
+      "korean": "파악된 바에 따르면 현지 정부는 내년에 식당 100곳을 추가로 신설하고 민간의 운영 참여를 장려해 서비스의 지속 가능한 발전을 추진할 계획이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "获悉",
+     "pron": "huòxī",
+     "korean": "(소식을) 알게 되다, 입수하다",
+     "example": {
+      "foreign": "记者从警方获悉，案件已经告破。",
+      "pron": "Jìzhě cóng jǐngfāng huòxī, ànjiàn yǐjīng gàopò.",
+      "korean": "기자가 경찰로부터 입수한 바에 따르면 사건은 이미 해결되었다."
+     }
+    },
+    {
+     "word": "截至",
+     "pron": "jiézhì",
+     "korean": "~까지, ~기준으로",
+     "example": {
+      "foreign": "截至昨天，报名人数已超过五千。",
+      "pron": "Jiézhì zuótiān, bàomíng rénshù yǐ chāoguò wǔqiān.",
+      "korean": "어제까지 신청자 수가 이미 5천 명을 넘었다."
+     }
+    },
+    {
+     "word": "实惠",
+     "pron": "shíhuì",
+     "korean": "실속 있다, 값이 싸다",
+     "example": {
+      "foreign": "这家小店的菜又好吃又实惠。",
+      "pron": "Zhè jiā xiǎo diàn de cài yòu hǎochī yòu shíhuì.",
+      "korean": "이 작은 가게의 음식은 맛있고 값도 착하다."
+     }
+    },
+    {
+     "word": "均衡",
+     "pron": "jūnhéng",
+     "korean": "균형 잡히다",
+     "example": {
+      "foreign": "孩子正在长身体，饮食一定要均衡。",
+      "pron": "Háizi zhèngzài zhǎng shēntǐ, yǐnshí yídìng yào jūnhéng.",
+      "korean": "아이가 한창 자라는 중이라 식사는 꼭 균형 잡혀야 한다."
+     }
+    },
+    {
+     "word": "补贴",
+     "pron": "bǔtiē",
+     "korean": "보조금, 보조하다",
+     "example": {
+      "foreign": "公司每月给员工发放交通补贴。",
+      "pron": "Gōngsī měi yuè gěi yuángōng fāfàng jiāotōng bǔtiē.",
+      "korean": "회사는 매달 직원들에게 교통 보조금을 지급한다."
+     }
+    },
+    {
+     "word": "踏实",
+     "pron": "tāshi",
+     "korean": "마음이 놓이다, 든든하다",
+     "example": {
+      "foreign": "把工作做完了，晚上睡得特别踏实。",
+      "pron": "Bǎ gōngzuò zuòwán le, wǎnshang shuì de tèbié tāshi.",
+      "korean": "일을 다 끝내고 나니 밤에 아주 마음 편히 잤다."
+     }
+    },
+    {
+     "word": "行动不便",
+     "pron": "xíngdòng búbiàn",
+     "korean": "거동이 불편하다",
+     "example": {
+      "foreign": "爷爷腿受了伤，最近行动不便。",
+      "pron": "Yéye tuǐ shòule shāng, zuìjìn xíngdòng búbiàn.",
+      "korean": "할아버지는 다리를 다쳐서 요즘 거동이 불편하시다."
+     }
+    },
+    {
+     "word": "居家养老",
+     "pron": "jūjiā yǎnglǎo",
+     "korean": "재가 노후 생활(재가 돌봄)",
+     "example": {
+      "foreign": "越来越多的老人选择居家养老。",
+      "pron": "Yuè lái yuè duō de lǎorén xuǎnzé jūjiā yǎnglǎo.",
+      "korean": "점점 더 많은 노인이 집에서 노후를 보내는 방식을 택한다."
+     }
+    },
+    {
+     "word": "短缺",
+     "pron": "duǎnquē",
+     "korean": "부족하다, 결핍되다",
+     "example": {
+      "foreign": "由于连续干旱，当地出现了用水短缺。",
+      "pron": "Yóuyú liánxù gānhàn, dāngdì chūxiànle yòngshuǐ duǎnquē.",
+      "korean": "계속된 가뭄으로 현지에 물 부족 현상이 나타났다."
+     }
+    },
+    {
+     "word": "可持续",
+     "pron": "kě chíxù",
+     "korean": "지속 가능한",
+     "example": {
+      "foreign": "这种可持续的生活方式很受年轻人欢迎。",
+      "pron": "Zhè zhǒng kě chíxù de shēnghuó fāngshì hěn shòu niánqīngrén huānyíng.",
+      "korean": "이런 지속 가능한 생활 방식은 젊은이들에게 인기가 많다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "현재 청두시에 들어선 지역사회 노인 식당은 몇 곳인가?",
+     "options": [
+      "100곳",
+      "230곳",
+      "320곳",
+      "900곳"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "왕 씨가 식당을 이용하면서 달라진 점으로 말한 것은?",
+     "options": [
+      "가까운 곳에서 따뜻한 밥을 먹고 이웃과 이야기할 수 있게 되었다",
+      "식당에서 요리를 배우게 되었다",
+      "자원봉사 활동을 시작했다",
+      "자녀 집 근처로 이사했다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "기사에서 언급한 식당 운영의 어려움은?",
+     "options": [
+      "이용자 부족",
+      "식품 안전 사고",
+      "정부 보조금 중단",
+      "높은 운영 비용과 전문 조리사 부족"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "🏮",
+   "category": "경제",
+   "anchor": "news_f",
+   "title": "夜市经济持续升温 激发城市消费新活力",
+   "titlePron": "Yèshì jīngjì chíxù shēngwēn, jīfā chéngshì xiāofèi xīn huólì",
+   "korean": "야시장 경제 열기 지속…도시 소비에 새 활력",
+   "summary": "청두의 야시장 방문객이 늘면서 야간 소비액이 전년 동기 대비 18% 증가했다. 당국은 교통·위생 관리를 강화하는 한편 소음·쓰레기 문제 해결과 특색 야시장 확대에 나설 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "据报道，今年夏季以来，成都多个夜市客流量持续攀升，夜间消费呈现出明显的回暖态势。",
+      "pron": "Jùbàodào, jīnnián xiàjì yǐlái, Chéngdū duō gè yèshì kèliúliàng chíxù pānshēng, yèjiān xiāofèi chéngxiàn chū míngxiǎn de huínuǎn tàishì.",
+      "korean": "보도에 따르면 올여름 이후 청두의 여러 야시장 방문객 수가 꾸준히 늘면서 야간 소비가 뚜렷한 회복세를 보이고 있다."
+     },
+     {
+      "foreign": "记者从当地商务部门获悉，截至本月20日，全市夜间消费额同比增长百分之十八。",
+      "pron": "Jìzhě cóng dāngdì shāngwù bùmén huòxī, jiézhì běn yuè èrshí rì, quán shì yèjiān xiāofèi'é tóngbǐ zēngzhǎng bǎi fēn zhī shíbā.",
+      "korean": "기자가 현지 상무 당국에 확인한 바에 따르면, 이달 20일 기준 시 전체 야간 소비액은 전년 동기 대비 18% 증가했다."
+     },
+     {
+      "foreign": "业内人士认为，夜市经济正在成为拉动城市消费的重要引擎。",
+      "pron": "Yènèi rénshì rènwéi, yèshì jīngjì zhèngzài chéngwéi lādòng chéngshì xiāofèi de zhòngyào yǐnqíng.",
+      "korean": "업계 관계자들은 야시장 경제가 도시 소비를 견인하는 중요한 엔진이 되고 있다고 보고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "在市区一处新开放的步行街夜市，各类小吃摊位、文创集市和街头表演吸引了大批市民和游客。",
+      "pron": "Zài shìqū yí chù xīn kāifàng de bùxíngjiē yèshì, gè lèi xiǎochī tānwèi, wénchuàng jíshì hé jiētóu biǎoyǎn xīyǐn le dàpī shìmín hé yóukè.",
+      "korean": "시내에 새로 문을 연 한 보행자 거리 야시장에서는 각종 먹거리 노점과 문화창의 장터, 거리 공연이 수많은 시민과 관광객을 끌어모았다."
+     },
+     {
+      "foreign": "摊主李先生告诉记者，他的烧烤摊每晚营业到凌晨，日均收入比去年同期多出三成左右。",
+      "pron": "Tānzhǔ Lǐ xiānsheng gàosu jìzhě, tā de shāokǎo tān měi wǎn yíngyè dào língchén, rìjūn shōurù bǐ qùnián tóngqī duō chū sān chéng zuǒyòu.",
+      "korean": "노점 주인 리 씨는 기자에게 자신의 꼬치구이 노점이 매일 밤 새벽까지 영업하며, 하루 평균 수입이 지난해 같은 기간보다 30%가량 많다고 말했다."
+     },
+     {
+      "foreign": "来自外地的游客张女士表示，夜市既能品尝地道美食，又能感受城市的烟火气，非常值得一逛。",
+      "pron": "Láizì wàidì de yóukè Zhāng nǚshì biǎoshì, yèshì jì néng pǐncháng dìdao měishí, yòu néng gǎnshòu chéngshì de yānhuǒqì, fēicháng zhíde yí guàng.",
+      "korean": "외지에서 온 관광객 장 씨는 야시장에서 현지 음식을 맛볼 수 있을 뿐 아니라 도시의 사람 사는 정취도 느낄 수 있어 꼭 가 볼 만하다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "为了优化消费环境，当地政府延长了公共交通的运营时间，并增设了临时停车位。",
+      "pron": "Wèile yōuhuà xiāofèi huánjìng, dāngdì zhèngfǔ yáncháng le gōnggòng jiāotōng de yùnyíng shíjiān, bìng zēngshè le línshí tíngchēwèi.",
+      "korean": "소비 환경을 개선하기 위해 현지 정부는 대중교통 운행 시간을 연장하고 임시 주차 공간을 늘렸다."
+     },
+     {
+      "foreign": "有关负责人表示，相关部门还将加强食品安全检查，确保夜市规范有序运行。",
+      "pron": "Yǒuguān fùzérén biǎoshì, xiāngguān bùmén hái jiāng jiāqiáng shípǐn ānquán jiǎnchá, quèbǎo yèshì guīfàn yǒuxù yùnxíng.",
+      "korean": "관계자는 관련 부서가 식품 안전 점검도 강화해 야시장이 규정에 맞게 질서 있게 운영되도록 할 것이라고 밝혔다."
+     },
+     {
+      "foreign": "此外，部分商家推出了移动支付优惠活动，进一步激发了年轻消费者的购买热情。",
+      "pron": "Cǐwài, bùfen shāngjiā tuīchū le yídòng zhīfù yōuhuì huódòng, jìnyíbù jīfā le niánqīng xiāofèizhě de gòumǎi rèqíng.",
+      "korean": "이 밖에 일부 상인들은 모바일 결제 할인 행사를 선보여 젊은 소비자들의 구매 열기를 한층 끌어올렸다."
+     }
+    ],
+    [
+     {
+      "foreign": "与此同时，也有市民反映，夜市带来的噪音和垃圾问题在一定程度上影响了周边居民的生活。",
+      "pron": "Yǔcǐtóngshí, yě yǒu shìmín fǎnyìng, yèshì dài lái de zàoyīn hé lājī wèntí zài yídìng chéngdù shang yǐngxiǎng le zhōubiān jūmín de shēnghuó.",
+      "korean": "한편 일부 시민들은 야시장으로 인한 소음과 쓰레기 문제가 주변 주민들의 생활에 어느 정도 영향을 주고 있다고 지적했다."
+     },
+     {
+      "foreign": "对此，管理部门表示将合理划定营业区域，并安排专人负责夜间清扫工作。",
+      "pron": "Duìcǐ, guǎnlǐ bùmén biǎoshì jiāng hélǐ huàdìng yíngyè qūyù, bìng ānpái zhuānrén fùzé yèjiān qīngsǎo gōngzuò.",
+      "korean": "이에 대해 관리 당국은 영업 구역을 합리적으로 지정하고 야간 청소를 전담할 인력을 배치하겠다고 밝혔다."
+     },
+     {
+      "foreign": "预计到今年年底，全市将新增十个特色夜市街区，进一步释放夜间消费潜力。",
+      "pron": "Yùjì dào jīnnián niándǐ, quán shì jiāng xīnzēng shí gè tèsè yèshì jiēqū, jìnyíbù shìfàng yèjiān xiāofèi qiánlì.",
+      "korean": "올해 말까지 시 전체에 특색 야시장 거리 10곳이 새로 조성돼 야간 소비 잠재력을 한층 끌어낼 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "攀升",
+     "pron": "pānshēng",
+     "korean": "(수치가) 계속 오르다",
+     "example": {
+      "foreign": "近年来，这座城市的房价不断攀升。",
+      "pron": "Jìnniánlái, zhè zuò chéngshì de fángjià búduàn pānshēng.",
+      "korean": "최근 몇 년 동안 이 도시의 집값이 계속 올랐다."
+     }
+    },
+    {
+     "word": "获悉",
+     "pron": "huòxī",
+     "korean": "(소식을) 알게 되다, 입수하다",
+     "example": {
+      "foreign": "我们从学校获悉，下周将举行运动会。",
+      "pron": "Wǒmen cóng xuéxiào huòxī, xià zhōu jiāng jǔxíng yùndònghuì.",
+      "korean": "우리는 학교로부터 다음 주에 운동회가 열린다는 소식을 들었다."
+     }
+    },
+    {
+     "word": "同比增长",
+     "pron": "tóngbǐ zēngzhǎng",
+     "korean": "전년 동기 대비 증가하다",
+     "example": {
+      "foreign": "今年一季度，公司销售额同比增长了百分之十。",
+      "pron": "Jīnnián yī jìdù, gōngsī xiāoshòu'é tóngbǐ zēngzhǎng le bǎi fēn zhī shí.",
+      "korean": "올해 1분기 회사 매출액이 전년 동기 대비 10% 증가했다."
+     }
+    },
+    {
+     "word": "引擎",
+     "pron": "yǐnqíng",
+     "korean": "엔진, 원동력",
+     "example": {
+      "foreign": "科技创新是经济发展的重要引擎。",
+      "pron": "Kējì chuàngxīn shì jīngjì fāzhǎn de zhòngyào yǐnqíng.",
+      "korean": "과학기술 혁신은 경제 발전의 중요한 원동력이다."
+     }
+    },
+    {
+     "word": "烟火气",
+     "pron": "yānhuǒqì",
+     "korean": "사람 사는 활기, 생활의 정취",
+     "example": {
+      "foreign": "这条老街充满了浓浓的烟火气。",
+      "pron": "Zhè tiáo lǎo jiē chōngmǎn le nóngnóng de yānhuǒqì.",
+      "korean": "이 옛 거리는 사람 사는 정취로 가득하다."
+     }
+    },
+    {
+     "word": "优化",
+     "pron": "yōuhuà",
+     "korean": "최적화하다, 개선하다",
+     "example": {
+      "foreign": "我们需要优化工作流程，提高效率。",
+      "pron": "Wǒmen xūyào yōuhuà gōngzuò liúchéng, tígāo xiàolǜ.",
+      "korean": "우리는 업무 절차를 개선해 효율을 높여야 한다."
+     }
+    },
+    {
+     "word": "规范",
+     "pron": "guīfàn",
+     "korean": "규범에 맞다; 규범화하다",
+     "example": {
+      "foreign": "新规定出台后，市场秩序更加规范了。",
+      "pron": "Xīn guīdìng chūtái hòu, shìchǎng zhìxù gèngjiā guīfàn le.",
+      "korean": "새 규정이 나온 뒤 시장 질서가 더욱 바로잡혔다."
+     }
+    },
+    {
+     "word": "激发",
+     "pron": "jīfā",
+     "korean": "불러일으키다, 자극하다",
+     "example": {
+      "foreign": "这次比赛激发了孩子们学习科学的兴趣。",
+      "pron": "Zhè cì bǐsài jīfā le háizimen xuéxí kēxué de xìngqù.",
+      "korean": "이번 대회는 아이들의 과학 학습에 대한 흥미를 불러일으켰다."
+     }
+    },
+    {
+     "word": "释放",
+     "pron": "shìfàng",
+     "korean": "방출하다, (잠재력을) 끌어내다",
+     "example": {
+      "foreign": "运动可以帮助人们释放压力。",
+      "pron": "Yùndòng kěyǐ bāngzhù rénmen shìfàng yālì.",
+      "korean": "운동은 사람들이 스트레스를 해소하는 데 도움이 된다."
+     }
+    },
+    {
+     "word": "潜力",
+     "pron": "qiánlì",
+     "korean": "잠재력",
+     "example": {
+      "foreign": "这个年轻人很有发展潜力。",
+      "pron": "Zhège niánqīngrén hěn yǒu fāzhǎn qiánlì.",
+      "korean": "이 젊은이는 발전 잠재력이 크다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이달 20일 기준 시 전체 야간 소비액은 전년 동기 대비 얼마나 늘었는가?",
+     "options": [
+      "10%",
+      "18%",
+      "30%",
+      "85%"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "소비 환경 개선을 위한 조치로 언급되지 않은 것은?",
+     "options": [
+      "대중교통 운행 시간 연장",
+      "임시 주차 공간 증설",
+      "식품 안전 점검 강화",
+      "노점 임대료 인하"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "일부 시민들이 지적한 야시장의 문제는 무엇인가?",
+     "options": [
+      "소음과 쓰레기",
+      "지나치게 높은 물가",
+      "부족한 먹거리 종류",
+      "이른 영업 종료 시간"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "🏛️",
+   "category": "문화",
+   "anchor": "news_m",
+   "title": "多地博物馆推出夜间开放 市民夜游热情高涨",
+   "titlePron": "Duō dì bówùguǎn tuīchū yèjiān kāifàng shìmín yèyóu rèqíng gāozhǎng",
+   "korean": "여러 박물관 야간 개장 시작… 시민들 '밤 나들이' 열기 뜨거워",
+   "summary": "시안시 여러 박물관이 이달부터 주말 야간 개장을 시작해 조명 전시, 무형문화유산 시연 등 다양한 프로그램을 선보였다. 시범 운영 첫 주에만 약 3만 명이 찾았으며, 업계는 문화 수요 충족과 야간 소비 활성화 효과를 기대하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "记者从西安市文物部门获悉，本市多家博物馆将从本月起推出夜间开放服务。",
+      "pron": "Jìzhě cóng Xī'ān shì wénwù bùmén huòxī, běn shì duō jiā bówùguǎn jiāng cóng běn yuè qǐ tuīchū yèjiān kāifàng fúwù.",
+      "korean": "기자가 시안시 문화재 당국으로부터 확인한 바에 따르면, 시내 여러 박물관이 이달부터 야간 개장 서비스를 시작한다."
+     },
+     {
+      "foreign": "据悉，夜间开放时间为每周五至周日晚上六点到九点，市民可通过网上平台提前预约。",
+      "pron": "Jùxī, yèjiān kāifàng shíjiān wéi měi zhōu wǔ zhì zhōurì wǎnshang liù diǎn dào jiǔ diǎn, shìmín kě tōngguò wǎngshàng píngtái tíqián yùyuē.",
+      "korean": "알려진 바에 따르면 야간 개장 시간은 매주 금요일부터 일요일까지 저녁 6시부터 9시까지이며, 시민들은 온라인 플랫폼을 통해 미리 예약할 수 있다."
+     },
+     {
+      "foreign": "这是当地首次在节假日以外的时间大规模延长博物馆开放时间。",
+      "pron": "Zhè shì dāngdì shǒucì zài jiéjiàrì yǐwài de shíjiān dà guīmó yáncháng bówùguǎn kāifàng shíjiān.",
+      "korean": "이는 현지에서 명절과 공휴일 이외의 기간에 박물관 개방 시간을 대규모로 연장하는 첫 사례다."
+     }
+    ],
+    [
+     {
+      "foreign": "与白天不同，夜间开放增加了灯光展示、文物讲解和传统音乐演出等活动。",
+      "pron": "Yǔ báitiān bùtóng, yèjiān kāifàng zēngjiāle dēngguāng zhǎnshì, wénwù jiǎngjiě hé chuántǒng yīnyuè yǎnchū děng huódòng.",
+      "korean": "낮과 달리 야간 개장에는 조명 전시, 유물 해설, 전통 음악 공연 등의 프로그램이 추가됐다."
+     },
+     {
+      "foreign": "部分展馆还邀请了非物质文化遗产传承人现场展示剪纸、皮影等传统技艺。",
+      "pron": "Bùfen zhǎnguǎn hái yāoqǐngle fēiwùzhì wénhuà yíchǎn chuánchéngrén xiànchǎng zhǎnshì jiǎnzhǐ, píyǐng děng chuántǒng jìyì.",
+      "korean": "일부 전시관은 무형문화유산 전승자를 초청해 전지 공예, 그림자극 등 전통 기예를 현장에서 선보이기도 했다."
+     },
+     {
+      "foreign": "市民王女士表示，下班后带孩子来逛博物馆，既能放松心情，又能学到不少历史知识。",
+      "pron": "Shìmín Wáng nǚshì biǎoshì, xiàbān hòu dài háizi lái guàng bówùguǎn, jì néng fàngsōng xīnqíng, yòu néng xuédào bùshǎo lìshǐ zhīshi.",
+      "korean": "시민 왕 씨는 퇴근 후 아이와 함께 박물관을 둘러보면 기분 전환도 되고 역사 지식도 많이 배울 수 있다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "据统计，试运行首周共接待夜间观众约三万人次，预约名额多次被一抢而空。",
+      "pron": "Jù tǒngjì, shì yùnxíng shǒu zhōu gòng jiēdài yèjiān guānzhòng yuē sān wàn réncì, yùyuē míng'é duō cì bèi yì qiǎng ér kōng.",
+      "korean": "집계에 따르면 시범 운영 첫 주 동안 야간 관람객은 연인원 약 3만 명에 달했으며, 예약 정원이 여러 차례 순식간에 마감됐다."
+     },
+     {
+      "foreign": "有关负责人表示，将根据观众反馈，适当增加预约名额并丰富夜间活动内容。",
+      "pron": "Yǒuguān fùzérén biǎoshì, jiāng gēnjù guānzhòng fǎnkuì, shìdàng zēngjiā yùyuē míng'é bìng fēngfù yèjiān huódòng nèiróng.",
+      "korean": "관계자는 관람객 의견을 반영해 예약 정원을 적절히 늘리고 야간 프로그램 내용도 더욱 풍성하게 하겠다고 밝혔다."
+     },
+     {
+      "foreign": "与此同时，周边的餐饮和交通部门也相应延长了营业和运营时间。",
+      "pron": "Yǔcǐtóngshí, zhōubiān de cānyǐn hé jiāotōng bùmén yě xiāngyìng yánchángle yíngyè hé yùnyíng shíjiān.",
+      "korean": "이와 함께 주변 음식점과 교통 당국도 그에 맞춰 영업 및 운행 시간을 연장했다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，博物馆夜间开放不仅满足了市民的文化需求，也带动了夜间消费。",
+      "pron": "Yènèi rénshì rènwéi, bówùguǎn yèjiān kāifàng bùjǐn mǎnzúle shìmín de wénhuà xūqiú, yě dàidòngle yèjiān xiāofèi.",
+      "korean": "업계 관계자들은 박물관 야간 개장이 시민들의 문화 수요를 충족시켰을 뿐 아니라 야간 소비도 견인했다고 보고 있다."
+     },
+     {
+      "foreign": "预计今后将有更多文化场馆加入这一行列，让传统文化以更灵活的方式走近大众。",
+      "pron": "Yùjì jīnhòu jiāng yǒu gèng duō wénhuà chǎngguǎn jiārù zhè yí hángliè, ràng chuántǒng wénhuà yǐ gèng línghuó de fāngshì zǒujìn dàzhòng.",
+      "korean": "앞으로 더 많은 문화시설이 이 대열에 합류해 전통문화가 보다 유연한 방식으로 대중에게 다가갈 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "获悉",
+     "pron": "huòxī",
+     "korean": "(소식을) 알게 되다, 확인하다",
+     "example": {
+      "foreign": "记者从学校获悉，新图书馆下个月开放。",
+      "pron": "Jìzhě cóng xuéxiào huòxī, xīn túshūguǎn xià ge yuè kāifàng.",
+      "korean": "기자가 학교 측으로부터 새 도서관이 다음 달 문을 연다는 사실을 확인했다."
+     }
+    },
+    {
+     "word": "预约",
+     "pron": "yùyuē",
+     "korean": "예약하다",
+     "example": {
+      "foreign": "看病最好提前在网上预约。",
+      "pron": "Kànbìng zuìhǎo tíqián zài wǎngshàng yùyuē.",
+      "korean": "진료는 미리 온라인으로 예약하는 것이 가장 좋다."
+     }
+    },
+    {
+     "word": "延长",
+     "pron": "yáncháng",
+     "korean": "연장하다",
+     "example": {
+      "foreign": "由于天气原因，比赛时间延长了一个小时。",
+      "pron": "Yóuyú tiānqì yuányīn, bǐsài shíjiān yánchángle yí gè xiǎoshí.",
+      "korean": "날씨 때문에 경기 시간이 한 시간 연장됐다."
+     }
+    },
+    {
+     "word": "传承人",
+     "pron": "chuánchéngrén",
+     "korean": "전승자, 계승자",
+     "example": {
+      "foreign": "这位老人是当地刺绣技艺的传承人。",
+      "pron": "Zhè wèi lǎorén shì dāngdì cìxiù jìyì de chuánchéngrén.",
+      "korean": "이 노인은 그 지역 자수 기예의 전승자다."
+     }
+    },
+    {
+     "word": "传统技艺",
+     "pron": "chuántǒng jìyì",
+     "korean": "전통 기예",
+     "example": {
+      "foreign": "越来越多的年轻人开始对传统技艺产生兴趣。",
+      "pron": "Yuè lái yuè duō de niánqīngrén kāishǐ duì chuántǒng jìyì chǎnshēng xìngqù.",
+      "korean": "점점 더 많은 젊은이가 전통 기예에 관심을 갖기 시작했다."
+     }
+    },
+    {
+     "word": "一抢而空",
+     "pron": "yì qiǎng ér kōng",
+     "korean": "순식간에 동나다",
+     "example": {
+      "foreign": "新款手机一上市就被一抢而空。",
+      "pron": "Xīnkuǎn shǒujī yí shàngshì jiù bèi yì qiǎng ér kōng.",
+      "korean": "새 휴대전화는 출시되자마자 순식간에 동났다."
+     }
+    },
+    {
+     "word": "反馈",
+     "pron": "fǎnkuì",
+     "korean": "피드백, 반응",
+     "example": {
+      "foreign": "我们会认真听取用户的反馈。",
+      "pron": "Wǒmen huì rènzhēn tīngqǔ yònghù de fǎnkuì.",
+      "korean": "우리는 사용자의 피드백을 진지하게 듣겠다."
+     }
+    },
+    {
+     "word": "相应",
+     "pron": "xiāngyìng",
+     "korean": "그에 맞게, 상응하여",
+     "example": {
+      "foreign": "人口增加了，学校数量也应相应增加。",
+      "pron": "Rénkǒu zēngjiā le, xuéxiào shùliàng yě yīng xiāngyìng zēngjiā.",
+      "korean": "인구가 늘었으니 학교 수도 그에 맞게 늘려야 한다."
+     }
+    },
+    {
+     "word": "需求",
+     "pron": "xūqiú",
+     "korean": "수요, 요구",
+     "example": {
+      "foreign": "市场对新能源汽车的需求不断增加。",
+      "pron": "Shìchǎng duì xīn néngyuán qìchē de xūqiú búduàn zēngjiā.",
+      "korean": "신에너지 자동차에 대한 시장 수요가 꾸준히 늘고 있다."
+     }
+    },
+    {
+     "word": "带动",
+     "pron": "dàidòng",
+     "korean": "이끌다, 견인하다",
+     "example": {
+      "foreign": "旅游业的发展带动了当地经济。",
+      "pron": "Lǚyóuyè de fāzhǎn dàidòngle dāngdì jīngjì.",
+      "korean": "관광업의 발전이 지역 경제를 이끌었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "박물관 야간 개장 시간은 언제인가?",
+     "options": [
+      "매일 저녁 6시~9시",
+      "매주 금~일요일 저녁 6시~9시",
+      "주말 저녁 7시~10시",
+      "공휴일 저녁에만"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "시범 운영 첫 주의 야간 관람객 수는 약 얼마였는가?",
+     "options": [
+      "약 3천 명",
+      "약 30만 명",
+      "약 1만 명",
+      "약 3만 명"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "업계 관계자들이 꼽은 야간 개장의 효과는?",
+     "options": [
+      "문화 수요 충족과 야간 소비 견인",
+      "관람료 수입의 대폭 증가",
+      "외국인 관광객 급증",
+      "박물관 직원 채용 확대"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🚇",
+   "category": "교통",
+   "anchor": "news_f",
+   "title": "西安地铁12号线正式开通 南北通勤时间缩短一半",
+   "titlePron": "Xī'ān dìtiě shí'èr hào xiàn zhèngshì kāitōng nánběi tōngqín shíjiān suōduǎn yíbàn",
+   "korean": "시안 지하철 12호선 정식 개통… 남북 통근 시간 절반으로 단축",
+   "summary": "시안 지하철 12호선이 개통되어 도시 북부에서 남부까지 통근 시간이 약 80분에서 40분으로 줄어들 전망이다. 완전 자동 운전, 무장애 시설, 버스 연계 정류장 등을 갖췄으며 교통 혼잡 완화와 상권 발전이 기대된다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "本月28日上午九时，西安地铁12号线正式开通运营，全线共设车站二十一座。",
+      "pron": "Běn yuè èrshíbā rì shàngwǔ jiǔ shí, Xī'ān dìtiě shí'èr hào xiàn zhèngshì kāitōng yùnyíng, quán xiàn gòng shè chēzhàn èrshíyī zuò.",
+      "korean": "이달 28일 오전 9시 시안 지하철 12호선이 정식 개통해 운행에 들어갔으며, 전 노선에 모두 21개 역이 설치되었다."
+     },
+     {
+      "foreign": "该线路全长约三十二公里，自北向南贯穿主城区，并与五条既有线路实现换乘。",
+      "pron": "Gāi xiànlù quáncháng yuē sānshí'èr gōnglǐ, zì běi xiàng nán guànchuān zhǔ chéngqū, bìng yǔ wǔ tiáo jìyǒu xiànlù shíxiàn huànchéng.",
+      "korean": "이 노선은 총연장 약 32km로 북쪽에서 남쪽으로 주요 도심을 관통하며, 기존 5개 노선과 환승할 수 있다."
+     },
+     {
+      "foreign": "据测算，乘客从城北到城南的通勤时间将由原来的八十分钟缩短至四十分钟左右。",
+      "pron": "Jù cèsuàn, chéngkè cóng chéng běi dào chéng nán de tōngqín shíjiān jiāng yóu yuánlái de bāshí fēnzhōng suōduǎn zhì sìshí fēnzhōng zuǒyòu.",
+      "korean": "추산에 따르면 도시 북부에서 남부까지의 통근 시간은 기존 80분에서 약 40분으로 단축될 전망이다."
+     }
+    ],
+    [
+     {
+      "foreign": "开通首日，不少市民专程前来体验，车厢内宽敞明亮，秩序井然。",
+      "pron": "Kāitōng shǒu rì, bù shǎo shìmín zhuānchéng qiánlái tǐyàn, chēxiāng nèi kuānchang míngliàng, zhìxù jǐngrán.",
+      "korean": "개통 첫날 많은 시민이 일부러 찾아와 새 노선을 체험했으며, 객실 안은 넓고 밝았고 질서정연했다."
+     },
+     {
+      "foreign": "在高新区上班的市民李先生说，以前每天要换乘两次公交，现在一趟地铁就能直达公司。",
+      "pron": "Zài gāoxīnqū shàngbān de shìmín Lǐ xiānsheng shuō, yǐqián měi tiān yào huànchéng liǎng cì gōngjiāo, xiànzài yí tàng dìtiě jiù néng zhídá gōngsī.",
+      "korean": "첨단기술개발구에서 일하는 시민 리 씨는 예전에는 매일 버스를 두 번 갈아타야 했지만 이제는 지하철 한 번이면 회사까지 바로 간다고 말했다."
+     },
+     {
+      "foreign": "据悉，新线列车采用全自动驾驶技术，最高运行时速可达一百公里。",
+      "pron": "Jùxī, xīn xiàn lièchē cǎiyòng quán zìdòng jiàshǐ jìshù, zuì gāo yùnxíng shísù kě dá yìbǎi gōnglǐ.",
+      "korean": "알려진 바에 따르면 새 노선의 열차는 완전 자동 운전 기술을 채택했으며 최고 운행 속도는 시속 100km에 이른다."
+     }
+    ],
+    [
+     {
+      "foreign": "为方便乘客出行，各站点均配备了无障碍电梯和母婴室，部分车站还设置了自助服务终端。",
+      "pron": "Wèi fāngbiàn chéngkè chūxíng, gè zhàndiǎn jūn pèibèile wúzhàng'ài diàntī hé mǔyīngshì, bùfen chēzhàn hái shèzhìle zìzhù fúwù zhōngduān.",
+      "korean": "승객의 이동 편의를 위해 모든 역에 무장애 엘리베이터와 수유실이 갖춰졌고, 일부 역에는 무인 서비스 단말기도 설치되었다."
+     },
+     {
+      "foreign": "地铁运营公司有关负责人表示，开通初期早晚高峰的行车间隔为四分钟，此后将根据客流逐步调整。",
+      "pron": "Dìtiě yùnyíng gōngsī yǒuguān fùzérén biǎoshì, kāitōng chūqī zǎowǎn gāofēng de xíngchē jiàngé wéi sì fēnzhōng, cǐhòu jiāng gēnjù kèliú zhúbù tiáozhěng.",
+      "korean": "지하철 운영사 관계 책임자는 개통 초기 출퇴근 시간대 배차 간격은 4분이며, 이후 승객 흐름에 따라 점차 조정할 것이라고 밝혔다."
+     },
+     {
+      "foreign": "此外，沿线还新建了多个公交接驳站点，方便市民实现“最后一公里”的便捷出行。",
+      "pron": "Cǐwài, yánxiàn hái xīnjiànle duō gè gōngjiāo jiēbó zhàndiǎn, fāngbiàn shìmín shíxiàn “zuìhòu yì gōnglǐ” de biànjié chūxíng.",
+      "korean": "이 밖에 노선을 따라 버스 연계 정류장도 여러 곳 새로 만들어 시민들의 ‘라스트 마일’ 이동을 한결 편리하게 했다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，新线开通将有效缓解城市南北方向的交通压力，带动沿线区域的商业发展。",
+      "pron": "Yènèi rénshì rènwéi, xīn xiàn kāitōng jiāng yǒuxiào huǎnjiě chéngshì nánběi fāngxiàng de jiāotōng yālì, dàidòng yánxiàn qūyù de shāngyè fāzhǎn.",
+      "korean": "업계 관계자들은 새 노선 개통이 도시 남북 방향의 교통 압박을 효과적으로 완화하고 노선 주변 지역의 상권 발전을 이끌 것으로 보고 있다."
+     },
+     {
+      "foreign": "截至目前，该市地铁运营总里程已突破三百公里，日均客运量同比增长百分之十二。",
+      "pron": "Jiézhì mùqián, gāi shì dìtiě yùnyíng zǒng lǐchéng yǐ tūpò sānbǎi gōnglǐ, rì jūn kèyùnliàng tóngbǐ zēngzhǎng bǎi fēn zhī shí'èr.",
+      "korean": "현재까지 이 도시의 지하철 운영 총연장은 300km를 돌파했으며, 하루 평균 승객 수송량은 전년 동기 대비 12% 증가했다."
+     },
+     {
+      "foreign": "预计到明年底，另外两条在建线路也将陆续投入运营。",
+      "pron": "Yùjì dào míngnián dǐ, lìngwài liǎng tiáo zàijiàn xiànlù yě jiāng lùxù tóurù yùnyíng.",
+      "korean": "내년 말까지 건설 중인 다른 두 노선도 잇따라 운행에 들어갈 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "贯穿",
+     "pron": "guànchuān",
+     "korean": "관통하다, 꿰뚫다",
+     "example": {
+      "foreign": "这条河贯穿整个城市。",
+      "pron": "Zhè tiáo hé guànchuān zhěnggè chéngshì.",
+      "korean": "이 강은 도시 전체를 관통한다."
+     }
+    },
+    {
+     "word": "换乘",
+     "pron": "huànchéng",
+     "korean": "환승하다, 갈아타다",
+     "example": {
+      "foreign": "去机场需要在下一站换乘。",
+      "pron": "Qù jīchǎng xūyào zài xià yí zhàn huànchéng.",
+      "korean": "공항에 가려면 다음 역에서 갈아타야 한다."
+     }
+    },
+    {
+     "word": "缩短",
+     "pron": "suōduǎn",
+     "korean": "단축하다, 줄이다",
+     "example": {
+      "foreign": "新技术大大缩短了生产周期。",
+      "pron": "Xīn jìshù dàdà suōduǎnle shēngchǎn zhōuqī.",
+      "korean": "신기술이 생산 주기를 크게 단축했다."
+     }
+    },
+    {
+     "word": "专程",
+     "pron": "zhuānchéng",
+     "korean": "일부러 (어떤 일 때문에) 가다",
+     "example": {
+      "foreign": "他专程从外地赶来参加婚礼。",
+      "pron": "Tā zhuānchéng cóng wàidì gǎnlái cānjiā hūnlǐ.",
+      "korean": "그는 결혼식에 참석하려고 일부러 타지에서 달려왔다."
+     }
+    },
+    {
+     "word": "秩序井然",
+     "pron": "zhìxù jǐngrán",
+     "korean": "질서정연하다",
+     "example": {
+      "foreign": "考场内秩序井然，考生们都在认真答题。",
+      "pron": "Kǎochǎng nèi zhìxù jǐngrán, kǎoshēngmen dōu zài rènzhēn dá tí.",
+      "korean": "시험장 안은 질서정연했고 수험생들은 모두 열심히 답을 쓰고 있었다."
+     }
+    },
+    {
+     "word": "直达",
+     "pron": "zhídá",
+     "korean": "직행하다, 곧장 도달하다",
+     "example": {
+      "foreign": "这趟航班从首尔直达北京。",
+      "pron": "Zhè tàng hángbān cóng Shǒu'ěr zhídá Běijīng.",
+      "korean": "이 항공편은 서울에서 베이징까지 직항한다."
+     }
+    },
+    {
+     "word": "配备",
+     "pron": "pèibèi",
+     "korean": "갖추다, 배치하다",
+     "example": {
+      "foreign": "每间教室都配备了空气净化器。",
+      "pron": "Měi jiān jiàoshì dōu pèibèile kōngqì jìnghuàqì.",
+      "korean": "모든 교실에 공기청정기가 갖춰졌다."
+     }
+    },
+    {
+     "word": "高峰",
+     "pron": "gāofēng",
+     "korean": "피크, 러시아워",
+     "example": {
+      "foreign": "晚高峰时路上特别堵。",
+      "pron": "Wǎn gāofēng shí lù shang tèbié dǔ.",
+      "korean": "저녁 러시아워에는 길이 특히 막힌다."
+     }
+    },
+    {
+     "word": "缓解",
+     "pron": "huǎnjiě",
+     "korean": "완화하다, 누그러뜨리다",
+     "example": {
+      "foreign": "喝点热茶可以缓解疲劳。",
+      "pron": "Hē diǎn rè chá kěyǐ huǎnjiě píláo.",
+      "korean": "따뜻한 차를 좀 마시면 피로를 풀 수 있다."
+     }
+    },
+    {
+     "word": "陆续",
+     "pron": "lùxù",
+     "korean": "잇따라, 연이어",
+     "example": {
+      "foreign": "演出快开始了，观众陆续进场。",
+      "pron": "Yǎnchū kuài kāishǐ le, guānzhòng lùxù jìnchǎng.",
+      "korean": "공연이 곧 시작되자 관객들이 잇따라 입장했다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "12호선 개통으로 도시 북부에서 남부까지의 통근 시간은 어떻게 바뀌는가?",
+     "options": [
+      "80분에서 60분으로",
+      "80분에서 약 40분으로",
+      "60분에서 약 30분으로",
+      "40분에서 약 20분으로"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "시민 리 씨가 말한 출근길의 변화는?",
+     "options": [
+      "자가용으로 출근하게 되었다",
+      "회사가 지하철역 근처로 옮겼다",
+      "자전거로 출근하게 되었다",
+      "버스를 두 번 갈아타는 대신 지하철 한 번으로 회사에 간다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "기사 내용과 일치하지 않는 것은?",
+     "options": [
+      "12호선 전 노선에는 31개 역이 있다",
+      "새 노선 열차는 완전 자동 운전 기술을 채택했다",
+      "개통 초기 출퇴근 시간대 배차 간격은 4분이다",
+      "이 도시의 지하철 총연장은 300km를 넘었다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🚁",
+   "category": "과학기술",
+   "anchor": "news_m",
+   "title": "植保无人机助力春耕 智慧农业走进田间地头",
+   "titlePron": "Zhíbǎo wúrénjī zhùlì chūngēng, zhìhuì nóngyè zǒujìn tiánjiān dìtóu",
+   "korean": "방제 드론이 봄 농사 지원…스마트 농업, 논밭 속으로",
+   "summary": "후난성 곡창 지대에서 농업용 드론 사용이 전년보다 40% 가까이 늘어 파종·시비 효율이 크게 높아졌다. 가격과 교육 문제가 남아 있지만 당국은 보조금과 조종사 교육으로 보급을 확대하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "据报道，近日，湖南省多个产粮大县迎来春耕高峰，大批植保无人机在田间作业。",
+      "pron": "Jùbàodào, jìnrì, Húnán Shěng duō gè chǎnliáng dàxiàn yínglái chūngēng gāofēng, dàpī zhíbǎo wúrénjī zài tiánjiān zuòyè.",
+      "korean": "보도에 따르면 최근 후난성의 여러 주요 곡물 생산 현(縣)이 봄 농사 절정기를 맞아 많은 방제 드론이 논밭에서 작업하고 있다."
+     },
+     {
+      "foreign": "记者从当地农业部门获悉，今年全省投入使用的农业无人机数量同比增长近四成。",
+      "pron": "Jìzhě cóng dāngdì nóngyè bùmén huòxī, jīnnián quán shěng tóurù shǐyòng de nóngyè wúrénjī shùliàng tóngbǐ zēngzhǎng jìn sì chéng.",
+      "korean": "기자가 현지 농업 당국에 확인한 바에 따르면, 올해 성 전체에서 투입된 농업용 드론 수는 전년 동기 대비 40% 가까이 늘었다."
+     },
+     {
+      "foreign": "一架无人机一天可完成三百多亩农田的施肥和喷药任务，效率相当于数十名人工。",
+      "pron": "Yí jià wúrénjī yì tiān kě wánchéng sānbǎi duō mǔ nóngtián de shīféi hé pēnyào rènwu, xiàolǜ xiāngdāng yú shù shí míng réngōng.",
+      "korean": "드론 한 대는 하루에 300여 무(畝)의 농지에 비료를 주고 농약을 뿌릴 수 있어, 그 효율이 일꾼 수십 명에 맞먹는다."
+     }
+    ],
+    [
+     {
+      "foreign": "在一处示范基地，种粮大户刘先生正通过手机远程操控无人机进行播种。",
+      "pron": "Zài yí chù shìfàn jīdì, zhòngliáng dàhù Liú xiānsheng zhèng tōngguò shǒujī yuǎnchéng cāokòng wúrénjī jìnxíng bōzhǒng.",
+      "korean": "한 시범 기지에서는 대규모 곡물 재배 농가인 류 씨가 휴대전화로 드론을 원격 조종하며 파종을 하고 있었다."
+     },
+     {
+      "foreign": "他告诉记者，过去靠人工播种要花好几天，如今只需半天就能完成，大大节省了人力成本。",
+      "pron": "Tā gàosu jìzhě, guòqù kào réngōng bōzhǒng yào huā hǎo jǐ tiān, rújīn zhǐ xū bàntiān jiù néng wánchéng, dàdà jiéshěng le rénlì chéngběn.",
+      "korean": "그는 예전에는 사람 손으로 파종하는 데 며칠이 걸렸지만 지금은 반나절이면 끝나 인건비를 크게 아낄 수 있다고 기자에게 말했다."
+     },
+     {
+      "foreign": "据悉，这些无人机搭载了高精度定位系统和多光谱传感器，能够实时监测作物长势。",
+      "pron": "Jùxī, zhèxiē wúrénjī dāzài le gāo jīngdù dìngwèi xìtǒng hé duō guāngpǔ chuángǎnqì, nénggòu shíshí jiāncè zuòwù zhǎngshì.",
+      "korean": "알려진 바에 따르면 이 드론들은 고정밀 위치 측정 시스템과 다중분광 센서를 탑재해 작물의 생육 상태를 실시간으로 모니터링할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "某高校研究团队开发的智能分析平台，可根据采集的数据自动生成施肥方案。",
+      "pron": "Mǒu gāoxiào yánjiū tuánduì kāifā de zhìnéng fēnxī píngtái, kě gēnjù cǎijí de shùjù zìdòng shēngchéng shīféi fāng'àn.",
+      "korean": "한 대학 연구팀이 개발한 지능형 분석 플랫폼은 수집된 데이터를 바탕으로 시비 방안을 자동으로 만들어 낸다."
+     },
+     {
+      "foreign": "该团队负责人表示，精准施肥可使化肥用量减少百分之十五以上，同时提高粮食产量。",
+      "pron": "Gāi tuánduì fùzérén biǎoshì, jīngzhǔn shīféi kě shǐ huàféi yòngliàng jiǎnshǎo bǎi fēn zhī shíwǔ yǐshàng, tóngshí tígāo liángshi chǎnliàng.",
+      "korean": "연구팀 책임자는 정밀 시비를 통해 화학비료 사용량을 15% 이상 줄이는 동시에 곡물 생산량도 높일 수 있다고 밝혔다."
+     },
+     {
+      "foreign": "业内人士认为，数字技术与传统农业的深度融合，正在推动农业生产方式发生深刻变革。",
+      "pron": "Yènèi rénshì rènwéi, shùzì jìshù yǔ chuántǒng nóngyè de shēndù rónghé, zhèngzài tuīdòng nóngyè shēngchǎn fāngshì fāshēng shēnkè biàngé.",
+      "korean": "업계 관계자들은 디지털 기술과 전통 농업의 깊은 융합이 농업 생산 방식의 근본적인 변화를 이끌고 있다고 본다."
+     }
+    ],
+    [
+     {
+      "foreign": "不过，也有农户反映，无人机价格较高，操作技能培训仍有待加强。",
+      "pron": "Búguò, yě yǒu nónghù fǎnyìng, wúrénjī jiàgé jiào gāo, cāozuò jìnéng péixùn réng yǒudài jiāqiáng.",
+      "korean": "다만 일부 농가는 드론 가격이 비싼 편이고 조작 기술 교육도 아직 더 강화돼야 한다고 지적했다."
+     },
+     {
+      "foreign": "对此，当地政府推出了购机补贴政策，并定期组织“飞手”培训班。",
+      "pron": "Duìcǐ, dāngdì zhèngfǔ tuīchū le gòujī bǔtiē zhèngcè, bìng dìngqī zǔzhī “fēishǒu” péixùnbān.",
+      "korean": "이에 현지 정부는 드론 구매 보조금 정책을 내놓고 정기적으로 '드론 조종사' 교육 과정을 운영하고 있다."
+     },
+     {
+      "foreign": "预计到明年，全省主要农作物耕种收综合机械化率将超过百分之八十五。",
+      "pron": "Yùjì dào míngnián, quán shěng zhǔyào nóngzuòwù gēng zhòng shōu zōnghé jīxièhuàlǜ jiāng chāoguò bǎi fēn zhī bāshíwǔ.",
+      "korean": "내년에는 성 전체 주요 농작물의 경운·파종·수확 종합 기계화율이 85%를 넘어설 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "作业",
+     "pron": "zuòyè",
+     "korean": "작업(하다)",
+     "example": {
+      "foreign": "工人们正在高空作业，请注意安全。",
+      "pron": "Gōngrénmen zhèngzài gāokōng zuòyè, qǐng zhùyì ānquán.",
+      "korean": "작업자들이 고공 작업 중이니 안전에 유의하세요."
+     }
+    },
+    {
+     "word": "相当于",
+     "pron": "xiāngdāng yú",
+     "korean": "~에 맞먹다, ~에 해당하다",
+     "example": {
+      "foreign": "这块地的面积相当于两个足球场。",
+      "pron": "Zhè kuài dì de miànjī xiāngdāng yú liǎng gè zúqiúchǎng.",
+      "korean": "이 땅의 면적은 축구장 두 개에 해당한다."
+     }
+    },
+    {
+     "word": "远程",
+     "pron": "yuǎnchéng",
+     "korean": "원격의",
+     "example": {
+      "foreign": "他每周有两天在家远程办公。",
+      "pron": "Tā měi zhōu yǒu liǎng tiān zài jiā yuǎnchéng bàngōng.",
+      "korean": "그는 매주 이틀은 집에서 원격 근무를 한다."
+     }
+    },
+    {
+     "word": "操控",
+     "pron": "cāokòng",
+     "korean": "조종하다, 제어하다",
+     "example": {
+      "foreign": "这辆模型车可以用手机操控。",
+      "pron": "Zhè liàng móxíng chē kěyǐ yòng shǒujī cāokòng.",
+      "korean": "이 모형 자동차는 휴대전화로 조종할 수 있다."
+     }
+    },
+    {
+     "word": "节省",
+     "pron": "jiéshěng",
+     "korean": "절약하다, 아끼다",
+     "example": {
+      "foreign": "坐地铁上班能节省不少时间。",
+      "pron": "Zuò dìtiě shàngbān néng jiéshěng bù shǎo shíjiān.",
+      "korean": "지하철로 출근하면 시간을 꽤 아낄 수 있다."
+     }
+    },
+    {
+     "word": "搭载",
+     "pron": "dāzài",
+     "korean": "탑재하다",
+     "example": {
+      "foreign": "这款新手机搭载了更强大的芯片。",
+      "pron": "Zhè kuǎn xīn shǒujī dāzài le gèng qiángdà de xīnpiàn.",
+      "korean": "이 새 휴대전화에는 더 강력한 칩이 탑재되었다."
+     }
+    },
+    {
+     "word": "实时",
+     "pron": "shíshí",
+     "korean": "실시간(으로)",
+     "example": {
+      "foreign": "导航软件可以实时显示路况。",
+      "pron": "Dǎoháng ruǎnjiàn kěyǐ shíshí xiǎnshì lùkuàng.",
+      "korean": "내비게이션 앱은 도로 상황을 실시간으로 보여 준다."
+     }
+    },
+    {
+     "word": "精准",
+     "pron": "jīngzhǔn",
+     "korean": "정밀하다, 정확하다",
+     "example": {
+      "foreign": "医生根据检查结果进行了精准治疗。",
+      "pron": "Yīshēng gēnjù jiǎnchá jiéguǒ jìnxíng le jīngzhǔn zhìliáo.",
+      "korean": "의사는 검사 결과에 따라 정밀한 치료를 했다."
+     }
+    },
+    {
+     "word": "融合",
+     "pron": "rónghé",
+     "korean": "융합(하다)",
+     "example": {
+      "foreign": "这部电影融合了东西方的文化元素。",
+      "pron": "Zhè bù diànyǐng rónghé le dōng xī fāng de wénhuà yuánsù.",
+      "korean": "이 영화는 동서양의 문화 요소를 융합했다."
+     }
+    },
+    {
+     "word": "补贴",
+     "pron": "bǔtiē",
+     "korean": "보조금; 보조하다",
+     "example": {
+      "foreign": "公司每月给员工发放交通补贴。",
+      "pron": "Gōngsī měi yuè gěi yuángōng fāfàng jiāotōng bǔtiē.",
+      "korean": "회사는 매달 직원들에게 교통 보조금을 지급한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "드론 한 대가 하루에 작업할 수 있는 농지 면적은?",
+     "options": [
+      "30여 무",
+      "100여 무",
+      "300여 무",
+      "3,000여 무"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "정밀 시비로 화학비료 사용량을 얼마나 줄일 수 있다고 했는가?",
+     "options": [
+      "5% 이상",
+      "15% 이상",
+      "40% 가까이",
+      "85% 이상"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "일부 농가가 지적한 문제는 무엇인가?",
+     "options": [
+      "배터리 사용 시간이 짧다",
+      "비가 오면 사용할 수 없다",
+      "수집된 데이터가 부정확하다",
+      "가격이 비싸고 조작 교육이 더 필요하다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "💉",
+   "category": "건강",
+   "anchor": "news_f",
+   "title": "流感进入高发季 专家提醒重点人群及时接种疫苗",
+   "titlePron": "Liúgǎn jìnrù gāofā jì zhuānjiā tíxǐng zhòngdiǎn rénqún jíshí jiēzhòng yìmiáo",
+   "korean": "독감 유행철 진입… 전문가 \"고위험군은 제때 예방접종해야\"",
+   "summary": "베이징시 질병예방통제 당국이 독감 유행철에 들어섰다며 노인·만성질환자·학령기 아동 등 중점 대상군의 조기 접종을 당부했다. 전문가들은 접종 후 30분 현장 관찰과 손 씻기·환기·마스크 착용 등 일상 수칙도 함께 지킬 것을 권고했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "随着气温持续下降，北京市疾病预防控制部门近日发布提示，流感已进入高发季节。",
+      "pron": "Suízhe qìwēn chíxù xiàjiàng, Běijīng shì jíbìng yùfáng kòngzhì bùmén jìnrì fābù tíshì, liúgǎn yǐ jìnrù gāofā jìjié.",
+      "korean": "기온이 계속 떨어지면서 베이징시 질병예방통제 당국은 최근 독감이 유행 시기에 접어들었다는 안내를 발표했다."
+     },
+     {
+      "foreign": "据监测，近两周全市流感样病例数量呈上升趋势，以儿童和老年人居多。",
+      "pron": "Jù jiāncè, jìn liǎng zhōu quán shì liúgǎnyàng bìnglì shùliàng chéng shàngshēng qūshì, yǐ értóng hé lǎoniánrén jūduō.",
+      "korean": "모니터링 결과 최근 2주간 시 전체 독감 의심 환자 수가 증가 추세를 보였으며, 어린이와 노인이 대부분을 차지했다."
+     },
+     {
+      "foreign": "有关负责人表示，接种疫苗是预防流感最经济、最有效的手段之一。",
+      "pron": "Yǒuguān fùzérén biǎoshì, jiēzhòng yìmiáo shì yùfáng liúgǎn zuì jīngjì, zuì yǒuxiào de shǒuduàn zhī yī.",
+      "korean": "관계자는 백신 접종이 독감을 예방하는 가장 경제적이고 효과적인 수단 중 하나라고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "专家建议，六十岁以上老人、慢性病患者和学龄儿童等重点人群应尽早接种。",
+      "pron": "Zhuānjiā jiànyì, liùshí suì yǐshàng lǎorén, mànxìngbìng huànzhě hé xuélíng értóng děng zhòngdiǎn rénqún yīng jǐnzǎo jiēzhòng.",
+      "korean": "전문가들은 60세 이상 노인, 만성질환자, 학령기 아동 등 중점 대상군은 되도록 일찍 접종할 것을 권했다."
+     },
+     {
+      "foreign": "由于疫苗接种后约需两周才能产生保护作用，最好在流行高峰到来前完成接种。",
+      "pron": "Yóuyú yìmiáo jiēzhòng hòu yuē xū liǎng zhōu cái néng chǎnshēng bǎohù zuòyòng, zuìhǎo zài liúxíng gāofēng dàolái qián wánchéng jiēzhòng.",
+      "korean": "백신은 접종 후 약 2주가 지나야 예방 효과가 생기기 때문에 유행 정점이 오기 전에 접종을 마치는 것이 좋다."
+     },
+     {
+      "foreign": "据悉，市民可携带身份证件前往就近的社区卫生服务中心进行接种。",
+      "pron": "Jùxī, shìmín kě xiédài shēnfèn zhèngjiàn qiánwǎng jiùjìn de shèqū wèishēng fúwù zhōngxīn jìnxíng jiēzhòng.",
+      "korean": "알려진 바에 따르면 시민들은 신분증을 지참하고 가까운 지역 보건소를 찾아 접종할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "截至目前，全市已设立四百余个接种点，部分接种点还在周末延长服务时间。",
+      "pron": "Jiézhì mùqián, quán shì yǐ shèlì sìbǎi yú gè jiēzhòngdiǎn, bùfen jiēzhòngdiǎn hái zài zhōumò yáncháng fúwù shíjiān.",
+      "korean": "현재까지 시 전체에 400여 곳의 접종소가 설치됐으며, 일부 접종소는 주말에도 운영 시간을 연장했다."
+     },
+     {
+      "foreign": "市民张先生说，他每年入冬前都会带父母一起接种，这样全家人都更安心。",
+      "pron": "Shìmín Zhāng xiānsheng shuō, tā měi nián rù dōng qián dōu huì dài fùmǔ yìqǐ jiēzhòng, zhèyàng quán jiā rén dōu gèng ānxīn.",
+      "korean": "시민 장 씨는 매년 겨울이 오기 전 부모님을 모시고 함께 접종하는데, 그러면 온 가족이 더 안심이 된다고 말했다."
+     },
+     {
+      "foreign": "此外，专家提醒，接种后应在现场留观三十分钟，如有不适应及时告知医务人员。",
+      "pron": "Cǐwài, zhuānjiā tíxǐng, jiēzhòng hòu yīng zài xiànchǎng liúguān sānshí fēnzhōng, rú yǒu búshì yīng jíshí gàozhī yīwù rényuán.",
+      "korean": "또한 전문가들은 접종 후 현장에서 30분간 머물며 상태를 지켜봐야 하며, 이상이 있으면 즉시 의료진에게 알려야 한다고 당부했다."
+     }
+    ],
+    [
+     {
+      "foreign": "除接种疫苗外，勤洗手、常通风、在人群密集场所佩戴口罩也十分重要。",
+      "pron": "Chú jiēzhòng yìmiáo wài, qín xǐshǒu, cháng tōngfēng, zài rénqún mìjí chǎngsuǒ pèidài kǒuzhào yě shífēn zhòngyào.",
+      "korean": "백신 접종 외에도 손을 자주 씻고, 자주 환기하며, 사람이 붐비는 장소에서 마스크를 쓰는 것도 매우 중요하다."
+     },
+     {
+      "foreign": "专家同时提醒，如出现发热、咳嗽等症状，应注意休息并及时就医，避免带病上班上学。",
+      "pron": "Zhuānjiā tóngshí tíxǐng, rú chūxiàn fārè, késou děng zhèngzhuàng, yīng zhùyì xiūxi bìng jíshí jiùyī, bìmiǎn dài bìng shàngbān shàngxué.",
+      "korean": "전문가들은 아울러 발열, 기침 등의 증상이 나타나면 충분히 쉬고 제때 진료를 받아야 하며, 아픈 채로 출근하거나 등교하지 말 것을 당부했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "高发",
+     "pron": "gāofā",
+     "korean": "(질병 등이) 많이 발생하다",
+     "example": {
+      "foreign": "春季是过敏性疾病的高发期。",
+      "pron": "Chūnjì shì guòmǐnxìng jíbìng de gāofāqī.",
+      "korean": "봄은 알레르기 질환이 많이 발생하는 시기다."
+     }
+    },
+    {
+     "word": "监测",
+     "pron": "jiāncè",
+     "korean": "모니터링하다, 감시·측정하다",
+     "example": {
+      "foreign": "气象部门正在密切监测台风的动向。",
+      "pron": "Qìxiàng bùmén zhèngzài mìqiè jiāncè táifēng de dòngxiàng.",
+      "korean": "기상 당국이 태풍의 움직임을 면밀히 모니터링하고 있다."
+     }
+    },
+    {
+     "word": "趋势",
+     "pron": "qūshì",
+     "korean": "추세",
+     "example": {
+      "foreign": "网上购物的人数呈逐年增加的趋势。",
+      "pron": "Wǎngshàng gòuwù de rénshù chéng zhúnián zēngjiā de qūshì.",
+      "korean": "온라인 쇼핑 이용자 수가 해마다 늘어나는 추세다."
+     }
+    },
+    {
+     "word": "接种",
+     "pron": "jiēzhòng",
+     "korean": "접종하다",
+     "example": {
+      "foreign": "孩子按时接种疫苗非常重要。",
+      "pron": "Háizi ànshí jiēzhòng yìmiáo fēicháng zhòngyào.",
+      "korean": "아이가 제때 백신을 접종하는 것은 매우 중요하다."
+     }
+    },
+    {
+     "word": "重点人群",
+     "pron": "zhòngdiǎn rénqún",
+     "korean": "중점 대상군",
+     "example": {
+      "foreign": "社区为重点人群提供免费体检服务。",
+      "pron": "Shèqū wèi zhòngdiǎn rénqún tígōng miǎnfèi tǐjiǎn fúwù.",
+      "korean": "지역사회가 중점 대상군에게 무료 건강검진 서비스를 제공한다."
+     }
+    },
+    {
+     "word": "尽早",
+     "pron": "jǐnzǎo",
+     "korean": "되도록 일찍",
+     "example": {
+      "foreign": "如果身体不舒服，请尽早去医院检查。",
+      "pron": "Rúguǒ shēntǐ bù shūfu, qǐng jǐnzǎo qù yīyuàn jiǎnchá.",
+      "korean": "몸이 불편하면 되도록 빨리 병원에 가서 검사를 받으세요."
+     }
+    },
+    {
+     "word": "就近",
+     "pron": "jiùjìn",
+     "korean": "가까운 곳에서",
+     "example": {
+      "foreign": "考生可以就近选择考试地点。",
+      "pron": "Kǎoshēng kěyǐ jiùjìn xuǎnzé kǎoshì dìdiǎn.",
+      "korean": "수험생은 가까운 곳에서 시험 장소를 선택할 수 있다."
+     }
+    },
+    {
+     "word": "留观",
+     "pron": "liúguān",
+     "korean": "머물며 경과를 관찰하다",
+     "example": {
+      "foreign": "医生建议病人在医院留观一晚。",
+      "pron": "Yīshēng jiànyì bìngrén zài yīyuàn liúguān yì wǎn.",
+      "korean": "의사는 환자에게 병원에서 하룻밤 머물며 경과를 지켜보자고 권했다."
+     }
+    },
+    {
+     "word": "密集",
+     "pron": "mìjí",
+     "korean": "밀집하다",
+     "example": {
+      "foreign": "这一带人口密集，交通十分繁忙。",
+      "pron": "Zhè yídài rénkǒu mìjí, jiāotōng shífēn fánmáng.",
+      "korean": "이 일대는 인구가 밀집해 교통이 매우 혼잡하다."
+     }
+    },
+    {
+     "word": "就医",
+     "pron": "jiùyī",
+     "korean": "진료를 받다",
+     "example": {
+      "foreign": "发烧一直不退时应及时就医。",
+      "pron": "Fāshāo yìzhí bú tuì shí yīng jíshí jiùyī.",
+      "korean": "열이 계속 내리지 않으면 즉시 진료를 받아야 한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "백신을 접종한 뒤 예방 효과가 생기기까지 약 얼마나 걸리는가?",
+     "options": [
+      "약 1주",
+      "약 2주",
+      "약 1개월",
+      "접종 즉시"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "전문가들은 접종 후 현장에서 얼마 동안 머물라고 했는가?",
+     "options": [
+      "10분",
+      "15분",
+      "1시간",
+      "30분"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "기사에서 언급한 중점 접종 대상군이 아닌 것은?",
+     "options": [
+      "60세 이상 노인",
+      "만성질환자",
+      "20대 건강한 직장인",
+      "학령기 아동"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🧳",
+   "category": "관광",
+   "anchor": "news_m",
+   "title": "小长假旅游市场持续升温 文化体验游受青睐",
+   "titlePron": "Xiǎochángjià lǚyóu shìchǎng chíxù shēngwēn, wénhuà tǐyàn yóu shòu qīnglài",
+   "korean": "연휴 관광 시장 열기 지속…문화 체험 여행 인기",
+   "summary": "노동절 연휴 기간 시안의 관광객과 관광 수입이 크게 늘었으며, 단순 관광보다 깊이 있는 문화 체험을 찾는 여행객이 많아졌다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "据报道，刚刚结束的五一小长假期间，西安各大景区共接待游客约八百万人次。",
+      "pron": "Jùbàodào, gānggāng jiéshù de Wǔ-Yī xiǎochángjià qījiān, Xī'ān gè dà jǐngqū gòng jiēdài yóukè yuē bābǎi wàn réncì.",
+      "korean": "보도에 따르면 막 끝난 노동절 연휴 기간 시안의 주요 관광지들은 모두 약 800만 명의 관광객을 맞았다."
+     },
+     {
+      "foreign": "截至假期最后一天，全市旅游总收入同比增长百分之十五，创下近年来同期新高。",
+      "pron": "Jiézhì jiàqī zuìhòu yì tiān, quán shì lǚyóu zǒng shōurù tóngbǐ zēngzhǎng bǎi fēn zhī shíwǔ, chuàngxià jìn nián lái tóngqī xīn gāo.",
+      "korean": "연휴 마지막 날까지 시 전체 관광 수입은 전년 동기 대비 15% 늘어 최근 몇 년 사이 같은 기간 최고치를 기록했다."
+     },
+     {
+      "foreign": "其中，历史文化类景点人气最旺，不少热门景区提前数日便已预约满额。",
+      "pron": "Qízhōng, lìshǐ wénhuà lèi jǐngdiǎn rénqì zuì wàng, bùshǎo rèmén jǐngqū tíqián shù rì biàn yǐ yùyuē mǎn'é.",
+      "korean": "그중 역사·문화 명소의 인기가 가장 높았으며, 상당수 인기 관광지는 며칠 전에 이미 예약이 마감됐다."
+     }
+    ],
+    [
+     {
+      "foreign": "记者从当地一家旅行社获悉，今年假期的跟团游订单比去年同期增加了近两成。",
+      "pron": "Jìzhě cóng dāngdì yì jiā lǚxíngshè huòxī, jīnnián jiàqī de gēntuányóu dìngdān bǐ qùnián tóngqī zēngjiāle jìn liǎng chéng.",
+      "korean": "기자가 현지의 한 여행사로부터 확인한 바에 따르면 올해 연휴 단체 여행 예약은 지난해 같은 기간보다 20% 가까이 늘었다."
+     },
+     {
+      "foreign": "与此同时，自驾游和短途周边游也颇受欢迎，许多家庭选择在城市附近度过假期。",
+      "pron": "Yǔ cǐ tóngshí, zìjiàyóu hé duǎntú zhōubiānyóu yě pō shòu huānyíng, xǔduō jiātíng xuǎnzé zài chéngshì fùjìn dùguò jiàqī.",
+      "korean": "이와 함께 자가용 여행과 근거리 여행도 큰 인기를 끌어 많은 가족이 도시 근교에서 연휴를 보내는 쪽을 택했다."
+     },
+     {
+      "foreign": "该旅行社有关负责人表示，越来越多的游客不再满足于走马观花，而更注重深度体验。",
+      "pron": "Gāi lǚxíngshè yǒuguān fùzérén biǎoshì, yuèláiyuè duō de yóukè bú zài mǎnzú yú zǒumǎ-guānhuā, ér gèng zhùzhòng shēndù tǐyàn.",
+      "korean": "이 여행사 관계자는 겉핥기식 관광에 만족하지 않고 깊이 있는 체험을 중시하는 관광객이 점점 늘고 있다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "在古城的一条特色街区，身着传统服饰拍照留念的游客随处可见。",
+      "pron": "Zài gǔchéng de yì tiáo tèsè jiēqū, shēn zhuó chuántǒng fúshì pāizhào liúniàn de yóukè suíchù kějiàn.",
+      "korean": "고성의 한 특색 거리에서는 전통 의상을 입고 기념사진을 찍는 관광객을 곳곳에서 볼 수 있었다."
+     },
+     {
+      "foreign": "来自上海的游客陈女士说，她特意带孩子来学习制作手工艺品，感受当地的传统文化。",
+      "pron": "Láizì Shànghǎi de yóukè Chén nǚshì shuō, tā tèyì dài háizi lái xuéxí zhìzuò shǒugōng yìpǐn, gǎnshòu dāngdì de chuántǒng wénhuà.",
+      "korean": "상하이에서 온 관광객 천 씨는 일부러 아이를 데리고 와 수공예품 만들기를 배우며 현지 전통문화를 체험하고 있다고 말했다."
+     },
+     {
+      "foreign": "此外，夜间游览项目也成为新的消费热点，灯光秀和夜市吸引了大量年轻游客。",
+      "pron": "Cǐwài, yèjiān yóulǎn xiàngmù yě chéngwéi xīn de xiāofèi rèdiǎn, dēngguāngxiù hé yèshì xīyǐnle dàliàng niánqīng yóukè.",
+      "korean": "이 밖에 야간 관광 프로그램도 새로운 소비 핫플레이스로 떠올라 조명 쇼와 야시장이 젊은 관광객을 대거 끌어모았다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，旅游消费正从“观光型”向“体验型”转变，这对景区服务提出了更高要求。",
+      "pron": "Yènèi rénshì rènwéi, lǚyóu xiāofèi zhèng cóng “guānguāng xíng” xiàng “tǐyàn xíng” zhuǎnbiàn, zhè duì jǐngqū fúwù tíchūle gèng gāo yāoqiú.",
+      "korean": "업계 관계자들은 여행 소비가 '관람형'에서 '체험형'으로 바뀌고 있어 관광지 서비스에 대한 요구 수준도 높아졌다고 분석했다."
+     },
+     {
+      "foreign": "为缓解客流压力，多个景区实行分时段预约，并通过网络平台及时发布拥堵信息。",
+      "pron": "Wèi huǎnjiě kèliú yālì, duō gè jǐngqū shíxíng fēn shíduàn yùyuē, bìng tōngguò wǎngluò píngtái jíshí fābù yōngdǔ xìnxī.",
+      "korean": "인파 부담을 덜기 위해 여러 관광지가 시간대별 예약제를 시행하고 온라인 플랫폼을 통해 혼잡 정보를 신속히 알렸다."
+     },
+     {
+      "foreign": "预计随着暑期临近，旅游市场将迎来新一轮出行高峰。",
+      "pron": "Yùjì suízhe shǔqī línjìn, lǚyóu shìchǎng jiāng yínglái xīn yì lún chūxíng gāofēng.",
+      "korean": "여름방학이 다가오면서 관광 시장은 새로운 여행 성수기를 맞을 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "接待",
+     "pron": "jiēdài",
+     "korean": "맞이하다, 접대하다",
+     "example": {
+      "foreign": "这家博物馆每天最多接待五千名观众。",
+      "pron": "Zhè jiā bówùguǎn měi tiān zuìduō jiēdài wǔqiān míng guānzhòng.",
+      "korean": "이 박물관은 하루 최대 5천 명의 관람객을 받는다."
+     }
+    },
+    {
+     "word": "截至",
+     "pron": "jiézhì",
+     "korean": "~까지 (시점)",
+     "example": {
+      "foreign": "截至目前，已有三百多人报名参加活动。",
+      "pron": "Jiézhì mùqián, yǐ yǒu sānbǎi duō rén bàomíng cānjiā huódòng.",
+      "korean": "현재까지 이미 300여 명이 행사 참가를 신청했다."
+     }
+    },
+    {
+     "word": "同比增长",
+     "pron": "tóngbǐ zēngzhǎng",
+     "korean": "전년 동기 대비 증가하다",
+     "example": {
+      "foreign": "本季度网上购物人数同比增长了百分之八。",
+      "pron": "Běn jìdù wǎngshàng gòuwù rénshù tóngbǐ zēngzhǎngle bǎi fēn zhī bā.",
+      "korean": "이번 분기 온라인 쇼핑 이용자 수는 전년 동기 대비 8% 증가했다."
+     }
+    },
+    {
+     "word": "走马观花",
+     "pron": "zǒumǎ-guānhuā",
+     "korean": "주마간산, 대충 훑어보다",
+     "example": {
+      "foreign": "时间太紧，我们只能走马观花地看一看。",
+      "pron": "Shíjiān tài jǐn, wǒmen zhǐ néng zǒumǎ-guānhuā de kàn yi kàn.",
+      "korean": "시간이 너무 빠듯해서 우리는 대충 훑어볼 수밖에 없었다."
+     }
+    },
+    {
+     "word": "注重",
+     "pron": "zhùzhòng",
+     "korean": "중시하다",
+     "example": {
+      "foreign": "现在的年轻人越来越注重健康饮食。",
+      "pron": "Xiànzài de niánqīngrén yuèláiyuè zhùzhòng jiànkāng yǐnshí.",
+      "korean": "요즘 젊은이들은 건강한 식습관을 점점 더 중시한다."
+     }
+    },
+    {
+     "word": "随处可见",
+     "pron": "suíchù kějiàn",
+     "korean": "어디서나 볼 수 있다",
+     "example": {
+      "foreign": "春天到了，公园里鲜花随处可见。",
+      "pron": "Chūntiān dào le, gōngyuán lǐ xiānhuā suíchù kějiàn.",
+      "korean": "봄이 오자 공원 곳곳에서 꽃을 볼 수 있다."
+     }
+    },
+    {
+     "word": "热点",
+     "pron": "rèdiǎn",
+     "korean": "화제, 핫플레이스, 관심의 초점",
+     "example": {
+      "foreign": "环保问题已经成为社会关注的热点。",
+      "pron": "Huánbǎo wèntí yǐjīng chéngwéi shèhuì guānzhù de rèdiǎn.",
+      "korean": "환경 문제는 이미 사회적 관심의 초점이 되었다."
+     }
+    },
+    {
+     "word": "转变",
+     "pron": "zhuǎnbiàn",
+     "korean": "바뀌다, 전환하다",
+     "example": {
+      "foreign": "他的学习态度发生了很大的转变。",
+      "pron": "Tā de xuéxí tàidù fāshēngle hěn dà de zhuǎnbiàn.",
+      "korean": "그의 학습 태도에 큰 변화가 생겼다."
+     }
+    },
+    {
+     "word": "缓解",
+     "pron": "huǎnjiě",
+     "korean": "완화하다, 덜다",
+     "example": {
+      "foreign": "听音乐可以帮助缓解紧张情绪。",
+      "pron": "Tīng yīnyuè kěyǐ bāngzhù huǎnjiě jǐnzhāng qíngxù.",
+      "korean": "음악을 들으면 긴장감을 푸는 데 도움이 된다."
+     }
+    },
+    {
+     "word": "高峰",
+     "pron": "gāofēng",
+     "korean": "절정, 피크",
+     "example": {
+      "foreign": "早上八点是地铁的客流高峰。",
+      "pron": "Zǎoshang bā diǎn shì dìtiě de kèliú gāofēng.",
+      "korean": "아침 8시는 지하철 승객이 가장 많은 시간대다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "연휴 기간 시안의 관광 총수입은 전년 동기 대비 얼마나 늘었는가?",
+     "options": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "여행사 관계자가 말한 최근 관광객의 경향은?",
+     "options": [
+      "저렴한 상품만 찾는다",
+      "해외여행을 더 선호한다",
+      "단체 여행을 기피한다",
+      "깊이 있는 체험을 중시한다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "관광지들이 인파 부담을 줄이기 위해 시행한 조치는?",
+     "options": [
+      "시간대별 예약제",
+      "입장료 인상",
+      "야간 개장 중단",
+      "단체 관광객 입장 제한"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🦢",
+   "category": "환경",
+   "anchor": "news_f",
+   "title": "湿地生态持续向好 两万余只候鸟南迁越冬",
+   "titlePron": "Shīdì shēngtài chíxù xiàng hǎo, liǎngwàn yú zhī hòuniǎo nánqiān yuèdōng",
+   "korean": "습지 생태 꾸준히 개선…철새 2만여 마리 남하해 월동",
+   "summary": "장시성의 한 호수 습지가 10년간의 복원 사업 끝에 면적을 90% 이상 회복하면서 월동 철새가 2만 마리를 넘어섰다. 보호구역은 봉쇄 관리와 실시간 모니터링, 주민 자원봉사로 철새를 보호하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "据报道，随着气温逐渐下降，江西省某湖泊湿地近日迎来了大批越冬候鸟。",
+      "pron": "Jùbàodào, suízhe qìwēn zhújiàn xiàjiàng, Jiāngxī Shěng mǒu húpō shīdì jìnrì yínglái le dàpī yuèdōng hòuniǎo.",
+      "korean": "보도에 따르면 기온이 점차 내려가면서 장시성의 한 호수 습지에 최근 월동 철새가 대거 찾아왔다."
+     },
+     {
+      "foreign": "记者从当地林业部门获悉，截至本月10日，监测到的候鸟数量已超过两万只。",
+      "pron": "Jìzhě cóng dāngdì línyè bùmén huòxī, jiézhì běn yuè shí rì, jiāncè dào de hòuniǎo shùliàng yǐ chāoguò liǎngwàn zhī.",
+      "korean": "기자가 현지 임업 당국에 확인한 바에 따르면, 이달 10일 기준 관측된 철새 수는 이미 2만 마리를 넘어섰다."
+     },
+     {
+      "foreign": "其中包括白鹤、东方白鹳等多种国家重点保护鸟类，种类和数量均创近年新高。",
+      "pron": "Qízhōng bāokuò báihè, dōngfāng báiguàn děng duō zhǒng guójiā zhòngdiǎn bǎohù niǎolèi, zhǒnglèi hé shùliàng jūn chuàng jìnnián xīngāo.",
+      "korean": "그중에는 시베리아흰두루미, 황새 등 여러 국가 중점 보호 조류가 포함돼 있으며, 종류와 개체 수 모두 최근 몇 년 사이 최고치를 기록했다."
+     }
+    ],
+    [
+     {
+      "foreign": "十年前，这片湿地曾因围湖造田和过度捕捞，面积大幅缩减，水质也明显下降。",
+      "pron": "Shí nián qián, zhè piàn shīdì céng yīn wéi hú zào tián hé guòdù bǔlāo, miànjī dàfú suōjiǎn, shuǐzhì yě míngxiǎn xiàjiàng.",
+      "korean": "10년 전 이 습지는 호수를 막아 농지를 만들고 물고기를 남획한 탓에 면적이 크게 줄고 수질도 눈에 띄게 나빠졌다."
+     },
+     {
+      "foreign": "近年来，当地政府实施了退耕还湿、清淤疏浚和植被恢复等一系列修复工程。",
+      "pron": "Jìnniánlái, dāngdì zhèngfǔ shíshī le tuì gēng huán shī, qīngyū shūjùn hé zhíbèi huīfù děng yíxìliè xiūfù gōngchéng.",
+      "korean": "최근 몇 년간 현지 정부는 농지의 습지 환원, 준설, 식생 복원 등 일련의 복원 사업을 실시했다."
+     },
+     {
+      "foreign": "有关负责人表示，目前湿地面积已恢复至原来的九成以上，生物多样性显著提升。",
+      "pron": "Yǒuguān fùzérén biǎoshì, mùqián shīdì miànjī yǐ huīfù zhì yuánlái de jiǔ chéng yǐshàng, shēngwù duōyàngxìng xiǎnzhù tíshēng.",
+      "korean": "관계자는 현재 습지 면적이 원래의 90% 이상으로 회복됐고 생물다양성도 크게 향상됐다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "为了给候鸟营造安全的栖息环境，保护区在越冬期间实行封闭管理，禁止一切捕猎行为。",
+      "pron": "Wèile gěi hòuniǎo yíngzào ānquán de qīxī huánjìng, bǎohùqū zài yuèdōng qījiān shíxíng fēngbì guǎnlǐ, jìnzhǐ yíqiè bǔliè xíngwéi.",
+      "korean": "철새에게 안전한 서식 환경을 만들어 주기 위해 보호구역은 월동 기간에 출입을 통제하고 모든 사냥 행위를 금지하고 있다."
+     },
+     {
+      "foreign": "与此同时，工作人员借助高清摄像头和无人机，对鸟群活动进行全天候监测。",
+      "pron": "Yǔcǐtóngshí, gōngzuò rényuán jièzhù gāoqīng shèxiàngtóu hé wúrénjī, duì niǎoqún huódòng jìnxíng quántiānhòu jiāncè.",
+      "korean": "이와 함께 직원들은 고화질 카메라와 드론을 활용해 새 떼의 활동을 24시간 모니터링하고 있다."
+     },
+     {
+      "foreign": "此外，附近村民也自发组建了护鸟志愿队，定期在湖区开展巡护工作。",
+      "pron": "Cǐwài, fùjìn cūnmín yě zìfā zǔjiàn le hùniǎo zhìyuàn duì, dìngqī zài húqū kāizhǎn xúnhù gōngzuò.",
+      "korean": "이 밖에 인근 마을 주민들도 자발적으로 철새 보호 자원봉사대를 꾸려 정기적으로 호수 일대를 순찰하고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "村民陈女士说，以前很少见到这么多鸟，现在每天清晨都能听到成群的鸟鸣声。",
+      "pron": "Cūnmín Chén nǚshì shuō, yǐqián hěn shǎo jiàndào zhème duō niǎo, xiànzài měitiān qīngchén dōu néng tīngdào chéngqún de niǎomíng shēng.",
+      "korean": "마을 주민 천 씨는 예전에는 이렇게 많은 새를 보기 어려웠는데 지금은 매일 새벽 무리 지은 새들의 지저귐을 들을 수 있다고 말했다."
+     },
+     {
+      "foreign": "业内人士认为，湿地修复不仅改善了生态环境，也为发展观鸟旅游带来了新机遇。",
+      "pron": "Yènèi rénshì rènwéi, shīdì xiūfù bùjǐn gǎishàn le shēngtài huánjìng, yě wèi fāzhǎn guānniǎo lǚyóu dài lái le xīn jīyù.",
+      "korean": "업계 관계자들은 습지 복원이 생태 환경을 개선했을 뿐 아니라 탐조 관광 발전에도 새로운 기회를 가져왔다고 본다."
+     },
+     {
+      "foreign": "预计今冬明春，将有超过五万只候鸟在此停歇或越冬。",
+      "pron": "Yùjì jīn dōng míng chūn, jiāng yǒu chāoguò wǔwàn zhī hòuniǎo zài cǐ tíngxiē huò yuèdōng.",
+      "korean": "올겨울부터 내년 봄까지 5만 마리가 넘는 철새가 이곳에 머물거나 월동할 것으로 예상된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "越冬",
+     "pron": "yuèdōng",
+     "korean": "월동하다, 겨울을 나다",
+     "example": {
+      "foreign": "许多北方的鸟会飞到南方越冬。",
+      "pron": "Xǔduō běifāng de niǎo huì fēi dào nánfāng yuèdōng.",
+      "korean": "많은 북방의 새들이 남쪽으로 날아가 겨울을 난다."
+     }
+    },
+    {
+     "word": "候鸟",
+     "pron": "hòuniǎo",
+     "korean": "철새",
+     "example": {
+      "foreign": "每年秋天，这里都能看到成群的候鸟。",
+      "pron": "Měi nián qiūtiān, zhèlǐ dōu néng kàndào chéngqún de hòuniǎo.",
+      "korean": "매년 가을이면 이곳에서 무리 지은 철새를 볼 수 있다."
+     }
+    },
+    {
+     "word": "截至",
+     "pron": "jiézhì",
+     "korean": "~까지(기준 시점)",
+     "example": {
+      "foreign": "截至昨天，报名人数已达到五百人。",
+      "pron": "Jiézhì zuótiān, bàomíng rénshù yǐ dádào wǔbǎi rén.",
+      "korean": "어제까지 신청자 수가 이미 500명에 이르렀다."
+     }
+    },
+    {
+     "word": "缩减",
+     "pron": "suōjiǎn",
+     "korean": "축소하다, 줄이다",
+     "example": {
+      "foreign": "由于预算不足，公司缩减了广告支出。",
+      "pron": "Yóuyú yùsuàn bùzú, gōngsī suōjiǎn le guǎnggào zhīchū.",
+      "korean": "예산이 부족해 회사는 광고 지출을 줄였다."
+     }
+    },
+    {
+     "word": "实施",
+     "pron": "shíshī",
+     "korean": "실시하다, 시행하다",
+     "example": {
+      "foreign": "新的垃圾分类规定将于下月开始实施。",
+      "pron": "Xīn de lājī fēnlèi guīdìng jiāng yú xià yuè kāishǐ shíshī.",
+      "korean": "새 쓰레기 분리배출 규정이 다음 달부터 시행된다."
+     }
+    },
+    {
+     "word": "显著",
+     "pron": "xiǎnzhù",
+     "korean": "현저하다, 두드러지다",
+     "example": {
+      "foreign": "经过一年的努力，他的汉语水平显著提高。",
+      "pron": "Jīngguò yì nián de nǔlì, tā de Hànyǔ shuǐpíng xiǎnzhù tígāo.",
+      "korean": "1년간 노력한 끝에 그의 중국어 실력이 눈에 띄게 늘었다."
+     }
+    },
+    {
+     "word": "营造",
+     "pron": "yíngzào",
+     "korean": "조성하다, 만들다",
+     "example": {
+      "foreign": "老师努力为学生营造轻松的学习氛围。",
+      "pron": "Lǎoshī nǔlì wèi xuésheng yíngzào qīngsōng de xuéxí fēnwéi.",
+      "korean": "선생님은 학생들에게 편안한 학습 분위기를 만들어 주려고 노력한다."
+     }
+    },
+    {
+     "word": "栖息",
+     "pron": "qīxī",
+     "korean": "서식하다, 깃들다",
+     "example": {
+      "foreign": "这片森林里栖息着上百种野生动物。",
+      "pron": "Zhè piàn sēnlín lǐ qīxī zhe shàng bǎi zhǒng yěshēng dòngwù.",
+      "korean": "이 숲에는 백 종이 넘는 야생 동물이 서식하고 있다."
+     }
+    },
+    {
+     "word": "借助",
+     "pron": "jièzhù",
+     "korean": "~의 도움을 빌리다, 활용하다",
+     "example": {
+      "foreign": "他借助词典读懂了这篇文章。",
+      "pron": "Tā jièzhù cídiǎn dúdǒng le zhè piān wénzhāng.",
+      "korean": "그는 사전의 도움을 받아 이 글을 이해했다."
+     }
+    },
+    {
+     "word": "机遇",
+     "pron": "jīyù",
+     "korean": "(좋은) 기회",
+     "example": {
+      "foreign": "年轻人要善于抓住发展机遇。",
+      "pron": "Niánqīngrén yào shànyú zhuāzhù fāzhǎn jīyù.",
+      "korean": "젊은이는 발전의 기회를 잘 잡을 줄 알아야 한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이달 10일 기준 관측된 철새 수는?",
+     "options": [
+      "5천 마리 이상",
+      "1만 마리 이상",
+      "2만 마리 이상",
+      "5만 마리 이상"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "10년 전 습지 면적이 크게 줄어든 원인은 무엇인가?",
+     "options": [
+      "호수를 막아 농지를 만들고 물고기를 남획했다",
+      "극심한 가뭄이 이어졌다",
+      "공장 폐수가 흘러들었다",
+      "관광객이 급증했다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "습지 복원의 성과로 언급되지 않은 것은?",
+     "options": [
+      "습지 면적 90% 이상 회복",
+      "생물다양성 향상",
+      "탐조 관광의 새로운 기회",
+      "어민 소득 두 배 증가"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "🎓",
+   "category": "교육",
+   "anchor": "news_m",
+   "title": "高校毕业生就业形势总体稳定 职业技能培训受青睐",
+   "titlePron": "Gāoxiào bìyèshēng jiùyè xíngshì zǒngtǐ wěndìng zhíyè jìnéng péixùn shòu qīnglài",
+   "korean": "대졸자 취업 상황 전반적으로 안정… 직업기술 교육 인기",
+   "summary": "광둥성의 올해 대학 졸업생 첫 취업률이 80%를 넘어 작년과 비슷한 수준을 유지했다. 졸업 후 직업기술 교육을 받는 졸업생이 늘고 학교·기업 맞춤형 양성 모델이 확산되면서 직업학교 졸업생 취업률은 약 5%포인트 올랐다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "记者从广东省教育部门获悉，今年当地高校毕业生就业形势总体保持稳定。",
+      "pron": "Jìzhě cóng Guǎngdōng shěng jiàoyù bùmén huòxī, jīnnián dāngdì gāoxiào bìyèshēng jiùyè xíngshì zǒngtǐ bǎochí wěndìng.",
+      "korean": "기자가 광둥성 교육 당국으로부터 확인한 바에 따르면, 올해 현지 대학 졸업생의 취업 상황은 전반적으로 안정세를 유지하고 있다."
+     },
+     {
+      "foreign": "截至上月底，全省应届毕业生的初次就业率已超过八成，与去年基本持平。",
+      "pron": "Jiézhì shàng yuè dǐ, quán shěng yìngjiè bìyèshēng de chūcì jiùyèlǜ yǐ chāoguò bā chéng, yǔ qùnián jīběn chípíng.",
+      "korean": "지난달 말 기준 성 전체 올해 졸업생의 첫 취업률은 이미 80%를 넘어 작년과 거의 같은 수준을 기록했다."
+     },
+     {
+      "foreign": "其中，信息技术、智能制造和健康服务等领域对人才的需求明显增加。",
+      "pron": "Qízhōng, xìnxī jìshù, zhìnéng zhìzào hé jiànkāng fúwù děng lǐngyù duì réncái de xūqiú míngxiǎn zēngjiā.",
+      "korean": "그중 정보기술, 스마트 제조, 헬스케어 서비스 등 분야의 인재 수요가 뚜렷하게 늘었다."
+     }
+    ],
+    [
+     {
+      "foreign": "值得注意的是，越来越多的毕业生选择在毕业后参加职业技能培训。",
+      "pron": "Zhídé zhùyì de shì, yuè lái yuè duō de bìyèshēng xuǎnzé zài bìyè hòu cānjiā zhíyè jìnéng péixùn.",
+      "korean": "주목할 점은 졸업 후 직업기술 교육을 받는 졸업생이 점점 늘고 있다는 것이다."
+     },
+     {
+      "foreign": "某高校就业指导中心负责人表示，企业越来越看重求职者的实际操作能力。",
+      "pron": "Mǒu gāoxiào jiùyè zhǐdǎo zhōngxīn fùzérén biǎoshì, qǐyè yuè lái yuè kànzhòng qiúzhízhě de shíjì cāozuò nénglì.",
+      "korean": "한 대학 취업지원센터 책임자는 기업들이 구직자의 실무 능력을 점점 더 중시하고 있다고 밝혔다."
+     },
+     {
+      "foreign": "应届毕业生小李说，经过三个月的数据分析培训，自己顺利找到了心仪的工作。",
+      "pron": "Yìngjiè bìyèshēng Xiǎo Lǐ shuō, jīngguò sān gè yuè de shùjù fēnxī péixùn, zìjǐ shùnlì zhǎodàole xīnyí de gōngzuò.",
+      "korean": "올해 졸업생 샤오리는 3개월간 데이터 분석 교육을 받은 덕분에 원하던 일자리를 순조롭게 구했다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "与此同时，各地职业院校与企业的合作不断深化，订单式培养模式逐渐推广。",
+      "pron": "Yǔcǐtóngshí, gè dì zhíyè yuànxiào yǔ qǐyè de hézuò búduàn shēnhuà, dìngdānshì péiyǎng móshì zhújiàn tuīguǎng.",
+      "korean": "이와 동시에 각지 직업학교와 기업 간 협력이 꾸준히 심화되면서 기업 맞춤형 인재 양성 모델이 점차 확산되고 있다."
+     },
+     {
+      "foreign": "据了解，参加此类项目的学生在校期间即可进入企业实习，毕业后直接上岗。",
+      "pron": "Jù liǎojiě, cānjiā cǐ lèi xiàngmù de xuésheng zài xiào qījiān jí kě jìnrù qǐyè shíxí, bìyè hòu zhíjiē shànggǎng.",
+      "korean": "알려진 바에 따르면 이런 프로그램에 참여한 학생은 재학 중 기업에서 실습하고 졸업 후 곧바로 근무를 시작할 수 있다."
+     },
+     {
+      "foreign": "数据显示，今年职业院校毕业生的就业率同比增长了约五个百分点。",
+      "pron": "Shùjù xiǎnshì, jīnnián zhíyè yuànxiào bìyèshēng de jiùyèlǜ tóngbǐ zēngzhǎngle yuē wǔ gè bǎifēndiǎn.",
+      "korean": "통계에 따르면 올해 직업학교 졸업생의 취업률은 전년 대비 약 5%포인트 상승했다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，学历教育与职业教育相互融合，将成为未来人才培养的重要方向。",
+      "pron": "Yènèi rénshì rènwéi, xuélì jiàoyù yǔ zhíyè jiàoyù xiānghù rónghé, jiāng chéngwéi wèilái réncái péiyǎng de zhòngyào fāngxiàng.",
+      "korean": "업계 관계자들은 학위 교육과 직업 교육의 상호 융합이 향후 인재 양성의 중요한 방향이 될 것으로 보고 있다."
+     },
+     {
+      "foreign": "此外，有关部门还将继续举办线上招聘会，为毕业生提供更多求职渠道。",
+      "pron": "Cǐwài, yǒuguān bùmén hái jiāng jìxù jǔbàn xiànshàng zhāopìnhuì, wèi bìyèshēng tígōng gèng duō qiúzhí qúdào.",
+      "korean": "이 밖에 관계 당국은 온라인 채용박람회를 계속 열어 졸업생들에게 더 많은 구직 경로를 제공할 방침이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "应届",
+     "pron": "yìngjiè",
+     "korean": "그해 졸업하는, 당해 연도의",
+     "example": {
+      "foreign": "这家公司今年计划招聘五十名应届毕业生。",
+      "pron": "Zhè jiā gōngsī jīnnián jìhuà zhāopìn wǔshí míng yìngjiè bìyèshēng.",
+      "korean": "이 회사는 올해 졸업 예정자 50명을 채용할 계획이다."
+     }
+    },
+    {
+     "word": "就业率",
+     "pron": "jiùyèlǜ",
+     "korean": "취업률",
+     "example": {
+      "foreign": "这个专业的就业率一直很高。",
+      "pron": "Zhège zhuānyè de jiùyèlǜ yìzhí hěn gāo.",
+      "korean": "이 전공의 취업률은 줄곧 높다."
+     }
+    },
+    {
+     "word": "持平",
+     "pron": "chípíng",
+     "korean": "같은 수준을 유지하다, 보합",
+     "example": {
+      "foreign": "今年的游客人数与去年持平。",
+      "pron": "Jīnnián de yóukè rénshù yǔ qùnián chípíng.",
+      "korean": "올해 관광객 수는 작년과 같은 수준이다."
+     }
+    },
+    {
+     "word": "看重",
+     "pron": "kànzhòng",
+     "korean": "중시하다",
+     "example": {
+      "foreign": "面试官更看重应聘者的沟通能力。",
+      "pron": "Miànshìguān gèng kànzhòng yìngpìnzhě de gōutōng nénglì.",
+      "korean": "면접관은 지원자의 소통 능력을 더 중시한다."
+     }
+    },
+    {
+     "word": "心仪",
+     "pron": "xīnyí",
+     "korean": "마음에 드는, 바라던",
+     "example": {
+      "foreign": "她终于买到了心仪已久的那本书。",
+      "pron": "Tā zhōngyú mǎidàole xīnyí yǐ jiǔ de nà běn shū.",
+      "korean": "그녀는 오래전부터 갖고 싶던 그 책을 마침내 샀다."
+     }
+    },
+    {
+     "word": "深化",
+     "pron": "shēnhuà",
+     "korean": "심화하다",
+     "example": {
+      "foreign": "两所学校决定进一步深化交流与合作。",
+      "pron": "Liǎng suǒ xuéxiào juédìng jìnyíbù shēnhuà jiāoliú yǔ hézuò.",
+      "korean": "두 학교는 교류와 협력을 한층 심화하기로 했다."
+     }
+    },
+    {
+     "word": "上岗",
+     "pron": "shànggǎng",
+     "korean": "근무를 시작하다, 업무에 투입되다",
+     "example": {
+      "foreign": "新员工必须经过培训才能上岗。",
+      "pron": "Xīn yuángōng bìxū jīngguò péixùn cái néng shànggǎng.",
+      "korean": "신입 직원은 반드시 교육을 거쳐야 업무에 투입될 수 있다."
+     }
+    },
+    {
+     "word": "同比",
+     "pron": "tóngbǐ",
+     "korean": "전년 동기 대비",
+     "example": {
+      "foreign": "本季度销售额同比下降了百分之三。",
+      "pron": "Běn jìdù xiāoshòu'é tóngbǐ xiàjiàngle bǎi fēn zhī sān.",
+      "korean": "이번 분기 매출액은 전년 동기 대비 3% 감소했다."
+     }
+    },
+    {
+     "word": "融合",
+     "pron": "rónghé",
+     "korean": "융합하다",
+     "example": {
+      "foreign": "这座城市的建筑融合了东西方的风格。",
+      "pron": "Zhè zuò chéngshì de jiànzhù rónghéle dōngxīfāng de fēnggé.",
+      "korean": "이 도시의 건축물은 동서양의 양식을 융합했다."
+     }
+    },
+    {
+     "word": "渠道",
+     "pron": "qúdào",
+     "korean": "경로, 루트",
+     "example": {
+      "foreign": "消费者可以通过多种渠道了解产品信息。",
+      "pron": "Xiāofèizhě kěyǐ tōngguò duō zhǒng qúdào liǎojiě chǎnpǐn xìnxī.",
+      "korean": "소비자는 여러 경로를 통해 제품 정보를 알아볼 수 있다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "광둥성 올해 졸업생의 첫 취업률은 어느 정도인가?",
+     "options": [
+      "약 50%",
+      "약 60%",
+      "80% 이상",
+      "95% 이상"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "올해 직업학교 졸업생 취업률은 어떻게 변했는가?",
+     "options": [
+      "전년 대비 약 5%포인트 상승",
+      "전년 대비 약 5%포인트 하락",
+      "전년과 변화 없음",
+      "전년 대비 약 15%포인트 상승"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "졸업생 샤오리가 받은 교육은 무엇인가?",
+     "options": [
+      "6개월 어학 연수",
+      "1년 프로그래밍 과정",
+      "3개월 회계 교육",
+      "3개월 데이터 분석 교육"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "🏃",
+   "category": "스포츠",
+   "anchor": "news_f",
+   "title": "杭州城市马拉松鸣枪开跑 三万跑者共享运动激情",
+   "titlePron": "Hángzhōu chéngshì mǎlāsōng míngqiāng kāipǎo, sānwàn pǎozhě gòngxiǎng yùndòng jīqíng",
+   "korean": "항저우 시티 마라톤 출발 총성…3만 러너 함께 달렸다",
+   "summary": "항저우 시티 마라톤에 3만여 명이 참가해 역대 최다 신청 기록을 세웠다. 대회는 전 국민 건강 증진과 함께 숙박·외식 소비 증가 효과도 가져왔다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "本月15日上午，杭州城市马拉松在市中心广场鸣枪开跑，来自国内外的三万余名跑者参加了比赛。",
+      "pron": "Běnyuè shíwǔ rì shàngwǔ, Hángzhōu chéngshì mǎlāsōng zài shì zhōngxīn guǎngchǎng míngqiāng kāipǎo, láizì guónèiwài de sānwàn yú míng pǎozhě cānjiāle bǐsài.",
+      "korean": "이달 15일 오전 항저우 시티 마라톤이 도심 광장에서 출발 총성과 함께 막을 올렸으며, 국내외에서 온 3만여 명의 러너가 대회에 참가했다."
+     },
+     {
+      "foreign": "据悉，本届赛事设有全程马拉松、半程马拉松和健康跑三个项目，报名人数创下历史新高。",
+      "pron": "Jùxī, běn jiè sàishì shè yǒu quánchéng mǎlāsōng, bànchéng mǎlāsōng hé jiànkāng pǎo sān gè xiàngmù, bàomíng rénshù chuàngxià lìshǐ xīn gāo.",
+      "korean": "알려진 바에 따르면 이번 대회는 풀코스, 하프코스, 건강 달리기 등 세 종목으로 치러졌으며 신청자 수는 역대 최고치를 기록했다."
+     },
+     {
+      "foreign": "赛道沿途经过西湖、运河等多处景点，让参赛者在奔跑中感受城市的独特魅力。",
+      "pron": "Sàidào yántú jīngguò Xīhú, Yùnhé děng duō chù jǐngdiǎn, ràng cānsàizhě zài bēnpǎo zhōng gǎnshòu chéngshì de dútè mèilì.",
+      "korean": "코스는 시후와 대운하 등 여러 명소를 지나도록 짜여 참가자들이 달리면서 도시만의 독특한 매력을 느낄 수 있게 했다."
+     }
+    ],
+    [
+     {
+      "foreign": "记者从赛事组委会获悉，今年共有超过十万人报名，最终通过抽签确定参赛名额。",
+      "pron": "Jìzhě cóng sàishì zǔwěihuì huòxī, jīnnián gòng yǒu chāoguò shíwàn rén bàomíng, zuìzhōng tōngguò chōuqiān quèdìng cānsài míng'é.",
+      "korean": "기자가 대회 조직위원회로부터 확인한 바에 따르면 올해 신청자는 모두 10만 명을 넘었으며, 최종 참가자는 추첨으로 정해졌다."
+     },
+     {
+      "foreign": "为保障赛事安全，主办方在沿途设置了二十个补给站，并安排了数百名医护人员和志愿者。",
+      "pron": "Wèi bǎozhàng sàishì ānquán, zhǔbànfāng zài yántú shèzhìle èrshí gè bǔjǐzhàn, bìng ānpáile shù bǎi míng yīhù rényuán hé zhìyuànzhě.",
+      "korean": "대회 안전을 위해 주최 측은 코스 곳곳에 급수·보급소 20곳을 설치하고 의료진과 자원봉사자 수백 명을 배치했다."
+     },
+     {
+      "foreign": "此外，组委会首次引入智能计时系统，跑者可以通过手机实时查询自己的成绩。",
+      "pron": "Cǐwài, zǔwěihuì shǒucì yǐnrù zhìnéng jìshí xìtǒng, pǎozhě kěyǐ tōngguò shǒujī shíshí cháxún zìjǐ de chéngjì.",
+      "korean": "이 밖에 조직위원회는 처음으로 스마트 계측 시스템을 도입해 러너들이 휴대전화로 자신의 기록을 실시간 조회할 수 있도록 했다."
+     }
+    ],
+    [
+     {
+      "foreign": "在参赛者中，既有专业运动员，也有不少第一次挑战全程马拉松的普通市民。",
+      "pron": "Zài cānsàizhě zhōng, jì yǒu zhuānyè yùndòngyuán, yě yǒu bùshǎo dì-yī cì tiǎozhàn quánchéng mǎlāsōng de pǔtōng shìmín.",
+      "korean": "참가자 중에는 전문 선수는 물론 처음으로 풀코스 마라톤에 도전한 일반 시민도 적지 않았다."
+     },
+     {
+      "foreign": "六十五岁的市民王先生表示，自己坚持跑步已有十年，这次顺利完成比赛让他十分激动。",
+      "pron": "Liùshíwǔ suì de shìmín Wáng xiānsheng biǎoshì, zìjǐ jiānchí pǎobù yǐ yǒu shí nián, zhè cì shùnlì wánchéng bǐsài ràng tā shífēn jīdòng.",
+      "korean": "65세 시민 왕 씨는 10년째 꾸준히 달리기를 해 왔다며 이번에 무사히 완주해 매우 감격스럽다고 말했다."
+     },
+     {
+      "foreign": "带着女儿参加健康跑的李女士说，希望通过这样的活动培养孩子热爱运动的习惯。",
+      "pron": "Dàizhe nǚ'ér cānjiā jiànkāng pǎo de Lǐ nǚshì shuō, xīwàng tōngguò zhèyàng de huódòng péiyǎng háizi rè'ài yùndòng de xíguàn.",
+      "korean": "딸과 함께 건강 달리기에 참가한 리 씨는 이런 행사를 통해 아이가 운동을 즐기는 습관을 기르길 바란다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "业内人士认为，马拉松赛事不仅能推广全民健身，还能带动餐饮、住宿等相关消费。",
+      "pron": "Yènèi rénshì rènwéi, mǎlāsōng sàishì bùjǐn néng tuīguǎng quánmín jiànshēn, hái néng dàidòng cānyǐn, zhùsù děng xiāngguān xiāofèi.",
+      "korean": "업계 관계자들은 마라톤 대회가 국민 생활체육을 확산시킬 뿐 아니라 외식·숙박 등 관련 소비도 끌어올린다고 보고 있다."
+     },
+     {
+      "foreign": "据初步统计，比赛期间全市酒店入住率同比增长约三成。",
+      "pron": "Jù chūbù tǒngjì, bǐsài qījiān quán shì jiǔdiàn rùzhùlǜ tóngbǐ zēngzhǎng yuē sān chéng.",
+      "korean": "잠정 집계에 따르면 대회 기간 시 전체 호텔 투숙률은 전년 동기 대비 약 30% 증가했다."
+     },
+     {
+      "foreign": "有关负责人表示，今后将继续提升办赛水平，努力打造具有城市特色的品牌赛事。",
+      "pron": "Yǒuguān fùzérén biǎoshì, jīnhòu jiāng jìxù tíshēng bànsài shuǐpíng, nǔlì dǎzào jùyǒu chéngshì tèsè de pǐnpái sàishì.",
+      "korean": "관계 책임자는 앞으로도 대회 운영 수준을 높여 도시의 특색을 살린 대표 대회로 키워 나가겠다고 밝혔다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "鸣枪开跑",
+     "pron": "míngqiāng kāipǎo",
+     "korean": "출발 총성과 함께 레이스가 시작되다",
+     "example": {
+      "foreign": "比赛将于明天早上七点准时鸣枪开跑。",
+      "pron": "Bǐsài jiāng yú míngtiān zǎoshang qī diǎn zhǔnshí míngqiāng kāipǎo.",
+      "korean": "경기는 내일 아침 7시 정각에 출발 총성과 함께 시작된다."
+     }
+    },
+    {
+     "word": "赛事",
+     "pron": "sàishì",
+     "korean": "경기 대회, 시합",
+     "example": {
+      "foreign": "这项赛事每年吸引大批游客前来观看。",
+      "pron": "Zhè xiàng sàishì měi nián xīyǐn dàpī yóukè qiánlái guānkàn.",
+      "korean": "이 대회는 해마다 많은 관광객을 관람하러 끌어모은다."
+     }
+    },
+    {
+     "word": "创下",
+     "pron": "chuàngxià",
+     "korean": "(기록을) 세우다",
+     "example": {
+      "foreign": "这部电影上映首日就创下了票房纪录。",
+      "pron": "Zhè bù diànyǐng shàngyìng shǒu rì jiù chuàngxiàle piàofáng jìlù.",
+      "korean": "이 영화는 개봉 첫날 흥행 기록을 세웠다."
+     }
+    },
+    {
+     "word": "获悉",
+     "pron": "huòxī",
+     "korean": "(소식을) 알게 되다, 입수하다",
+     "example": {
+      "foreign": "记者昨日从学校获悉，新图书馆将于下月开放。",
+      "pron": "Jìzhě zuórì cóng xuéxiào huòxī, xīn túshūguǎn jiāng yú xià yuè kāifàng.",
+      "korean": "기자는 어제 학교 측으로부터 새 도서관이 다음 달 문을 연다는 사실을 확인했다."
+     }
+    },
+    {
+     "word": "抽签",
+     "pron": "chōuqiān",
+     "korean": "추첨하다, 제비를 뽑다",
+     "example": {
+      "foreign": "两支球队通过抽签决定比赛顺序。",
+      "pron": "Liǎng zhī qiúduì tōngguò chōuqiān juédìng bǐsài shùnxù.",
+      "korean": "두 팀은 추첨으로 경기 순서를 정했다."
+     }
+    },
+    {
+     "word": "保障",
+     "pron": "bǎozhàng",
+     "korean": "보장하다, 확보하다",
+     "example": {
+      "foreign": "政府采取多项措施保障市民的出行安全。",
+      "pron": "Zhèngfǔ cǎiqǔ duō xiàng cuòshī bǎozhàng shìmín de chūxíng ānquán.",
+      "korean": "정부는 여러 조치를 취해 시민의 교통 안전을 확보했다."
+     }
+    },
+    {
+     "word": "补给站",
+     "pron": "bǔjǐzhàn",
+     "korean": "보급소, 급수대",
+     "example": {
+      "foreign": "登山途中，大家在补给站喝了点水。",
+      "pron": "Dēngshān túzhōng, dàjiā zài bǔjǐzhàn hēle diǎn shuǐ.",
+      "korean": "등산 도중 모두 보급소에서 물을 조금 마셨다."
+     }
+    },
+    {
+     "word": "实时",
+     "pron": "shíshí",
+     "korean": "실시간",
+     "example": {
+      "foreign": "这个软件可以实时显示公交车的位置。",
+      "pron": "Zhège ruǎnjiàn kěyǐ shíshí xiǎnshì gōngjiāochē de wèizhì.",
+      "korean": "이 앱은 버스 위치를 실시간으로 보여 준다."
+     }
+    },
+    {
+     "word": "全民健身",
+     "pron": "quánmín jiànshēn",
+     "korean": "전 국민 생활체육",
+     "example": {
+      "foreign": "社区新建了几处全民健身场地。",
+      "pron": "Shèqū xīnjiànle jǐ chù quánmín jiànshēn chǎngdì.",
+      "korean": "동네에 생활체육 시설 몇 곳이 새로 생겼다."
+     }
+    },
+    {
+     "word": "带动",
+     "pron": "dàidòng",
+     "korean": "이끌다, 견인하다",
+     "example": {
+      "foreign": "新景区的开放带动了周边经济的发展。",
+      "pron": "Xīn jǐngqū de kāifàng dàidòngle zhōubiān jīngjì de fāzhǎn.",
+      "korean": "새 관광지의 개장은 주변 경제 발전을 이끌었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "올해 대회의 최종 참가자는 어떻게 정해졌는가?",
+     "options": [
+      "선착순 접수",
+      "추첨",
+      "기록 심사",
+      "초청"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "조직위원회가 올해 처음 도입한 것은?",
+     "options": [
+      "드론 촬영",
+      "무료 셔틀버스",
+      "온라인 생중계",
+      "스마트 계측 시스템"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "대회 기간 시 전체 호텔 투숙률은 어떻게 변했는가?",
+     "options": [
+      "전년 대비 약 30% 증가",
+      "전년 대비 약 10% 증가",
+      "전년과 비슷",
+      "전년 대비 감소"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "❄️",
+   "category": "날씨",
+   "anchor": "news_m",
+   "title": "强寒潮来袭 东北多地将迎大范围暴雪",
+   "titlePron": "Qiáng háncháo láixí Dōngběi duō dì jiāng yíng dà fànwéi bàoxuě",
+   "korean": "강한 한파 엄습… 동북 여러 지역에 광범위한 폭설 예상",
+   "summary": "강한 찬 공기의 영향으로 동북 지역 기온이 48시간 안에 최대 16도 이상 떨어지고 약 3일간 폭설이 예상되어 기상 당국이 한파·폭설 경보를 발령했다. 각지는 비상 대응 계획을 가동해 제설·난방 대비에 나섰고, 전문가들은 외출 자제와 안전 운전, 일산화탄소 중독 예방을 당부했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "记者从气象部门获悉，受强冷空气影响，本周后期东北地区将出现大范围雨雪降温天气。",
+      "pron": "Jìzhě cóng qìxiàng bùmén huòxī, shòu qiáng lěng kōngqì yǐngxiǎng, běn zhōu hòuqī Dōngběi dìqū jiāng chūxiàn dà fànwéi yǔ xuě jiàngwēn tiānqì.",
+      "korean": "기자가 기상 당국에서 확인한 바에 따르면, 강한 찬 공기의 영향으로 이번 주 후반 동북 지역에 광범위한 눈·비와 함께 기온이 크게 떨어질 전망이다."
+     },
+     {
+      "foreign": "预计黑龙江、吉林等地的气温将在四十八小时内下降十至十四摄氏度，局部降幅超过十六摄氏度。",
+      "pron": "Yùjì Hēilóngjiāng, Jílín děng dì de qìwēn jiāng zài sìshíbā xiǎoshí nèi xiàjiàng shí zhì shísì shèshìdù, júbù jiàngfú chāoguò shíliù shèshìdù.",
+      "korean": "헤이룽장·지린 등지의 기온은 48시간 안에 10~14도 떨어지고, 일부 지역은 하강 폭이 16도를 넘을 것으로 예상된다."
+     },
+     {
+      "foreign": "气象部门已于本月12日发布寒潮橙色预警和暴雪黄色预警，提醒公众做好防范准备。",
+      "pron": "Qìxiàng bùmén yǐ yú běn yuè shí'èr rì fābù háncháo chéngsè yùjǐng hé bàoxuě huángsè yùjǐng, tíxǐng gōngzhòng zuòhǎo fángfàn zhǔnbèi.",
+      "korean": "기상 당국은 이달 12일 한파 주황색 경보와 폭설 노란색 경보를 발령하고 시민들에게 철저히 대비할 것을 당부했다."
+     }
+    ],
+    [
+     {
+      "foreign": "据预报，此次降雪过程将持续三天左右，部分地区累计降雪量可达十五毫米以上。",
+      "pron": "Jù yùbào, cǐ cì jiàngxuě guòchéng jiāng chíxù sān tiān zuǒyòu, bùfen dìqū lěijì jiàngxuěliàng kě dá shíwǔ háomǐ yǐshàng.",
+      "korean": "예보에 따르면 이번 강설은 약 3일간 이어지며, 일부 지역의 누적 강설량은 15mm 이상에 이를 수 있다."
+     },
+     {
+      "foreign": "受此影响，多条高速公路可能出现道路结冰，部分航班和列车也存在延误或停运的可能。",
+      "pron": "Shòu cǐ yǐngxiǎng, duō tiáo gāosù gōnglù kěnéng chūxiàn dàolù jiébīng, bùfen hángbān hé lièchē yě cúnzài yánwù huò tíngyùn de kěnéng.",
+      "korean": "이 영향으로 여러 고속도로에 노면 결빙이 생길 수 있으며, 일부 항공편과 열차도 지연되거나 운행이 중단될 가능성이 있다."
+     },
+     {
+      "foreign": "气象专家提醒，寒潮过后气温回升缓慢，低温天气或将维持一周以上。",
+      "pron": "Qìxiàng zhuānjiā tíxǐng, háncháo guòhòu qìwēn huíshēng huǎnmàn, dīwēn tiānqì huò jiāng wéichí yì zhōu yǐshàng.",
+      "korean": "기상 전문가는 한파가 지나간 뒤에도 기온이 더디게 올라 저온 현상이 일주일 이상 이어질 수 있다고 경고했다."
+     }
+    ],
+    [
+     {
+      "foreign": "面对即将到来的极端天气，各地已提前启动应急预案，全力做好防寒保暖工作。",
+      "pron": "Miànduì jíjiāng dàolái de jíduān tiānqì, gè dì yǐ tíqián qǐdòng yìngjí yù'àn, quánlì zuòhǎo fánghán bǎonuǎn gōngzuò.",
+      "korean": "곧 닥칠 극한 기상에 맞서 각지는 이미 비상 대응 계획을 앞당겨 가동하고 방한·보온 대책에 총력을 기울이고 있다."
+     },
+     {
+      "foreign": "交通部门储备了大量融雪剂，并安排除雪车辆在主要路段二十四小时待命。",
+      "pron": "Jiāotōng bùmén chǔbèile dàliàng róngxuějì, bìng ānpái chúxuě chēliàng zài zhǔyào lùduàn èrshísì xiǎoshí dàimìng.",
+      "korean": "교통 당국은 다량의 제설제를 비축하고 제설 차량을 주요 구간에 24시간 대기시켰다."
+     },
+     {
+      "foreign": "与此同时，供暖企业加强了设备巡查，确保居民家中室温稳定达标。",
+      "pron": "Yǔ cǐ tóngshí, gōngnuǎn qǐyè jiāqiángle shèbèi xúnchá, quèbǎo jūmín jiā zhōng shìwēn wěndìng dábiāo.",
+      "korean": "이와 함께 난방 업체들은 설비 점검을 강화해 주민 가정의 실내 온도가 안정적으로 기준을 충족하도록 하고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "有关负责人表示，社区工作人员将逐户走访独居老人等重点人群，及时帮助解决取暖困难。",
+      "pron": "Yǒuguān fùzérén biǎoshì, shèqū gōngzuò rényuán jiāng zhú hù zǒufǎng dújū lǎorén děng zhòngdiǎn rénqún, jíshí bāngzhù jiějué qǔnuǎn kùnnan.",
+      "korean": "관계 책임자는 지역사회 직원들이 독거노인 등 중점 관리 대상을 집집마다 방문해 난방 문제를 제때 해결하도록 도울 것이라고 밝혔다."
+     },
+     {
+      "foreign": "专家建议，市民应尽量减少不必要的外出，驾车出行时注意减速慢行、保持车距。",
+      "pron": "Zhuānjiā jiànyì, shìmín yīng jǐnliàng jiǎnshǎo bú bìyào de wàichū, jiàchē chūxíng shí zhùyì jiǎnsù mànxíng, bǎochí chējù.",
+      "korean": "전문가들은 시민들이 불필요한 외출을 최대한 줄이고, 운전할 때는 속도를 줄여 천천히 달리며 차간 거리를 유지하라고 조언했다."
+     },
+     {
+      "foreign": "此外，室内使用炭火取暖时务必保持通风，谨防一氧化碳中毒。",
+      "pron": "Cǐwài, shìnèi shǐyòng tànhuǒ qǔnuǎn shí wùbì bǎochí tōngfēng, jǐnfáng yīyǎnghuàtàn zhòngdú.",
+      "korean": "이 밖에 실내에서 숯불로 난방할 때는 반드시 환기를 유지해 일산화탄소 중독에 주의해야 한다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "降温",
+     "pron": "jiàngwēn",
+     "korean": "기온이 내려가다",
+     "example": {
+      "foreign": "明天起将有一次明显的降温过程。",
+      "pron": "Míngtiān qǐ jiāng yǒu yí cì míngxiǎn de jiàngwēn guòchéng.",
+      "korean": "내일부터 기온이 뚜렷하게 한 차례 떨어질 것이다."
+     }
+    },
+    {
+     "word": "预警",
+     "pron": "yùjǐng",
+     "korean": "경보, 사전 경고",
+     "example": {
+      "foreign": "当地发布了暴雨红色预警。",
+      "pron": "Dāngdì fābùle bàoyǔ hóngsè yùjǐng.",
+      "korean": "현지에 호우 적색 경보가 발령되었다."
+     }
+    },
+    {
+     "word": "防范",
+     "pron": "fángfàn",
+     "korean": "대비하다, 방비하다",
+     "example": {
+      "foreign": "我们要提高警惕，防范网络诈骗。",
+      "pron": "Wǒmen yào tígāo jǐngtì, fángfàn wǎngluò zhàpiàn.",
+      "korean": "우리는 경각심을 높여 인터넷 사기에 대비해야 한다."
+     }
+    },
+    {
+     "word": "累计",
+     "pron": "lěijì",
+     "korean": "누적하다, 누계",
+     "example": {
+      "foreign": "这家店今年累计接待游客十万人次。",
+      "pron": "Zhè jiā diàn jīnnián lěijì jiēdài yóukè shíwàn réncì.",
+      "korean": "이 가게는 올해 누적 10만 명의 관광객을 맞았다."
+     }
+    },
+    {
+     "word": "延误",
+     "pron": "yánwù",
+     "korean": "지연되다, 늦어지다",
+     "example": {
+      "foreign": "因为大雾，航班延误了两个小时。",
+      "pron": "Yīnwèi dà wù, hángbān yánwùle liǎng gè xiǎoshí.",
+      "korean": "짙은 안개 때문에 항공편이 두 시간 지연되었다."
+     }
+    },
+    {
+     "word": "回升",
+     "pron": "huíshēng",
+     "korean": "(다시) 오르다, 회복하다",
+     "example": {
+      "foreign": "周末气温开始回升，天气逐渐转暖。",
+      "pron": "Zhōumò qìwēn kāishǐ huíshēng, tiānqì zhújiàn zhuǎn nuǎn.",
+      "korean": "주말에 기온이 다시 오르기 시작해 날씨가 점차 따뜻해진다."
+     }
+    },
+    {
+     "word": "应急预案",
+     "pron": "yìngjí yù'àn",
+     "korean": "비상 대응 계획",
+     "example": {
+      "foreign": "学校制定了火灾应急预案。",
+      "pron": "Xuéxiào zhìdìngle huǒzāi yìngjí yù'àn.",
+      "korean": "학교는 화재 비상 대응 계획을 마련했다."
+     }
+    },
+    {
+     "word": "储备",
+     "pron": "chǔbèi",
+     "korean": "비축하다, 비축품",
+     "example": {
+      "foreign": "冬天来临前，家家户户都储备了过冬的蔬菜。",
+      "pron": "Dōngtiān láilín qián, jiājiāhùhù dōu chǔbèile guò dōng de shūcài.",
+      "korean": "겨울이 오기 전 집집마다 겨우내 먹을 채소를 비축해 두었다."
+     }
+    },
+    {
+     "word": "待命",
+     "pron": "dàimìng",
+     "korean": "대기하다, 명령을 기다리다",
+     "example": {
+      "foreign": "救援队伍已在现场待命。",
+      "pron": "Jiùyuán duìwu yǐ zài xiànchǎng dàimìng.",
+      "korean": "구조대가 이미 현장에서 대기하고 있다."
+     }
+    },
+    {
+     "word": "谨防",
+     "pron": "jǐnfáng",
+     "korean": "경계하다, 조심하다",
+     "example": {
+      "foreign": "节日期间出行人多，请谨防扒手。",
+      "pron": "Jiérì qījiān chūxíng rén duō, qǐng jǐnfáng páshǒu.",
+      "korean": "명절 기간에는 이동하는 사람이 많으니 소매치기를 조심하세요."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "기상 당국이 이달 12일 발령한 경보는?",
+     "options": [
+      "한파 적색 경보와 폭설 주황색 경보",
+      "한파 주황색 경보와 폭설 노란색 경보",
+      "한파 노란색 경보만",
+      "폭설 적색 경보만"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이번 강설의 예상 지속 기간과 일부 지역의 누적 강설량은?",
+     "options": [
+      "약 하루, 5mm 안팎",
+      "약 일주일, 30mm 이상",
+      "약 3일, 15mm 이상",
+      "약 이틀, 10mm 안팎"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "기사에서 시민들에게 권고한 내용이 아닌 것은?",
+     "options": [
+      "대중교통 대신 자가용을 이용할 것",
+      "불필요한 외출을 최대한 줄일 것",
+      "운전할 때 감속하고 차간 거리를 유지할 것",
+      "숯불로 난방할 때 환기를 유지할 것"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🤝",
+   "category": "국제 교류",
+   "anchor": "news_f",
+   "title": "中韩青少年文化交流活动在青岛举行 两国学生以艺会友",
+   "titlePron": "Zhōng-Hán qīngshàonián wénhuà jiāoliú huódòng zài Qīngdǎo jǔxíng, liǎng guó xuésheng yǐ yì huì yǒu",
+   "korean": "한·중 청소년 문화교류 행사 칭다오서 개최…양국 학생 예술로 우정 나눠",
+   "summary": "칭다오의 한 대학에서 한·중 중고생 200여 명이 참가한 5일간의 문화교류 행사가 열렸다. 학생들은 전통문화 체험과 합동 공연으로 우정을 쌓았고, 양측 학교는 정기 교류에 합의했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "日前，一场以“友谊·梦想·未来”为主题的中韩青少年文化交流活动在青岛某高校举行。",
+      "pron": "Rìqián, yì chǎng yǐ “Yǒuyì · Mèngxiǎng · Wèilái” wéi zhǔtí de Zhōng-Hán qīngshàonián wénhuà jiāoliú huódòng zài Qīngdǎo mǒu gāoxiào jǔxíng.",
+      "korean": "최근 '우정·꿈·미래'를 주제로 한 한·중 청소년 문화교류 행사가 칭다오의 한 대학에서 열렸다."
+     },
+     {
+      "foreign": "来自韩国釜山和中国山东的两百余名中学生参加了此次活动，进行了为期五天的交流。",
+      "pron": "Láizì Hánguó Fǔshān hé Zhōngguó Shāndōng de liǎngbǎi yú míng zhōngxuéshēng cānjiāle cǐ cì huódòng, jìnxíngle wéiqī wǔ tiān de jiāoliú.",
+      "korean": "한국 부산과 중국 산둥에서 온 중고생 200여 명이 이번 행사에 참가해 5일간 교류했다."
+     },
+     {
+      "foreign": "据悉，这是该活动自创办以来规模最大的一次，参与学校数量比上届翻了一番。",
+      "pron": "Jùxī, zhè shì gāi huódòng zì chuàngbàn yǐlái guīmó zuì dà de yí cì, cānyù xuéxiào shùliàng bǐ shàng jiè fānle yì fān.",
+      "korean": "알려진 바에 따르면 이번 행사는 처음 시작된 이래 가장 큰 규모로, 참가 학교 수가 지난 회보다 두 배로 늘었다."
+     }
+    ],
+    [
+     {
+      "foreign": "活动期间，两国学生共同参加了书法、剪纸、韩国传统舞蹈等多项文化体验课程。",
+      "pron": "Huódòng qījiān, liǎng guó xuésheng gòngtóng cānjiāle shūfǎ, jiǎnzhǐ, Hánguó chuántǒng wǔdǎo děng duō xiàng wénhuà tǐyàn kèchéng.",
+      "korean": "행사 기간 양국 학생들은 서예, 전지(종이 오리기), 한국 전통 무용 등 다양한 문화 체험 수업에 함께 참여했다."
+     },
+     {
+      "foreign": "在剪纸课堂上，韩国学生在中国同学的帮助下，剪出了一个个栩栩如生的生肖图案。",
+      "pron": "Zài jiǎnzhǐ kètáng shang, Hánguó xuésheng zài Zhōngguó tóngxué de bāngzhù xià, jiǎnchūle yí gègè xǔxǔ-rúshēng de shēngxiào tú'àn.",
+      "korean": "전지 수업에서 한국 학생들은 중국 친구들의 도움을 받아 살아 있는 듯한 십이지 동물 도안을 하나하나 오려 냈다."
+     },
+     {
+      "foreign": "与此同时，中国学生也穿上韩服，跟着韩国伙伴学习传统礼仪和民间游戏。",
+      "pron": "Yǔ cǐ tóngshí, Zhōngguó xuésheng yě chuānshang hánfú, gēnzhe Hánguó huǒbàn xuéxí chuántǒng lǐyí hé mínjiān yóuxì.",
+      "korean": "이와 함께 중국 학생들도 한복을 입고 한국 친구들에게서 전통 예절과 민속놀이를 배웠다."
+     }
+    ],
+    [
+     {
+      "foreign": "来自釜山的高中生金同学说，通过这次活动，她对中国文化有了更直观的认识。",
+      "pron": "Láizì Fǔshān de gāozhōngshēng Jīn tóngxué shuō, tōngguò zhè cì huódòng, tā duì Zhōngguó wénhuà yǒule gèng zhíguān de rènshi.",
+      "korean": "부산에서 온 고등학생 김 양은 이번 행사를 통해 중국 문화를 더 직접적으로 이해하게 됐다고 말했다."
+     },
+     {
+      "foreign": "一名中国学生表示，虽然语言不太相通，但大家用手势和简单的词语也能顺畅沟通。",
+      "pron": "Yì míng Zhōngguó xuésheng biǎoshì, suīrán yǔyán bú tài xiāngtōng, dàn dàjiā yòng shǒushì hé jiǎndān de cíyǔ yě néng shùnchàng gōutōng.",
+      "korean": "한 중국 학생은 말이 잘 통하지는 않았지만 손짓과 간단한 단어만으로도 원활하게 소통할 수 있었다고 전했다."
+     },
+     {
+      "foreign": "活动最后一晚，两国学生同台演出，用歌声和舞蹈表达了彼此之间的友谊。",
+      "pron": "Huódòng zuìhòu yì wǎn, liǎng guó xuésheng tóngtái yǎnchū, yòng gēshēng hé wǔdǎo biǎodále bǐcǐ zhī jiān de yǒuyì.",
+      "korean": "행사 마지막 날 밤 양국 학생들은 한 무대에 올라 노래와 춤으로 서로의 우정을 표현했다."
+     }
+    ],
+    [
+     {
+      "foreign": "主办方有关负责人表示，青少年是促进民间交流的重要力量，此类活动有助于增进相互理解。",
+      "pron": "Zhǔbànfāng yǒuguān fùzérén biǎoshì, qīngshàonián shì cùjìn mínjiān jiāoliú de zhòngyào lìliàng, cǐ lèi huódòng yǒuzhùyú zēngjìn xiānghù lǐjiě.",
+      "korean": "주최 측 관계자는 청소년이 민간 교류를 이끄는 중요한 힘이며, 이런 행사가 상호 이해를 넓히는 데 도움이 된다고 밝혔다."
+     },
+     {
+      "foreign": "据了解，双方学校还签署了合作意向，计划今后定期互派学生开展交流学习。",
+      "pron": "Jù liǎojiě, shuāngfāng xuéxiào hái qiānshǔle hézuò yìxiàng, jìhuà jīnhòu dìngqī hù pài xuésheng kāizhǎn jiāoliú xuéxí.",
+      "korean": "취재에 따르면 양측 학교는 협력 의향서에도 서명했으며, 앞으로 정기적으로 학생을 서로 파견해 교류 학습을 진행할 계획이다."
+     },
+     {
+      "foreign": "业内人士认为，以文化为纽带的交流形式，能让年轻一代在互动中结下深厚友谊。",
+      "pron": "Yènèi rénshì rènwéi, yǐ wénhuà wéi niǔdài de jiāoliú xíngshì, néng ràng niánqīng yídài zài hùdòng zhōng jiéxià shēnhòu yǒuyì.",
+      "korean": "관련 분야 전문가들은 문화를 매개로 한 교류가 젊은 세대가 어울리는 과정에서 깊은 우정을 쌓게 해 준다고 평가했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "为期",
+     "pron": "wéiqī",
+     "korean": "~을 기한으로 하다, ~간",
+     "example": {
+      "foreign": "这次培训为期两周，每天上午上课。",
+      "pron": "Zhè cì péixùn wéiqī liǎng zhōu, měi tiān shàngwǔ shàngkè.",
+      "korean": "이번 연수는 2주간 진행되며 매일 오전에 수업한다."
+     }
+    },
+    {
+     "word": "翻了一番",
+     "pron": "fānle yì fān",
+     "korean": "두 배로 늘다",
+     "example": {
+      "foreign": "十年来，这座城市的人口翻了一番。",
+      "pron": "Shí nián lái, zhè zuò chéngshì de rénkǒu fānle yì fān.",
+      "korean": "지난 10년 동안 이 도시의 인구는 두 배로 늘었다."
+     }
+    },
+    {
+     "word": "栩栩如生",
+     "pron": "xǔxǔ-rúshēng",
+     "korean": "살아 있는 듯 생생하다",
+     "example": {
+      "foreign": "画上的小鸟栩栩如生，好像要飞起来一样。",
+      "pron": "Huà shang de xiǎo niǎo xǔxǔ-rúshēng, hǎoxiàng yào fēi qǐlái yíyàng.",
+      "korean": "그림 속 작은 새가 너무 생생해서 금방이라도 날아오를 것 같다."
+     }
+    },
+    {
+     "word": "直观",
+     "pron": "zhíguān",
+     "korean": "직관적이다, 직접적이다",
+     "example": {
+      "foreign": "用图表说明问题更加直观。",
+      "pron": "Yòng túbiǎo shuōmíng wèntí gèngjiā zhíguān.",
+      "korean": "도표로 문제를 설명하면 더 직관적이다."
+     }
+    },
+    {
+     "word": "相通",
+     "pron": "xiāngtōng",
+     "korean": "서로 통하다",
+     "example": {
+      "foreign": "音乐是一种相通的语言，能够打动所有人。",
+      "pron": "Yīnyuè shì yì zhǒng xiāngtōng de yǔyán, nénggòu dǎdòng suǒyǒu rén.",
+      "korean": "음악은 누구에게나 통하는 언어로 모든 사람을 감동시킬 수 있다."
+     }
+    },
+    {
+     "word": "顺畅",
+     "pron": "shùnchàng",
+     "korean": "순조롭다, 원활하다",
+     "example": {
+      "foreign": "道路修好以后，交通变得顺畅多了。",
+      "pron": "Dàolù xiūhǎo yǐhòu, jiāotōng biàn de shùnchàng duō le.",
+      "korean": "도로를 고친 뒤 교통이 훨씬 원활해졌다."
+     }
+    },
+    {
+     "word": "彼此",
+     "pron": "bǐcǐ",
+     "korean": "서로, 피차",
+     "example": {
+      "foreign": "室友之间应该彼此尊重、互相帮助。",
+      "pron": "Shìyǒu zhī jiān yīnggāi bǐcǐ zūnzhòng, hùxiāng bāngzhù.",
+      "korean": "룸메이트끼리는 서로 존중하고 도와야 한다."
+     }
+    },
+    {
+     "word": "增进",
+     "pron": "zēngjìn",
+     "korean": "증진하다, 깊게 하다",
+     "example": {
+      "foreign": "一起旅行能增进朋友之间的感情。",
+      "pron": "Yìqǐ lǚxíng néng zēngjìn péngyou zhī jiān de gǎnqíng.",
+      "korean": "함께 여행하면 친구 사이의 정이 깊어진다."
+     }
+    },
+    {
+     "word": "签署",
+     "pron": "qiānshǔ",
+     "korean": "서명하다, 체결하다",
+     "example": {
+      "foreign": "双方在会议结束后签署了合作协议。",
+      "pron": "Shuāngfāng zài huìyì jiéshù hòu qiānshǔle hézuò xiéyì.",
+      "korean": "양측은 회의가 끝난 뒤 협력 협약에 서명했다."
+     }
+    },
+    {
+     "word": "纽带",
+     "pron": "niǔdài",
+     "korean": "유대, 연결 고리",
+     "example": {
+      "foreign": "共同的爱好成为他们友谊的纽带。",
+      "pron": "Gòngtóng de àihào chéngwéi tāmen yǒuyì de niǔdài.",
+      "korean": "공통된 취미가 그들 우정의 연결 고리가 되었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이번 행사에 참가한 학생 수는?",
+     "options": [
+      "약 50명",
+      "약 100명",
+      "200여 명",
+      "500여 명"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "한국 학생들이 전지 수업에서 만든 것은?",
+     "options": [
+      "십이지 동물 도안",
+      "전통 가면",
+      "서예 작품",
+      "종이 등불"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "양측 학교가 앞으로 계획한 것은?",
+     "options": [
+      "합동 공연 개최",
+      "온라인 수업 개설",
+      "교재 공동 개발",
+      "정기적인 학생 상호 파견"
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ]
+}

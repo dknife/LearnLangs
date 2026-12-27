@@ -3507,3 +3507,168 @@ html { scrollbar-width: thin; scrollbar-color: rgba(34,34,34,0.15) transparent; 
   .ap-foreign { font-size: 1.5rem; }
   .ap-btn { font-size: 0.8rem; }
 }
+
+/* ============================================================
+   고급 회화 코스 — 뉴스 보도 읽기 (#/{lang}/advanced, news/N, news/N/vocab)
+   ============================================================ */
+.news-list { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 1rem; }
+.news-card { padding: 0; overflow: hidden; }
+.news-card:hover { transform: none; }
+.news-card-main {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.95rem 1.1rem 0.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+.news-card-icon { font-size: 1.9rem; flex: 0 0 auto; }
+.news-card-body { display: flex; flex-direction: column; min-width: 0; gap: 0.1rem; }
+.news-card-cat {
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  background: #e0e9ff;
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+}
+.news-card-title { font-size: 1.02rem; font-weight: 700; color: var(--text-primary); line-height: 1.45; }
+.news-card-korean { font-size: 0.82rem; color: var(--text-secondary); }
+.news-card-actions { display: flex; gap: 0.5rem; padding: 0 1.1rem 0.9rem; flex-wrap: wrap; }
+.news-card-btn {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  transition: all var(--transition);
+}
+.news-card-btn:hover { border-color: var(--accent); color: var(--accent); }
+.news-card-btn.done { color: #15803d; border-color: #86efac; background: #f0fdf4; }
+.news-card-done { border-color: #86efac; }
+
+.news-article { padding: 1.3rem 1.2rem; margin-top: 0.75rem; }
+.news-article:hover { transform: none; }
+.news-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.6rem; }
+.news-cat { font-size: 0.8rem; font-weight: 700; color: #1d4ed8; }
+.news-fiction { font-size: 0.68rem; color: var(--text-muted); border: 1px dashed var(--border-strong); border-radius: 999px; padding: 0.05rem 0.5rem; }
+.news-title {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  margin: 0;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--text-primary);
+}
+.news-title-pron { font-size: 0.85rem; color: var(--accent); margin: 0.45rem 0 0.2rem; }
+.news-title-kr { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0.6rem; }
+.news-title-kr summary { cursor: pointer; color: #6c5ce7; font-weight: 600; font-size: 0.8rem; }
+.news-title-kr p { margin: 0.35rem 0 0; }
+.news-toolbar { position: static; margin: 0.6rem 0; }
+.news-rate-btn {
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-white);
+  border-radius: 999px;
+  padding: 0.3rem 0.65rem;
+  cursor: pointer;
+}
+.news-body { display: flex; flex-direction: column; gap: 1rem; }
+.news-para { display: flex; flex-direction: column; gap: 0.15rem; }
+.news-para + .news-para { padding-top: 0.9rem; border-top: 1px solid var(--border); }
+.news-sent {
+  border-radius: var(--radius-md);
+  padding: 0.4rem 0.55rem;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: background var(--transition), border-color var(--transition);
+}
+.news-sent:hover { background: var(--bg-primary); }
+.news-sent:focus-visible { outline: 2px solid var(--accent); }
+.news-sent.revealed { border-left-color: #c4b5fd; background: #faf8ff; }
+.news-sent.playing { border-left-color: var(--accent); background: var(--accent-light); }
+.news-foreign { font-size: 1.08rem; line-height: 1.75; margin: 0; color: var(--text-primary); }
+.news-pron, .news-korean { display: none; margin: 0.15rem 0 0; }
+.news-pron { font-size: 0.82rem; color: var(--accent); }
+.news-korean { font-size: 0.9rem; color: var(--text-secondary); }
+.news-body.show-pron .news-pron,
+.news-sent.revealed .news-pron,
+.news-sent.playing .news-pron,
+.news-body.show-korean .news-korean,
+.news-sent.revealed .news-korean,
+.news-sent.playing .news-korean {
+  display: block;
+  animation: slideUp 0.25s ease;
+}
+mark.news-word {
+  background: none;
+  color: inherit;
+  border-bottom: 2px solid #f59e0b;
+  cursor: pointer;
+}
+mark.news-word:hover { background: #fef3c7; }
+
+.news-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+.news-vocab-chip {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.55rem 0.7rem;
+}
+.news-vocab-chip.flash { animation: nvFlash 1.2s ease; }
+@keyframes nvFlash { 0%, 60% { border-color: #f59e0b; background: #fef3c7; } 100% { border-color: var(--border); background: var(--bg-white); } }
+.nv-word { font-size: 1.05rem; font-weight: 700; }
+.nv-pron { font-size: 0.78rem; color: var(--accent); }
+.nv-korean { font-size: 0.82rem; color: var(--text-secondary); }
+
+.news-vocab-headline { font-size: 1.1rem; }
+.nvq-steps { display: flex; justify-content: center; gap: 0.5rem; margin-top: 0.6rem; }
+.nvq-step {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+}
+.nvq-step.active { color: #fff; background: var(--accent); border-color: var(--accent); }
+.nv-card { padding: 1.4rem 1.2rem; margin: 1rem 0; text-align: center; }
+.nv-card:hover { transform: none; }
+.nv-count { font-size: 0.8rem; color: var(--text-muted); margin: 0 0 0.6rem; }
+.nv-q-label { font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 0.3rem; }
+.nv-front { font-size: 2.4rem; font-weight: 700; margin: 0.4rem 0 0.8rem; cursor: pointer; }
+.nv-front-kr { font-size: 1.5rem; cursor: default; }
+.nv-back { margin-bottom: 0.8rem; animation: slideUp 0.25s ease; }
+.nv-back-pron { font-size: 1.05rem; color: var(--accent); margin: 0; }
+.nv-back-korean { font-size: 1.1rem; font-weight: 700; margin: 0.2rem 0 0.7rem; }
+.nv-example {
+  text-align: left;
+  background: var(--bg-primary);
+  border-radius: var(--radius-md);
+  padding: 0.6rem 0.8rem;
+}
+.nv-example p { margin: 0; line-height: 1.6; }
+.nv-ex-pron { font-size: 0.8rem; color: var(--accent); }
+.nv-ex-korean { font-size: 0.85rem; color: var(--text-secondary); }
+.nv-skip {
+  margin-top: 0.8rem;
+  background: none;
+  border: none;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.nv-options { text-align: left; }
+.nv-feedback { min-height: 1.4em; margin: 0.7rem 0 0; font-size: 0.9rem; }
+.nv-card [hidden] { display: none !important; }

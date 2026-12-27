@@ -1227,6 +1227,8 @@ const DataLoader = {
   _patternManifestCache: {}, // { zh: { '문장': 'clipId' } | null }
   _dramaCache: {},  // { zh: { series, characters, episodes: [...] } | null }
   _dramaManifestCache: {}, // { zh: { '배역|대사': 'clipId' } | null }
+  _newsCache: {},          // { zh: { articles: [...] } | null }
+  _newsManifestCache: {},  // { zh: { '앵커|문장': 'clipId' } | null }
 
   async loadMeta(langCode) {
     if (this._metaCache[langCode]) return this._metaCache[langCode];
@@ -1302,6 +1304,30 @@ const DataLoader = {
       if (resp.ok) manifest = await resp.json();
     } catch {}
     this._dramaManifestCache[langCode] = manifest;
+    return manifest;
+  },
+
+  // 고급 회화 코스(뉴스 보도) 데이터 (없으면 null)
+  async loadNews(langCode) {
+    if (langCode in this._newsCache) return this._newsCache[langCode];
+    let data = null;
+    try {
+      const resp = await fetch(`data/${langCode}/news.json`);
+      if (resp.ok) data = await resp.json();
+    } catch {}
+    this._newsCache[langCode] = data;
+    return data;
+  },
+
+  // 뉴스 오디오 매니페스트: { '앵커 id|문장': clipId, '_vocab|단어': clipId } (없으면 null)
+  async loadNewsManifest(langCode) {
+    if (langCode in this._newsManifestCache) return this._newsManifestCache[langCode];
+    let manifest = null;
+    try {
+      const resp = await fetch(`data/${langCode}/news-audio/manifest.json`);
+      if (resp.ok) manifest = await resp.json();
+    } catch {}
+    this._newsManifestCache[langCode] = manifest;
     return manifest;
   },
 };
@@ -1406,6 +1432,8 @@ function makeCourseProgress(prefix, migrate) {
 const PatternProgress = makeCourseProgress('learnLangs_patterns_');
 // 완료 id는 '작품id:화' (예: 'shanghai:3'). 작품이 하나뿐이던 때의 숫자 기록은 shanghai로 간주
 const DramaProgress = makeCourseProgress('learnLangs_dramas_', id => typeof id === 'number' ? `shanghai:${id}` : id);
+// 고급 회화 코스(뉴스): 'read:N' = 기사 읽기 완료, 'vocab:N' = 주요 단어 퀴즈 통과
+const NewsProgress = makeCourseProgress('learnLangs_news_');
 
 // ------------------------------------------------------------
 // 1b. Trophy / Badge System
@@ -1586,6 +1614,21 @@ async function handleRoute() {
   if (match) {
     currentLang = match[1];
     await renderPatternDrill(match[1], parseInt(match[2]));
+    return;
+  }
+
+  // Advanced course (고급 회화 코스 — 뉴스 보도): #/zh/advanced, #/zh/news/1, #/zh/news/1/vocab
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/advanced$/);
+  if (match) {
+    currentLang = match[1];
+    await renderAdvanced(match[1]);
+    return;
+  }
+  match = hash.match(/^#\/(zh|es|fr|ja|sw|ar|th|vi|ru|la)\/news\/(\d+)(\/vocab)?$/);
+  if (match) {
+    currentLang = match[1];
+    if (match[3]) await renderNewsVocab(match[1], parseInt(match[2]));
+    else await renderNewsArticle(match[1], parseInt(match[2]));
     return;
   }
 
@@ -2253,6 +2296,9 @@ function courseOptions(langCode) {
     opts.push({ id: 'patterns', icon: '🧩', label: '중급 회화 코스 (유형별)', desc: '핵심 문장 유형 하나를 다양한 단어로 바꿔 가며 말해 봐요.', href: `#/${langCode}/intermediate` });
     opts.push({ id: 'dramas', icon: '🎬', label: '중급 회화 코스 (대본)', desc: '여러 장르의 드라마 대본을 읽고 해석해요. 자막 재생도 할 수 있어요.', href: `#/${langCode}/dramas` });
   }
+  if (ADVANCED_LANGS.includes(langCode)) {
+    opts.push({ id: 'news', icon: '📰', label: '고급 회화 코스 (뉴스)', desc: '뉴스 보도문을 읽고 해석한 뒤, 주요 단어를 따로 익혀요.', href: `#/${langCode}/advanced` });
+  }
   return opts;
 }
 
@@ -2327,6 +2373,8 @@ function initCoursePicker(langCode) {
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
 const INTERMEDIATE_LANGS = ['zh'];
+// 고급 회화 코스(뉴스 보도)가 준비된 언어 — data/{lang}/news.json 필요
+const ADVANCED_LANGS = ['zh'];
 
 // 유형별 연습 오디오 재생: 미리 생성한 mp3 클립을 우선 재생하고,
 // 클립이 없거나 재생에 실패하면 브라우저 TTS(speakForeign)로 대체한다.
@@ -3804,6 +3852,472 @@ async function renderDramaWatch(langCode, seriesId, epId) {
   }
 }
 
+// ------------------------------------------------------------
+// 고급 회화 코스 — 뉴스 보도 읽기 (data/{lang}/news.json)
+// 기사 읽기(문장을 누르면 해석) → 전체 듣기(앵커 목소리, 현재 문장 해석 자동 표시) → 내용 이해
+// 주요 단어는 #/{lang}/news/N/vocab 에서 카드 → 퀴즈로 따로 학습
+// ------------------------------------------------------------
+const NEWS_VOCAB_SPEAKER = '_vocab'; // tools/gen_news_audio.py 의 VOCAB_SPEAKER와 같아야 함
+const NEWS_VIEW_KEY = 'learnLangs_newsView';
+const NEWS_RATES = [0.8, 1, 1.2];
+const NEWS_VOCAB_PASS = 8; // 단어 퀴즈 10문제 중 통과 기준
+
+const newsHref = (langCode, art, vocab) => `#/${langCode}/news/${art.id}${vocab ? '/vocab' : ''}`;
+const newsShuffle = arr => {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+};
+const newsAttr = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+
+function newsClipUrl(langCode, manifest, speaker, text) {
+  const id = manifest && manifest[`${speaker}|${text}`];
+  return id ? `data/${langCode}/news-audio/${id}.mp3` : '';
+}
+function newsAudioBtn(langCode, manifest, speaker, text) {
+  const url = newsClipUrl(langCode, manifest, speaker, text);
+  return `<button class="tts-btn" data-tts="${newsAttr(text)}"${url ? ` data-clip="${url}"` : ''} title="발음 듣기">🔊</button>`;
+}
+
+// 문장 안의 주요 단어 강조 (긴 단어부터, 이미 감싼 부분은 건너뜀)
+function newsMarkVocab(text, vocab) {
+  const words = vocab.map((v, i) => ({ w: v.word, i })).sort((a, b) => b.w.length - a.w.length);
+  let parts = [{ t: text }];
+  for (const { w, i } of words) {
+    const out = [];
+    for (const p of parts) {
+      if (p.i != null) { out.push(p); continue; }
+      const segs = p.t.split(w);
+      segs.forEach((s, k) => {
+        if (s) out.push({ t: s });
+        if (k < segs.length - 1) out.push({ t: w, i });
+      });
+    }
+    parts = out;
+  }
+  return parts.map(p => p.i != null ? `<mark class="news-word" data-v="${p.i}">${p.t}</mark>` : p.t).join('');
+}
+
+async function renderAdvanced(langCode) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+  const data = ADVANCED_LANGS.includes(langCode) ? await DataLoader.loadNews(langCode) : null;
+  if (!data) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}">← 돌아가기</a>
+        <p>아직 준비 중인 코스입니다.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const arts = data.articles;
+  const readDone = arts.filter(a => NewsProgress.isCompleted(langCode, `read:${a.id}`)).length;
+  const vocabDone = arts.filter(a => NewsProgress.isCompleted(langCode, `vocab:${a.id}`)).length;
+  const cards = arts.map(a => {
+    const r = NewsProgress.isCompleted(langCode, `read:${a.id}`);
+    const v = NewsProgress.isCompleted(langCode, `vocab:${a.id}`);
+    return `
+      <div class="news-card card-game ${r && v ? 'news-card-done' : ''}">
+        <a class="news-card-main" href="${newsHref(langCode, a)}">
+          <span class="news-card-icon">${a.icon}</span>
+          <span class="news-card-body">
+            <span class="news-card-cat">${a.category}</span>
+            <span class="news-card-title">${a.title}</span>
+            <span class="news-card-korean">${a.korean}</span>
+          </span>
+        </a>
+        <div class="news-card-actions">
+          <a class="news-card-btn ${r ? 'done' : ''}" href="${newsHref(langCode, a)}">📖 기사 읽기${r ? ' ✓' : ''}</a>
+          <a class="news-card-btn ${v ? 'done' : ''}" href="${newsHref(langCode, a, true)}">📚 주요 단어 ${a.vocab.length}개${v ? ' ✓' : ''}</a>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  app.innerHTML = `
+    <div class="pattern-page">
+      <a class="vocab-back-btn" href="#/${langCode}">← ${lang.nameKr} 홈으로</a>
+      <div class="pattern-course-header">
+        <h1 class="pattern-course-title">📰 고급 회화 코스 <span class="course-kind">뉴스 보도</span></h1>
+        <p class="pattern-course-sub">${data.description}</p>
+      </div>
+      <p class="course-step-tip">💡 기사를 먼저 읽고 해석해 본 뒤, <b>주요 단어</b>를 카드와 퀴즈로 따로 익혀 보세요. 모든 기사는 학습용으로 만든 가상 보도입니다.</p>
+      ${renderProgressBar(readDone, arts.length, `기사 ${readDone} / ${arts.length} 읽음 · 단어 학습 ${vocabDone} / ${arts.length} 통과`)}
+      <div class="news-list">${cards}</div>
+    </div>
+  `;
+}
+
+async function renderNewsArticle(langCode, artId) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const lang = LANGS[langCode];
+  const data = ADVANCED_LANGS.includes(langCode) ? await DataLoader.loadNews(langCode) : null;
+  const idx = data ? data.articles.findIndex(a => a.id === artId) : -1;
+  if (idx < 0) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}/advanced">← 돌아가기</a>
+        <p>해당 기사를 찾을 수 없습니다.</p>
+      </div>
+    `;
+    return;
+  }
+  const art = data.articles[idx];
+  const nextArt = data.articles[idx + 1];
+  const manifest = await DataLoader.loadNewsManifest(langCode);
+  const btn = (speaker, text) => newsAudioBtn(langCode, manifest, speaker, text);
+
+  let view = { pron: false, korean: false, rate: 1 };
+  try { view = { ...view, ...JSON.parse(localStorage.getItem(NEWS_VIEW_KEY) || '{}') }; } catch {}
+  if (!NEWS_RATES.includes(view.rate)) view.rate = 1;
+  const saveView = () => { try { localStorage.setItem(NEWS_VIEW_KEY, JSON.stringify(view)); } catch {} };
+
+  const sentences = art.paragraphs.flat();
+  let si = 0;
+  const bodyHTML = art.paragraphs.map(par => `
+    <div class="news-para">
+      ${par.map(s => {
+        const i = si++;
+        return `
+          <div class="news-sent" data-idx="${i}" role="button" tabindex="0" title="눌러서 해석 보기">
+            <p class="news-foreign">${newsMarkVocab(s.foreign, art.vocab)} ${btn(art.anchor, s.foreign)}</p>
+            <p class="news-pron">${s.pron}</p>
+            <p class="news-korean">${s.korean}</p>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `).join('');
+
+  const vocabHTML = art.vocab.map((v, i) => `
+    <div class="news-vocab-chip" data-v="${i}">
+      <span class="nv-word">${v.word}</span>
+      <span class="nv-pron">${v.pron}</span>
+      <span class="nv-korean">${v.korean}</span>
+    </div>
+  `).join('');
+
+  const questions = art.questions || [];
+  const quizHTML = questions.map((q, qi) => `
+    <div class="drama-q card-game" data-q="${qi}">
+      <p class="drama-q-text">Q${qi + 1}. ${q.q}</p>
+      <div class="drama-q-options">
+        ${q.options.map((o, oi) => `<button class="drama-opt" data-q="${qi}" data-o="${oi}">${o}</button>`).join('')}
+      </div>
+    </div>
+  `).join('');
+
+  app.innerHTML = `
+    <div class="pattern-page news-page">
+      <a class="vocab-back-btn" href="#/${langCode}/advanced">← 기사 목록으로</a>
+      <article class="news-article card-game">
+        <div class="news-head">
+          <span class="news-cat">${art.icon} ${art.category}</span>
+          <span class="news-fiction">학습용 가상 기사</span>
+        </div>
+        <h1 class="news-title">${art.title} ${btn(art.anchor, art.title)}</h1>
+        <p class="news-title-pron">${art.titlePron}</p>
+        <details class="news-title-kr"><summary>제목 해석 · 요약 보기</summary><p><b>${art.korean}</b></p><p>${art.summary}</p></details>
+
+        <div class="drama-toolbar news-toolbar">
+          <button class="btn-game btn-primary drama-play-btn" id="newsPlay">▶ 전체 듣기</button>
+          <button class="news-rate-btn" id="newsRate" title="재생 속도">${view.rate}x</button>
+          <label class="drama-toggle"><input type="checkbox" id="newsShowPron" ${view.pron ? 'checked' : ''}> 병음 모두</label>
+          <label class="drama-toggle"><input type="checkbox" id="newsShowKorean" ${view.korean ? 'checked' : ''}> 해석 모두</label>
+        </div>
+        <p class="drama-guide">${lang.nameKr} 기사를 먼저 읽어 보고, <b>문장을 누르면</b> 병음과 해석이 나타나요. 전체 듣기 중에는 읽고 있는 문장의 해석이 자동으로 보여요. <mark class="news-word">밑줄 단어</mark>는 주요 단어예요.</p>
+        <div class="news-body ${view.pron ? 'show-pron' : ''} ${view.korean ? 'show-korean' : ''}" id="newsBody">
+          ${bodyHTML}
+        </div>
+      </article>
+
+      <h2 class="drama-section-title">📚 주요 단어 ${art.vocab.length}개</h2>
+      <div class="news-vocab-grid">${vocabHTML}</div>
+      <a class="dw-entry-btn" href="${newsHref(langCode, art, true)}">📚 주요 단어 따로 학습하기<span>단어 카드로 뜻과 예문을 익히고 퀴즈로 확인해요</span></a>
+
+      ${quizHTML ? `
+      <h2 class="drama-section-title">✅ 내용 이해 확인</h2>
+      <div class="drama-quiz">${quizHTML}</div>` : ''}
+      <div id="newsResult"></div>
+
+      <div class="pattern-drill-actions drama-bottom-actions">
+        <a class="btn-game btn-primary" href="#/${langCode}/advanced">기사 목록으로</a>
+        ${nextArt ? `<a class="btn-game btn-success" href="${newsHref(langCode, nextArt)}">다음 기사: ${nextArt.korean} →</a>` : ''}
+      </div>
+    </div>
+  `;
+
+  const body = document.getElementById('newsBody');
+  const playBtn = document.getElementById('newsPlay');
+  const rateBtn = document.getElementById('newsRate');
+
+  document.getElementById('newsShowPron').addEventListener('change', e => {
+    view.pron = e.target.checked; body.classList.toggle('show-pron', view.pron); saveView();
+  });
+  document.getElementById('newsShowKorean').addEventListener('change', e => {
+    view.korean = e.target.checked; body.classList.toggle('show-korean', view.korean); saveView();
+  });
+  rateBtn.addEventListener('click', () => {
+    view.rate = NEWS_RATES[(NEWS_RATES.indexOf(view.rate) + 1) % NEWS_RATES.length];
+    rateBtn.textContent = `${view.rate}x`;
+    PatternAudio.setRate(view.rate);
+    saveView();
+  });
+
+  // ── 전체 듣기: 앵커 목소리로 문장을 차례로 재생, 현재 문장 강조 + 해석 표시
+  let chain = 0;
+  const highlight = i => {
+    body.querySelectorAll('.news-sent.playing').forEach(el => el.classList.remove('playing'));
+    if (i == null) return;
+    const el = body.querySelector(`.news-sent[data-idx="${i}"]`);
+    if (el) { el.classList.add('playing'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+  };
+  const stopAll = () => {
+    if (!chain) return;
+    chain = 0;
+    PatternAudio.stop();
+    highlight(null);
+    playBtn.textContent = '▶ 전체 듣기';
+  };
+  const playFrom = (i, myChain) => {
+    if (myChain !== chain || !body.isConnected) return;
+    if (i >= sentences.length) { stopAll(); return; }
+    highlight(i);
+    const s = sentences[i];
+    const next = () => setTimeout(() => playFrom(i + 1, myChain), 500);
+    const url = newsClipUrl(langCode, manifest, art.anchor, s.foreign);
+    if (url) PatternAudio.playUrl(url, s.foreign, next, view.rate);
+    else PatternAudio.speak(s.foreign, next);
+  };
+  playBtn.addEventListener('click', () => {
+    if (chain) { stopAll(); return; }
+    chain = Date.now();
+    playBtn.textContent = '■ 정지';
+    playFrom(0, chain);
+  });
+
+  // ── 문장 누르면 해석 토글 / 주요 단어 누르면 아래 단어 카드로 강조
+  const toggleSent = el => el.classList.toggle('revealed');
+  app.querySelector('.news-page').addEventListener('click', e => {
+    if (e.target.closest('.tts-btn')) { stopAll(); return; }
+    const word = e.target.closest('.news-word[data-v]');
+    if (word) {
+      const chip = app.querySelector(`.news-vocab-chip[data-v="${word.dataset.v}"]`);
+      if (chip) {
+        chip.classList.remove('flash'); void chip.offsetWidth; chip.classList.add('flash');
+        const v = art.vocab[+word.dataset.v];
+        const url = newsClipUrl(langCode, manifest, NEWS_VOCAB_SPEAKER, v.word);
+        if (!chain) { if (url) PatternAudio.playUrl(url, v.word); else PatternAudio.speak(v.word); }
+        word.title = `${v.pron} · ${v.korean}`;
+      }
+    }
+    const sent = e.target.closest('.news-sent');
+    if (sent && !word) toggleSent(sent);
+  });
+  body.addEventListener('keydown', e => {
+    const sent = e.target.closest('.news-sent');
+    if (sent && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggleSent(sent); }
+  });
+
+  // ── 내용 이해 문제
+  const answers = new Array(questions.length).fill(null);
+  app.querySelectorAll('.drama-opt').forEach(b0 => {
+    b0.addEventListener('click', () => {
+      const qi = +b0.dataset.q, oi = +b0.dataset.o;
+      if (answers[qi] !== null) return;
+      answers[qi] = oi;
+      const correct = questions[qi].answer;
+      const box = b0.closest('.drama-q');
+      box.querySelectorAll('.drama-opt').forEach(b => {
+        b.disabled = true;
+        const o = +b.dataset.o;
+        if (o === correct) b.classList.add('correct');
+        else if (o === oi) b.classList.add('wrong');
+      });
+      box.classList.add(oi === correct ? 'answered-correct' : 'answered-wrong');
+      if (answers.every(a => a !== null)) {
+        const score = answers.filter((a, i) => a === questions[i].answer).length;
+        const perfect = score === questions.length;
+        NewsProgress.complete(langCode, `read:${art.id}`);
+        const vocabDone = NewsProgress.isCompleted(langCode, `vocab:${art.id}`);
+        document.getElementById('newsResult').innerHTML = `
+          <div class="pattern-done-banner card-game">
+            <div class="pattern-done-emoji">${perfect ? '🎉' : '👏'}</div>
+            <h2 class="pattern-done-title">기사 읽기 완료!</h2>
+            <p class="pattern-done-sub">내용 이해 ${score} / ${questions.length} 정답${perfect ? ' — 완벽해요!' : ' — 틀린 문제는 기사에서 다시 확인해 보세요.'}</p>
+            ${vocabDone ? '' : `<a class="btn-game btn-success" href="${newsHref(langCode, art, true)}">📚 이제 주요 단어 익히기 →</a>`}
+          </div>
+        `;
+        if (perfect) createConfetti();
+        document.getElementById('newsResult').scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+    });
+  });
+}
+
+async function renderNewsVocab(langCode, artId) {
+  hideLessonBg();
+  const app = document.getElementById('app');
+  const data = ADVANCED_LANGS.includes(langCode) ? await DataLoader.loadNews(langCode) : null;
+  const art = data && data.articles.find(a => a.id === artId);
+  if (!art) {
+    app.innerHTML = `
+      <div class="pattern-page">
+        <a class="alpha-back" href="#/${langCode}/advanced">← 돌아가기</a>
+        <p>해당 기사를 찾을 수 없습니다.</p>
+      </div>
+    `;
+    return;
+  }
+  const manifest = await DataLoader.loadNewsManifest(langCode);
+  const vocab = art.vocab;
+  const play = text => {
+    const url = newsClipUrl(langCode, manifest, NEWS_VOCAB_SPEAKER, text);
+    if (url) PatternAudio.playUrl(url, text); else PatternAudio.speak(text);
+  };
+  const btn = text => newsAudioBtn(langCode, manifest, NEWS_VOCAB_SPEAKER, text);
+
+  app.innerHTML = `
+    <div class="pattern-page news-vocab-page">
+      <a class="vocab-back-btn" href="${newsHref(langCode, art)}">← 기사로 돌아가기</a>
+      <div class="pattern-drill-header card-game">
+        <p class="drama-series">📰 ${art.category} · 주요 단어 학습</p>
+        <h1 class="pattern-drill-pattern news-vocab-headline">${art.title}</h1>
+        <p class="pattern-drill-korean">${art.korean}</p>
+        <div class="nvq-steps"><span class="nvq-step" id="stepCards">① 단어 카드</span><span class="nvq-step" id="stepQuiz">② 확인 퀴즈</span></div>
+      </div>
+      <div id="nvStage"></div>
+      <h2 class="drama-section-title">📋 단어 목록</h2>
+      <div class="pattern-review-list">
+        ${vocab.map(v => `
+          <div class="pattern-review-row">
+            <span class="pattern-review-foreign">${v.word} ${btn(v.word)}</span>
+            <span class="pattern-review-pron">${v.pron}</span>
+            <span class="drama-expr-korean">${v.korean}</span>
+            ${v.example ? `<span class="pattern-review-korean">${v.example.foreign} ${btn(v.example.foreign)}<br><small>${v.example.pron}</small><br>${v.example.korean}</span>` : ''}
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+  const stage = document.getElementById('nvStage');
+  const setStep = s => {
+    document.getElementById('stepCards').classList.toggle('active', s === 1);
+    document.getElementById('stepQuiz').classList.toggle('active', s === 2);
+  };
+
+  // ── ① 단어 카드: 단어 → 뜻 확인 → 알아요(다음) / 다시 볼래요(뒤로 보냄)
+  const startCards = () => {
+    setStep(1);
+    const queue = vocab.map((_, i) => i);
+    const seen = new Set();
+    const show = () => {
+      if (!stage.isConnected) return;
+      if (!queue.length) { startQuiz(); return; }
+      const v = vocab[queue[0]];
+      seen.add(queue[0]);
+      stage.innerHTML = `
+        <div class="nv-card card-game">
+          <p class="nv-count">알게 된 단어 ${vocab.length - queue.length} / ${vocab.length}</p>
+          <div class="nv-front">${v.word}</div>
+          <div class="nv-back" hidden>
+            <p class="nv-back-pron">${v.pron} ${btn(v.word)}</p>
+            <p class="nv-back-korean">${v.korean}</p>
+            ${v.example ? `
+            <div class="nv-example">
+              <p>${v.example.foreign.split(v.word).join(`<mark class="news-word">${v.word}</mark>`)} ${btn(v.example.foreign)}</p>
+              <p class="nv-ex-pron">${v.example.pron}</p>
+              <p class="nv-ex-korean">${v.example.korean}</p>
+            </div>` : ''}
+          </div>
+          <div class="pattern-drill-actions">
+            <button class="btn-game btn-primary" id="nvReveal">뜻 확인</button>
+            <button class="btn-game" id="nvAgain" hidden>다시 볼래요</button>
+            <button class="btn-game btn-success" id="nvKnow" hidden>알아요 →</button>
+          </div>
+          <button class="nv-skip" id="nvSkip">카드 건너뛰고 퀴즈로 →</button>
+        </div>
+      `;
+      const reveal = () => {
+        stage.querySelector('.nv-back').hidden = false;
+        document.getElementById('nvReveal').hidden = true;
+        document.getElementById('nvAgain').hidden = false;
+        document.getElementById('nvKnow').hidden = false;
+        play(v.word);
+      };
+      document.getElementById('nvReveal').addEventListener('click', reveal);
+      stage.querySelector('.nv-front').addEventListener('click', reveal);
+      document.getElementById('nvKnow').addEventListener('click', () => { queue.shift(); show(); });
+      document.getElementById('nvAgain').addEventListener('click', () => { queue.push(queue.shift()); show(); });
+      document.getElementById('nvSkip').addEventListener('click', startQuiz);
+    };
+    show();
+  };
+
+  // ── ② 확인 퀴즈: 단어 → 뜻 / 뜻 → 단어를 번갈아 10문제(단어 수만큼)
+  const startQuiz = () => {
+    setStep(2);
+    PatternAudio.stop();
+    const order = newsShuffle(vocab.map((_, i) => i));
+    let qn = 0, score = 0;
+    const ask = () => {
+      if (!stage.isConnected) return;
+      if (qn >= order.length) { finish(); return; }
+      const vi = order[qn];
+      const v = vocab[vi];
+      const toKorean = qn % 2 === 0;
+      const opts = newsShuffle([vi, ...newsShuffle(vocab.map((_, i) => i).filter(i => i !== vi)).slice(0, 3)]);
+      stage.innerHTML = `
+        <div class="nv-card card-game">
+          <p class="nv-count">문제 ${qn + 1} / ${order.length} · 정답 ${score}</p>
+          <p class="nv-q-label">${toKorean ? '이 단어의 뜻은?' : '이 뜻에 맞는 단어는?'}</p>
+          <div class="nv-front ${toKorean ? '' : 'nv-front-kr'}">${toKorean ? v.word : v.korean}</div>
+          <div class="drama-q-options nv-options">
+            ${opts.map(o => `<button class="drama-opt" data-o="${o}">${toKorean ? vocab[o].korean : vocab[o].word}</button>`).join('')}
+          </div>
+          <p class="nv-feedback" id="nvFeedback"></p>
+        </div>
+      `;
+      stage.querySelectorAll('.drama-opt').forEach(b => b.addEventListener('click', () => {
+        const ok = +b.dataset.o === vi;
+        if (ok) score++;
+        stage.querySelectorAll('.drama-opt').forEach(x => {
+          x.disabled = true;
+          if (+x.dataset.o === vi) x.classList.add('correct');
+          else if (x === b) x.classList.add('wrong');
+        });
+        document.getElementById('nvFeedback').innerHTML = `${ok ? '⭕ 정답!' : '❌ 오답'} <b>${v.word}</b> ${v.pron} — ${v.korean}`;
+        play(v.word);
+        setTimeout(() => { qn++; ask(); }, ok ? 1300 : 2300);
+      }));
+    };
+    const finish = () => {
+      const passed = score >= Math.min(NEWS_VOCAB_PASS, order.length);
+      if (passed) NewsProgress.complete(langCode, `vocab:${art.id}`);
+      stage.innerHTML = `
+        <div class="pattern-done-banner card-game">
+          <div class="pattern-done-emoji">${passed ? '🎉' : '💪'}</div>
+          <h2 class="pattern-done-title">${passed ? '주요 단어 학습 통과!' : '조금만 더 연습해 봐요'}</h2>
+          <p class="pattern-done-sub">${score} / ${order.length} 정답 · 통과 기준 ${Math.min(NEWS_VOCAB_PASS, order.length)}개</p>
+          <div class="pattern-drill-actions">
+            <button class="btn-game btn-primary" id="nvRetry">${passed ? '다시 학습하기' : '카드부터 다시'}</button>
+            <a class="btn-game btn-success" href="${newsHref(langCode, art)}">기사 다시 읽기 →</a>
+          </div>
+        </div>
+      `;
+      if (passed) createConfetti();
+      document.getElementById('nvRetry').addEventListener('click', startCards);
+    };
+    ask();
+  };
+
+  startCards();
+}
+
 async function renderHome() {
   hideLessonBg();
   const app = document.getElementById('app');
@@ -3877,6 +4391,13 @@ async function renderHome() {
         <div class="grammar-home-grid">
           <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/intermediate">🧩 중급 회화 코스 (유형별)</a>
           <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/dramas">🎬 중급 회화 코스 (대본)</a>
+        </div>
+      </div>` : ''}
+      ${ADVANCED_LANGS.includes(currentLang) ? `
+      <div class="grammar-home-section">
+        <h2 class="grammar-home-title">고급 회화 코스</h2>
+        <div class="grammar-home-grid">
+          <a class="grammar-home-btn vocab-practice-btn" href="#/${currentLang}/advanced">📰 고급 회화 코스 (뉴스 보도)</a>
         </div>
       </div>` : ''}
       <div class="grammar-home-section">

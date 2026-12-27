@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""자동재생 회화 학습용 오디오 클립 생성 (macOS 전용: `say` + ffmpeg 필요).
+"""자동재생 회화 학습용 오디오 클립 생성 (macOS 전용: `say` + ffmpeg 필요, 남자 화자는 edge-tts).
 
 화면이 잠기면 모바일 브라우저가 Web Speech API 재생을 멈추므로,
 자동재생 모드는 미리 만든 mp3를 <audio>로 재생한다. 클립 뒤에는 무음이 붙어 있어
@@ -26,10 +26,12 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 언어별 설정: foreign 필드, 화자별 음성, 말하기 속도(wpm)
+# 음성이 dict이면 edge-tts로 생성 (pip install edge-tts). 남자 화자(B)는 드라마 대본의
+# 남자 주인공 목소리(dramas.json의 minjun)와 같게 맞춘다.
 LANG_CONFIG = {
     'zh': {
         'field': 'chinese',
-        'voices': {'A': 'Tingting', 'B': 'Eddy (중국어(중국 본토))'},
+        'voices': {'A': 'Tingting', 'B': {'voice': 'zh-CN-YunxiNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
 }
@@ -50,8 +52,26 @@ PHRASE_LISTEN = '회화를 들려드립니다. 듣고 이해해 보세요.'
 PHRASE_DONE = '모든 레벨의 회화를 마쳤습니다. 수고하셨습니다.'
 
 
-def clip_id(role, text):
-    return hashlib.sha1(f'{role}|{text}'.encode('utf-8')).hexdigest()[:16]
+def clip_id(role, text, voice):
+    # edge-tts 음성은 음성 설정까지 해시에 넣어, 음성을 바꾸면 클립이 새로 생성되게 한다
+    tag = '' if isinstance(voice, str) else f"{voice['voice']}|{voice['rate']}|{voice['pitch']}|"
+    return hashlib.sha1(f'{tag}{role}|{text}'.encode('utf-8')).hexdigest()[:16]
+
+
+def synth(voice, rate, text, out):
+    if isinstance(voice, str):
+        subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', out, text], check=True)
+        return
+    import asyncio
+    import edge_tts
+    for attempt in range(4):
+        try:
+            asyncio.run(edge_tts.Communicate(text, voice['voice'], rate=voice['rate'], pitch=voice['pitch']).save(out))
+            if os.path.getsize(out) > 0:
+                return
+        except Exception:
+            if attempt == 3:
+                raise
 
 
 def render(job):
@@ -59,10 +79,10 @@ def render(job):
     if os.path.exists(out):
         return False
     with tempfile.TemporaryDirectory() as tmp:
-        aiff = os.path.join(tmp, 'a.aiff')
-        subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', aiff, text], check=True)
+        src = os.path.join(tmp, 'a.aiff' if isinstance(voice, str) else 'a.mp3')
+        synth(voice, rate, text, src)
         subprocess.run([
-            'ffmpeg', '-loglevel', 'error', '-y', '-i', aiff,
+            'ffmpeg', '-loglevel', 'error', '-y', '-i', src,
             '-af', f'adelay=50,apad=pad_dur={pad}',
             '-ac', '1', '-ar', '22050', '-b:a', '32k', out + '.tmp.mp3',
         ], check=True)
@@ -104,7 +124,7 @@ def main(lang):
     manifest = {}
     jobs = []
     for key, (role, text, voice, rate, pad) in entries.items():
-        cid = clip_id(role, text)
+        cid = clip_id(role, text, voice)
         manifest[key] = cid
         jobs.append((role, text, voice, rate, pad, os.path.join(out_dir, f'{cid}.mp3')))
 
