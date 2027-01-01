@@ -1,0 +1,2586 @@
+{
+ "title": "뉴스 보도 읽기",
+ "description": "방송·신문 뉴스 형식의 보도문을 읽고 해석해요. 앵커 목소리로 듣고, 기사마다 주요 단어 10개를 카드와 퀴즈로 익힙니다.",
+ "anchors": {
+  "news_m": {
+   "voice": "it-IT-DiegoNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "news_f": {
+   "voice": "it-IT-IsabellaNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  }
+ },
+ "articles": [
+  {
+   "id": 1,
+   "icon": "🏠",
+   "category": "사회",
+   "anchor": "news_m",
+   "title": "Veronae iuvenes et senes sub eodem tecto habitant",
+   "titlePron": "베로나에 이우베네스 에트 세네스 수브 에오뎀 텍토 하비탄트",
+   "korean": "베로나, 청년과 노인이 한 지붕 아래 산다",
+   "summary": "베로나에서 대학생이 홀로 사는 노인 집에 적은 방값으로 살며 일상을 돕는 '공동 지붕' 계획이 시작되어 첫 달에 40쌍이 맺어졌다. 노인 보호를 위해 청년들을 꼼꼼히 심사하며, 내년에는 베네토의 다른 도시로 확대될 예정이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Veronae consilium novum incohatum est, quo studiosi universitatis apud senes solos habitant et pro parvo pretio cubiculum conducunt.",
+      "pron": "베로나에 콘실리움 노붐 잉코하툼 에스트, 쿠오 스투디오시 우니베르시타티스 아푸드 세네스 솔로스 하비탄트 에트 프로 파르보 프레티오 쿠비쿨룸 콘두쿤트.",
+      "korean": "베로나에서 대학생들이 홀로 사는 노인의 집에 살면서 적은 값에 방을 빌리는 새 계획이 시작되었다."
+     },
+     {
+      "foreign": "Consilium a societate civium, quae Tectum Commune appellatur, et ab administratione urbis communiter ordinatum est.",
+      "pron": "콘실리움 아 소키에타테 키비움, 쿠아에 텍툼 콤무네 아펠라투르, 에트 아브 아드미니스트라티오네 우르비스 콤무니테르 오르디나툼 에스트.",
+      "korean": "이 계획은 '공동 지붕'이라는 시민 단체와 시 당국이 함께 마련했다."
+     },
+     {
+      "foreign": "Primo mense iam quadraginta paria coniuncta sunt, cum plus quam ducenti iuvenes nomina dedissent.",
+      "pron": "프리모 멘세 이암 쿠아드라긴타 파리아 코니운크타 순트, 쿰 플루스 쿠암 두켄티 이우베네스 노미나 데디센트.",
+      "korean": "200명이 넘는 청년이 신청한 가운데, 첫 달에 벌써 40쌍이 맺어졌다."
+     }
+    ],
+    [
+     {
+      "foreign": "Studiosi, qui pro cubiculo minus quam centum nummos Europaeos singulis mensibus solvunt, senibus in rebus cotidianis adesse debent.",
+      "pron": "스투디오시, 퀴 프로 쿠비쿨로 미누스 쿠암 켄툼 눔모스 에우로파에오스 싱굴리스 멘시부스 솔분트, 세니부스 인 레부스 코티디아니스 아데세 데벤트.",
+      "korean": "방값으로 매달 100유로도 안 되는 돈을 내는 학생들은 노인들의 일상생활을 도와야 한다."
+     },
+     {
+      "foreign": "Cibum emunt, medicamenta e taberna medicamentaria afferunt et vesperi saepe una cum senibus cenant.",
+      "pron": "키붐 에문트, 메디카멘타 에 타베르나 메디카멘타리아 아페룬트 에트 베스페리 사에페 우나 쿰 세니부스 케난트.",
+      "korean": "그들은 장을 보고 약국에서 약을 받아 오며, 저녁에는 종종 노인들과 함께 식사한다."
+     },
+     {
+      "foreign": "Praefectus consilii, Lucius Arvinius, dixit solitudinem senum in urbe magis magisque crescere.",
+      "pron": "프라에펙투스 콘실리이, 루키우스 아르비니우스, 딕시트 솔리투디넴 세눔 인 우르베 마기스 마기스쿠에 크레스케레.",
+      "korean": "사업 책임자 루키우스 아르비니우스는 도시 노인들의 고독이 점점 더 커지고 있다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Anna Bertolina, mulier octoginta annos nata, narravit se post mortem mariti domum vacuam diu timuisse.",
+      "pron": "안나 베르톨리나, 물리에르 옥토긴타 안노스 나타, 나라비트 세 포스트 모르템 마리티 도뭄 바쿠암 디우 티무이세.",
+      "korean": "80세인 안나 베르톨리나는 남편이 세상을 떠난 뒤 텅 빈 집이 오랫동안 무서웠다고 이야기했다."
+     },
+     {
+      "foreign": "Nunc studiosa medicinae apud eam habitat, quae cotidie de valetudine eius quaerit et eam ad forum comitatur.",
+      "pron": "눙크 스투디오사 메디키나에 아푸드 에암 하비타트, 쿠아에 코티디에 데 발레투디네 에이우스 쿠아에리트 에트 에암 아드 포룸 코미타투르.",
+      "korean": "지금은 의대생이 그녀의 집에 살면서 매일 건강을 묻고 시장에 함께 간다."
+     },
+     {
+      "foreign": "Iuvenis ipsa affirmavit se non solum pecuniam servare, sed etiam multa ab hospita sua discere.",
+      "pron": "이우베니스 입사 아피르마비트 세 논 솔룸 페쿠니암 세르바레, 세드 에티암 물타 아브 호스피타 수아 디스케레.",
+      "korean": "그 학생은 돈을 아낄 뿐 아니라 집주인 할머니에게서 많은 것을 배운다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Quamquam consilium laudatur, nonnulli cives timent ne senes a iuvenibus neglegentibus decipiantur.",
+      "pron": "쿠암쿠암 콘실리움 라우다투르, 논눌리 키베스 티멘트 네 세네스 아 이우베니부스 네글레겐티부스 데키피안투르.",
+      "korean": "계획은 칭찬을 받고 있지만, 일부 시민은 노인들이 무책임한 청년들에게 속지 않을까 걱정한다."
+     },
+     {
+      "foreign": "Qua de causa omnes iuvenes ante conventionem ab operariis societatis diligenter examinantur.",
+      "pron": "쿠아 데 카우사 옴네스 이우베네스 안테 콘벤티오넴 아브 오페라리이스 소키에타티스 딜리겐테르 엑사미난투르.",
+      "korean": "이 때문에 모든 청년은 계약 전에 단체 직원들에게 꼼꼼한 심사를 받는다."
+     },
+     {
+      "foreign": "Administratione probante, consilium anno proximo etiam in alias urbes Venetiae extendetur.",
+      "pron": "아드미니스트라티오네 프로반테, 콘실리움 안노 프록시모 에티암 인 알리아스 우르베스 베네티아에 엑스텐데투르.",
+      "korean": "시 당국의 승인에 따라 이 계획은 내년에 베네토의 다른 도시들로도 확대될 예정이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "studiosi",
+     "pron": "스투디오시",
+     "korean": "학생들 (studiosus의 복수 주격)",
+     "example": {
+      "foreign": "Multi studiosi in bibliotheca usque ad noctem laborant.",
+      "pron": "물티 스투디오시 인 비블리오테카 우스쿠에 아드 녹템 라보란트.",
+      "korean": "많은 학생들이 밤늦게까지 도서관에서 공부한다."
+     }
+    },
+    {
+     "word": "conducunt",
+     "pron": "콘두쿤트",
+     "korean": "(방·집을) 빌리다, 임차하다 (conducere의 3인칭 복수)",
+     "example": {
+      "foreign": "Fratres mei domum parvam prope mare conducunt.",
+      "pron": "프라트레스 메이 도뭄 파르밤 프로페 마레 콘두쿤트.",
+      "korean": "내 형제들은 바닷가 근처의 작은 집을 빌려 쓴다."
+     }
+    },
+    {
+     "word": "nomina dedissent",
+     "pron": "노미나 데디센트",
+     "korean": "신청했다, 등록했다 (nomen dare: 이름을 내다, 접속법 과거완료)",
+     "example": {
+      "foreign": "Cum multi nomina dedissent, cursus alter institutus est.",
+      "pron": "쿰 물티 노미나 데디센트, 쿠르수스 알테르 인스티투투스 에스트.",
+      "korean": "많은 사람이 신청했기 때문에 두 번째 강좌가 개설되었다."
+     }
+    },
+    {
+     "word": "solvunt",
+     "pron": "솔분트",
+     "korean": "(돈을) 내다, 지불하다 (solvere의 3인칭 복수)",
+     "example": {
+      "foreign": "Cives vectigalia quotannis solvunt.",
+      "pron": "키베스 벡티갈리아 쿠오탄니스 솔분트.",
+      "korean": "시민들은 해마다 세금을 낸다."
+     }
+    },
+    {
+     "word": "medicamenta",
+     "pron": "메디카멘타",
+     "korean": "약, 의약품 (medicamentum의 복수)",
+     "example": {
+      "foreign": "Medicus mihi nova medicamenta praescripsit.",
+      "pron": "메디쿠스 미히 노바 메디카멘타 프라에스크립시트.",
+      "korean": "의사가 내게 새 약을 처방해 주었다."
+     }
+    },
+    {
+     "word": "solitudinem",
+     "pron": "솔리투디넴",
+     "korean": "외로움, 고독 (solitudo의 대격)",
+     "example": {
+      "foreign": "Canis solitudinem senis levat.",
+      "pron": "카니스 솔리투디넴 세니스 레바트.",
+      "korean": "개가 노인의 외로움을 덜어 준다."
+     }
+    },
+    {
+     "word": "valetudine",
+     "pron": "발레투디네",
+     "korean": "건강 (valetudo의 탈격)",
+     "example": {
+      "foreign": "Mater de valetudine mea semper sollicita est.",
+      "pron": "마테르 데 발레투디네 메아 셈페르 솔리키타 에스트.",
+      "korean": "어머니는 늘 내 건강을 걱정하신다."
+     }
+    },
+    {
+     "word": "neglegentibus",
+     "pron": "네글레겐티부스",
+     "korean": "부주의한, 무책임한 (neglegens의 복수 탈격·여격)",
+     "example": {
+      "foreign": "Magister discipulis neglegentibus saepe irascitur.",
+      "pron": "마기스테르 디스키풀리스 네글레겐티부스 사에페 이라스키투르.",
+      "korean": "선생님은 부주의한 학생들에게 자주 화를 낸다."
+     }
+    },
+    {
+     "word": "examinantur",
+     "pron": "엑사미난투르",
+     "korean": "심사되다, 검사받다 (examinare의 수동 3인칭 복수)",
+     "example": {
+      "foreign": "Omnes sarcinae in aeroportu diligenter examinantur.",
+      "pron": "옴네스 사르키나에 인 아에로포르투 딜리겐테르 엑사미난투르.",
+      "korean": "모든 짐은 공항에서 꼼꼼하게 검사된다."
+     }
+    },
+    {
+     "word": "extendetur",
+     "pron": "엑스텐데투르",
+     "korean": "확대될 것이다, 연장될 것이다 (extendere의 수동 미래)",
+     "example": {
+      "foreign": "Via nova usque ad flumen extendetur.",
+      "pron": "비아 노바 우스쿠에 아드 플루멘 엑스텐데투르.",
+      "korean": "새 도로는 강까지 연장될 것이다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 계획에서 학생들은 무엇을 하는가?",
+     "options": [
+      "노인 집에 무료로 산다",
+      "적은 방값을 내고 노인의 일상생활을 돕는다",
+      "노인에게 돈을 빌려준다",
+      "시청에서 일한다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "일부 시민들이 걱정하는 것은 무엇인가?",
+     "options": [
+      "방값이 너무 비싸다",
+      "신청한 학생이 부족하다",
+      "노인들이 무책임한 청년에게 속을 수 있다",
+      "계획이 너무 늦게 시작되었다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "이 계획은 내년에 어떻게 될 예정인가?",
+     "options": [
+      "베네토의 다른 도시들로 확대된다",
+      "중단된다",
+      "학생들끼리만 사는 기숙사로 바뀐다",
+      "로마로 옮겨 간다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "🏭",
+   "category": "경제",
+   "anchor": "news_f",
+   "title": "Bononiae officina nova birotarum electricarum trecentos operarios conducet",
+   "titlePron": "보노니아에 오피키나 노바 비로타룸 엘렉트리카룸 트레켄토스 오페라리오스 콘두케트",
+   "korean": "볼로냐에 전기자전거 공장 들어선다… 300명 고용",
+   "summary": "전기자전거 회사 '황금 바퀴'가 볼로냐 철도 근처에 새 공장을 짓고 첫해에 300명을 고용하겠다고 발표했다. 시는 청년 일자리 증가를 기대하지만, 주민들은 소음과 화물차를 걱정하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Societas Rota Aurea, quae birotas electricas fabricat, heri nuntiavit se Bononiae officinam novam aedificaturam esse.",
+      "pron": "소키에타스 로타 아우레아, 쿠아에 비로타스 엘렉트리카스 파브리카트, 헤리 눈티아비트 세 보노니아에 오피키남 노밤 아에디피카투람 에세.",
+      "korean": "전기자전거를 만드는 '황금 바퀴' 회사가 어제 볼로냐에 새 공장을 짓겠다고 발표했다."
+     },
+     {
+      "foreign": "Officina in campo deserto prope ferriviam ponetur et intra duos annos opus facere incipiet.",
+      "pron": "오피키나 인 캄포 데세르토 프로페 페리비암 포네투르 에트 인트라 두오스 안노스 오푸스 파케레 잉키피에트.",
+      "korean": "공장은 철도 근처의 빈 부지에 세워지며 2년 안에 가동을 시작한다."
+     },
+     {
+      "foreign": "Praeses societatis, Marcus Vettianus, affirmavit trecentos operarios primo anno conductum iri.",
+      "pron": "프라에세스 소키에타티스, 마르쿠스 베티아누스, 아피르마비트 트레켄토스 오페라리오스 프리모 안노 콘둑툼 이리.",
+      "korean": "회사 대표 마르쿠스 베티아누스는 첫해에 노동자 300명이 고용될 것이라고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Postulatio birotarum electricarum in Europa in dies augetur, quod multi cives raedas relinquere volunt.",
+      "pron": "포스툴라티오 비로타룸 엘렉트리카룸 인 에우로파 인 디에스 아우게투르, 쿠오드 물티 키베스 라에다스 렐링쿠에레 볼룬트.",
+      "korean": "많은 시민이 자동차를 그만 타고 싶어 하면서 유럽에서 전기자전거 수요가 나날이 늘고 있다."
+     },
+     {
+      "foreign": "Anno superiore societas plus quam quinquaginta milia birotarum vendidit, quod est duplum prioris anni.",
+      "pron": "안노 수페리오레 소키에타스 플루스 쿠암 큉쿠아긴타 밀리아 비로타룸 벤디디트, 쿠오드 에스트 두플룸 프리오리스 안니.",
+      "korean": "지난해 이 회사는 자전거를 5만 대 넘게 팔았는데, 이는 그 전해의 두 배다."
+     },
+     {
+      "foreign": "Pecunia ad officinam aedificandam partim ab argentariis, partim a regione Aemilia praebebitur.",
+      "pron": "페쿠니아 아드 오피키남 아에디피칸담 파르팀 아브 아르겐타리이스, 파르팀 아 레기오네 아에밀리아 프라에베비투르.",
+      "korean": "공장 건설 자금은 일부는 은행이, 일부는 에밀리아 주가 제공할 예정이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Magistratus urbis sperant officinam multis iuvenibus, qui nunc opere carent, laborem daturam esse.",
+      "pron": "마기스트라투스 우르비스 스페란트 오피키남 물티스 이우베니부스, 퀴 눙크 오페레 카렌트, 라보렘 다투람 에세.",
+      "korean": "시 당국자들은 새 공장이 지금 일자리가 없는 많은 청년에게 일을 줄 것으로 기대하고 있다."
+     },
+     {
+      "foreign": "Nam in hac regione fere quisque decimus iuvenis opus frustra quaerit.",
+      "pron": "남 인 학 레기오네 페레 퀴스쿠에 데키무스 이우베니스 오푸스 프루스트라 쿠아에리트.",
+      "korean": "이 지역에서는 청년 열 명 중 한 명꼴로 일자리를 찾지 못하고 있기 때문이다."
+     },
+     {
+      "foreign": "Societas etiam scholam artium instituet, ubi operarii novi per sex menses erudientur.",
+      "pron": "소키에타스 에티암 스콜람 아르티움 인스티투에트, 우비 오페라리이 노비 페르 섹스 멘세스 에루디엔투르.",
+      "korean": "회사는 직업 학교도 세워 신입 노동자들을 6개월 동안 교육할 계획이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Quamquam nuntius laete acceptus est, vicini timent ne strepitus et vehicula oneraria quietem turbent.",
+      "pron": "쿠암쿠암 눈티우스 라에테 아켑투스 에스트, 비키니 티멘트 네 스트레피투스 에트 베히쿨라 오네라리아 퀴에템 투르벤트.",
+      "korean": "이 소식은 반갑게 받아들여졌지만, 주민들은 소음과 화물차가 동네의 평온을 깨뜨릴까 걱정한다."
+     },
+     {
+      "foreign": "Societas promisit nulla vehicula oneraria noctu ad officinam venire et arbores multas circum aedificium seri.",
+      "pron": "소키에타스 프로미시트 눌라 베히쿨라 오네라리아 녹투 아드 오피키남 베니레 에트 아르보레스 물타스 키르쿰 아에디피키움 세리.",
+      "korean": "회사는 밤에는 화물차가 공장에 드나들지 않게 하고 건물 주변에 나무를 많이 심겠다고 약속했다."
+     },
+     {
+      "foreign": "Consilio a curia urbis probato, opus aedificandi iam mense Martio proximo incohabitur.",
+      "pron": "콘실리오 아 쿠리아 우르비스 프로바토, 오푸스 아에디피칸디 이암 멘세 마르티오 프록시모 잉코하비투르.",
+      "korean": "시의회가 계획을 승인함에 따라 건설 공사는 당장 내년 3월에 시작된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "fabricat",
+     "pron": "파브리카트",
+     "korean": "만들다, 제조하다 (fabricare의 3인칭 단수)",
+     "example": {
+      "foreign": "Pater meus in oppido parvo mensas et sellas fabricat.",
+      "pron": "파테르 메우스 인 오피도 파르보 멘사스 에트 셀라스 파브리카트.",
+      "korean": "우리 아버지는 작은 마을에서 탁자와 의자를 만든다."
+     }
+    },
+    {
+     "word": "officinam",
+     "pron": "오피키남",
+     "korean": "공장, 작업장 (officina의 대격)",
+     "example": {
+      "foreign": "Operarii mane officinam intrant.",
+      "pron": "오페라리이 마네 오피키남 인트란트.",
+      "korean": "노동자들은 아침에 공장에 들어간다."
+     }
+    },
+    {
+     "word": "conductum iri",
+     "pron": "콘둑툼 이리",
+     "korean": "고용될 것이다 (conducere의 수동 미래 부정사)",
+     "example": {
+      "foreign": "Nuntiatum est decem magistros novos conductum iri.",
+      "pron": "눈티아툼 에스트 데켐 마기스트로스 노보스 콘둑툼 이리.",
+      "korean": "새 교사 열 명이 채용될 것이라고 발표되었다."
+     }
+    },
+    {
+     "word": "in dies augetur",
+     "pron": "인 디에스 아우게투르",
+     "korean": "나날이 늘어나다 (in dies: 날마다 점점)",
+     "example": {
+      "foreign": "Numerus peregrinorum in urbe in dies augetur.",
+      "pron": "누메루스 페레그리노룸 인 우르베 인 디에스 아우게투르.",
+      "korean": "도시의 외국인 수가 나날이 늘고 있다."
+     }
+    },
+    {
+     "word": "vendidit",
+     "pron": "벤디디트",
+     "korean": "팔았다 (vendere의 완료 3인칭 단수)",
+     "example": {
+      "foreign": "Agricola omnia poma in foro vendidit.",
+      "pron": "아그리콜라 옴니아 포마 인 포로 벤디디트.",
+      "korean": "농부는 시장에서 과일을 모두 팔았다."
+     }
+    },
+    {
+     "word": "argentariis",
+     "pron": "아르겐타리이스",
+     "korean": "은행, 은행가 (argentarius의 복수 탈격·여격)",
+     "example": {
+      "foreign": "Multi cives argentariis iam non confidunt.",
+      "pron": "물티 키베스 아르겐타리이스 이암 논 콘피둔트.",
+      "korean": "많은 시민이 더 이상 은행을 믿지 않는다."
+     }
+    },
+    {
+     "word": "opere carent",
+     "pron": "오페레 카렌트",
+     "korean": "일자리가 없다 (carere + 탈격: ~이 없다)",
+     "example": {
+      "foreign": "Multi iuvenes in hac urbe opere carent.",
+      "pron": "물티 이우베네스 인 학 우르베 오페레 카렌트.",
+      "korean": "이 도시의 많은 청년들은 일자리가 없다."
+     }
+    },
+    {
+     "word": "erudientur",
+     "pron": "에루디엔투르",
+     "korean": "교육받을 것이다 (erudire의 수동 미래 3인칭 복수)",
+     "example": {
+      "foreign": "Pueri in schola nova a magistris peritis erudientur.",
+      "pron": "푸에리 인 스콜라 노바 아 마기스트리스 페리티스 에루디엔투르.",
+      "korean": "아이들은 새 학교에서 숙련된 교사들에게 교육받을 것이다."
+     }
+    },
+    {
+     "word": "strepitus",
+     "pron": "스트레피투스",
+     "korean": "소음 (strepitus, 4변화 명사)",
+     "example": {
+      "foreign": "Propter strepitus viae noctu dormire non possum.",
+      "pron": "프롭테르 스트레피투스 비아에 녹투 도르미레 논 포숨.",
+      "korean": "도로 소음 때문에 나는 밤에 잠을 잘 수 없다."
+     }
+    },
+    {
+     "word": "vehicula oneraria",
+     "pron": "베히쿨라 오네라리아",
+     "korean": "화물차, 트럭 (vehiculum onerarium의 복수)",
+     "example": {
+      "foreign": "In hac via vehicula oneraria interdiu vetantur.",
+      "pron": "인 학 비아 베히쿨라 오네라리아 인테르디우 베탄투르.",
+      "korean": "이 도로에서는 낮에 화물차 통행이 금지된다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "새 공장에서 첫해에 고용될 인원은 몇 명인가?",
+     "options": [
+      "30명",
+      "3,000명",
+      "5만 명",
+      "300명"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "유럽에서 전기자전거 수요가 늘어나는 이유는 무엇인가?",
+     "options": [
+      "많은 시민이 자동차를 그만 타고 싶어 해서",
+      "자전거 가격이 크게 내려서",
+      "정부가 자동차를 금지해서",
+      "관광객이 늘어서"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "주민들이 걱정하는 것은 무엇인가?",
+     "options": [
+      "일자리 부족",
+      "세금 인상",
+      "소음과 화물차",
+      "공장 폐쇄"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "🏛️",
+   "category": "문화",
+   "anchor": "news_m",
+   "title": "Neapoli sub statione nova domus Romana cum musivis reperta est",
+   "titlePron": "네아폴리 수브 스타티오네 노바 도무스 로마나 쿰 무시비스 레페르타 에스트",
+   "korean": "나폴리 새 지하철역 아래서 모자이크 품은 로마 시대 집 발견",
+   "summary": "나폴리의 새 지하철역 공사 현장에서 모자이크 바닥이 잘 보존된 기원후 1세기 로마 주택이 발견되었다. 공사는 잠시 중단되지만, 모자이크는 박물관으로 옮기고 집은 역 아래에 남겨 승객들이 유리 벽 너머로 볼 수 있게 할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Neapoli, dum operarii stationem novam ferriviae subterraneae fodiunt, domus antiqua Romana casu reperta est.",
+      "pron": "네아폴리, 둠 오페라리이 스타티오넴 노밤 페리비아에 숩테라네아에 포디운트, 도무스 안티쿠아 로마나 카수 레페르타 에스트.",
+      "korean": "나폴리에서 노동자들이 새 지하철역을 파던 중 고대 로마 시대의 집이 우연히 발견되었다."
+     },
+     {
+      "foreign": "Domus, quae saeculo primo post Christum natum aedificata esse putatur, pavimenta musiva optime conservata habet.",
+      "pron": "도무스, 쿠아에 사에쿨로 프리모 포스트 크리스툼 나툼 아에디피카타 에세 푸타투르, 파비멘타 무시바 옵티메 콘세르바타 하베트.",
+      "korean": "기원후 1세기에 지어진 것으로 보이는 이 집에는 보존 상태가 아주 좋은 모자이크 바닥이 있다."
+     },
+     {
+      "foreign": "In uno pavimento delphini et naves piscatoriae coloribus vividis depicti sunt.",
+      "pron": "인 우노 파비멘토 델피니 에트 나베스 피스카토리아에 콜로리부스 비비디스 데픽티 순트.",
+      "korean": "한 바닥에는 돌고래와 고깃배가 선명한 색으로 표현되어 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Archaeologa Iulia Fontana, quae effossionem regit, dixit talia musiva in urbe rarissime inveniri.",
+      "pron": "아르카에올로가 이울리아 폰타나, 쿠아에 에포시오넴 레기트, 딕시트 탈리아 무시바 인 우르베 라리시메 인베니리.",
+      "korean": "발굴을 이끄는 고고학자 율리아 폰타나는 이런 모자이크가 도시 안에서는 아주 드물게 발견된다고 말했다."
+     },
+     {
+      "foreign": "Praeterea amphorae, lucernae et nummi aenei in cubiculis domus effossi sunt.",
+      "pron": "프라에테레아 암포라에, 루케르나에 에트 눔미 아에네이 인 쿠비쿨리스 도무스 에포시 순트.",
+      "korean": "그 밖에도 집의 방들에서 암포라 항아리와 등잔, 청동 동전이 출토되었다."
+     },
+     {
+      "foreign": "Ex nummis colligi potest domum usque ad eruptionem Vesuvii habitatam esse.",
+      "pron": "엑스 눔미스 콜리기 포테스트 도뭄 우스쿠에 아드 에룹티오넴 베수비이 하비타탐 에세.",
+      "korean": "동전으로 보아 이 집에는 베수비오 화산이 폭발할 때까지 사람이 살았던 것으로 추정된다."
+     }
+    ],
+    [
+     {
+      "foreign": "Opere ferriviae interrupto, multi cives queruntur stationem novam iterum tardius aperiri.",
+      "pron": "오페레 페리비아에 인테룹토, 물티 키베스 쿠에룬투르 스타티오넴 노밤 이테룸 타르디우스 아페리리.",
+      "korean": "지하철 공사가 중단되자 많은 시민이 새 역 개통이 또다시 늦어진다고 불평한다."
+     },
+     {
+      "foreign": "Iam decem annos Neapolitani hanc stationem exspectant, quae centrum urbis cum portu coniunget.",
+      "pron": "이암 데켐 안노스 네아폴리타니 항크 스타티오넴 엑스펙탄트, 쿠아에 켄트룸 우르비스 쿰 포르투 코니웅게트.",
+      "korean": "나폴리 시민들은 도심과 항구를 이어 줄 이 역을 벌써 10년째 기다리고 있다."
+     },
+     {
+      "foreign": "Administratio tamen affirmat opus ferriviae post sex menses sine mora continuatum iri.",
+      "pron": "아드미니스트라티오 타멘 아피르마트 오푸스 페리비아에 포스트 섹스 멘세스 시네 모라 콘티누아툼 이리.",
+      "korean": "그러나 시 당국은 지하철 공사가 6개월 뒤 곧바로 재개될 것이라고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Ut thesaurus servetur, musiva in museum transferentur, domus autem ipsa sub statione manebit.",
+      "pron": "우트 테사우루스 세르베투르, 무시바 인 무세움 트란스페렌투르, 도무스 아우템 입사 수브 스타티오네 마네비트.",
+      "korean": "이 보물을 지키기 위해 모자이크는 박물관으로 옮겨지고, 집 자체는 역 아래에 그대로 남는다."
+     },
+     {
+      "foreign": "Architecti enim pariete vitreo efficient, ut viatores ruinas e statione spectare possint.",
+      "pron": "아르키텍티 에님 파리에테 비트레오 에피키엔트, 우트 비아토레스 루이나스 에 스타티오네 스펙타레 포신트.",
+      "korean": "건축가들이 유리 벽을 설치해 승객들이 역에서 유적을 볼 수 있게 할 것이기 때문이다."
+     },
+     {
+      "foreign": "Sic, ut ait Fontana, iter cotidianum viatorum in iter per historiam mutabitur.",
+      "pron": "식, 우트 아이트 폰타나, 이테르 코티디아눔 비아토룸 인 이테르 페르 히스토리암 무타비투르.",
+      "korean": "폰타나의 말처럼, 이렇게 해서 승객들의 일상적인 이동은 역사 속 여행으로 바뀌게 된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "ferriviae subterraneae",
+     "pron": "페리비아에 숩테라네아에",
+     "korean": "지하철 (ferrivia subterranea의 속격)",
+     "example": {
+      "foreign": "Statio ferriviae subterraneae prope domum meam est.",
+      "pron": "스타티오 페리비아에 숩테라네아에 프로페 도뭄 메암 에스트.",
+      "korean": "우리 집 근처에 지하철역이 있다."
+     }
+    },
+    {
+     "word": "reperta est",
+     "pron": "레페르타 에스트",
+     "korean": "발견되었다 (reperire의 수동 완료, 여성 단수)",
+     "example": {
+      "foreign": "Epistula vetus in armario reperta est.",
+      "pron": "에피스툴라 베투스 인 아르마리오 레페르타 에스트.",
+      "korean": "옛 편지가 장롱 속에서 발견되었다."
+     }
+    },
+    {
+     "word": "musiva",
+     "pron": "무시바",
+     "korean": "모자이크 (musivum의 복수)",
+     "example": {
+      "foreign": "Haec musiva ex parvis lapidibus facta sunt.",
+      "pron": "하엑 무시바 엑스 파르비스 라피디부스 팍타 순트.",
+      "korean": "이 모자이크들은 작은 돌들로 만들어졌다."
+     }
+    },
+    {
+     "word": "conservata",
+     "pron": "콘세르바타",
+     "korean": "보존된 (conservare의 완료 분사)",
+     "example": {
+      "foreign": "Haec lingua antiqua in libris bene conservata est.",
+      "pron": "하엑 링구아 안티쿠아 인 리브리스 베네 콘세르바타 에스트.",
+      "korean": "이 고대 언어는 책 속에 잘 보존되어 있다."
+     }
+    },
+    {
+     "word": "effossionem",
+     "pron": "에포시오넴",
+     "korean": "발굴 (effossio의 대격)",
+     "example": {
+      "foreign": "Discipuli effossionem in agro attente spectaverunt.",
+      "pron": "디스키풀리 에포시오넴 인 아그로 아텐테 스펙타베룬트.",
+      "korean": "학생들은 들판에서 발굴 작업을 주의 깊게 지켜보았다."
+     }
+    },
+    {
+     "word": "lucernae",
+     "pron": "루케르나에",
+     "korean": "등잔, 램프 (lucerna의 복수)",
+     "example": {
+      "foreign": "In templo multae lucernae ardebant.",
+      "pron": "인 템플로 물타에 루케르나에 아르데반트.",
+      "korean": "신전 안에는 많은 등잔이 타오르고 있었다."
+     }
+    },
+    {
+     "word": "eruptionem",
+     "pron": "에룹티오넴",
+     "korean": "(화산의) 폭발, 분출 (eruptio의 대격)",
+     "example": {
+      "foreign": "Pompeii post eruptionem montis cinere sepulti sunt.",
+      "pron": "폼페이이 포스트 에룹티오넴 몬티스 키네레 세풀티 순트.",
+      "korean": "폼페이는 화산 폭발 뒤 화산재에 묻혔다."
+     }
+    },
+    {
+     "word": "queruntur",
+     "pron": "쿠에룬투르",
+     "korean": "불평하다 (queri의 3인칭 복수, 탈형동사)",
+     "example": {
+      "foreign": "Viatores de pretio tesserarum queruntur.",
+      "pron": "비아토레스 데 프레티오 테세라룸 쿠에룬투르.",
+      "korean": "승객들은 표 값에 대해 불평한다."
+     }
+    },
+    {
+     "word": "transferentur",
+     "pron": "트란스페렌투르",
+     "korean": "옮겨질 것이다 (transferre의 수동 미래 3인칭 복수)",
+     "example": {
+      "foreign": "Libri veteres in bibliothecam novam transferentur.",
+      "pron": "리브리 베테레스 인 비블리오테캄 노밤 트란스페렌투르.",
+      "korean": "옛 책들은 새 도서관으로 옮겨질 것이다."
+     }
+    },
+    {
+     "word": "viatores",
+     "pron": "비아토레스",
+     "korean": "승객, 여행자 (viator의 복수)",
+     "example": {
+      "foreign": "Mane multi viatores in statione exspectant.",
+      "pron": "마네 물티 비아토레스 인 스타티오네 엑스펙탄트.",
+      "korean": "아침에는 많은 승객이 역에서 기다린다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "로마 시대 집은 어떻게 발견되었는가?",
+     "options": [
+      "관광객이 우연히 발견했다",
+      "고고학자들이 오랫동안 찾아다녔다",
+      "지하철역 공사 중에 발견되었다",
+      "지진으로 땅이 갈라져 드러났다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "시민들이 불평하는 이유는 무엇인가?",
+     "options": [
+      "박물관 입장료가 비싸서",
+      "새 역 개통이 또다시 늦어져서",
+      "모자이크가 다른 도시로 옮겨져서",
+      "항구가 폐쇄되어서"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "발견된 집은 앞으로 어떻게 되는가?",
+     "options": [
+      "통째로 박물관으로 옮겨진다",
+      "흙으로 다시 덮인다",
+      "헐리고 그 자리에 역이 지어진다",
+      "역 아래에 남아 유리 벽 너머로 볼 수 있게 된다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🚆",
+   "category": "교통",
+   "anchor": "news_f",
+   "title": "Novum tramen nocturnum Vindobonam cum Venetiis coniunget",
+   "titlePron": "노붐 트라멘 녹투르눔 빈도보남 쿰 베네티이스 코니웅게트",
+   "korean": "빈과 베네치아 잇는 새 야간열차 5월 운행",
+   "summary": "새로 세워진 알프스 철도 회사가 5월부터 빈과 베네치아를 잇는 야간열차를 운행한다고 발표했다. 수익성에 대한 의문도 있지만 첫날에만 1,000석 넘게 예약되었고, 성공하면 내년에는 밀라노–파리 노선도 열린다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Societas Ferriviaria Alpina, quae nuper condita est, nuntiavit novum tramen nocturnum inter Vindobonam et Venetias mense Maio cursurum esse.",
+      "pron": "소키에타스 페리비아리아 알피나, 쿠아에 누페르 콘디타 에스트, 눈티아비트 노붐 트라멘 녹투르눔 인테르 빈도보남 에트 베네티아스 멘세 마이오 쿠르수룸 에세.",
+      "korean": "최근 설립된 '알프스 철도 회사'는 빈과 베네치아 사이를 오가는 새 야간열차가 5월부터 운행된다고 발표했다."
+     },
+     {
+      "foreign": "Tramen vesperi hora nona Vindobona proficiscetur et postridie mane hora septima Venetias perveniet.",
+      "pron": "트라멘 베스페리 호라 노나 빈도보나 프로피키스케투르 에트 포스트리디에 마네 호라 셉티마 베네티아스 페르베니에트.",
+      "korean": "열차는 저녁 9시에 빈을 출발해 다음 날 아침 7시에 베네치아에 도착한다."
+     },
+     {
+      "foreign": "Viatores in lectis commodis dormire et in curru cenatorio cibum calidum sumere poterunt.",
+      "pron": "비아토레스 인 렉티스 콤모디스 도르미레 에트 인 쿠루 케나토리오 키붐 칼리둠 수메레 포테룬트.",
+      "korean": "승객들은 편안한 침대에서 자고, 식당차에서 따뜻한 음식을 먹을 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Pretium tesserae, quae lectum comprehendit, a sexaginta nummis Europaeis incipiet.",
+      "pron": "프레티움 테세라에, 쿠아에 렉툼 콤프레헨디트, 아 섹사긴타 눔미스 에우로파에이스 잉키피에트.",
+      "korean": "침대가 포함된 표 가격은 60유로부터 시작한다."
+     },
+     {
+      "foreign": "Praeses societatis, Claudia Reinholda, dixit viatores magis magisque aeroplana vitare, ne aerem fumo polluant.",
+      "pron": "프라에세스 소키에타티스, 클라우디아 레인홀다, 딕시트 비아토레스 마기스 마기스쿠에 아에로플라나 비타레, 네 아에렘 푸모 폴루안트.",
+      "korean": "회사 대표 클라우디아 라인홀다는 승객들이 공기를 오염시키지 않으려고 점점 더 비행기를 피하고 있다고 말했다."
+     },
+     {
+      "foreign": "Iter aeroplano quidem brevius est, sed tramine viator una nocte sine labore transvehitur.",
+      "pron": "이테르 아에로플라노 퀴뎀 브레비우스 에스트, 세드 트라미네 비아토르 우나 녹테 시네 라보레 트란스베히투르.",
+      "korean": "비행기로 가는 편이 더 빠르긴 하지만, 열차를 타면 하룻밤 사이에 힘들이지 않고 이동할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Nonnulli periti tamen dubitant num tramen nocturnum lucrum facere possit.",
+      "pron": "논눌리 페리티 타멘 두비탄트 눔 트라멘 녹투르눔 루크룸 파케레 포시트.",
+      "korean": "그러나 일부 전문가들은 야간열차가 수익을 낼 수 있을지 의문을 제기한다."
+     },
+     {
+      "foreign": "Ante viginti annos enim multa tramina nocturna in Europa sublata sunt, quod pauci viatores ea eligebant.",
+      "pron": "안테 비긴티 안노스 에님 물타 트라미나 녹투르나 인 에우로파 수블라타 순트, 쿠오드 파우키 비아토레스 에아 엘리게반트.",
+      "korean": "20년 전에는 찾는 승객이 적어 유럽의 야간열차 상당수가 폐지되었기 때문이다."
+     },
+     {
+      "foreign": "Societas respondit condiciones nunc mutatas esse et iuvenes praesertim iter lentum et tranquillum quaerere.",
+      "pron": "소키에타스 레스폰디트 콘디키오네스 눙크 무타타스 에세 에트 이우베네스 프라에세르팀 이테르 렌툼 에트 트랑퀼룸 쿠아에레레.",
+      "korean": "회사는 이제 상황이 달라졌으며, 특히 젊은이들이 느리고 여유로운 여행을 찾는다고 반박했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Tesseris primo die venditis, iam plus quam mille sedes pro mense Maio occupatae sunt.",
+      "pron": "테세리스 프리모 디에 벤디티스, 이암 플루스 쿠암 밀레 세데스 프로 멘세 마이오 오쿠파타에 순트.",
+      "korean": "판매 첫날에 이미 5월분 좌석이 1,000석 넘게 찼다."
+     },
+     {
+      "foreign": "Si res bene successerit, anno proximo etiam linea inter Mediolanum et Lutetiam aperietur.",
+      "pron": "시 레스 베네 수케세리트, 안노 프록시모 에티암 리네아 인테르 메디올라눔 에트 루테티암 아페리에투르.",
+      "korean": "일이 잘 풀리면 내년에는 밀라노와 파리 사이 노선도 개통된다."
+     },
+     {
+      "foreign": "Viatores interrogati responderunt se dormientes per Alpes vehi maxime cupere.",
+      "pron": "비아토레스 인테로가티 레스폰데룬트 세 도르미엔테스 페르 알페스 베히 막시메 쿠페레.",
+      "korean": "인터뷰에 응한 승객들은 잠든 채 알프스를 넘어가는 여행이 무척 기대된다고 답했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "tramen nocturnum",
+     "pron": "트라멘 녹투르눔",
+     "korean": "야간열차 (tramen: 열차)",
+     "example": {
+      "foreign": "Hac nocte tramen nocturnum Romam capiam.",
+      "pron": "학 녹테 트라멘 녹투르눔 로맘 카피암.",
+      "korean": "오늘 밤 나는 로마행 야간열차를 탈 것이다."
+     }
+    },
+    {
+     "word": "proficiscetur",
+     "pron": "프로피키스케투르",
+     "korean": "출발할 것이다 (proficisci의 미래 3인칭 단수, 탈형동사)",
+     "example": {
+      "foreign": "Navis cras prima luce proficiscetur.",
+      "pron": "나비스 크라스 프리마 루케 프로피키스케투르.",
+      "korean": "배는 내일 새벽에 출발할 것이다."
+     }
+    },
+    {
+     "word": "perveniet",
+     "pron": "페르베니에트",
+     "korean": "도착할 것이다 (pervenire의 미래 3인칭 단수)",
+     "example": {
+      "foreign": "Epistula intra tres dies perveniet.",
+      "pron": "에피스툴라 인트라 트레스 디에스 페르베니에트.",
+      "korean": "편지는 사흘 안에 도착할 것이다."
+     }
+    },
+    {
+     "word": "curru cenatorio",
+     "pron": "쿠루 케나토리오",
+     "korean": "식당차 (currus cenatorius의 탈격)",
+     "example": {
+      "foreign": "In curru cenatorio vinum et panem emimus.",
+      "pron": "인 쿠루 케나토리오 비눔 에트 파넴 에미무스.",
+      "korean": "우리는 식당차에서 포도주와 빵을 샀다."
+     }
+    },
+    {
+     "word": "tesserae",
+     "pron": "테세라에",
+     "korean": "표, 승차권 (tessera의 속격)",
+     "example": {
+      "foreign": "Pretium tesserae hodie auctum est.",
+      "pron": "프레티움 테세라에 호디에 아욱툼 에스트.",
+      "korean": "오늘 표 값이 올랐다."
+     }
+    },
+    {
+     "word": "vitare",
+     "pron": "비타레",
+     "korean": "피하다 (부정사)",
+     "example": {
+      "foreign": "Medicus me cibos dulces vitare iussit.",
+      "pron": "메디쿠스 메 키보스 둘케스 비타레 이우시트.",
+      "korean": "의사는 나에게 단 음식을 피하라고 했다."
+     }
+    },
+    {
+     "word": "lucrum facere",
+     "pron": "루크룸 파케레",
+     "korean": "수익을 내다, 이익을 보다",
+     "example": {
+      "foreign": "Taberna nova primo anno lucrum facere non potuit.",
+      "pron": "타베르나 노바 프리모 안노 루크룸 파케레 논 포투이트.",
+      "korean": "새 가게는 첫해에 수익을 내지 못했다."
+     }
+    },
+    {
+     "word": "sublata sunt",
+     "pron": "수블라타 순트",
+     "korean": "폐지되었다 (tollere의 수동 완료, 중성 복수)",
+     "example": {
+      "foreign": "Vetera vectigalia a senatu sublata sunt.",
+      "pron": "베테라 벡티갈리아 아 세나투 수블라타 순트.",
+      "korean": "옛 세금들은 원로원에 의해 폐지되었다."
+     }
+    },
+    {
+     "word": "tranquillum",
+     "pron": "트랑퀼룸",
+     "korean": "조용한, 평온한 (tranquillus의 중성·대격)",
+     "example": {
+      "foreign": "Mare hodie tranquillum est.",
+      "pron": "마레 호디에 트랑퀼룸 에스트.",
+      "korean": "오늘 바다는 잔잔하다."
+     }
+    },
+    {
+     "word": "occupatae sunt",
+     "pron": "오쿠파타에 순트",
+     "korean": "차지되었다, (자리가) 찼다 (occupare의 수동 완료, 여성 복수)",
+     "example": {
+      "foreign": "Omnes mensae in caupona iam occupatae sunt.",
+      "pron": "옴네스 멘사에 인 카우포나 이암 오쿠파타에 순트.",
+      "korean": "식당의 모든 테이블이 이미 찼다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "새 야간열차는 어디와 어디를 잇는가?",
+     "options": [
+      "빈과 베네치아",
+      "밀라노와 파리",
+      "빈과 로마",
+      "베네치아와 밀라노"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "일부 전문가들이 의문을 제기하는 이유는 무엇인가?",
+     "options": [
+      "표가 너무 비싸서",
+      "알프스 구간이 위험해서",
+      "식당차가 없어서",
+      "과거에 승객이 적어 야간열차가 폐지된 적이 있어서"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "일이 잘 풀리면 내년에는 어떻게 되는가?",
+     "options": [
+      "표 가격이 내린다",
+      "밀라노–파리 노선이 개통된다",
+      "열차가 낮에도 운행된다",
+      "비행기 노선이 폐지된다"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🚁",
+   "category": "과학기술",
+   "anchor": "news_m",
+   "title": "Taurini machinulae volantes medicamenta ad vicos montanos ferunt",
+   "titlePron": "타우리니 마키눌라에 볼란테스 메디카멘타 아드 비코스 몬타노스 페룬트",
+   "korean": "토리노, 드론으로 알프스 산간 마을에 의약품 배송",
+   "summary": "토리노의 연구진이 겨울철 눈으로 길이 막히는 알프스 산간 마을에 드론으로 의약품을 보내는 방식을 개발했다. 시험 비행은 성공적이었지만 일부 주민들은 소음을 걱정하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Taurini inquisitores Collegii Machinarum novam rationem excogitaverunt, qua medicamenta machinulis volantibus ad vicos montanos celeriter mittuntur.",
+      "pron": "타우리니 인퀴시토레스 콜레기이 마키나룸 노밤 라티오넴 엑스코기타베룬트, 쿠아 메디카멘타 마키눌리스 볼란티부스 아드 비코스 몬타노스 켈레리테르 미툰투르.",
+      "korean": "토리노 기계학회 연구진이 드론(소형 비행 기계)으로 산간 마을에 의약품을 빠르게 보내는 새로운 방식을 고안했다."
+     },
+     {
+      "foreign": "Hieme enim viae Alpium saepe nive clauduntur, itaque aegroti in vicis remotis diu auxilium exspectare coguntur.",
+      "pron": "히에메 에님 비아에 알피움 사에페 니베 클라우둔투르, 이타쿠에 아에그로티 인 비키스 레모티스 디우 아욱실리움 엑스펙타레 코군투르.",
+      "korean": "겨울이면 알프스의 도로가 자주 눈으로 막혀, 외딴 마을의 환자들은 오랫동안 도움을 기다릴 수밖에 없기 때문이다."
+     },
+     {
+      "foreign": "Machinulae, quarum pondus duo chiliogrammata non excedit, iter quadraginta chiliometrorum minus semihora conficiunt.",
+      "pron": "마키눌라에, 쿠아룸 폰두스 두오 킬리오그람마타 논 엑스케딧, 이테르 쿠아드라긴타 킬리오메트로룸 미누스 세미호라 콘피키운트.",
+      "korean": "무게가 2킬로그램을 넘지 않는 이 드론들은 40킬로미터 거리를 30분이 채 안 되어 날아간다."
+     }
+    ],
+    [
+     {
+      "foreign": "Prima experimenta mense Decembri in valle Segusina facta sunt, nive alta et caelo nubilo.",
+      "pron": "프리마 엑스페리멘타 멘세 데켐브리 인 발레 세구시나 팍타 순트, 니베 알타 에트 카엘로 누빌로.",
+      "korean": "첫 시험 비행은 12월 수사 계곡에서 눈이 깊이 쌓이고 하늘이 흐린 가운데 실시되었다."
+     },
+     {
+      "foreign": "Omnibus viginti volatibus perfectis, nulla machinula amissa est, quod auctores incepti magni aestimant.",
+      "pron": "옴니부스 비긴티 볼라티부스 페르펙티스, 눌라 마키눌라 아미사 에스트, 쿠오드 아욱토레스 인켑티 마그니 아에스티만트.",
+      "korean": "20회의 비행을 모두 마치는 동안 드론은 한 대도 잃지 않았으며, 사업 책임자들은 이를 높이 평가하고 있다."
+     },
+     {
+      "foreign": "Pharmacopolae in oppidulis medicamenta per telephonum petunt, et machinula intra horam in foro vici descendit.",
+      "pron": "파르마코폴라에 인 오피둘리스 메디카멘타 페르 텔레포눔 페툰트, 에트 마키눌라 인트라 호람 인 포로 비키 데스켄딧.",
+      "korean": "소도시의 약사들이 전화로 의약품을 요청하면, 드론이 한 시간 안에 마을 광장에 내려앉는다."
+     }
+    ],
+    [
+     {
+      "foreign": "Dux inquisitorum, Laura Ferrandi, dixit machinulas etiam vento vehementi flante cursum tenere posse.",
+      "pron": "둑스 인퀴시토룸, 라우라 페란디, 딕싯 마키눌라스 에티암 벤토 베헤멘티 플란테 쿠르숨 테네레 포세.",
+      "korean": "연구 책임자 라우라 페란디는 드론이 강풍이 부는 가운데서도 항로를 유지할 수 있다고 말했다."
+     },
+     {
+      "foreign": "Computatra enim in machinulis posita nubes et ventos observant atque iter tutissimum per se eligunt.",
+      "pron": "콤푸타트라 에님 인 마키눌리스 포시타 누베스 에트 벤토스 오브세르반트 앗쿠에 이테르 투티시뭄 페르 세 엘리군트.",
+      "korean": "드론에 장착된 컴퓨터가 구름과 바람을 관측해 가장 안전한 경로를 스스로 고르기 때문이다."
+     },
+     {
+      "foreign": "Rationem autem non ad medicamenta solum, sed etiam ad sanguinem in valetudinaria ferendum adhiberi posse putat.",
+      "pron": "라티오넴 아우템 논 아드 메디카멘타 솔룸, 세드 에티암 아드 상구이넴 인 발레투디나리아 페렌둠 아드히베리 포세 푸탓.",
+      "korean": "그녀는 또 이 방식을 의약품뿐 아니라 병원으로 혈액을 나르는 데에도 쓸 수 있다고 보고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Nonnulli tamen incolae queruntur strepitum machinularum supra tecta volantium quietem montium turbare.",
+      "pron": "논눌리 타멘 인콜라에 쿠에룬투르 스트레피툼 마키눌라룸 수프라 텍타 볼란티움 퀴에템 몬티움 투르바레.",
+      "korean": "그러나 일부 주민들은 지붕 위를 나는 드론의 소음이 산의 고요를 깨뜨린다고 불평한다."
+     },
+     {
+      "foreign": "Magistratus regionis respondent volatus tantum in necessitate fieri neque noctu umquam permitti.",
+      "pron": "마기스트라투스 레기오니스 레스폰덴트 볼라투스 탄툼 인 네케시타테 피에리 네쿠에 녹투 움쿠암 페르미티.",
+      "korean": "지역 당국은 비행이 꼭 필요할 때만 이루어지며 밤에는 결코 허용되지 않는다고 답했다."
+     },
+     {
+      "foreign": "Si hieme proxima res bene cesserit, machinulae in triginta vicis Alpium adhibebuntur.",
+      "pron": "시 히에메 프록시마 레스 베네 케세릿, 마키눌라에 인 트리긴타 비키스 알피움 아드히베분투르.",
+      "korean": "다음 겨울에도 성과가 좋으면, 드론은 알프스의 30개 마을에서 쓰이게 된다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "machinulis volantibus",
+     "pron": "마키눌리스 볼란티부스",
+     "korean": "드론으로, 소형 비행 기계로 (탈격 복수)",
+     "example": {
+      "foreign": "Medicamenta machinulis volantibus ad insulam parvam mittuntur.",
+      "pron": "메디카멘타 마키눌리스 볼란티부스 아드 인술람 파르밤 미툰투르.",
+      "korean": "의약품이 드론으로 작은 섬에 보내진다."
+     }
+    },
+    {
+     "word": "vicos montanos",
+     "pron": "비코스 몬타노스",
+     "korean": "산간 마을들을 (대격 복수)",
+     "example": {
+      "foreign": "Multi medici vicos montanos hieme visitare nolunt.",
+      "pron": "물티 메디키 비코스 몬타노스 히에메 비시타레 놀룬트.",
+      "korean": "많은 의사들이 겨울에 산간 마을을 방문하기를 꺼린다."
+     }
+    },
+    {
+     "word": "nive",
+     "pron": "니베",
+     "korean": "눈으로 (nix의 탈격)",
+     "example": {
+      "foreign": "Via nive alta clausa est.",
+      "pron": "비아 니베 알타 클라우사 에스트.",
+      "korean": "길이 깊은 눈으로 막혔다."
+     }
+    },
+    {
+     "word": "experimenta",
+     "pron": "엑스페리멘타",
+     "korean": "실험, 시험 (복수)",
+     "example": {
+      "foreign": "Nova experimenta mox in valle fient.",
+      "pron": "노바 엑스페리멘타 목스 인 발레 피엔트.",
+      "korean": "새로운 시험이 곧 계곡에서 실시될 것이다."
+     }
+    },
+    {
+     "word": "volatibus",
+     "pron": "볼라티부스",
+     "korean": "비행 (volatus의 탈격 복수)",
+     "example": {
+      "foreign": "Multis volatibus peractis, gubernator domum rediit.",
+      "pron": "물티스 볼라티부스 페락티스, 구베르나토르 도뭄 레디잇.",
+      "korean": "여러 차례의 비행을 마친 뒤 조종사는 집으로 돌아갔다."
+     }
+    },
+    {
+     "word": "Pharmacopolae",
+     "pron": "파르마코폴라에",
+     "korean": "약사들 (pharmacopola의 복수)",
+     "example": {
+      "foreign": "Pharmacopolae in urbe nostra etiam die dominico laborant.",
+      "pron": "파르마코폴라에 인 우르베 노스트라 에티암 디에 도미니코 라보란트.",
+      "korean": "우리 도시의 약사들은 일요일에도 일한다."
+     }
+    },
+    {
+     "word": "cursum tenere",
+     "pron": "쿠르숨 테네레",
+     "korean": "항로를 유지하다",
+     "example": {
+      "foreign": "Nauta peritus etiam in tempestate cursum tenere potest.",
+      "pron": "나우타 페리투스 에티암 인 템페스타테 쿠르숨 테네레 포테스트.",
+      "korean": "노련한 선원은 폭풍 속에서도 항로를 유지할 수 있다."
+     }
+    },
+    {
+     "word": "Computatra",
+     "pron": "콤푸타트라",
+     "korean": "컴퓨터들 (computatrum의 복수)",
+     "example": {
+      "foreign": "Computatra nova in schola posita sunt.",
+      "pron": "콤푸타트라 노바 인 스콜라 포시타 순트.",
+      "korean": "새 컴퓨터들이 학교에 설치되었다."
+     }
+    },
+    {
+     "word": "valetudinaria",
+     "pron": "발레투디나리아",
+     "korean": "병원들 (대격 복수)",
+     "example": {
+      "foreign": "In urbe magna multa valetudinaria sunt.",
+      "pron": "인 우르베 마그나 물타 발레투디나리아 순트.",
+      "korean": "대도시에는 병원이 많다."
+     }
+    },
+    {
+     "word": "strepitum",
+     "pron": "스트레피툼",
+     "korean": "소음 (strepitus의 대격)",
+     "example": {
+      "foreign": "Non possum strepitum raedarum noctu ferre.",
+      "pron": "논 포숨 스트레피툼 라에다룸 녹투 페레.",
+      "korean": "나는 밤에 자동차 소음을 견딜 수 없다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "드론 배송을 도입한 주된 이유는 무엇인가?",
+     "options": [
+      "약값을 낮추기 위해서",
+      "겨울에 눈으로 길이 막혀 외딴 마을 환자들이 도움을 오래 기다려야 해서",
+      "관광객을 끌어들이기 위해서",
+      "우편배달부가 부족해서"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "첫 시험 비행의 결과는 어떠했는가?",
+     "options": [
+      "드론의 절반이 고장 났다",
+      "날씨 때문에 비행이 모두 취소되었다",
+      "강풍으로 드론 두 대를 잃었다",
+      "20회 비행 동안 드론을 한 대도 잃지 않았다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "일부 주민들이 불평하는 점은 무엇인가?",
+     "options": [
+      "드론 소음이 산의 고요를 깨뜨린다",
+      "의약품 값이 올랐다",
+      "드론이 밤에만 날아다닌다",
+      "마을 약국이 문을 닫았다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "🚶",
+   "category": "건강",
+   "anchor": "news_f",
+   "title": "Bononiae medici ambulationes pro medicamentis praescribunt",
+   "titlePron": "보노니아에 메디키 암불라티오네스 프로 메디카멘티스 프라에스크리분트",
+   "korean": "볼로냐 의사들, 노년 환자에게 약과 함께 '걷기' 처방",
+   "summary": "볼로냐의 일부 의사들이 시의 제안으로 고혈압·당뇨를 앓는 노년 환자들에게 도시의 주랑을 함께 걷는 산책을 처방하고 있다. 6개월 만에 대부분의 환자에게서 혈압이 내려가는 효과가 나타났다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Bononiae medici nonnulli, auctore consilio urbano, aegrotis senioribus non solum pilulas sed etiam ambulationes cotidianas praescribunt.",
+      "pron": "보노니아에 메디키 논눌리, 아욱토레 콘실리오 우르바노, 아에그로티스 세니오리부스 논 솔룸 필룰라스 세드 에티암 암불라티오네스 코티디아나스 프라에스크리분트.",
+      "korean": "볼로냐의 일부 의사들이 시의회의 제안에 따라 노년 환자들에게 알약뿐 아니라 매일의 산책도 처방하고 있다."
+     },
+     {
+      "foreign": "Aegroti, qui pressione sanguinis alta aut diabete laborant, ter in hebdomade cum duce per porticus urbis ambulant.",
+      "pron": "아에그로티, 퀴 프레시오네 상구이니스 알타 아우트 디아베테 라보란트, 테르 인 헤브도마데 쿰 두케 페르 포르티쿠스 우르비스 암불란트.",
+      "korean": "고혈압이나 당뇨를 앓는 환자들은 일주일에 세 번 인솔자와 함께 도시의 주랑(포르티코)을 따라 걷는다."
+     },
+     {
+      "foreign": "Porticus enim Bononienses, quae per quadraginta chiliometra extenduntur, etiam pluvia cadente et sole ardente ambulantes tegunt.",
+      "pron": "포르티쿠스 에님 보노니엔세스, 쿠아에 페르 쿠아드라긴타 킬리오메트라 엑스텐둔투르, 에티암 플루비아 카덴테 에트 솔레 아르덴테 암불란테스 테군트.",
+      "korean": "40킬로미터에 걸쳐 이어진 볼로냐의 주랑은 비가 내리거나 햇볕이 뜨거울 때에도 걷는 사람들을 가려 준다."
+     }
+    ],
+    [
+     {
+      "foreign": "Post sex menses medici pressionem sanguinis in plerisque aegrotis aliquantum descendisse nuntiaverunt.",
+      "pron": "포스트 섹스 멘세스 메디키 프레시오넴 상구이니스 인 플레리스쿠에 아에그로티스 알리쿠안툼 데스켄디세 눈티아베룬트.",
+      "korean": "6개월 뒤 의사들은 대부분의 환자에게서 혈압이 상당히 내려갔다고 발표했다."
+     },
+     {
+      "foreign": "Praeterea multi se melius dormire et minus solitudine premi confessi sunt.",
+      "pron": "프라에테레아 물티 세 멜리우스 도르미레 에트 미누스 솔리투디네 프레미 콘페시 순트.",
+      "korean": "또한 많은 이들이 잠을 더 잘 자고 외로움에 덜 시달린다고 털어놓았다."
+     },
+     {
+      "foreign": "Medica Chiara Rinaldi, quae inceptum regit, ambulationem communem optimum remedium contra tristitiam senum esse affirmat.",
+      "pron": "메디카 키아라 리날디, 쿠아에 인켑툼 레깃, 암불라티오넴 콤무넴 옵티뭄 레메디움 콘트라 트리스티티암 세눔 에세 아피르맛.",
+      "korean": "사업을 이끄는 의사 키아라 리날디는 함께 걷는 것이 노인의 우울함에 맞서는 가장 좋은 치료법이라고 단언한다."
+     }
+    ],
+    [
+     {
+      "foreign": "Duces ambulationum sunt plerumque discipuli facultatis medicinae, qui hoc officium sine mercede suscipiunt.",
+      "pron": "두케스 암불라티오눔 순트 플레룸쿠에 디스키풀리 파쿨타티스 메디키나에, 퀴 호크 오피키움 시네 메르케데 수스키피운트.",
+      "korean": "산책 인솔자는 대개 의과대학 학생들로, 이 일을 무보수로 맡고 있다."
+     },
+     {
+      "foreign": "Singulis itineribus confectis, pulsum cordis et pressionem aegrotorum instrumentis parvis metiuntur.",
+      "pron": "싱굴리스 이티네리부스 콘펙티스, 풀숨 코르디스 에트 프레시오넴 아에그로토룸 인스트루멘티스 파르비스 메티운투르.",
+      "korean": "그들은 매번 코스를 마칠 때마다 작은 기구로 환자들의 심장 박동과 혈압을 잰다."
+     },
+     {
+      "foreign": "Data in computatrum valetudinarii referuntur, ut medici progressum cuiusque aegroti accurate sequi possint.",
+      "pron": "다타 인 콤푸타트룸 발레투디나리이 레페룬투르, 우트 메디키 프로그레숨 쿠이우스쿠에 아에그로티 악쿠라테 세퀴 포신트.",
+      "korean": "이 데이터는 병원 컴퓨터에 기록되어, 의사들이 환자 한 사람 한 사람의 진전을 정확히 살펴볼 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Quamquam inceptum laudatur, quidam medici monent ambulationem medicamenta necessaria numquam omnino substituere posse.",
+      "pron": "쿠암쿠암 인켑툼 라우다투르, 퀴담 메디키 모넨트 암불라티오넴 메디카멘타 네케사리아 눔쿠암 옴니노 수브스티투에레 포세.",
+      "korean": "사업이 호평을 받고 있지만, 일부 의사들은 걷기가 필요한 약을 결코 완전히 대신할 수는 없다고 경고한다."
+     },
+     {
+      "foreign": "Consilium urbanum tamen in animo habet anno proximo ambulationes etiam in vicis suburbanis instituere.",
+      "pron": "콘실리움 우르바눔 타멘 인 아니모 하벳 안노 프록시모 암불라티오네스 에티암 인 비키스 수부르바니스 인스티투에레.",
+      "korean": "그럼에도 시의회는 내년에 교외 지역에서도 걷기 모임을 만들 계획이다."
+     },
+     {
+      "foreign": "Aegrotus quidam septuaginta annos natus dixit se nunc magis magisque ambulare et in dies melius valere.",
+      "pron": "아에그로투스 퀴담 셉투아긴타 안노스 나투스 딕싯 세 눙크 마기스 마기스쿠에 암불라레 에트 인 디에스 멜리우스 발레레.",
+      "korean": "일흔 살의 한 환자는 요즘 점점 더 많이 걷게 되었고 나날이 건강이 좋아지고 있다고 말했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "praescribunt",
+     "pron": "프라에스크리분트",
+     "korean": "처방한다 (3인칭 복수)",
+     "example": {
+      "foreign": "Medici saepe quietem et somnum longum praescribunt.",
+      "pron": "메디키 사에페 퀴에템 에트 솜눔 롱굼 프라에스크리분트.",
+      "korean": "의사들은 흔히 휴식과 충분한 수면을 처방한다."
+     }
+    },
+    {
+     "word": "pressione sanguinis",
+     "pron": "프레시오네 상구이니스",
+     "korean": "혈압 (탈격)",
+     "example": {
+      "foreign": "Avus meus pressione sanguinis alta laborat.",
+      "pron": "아부스 메우스 프레시오네 상구이니스 알타 라보랏.",
+      "korean": "우리 할아버지는 고혈압을 앓고 계신다."
+     }
+    },
+    {
+     "word": "hebdomade",
+     "pron": "헤브도마데",
+     "korean": "주, 일주일 (hebdomas의 탈격)",
+     "example": {
+      "foreign": "Bis in hebdomade in piscina nato.",
+      "pron": "비스 인 헤브도마데 인 피스키나 나토.",
+      "korean": "나는 일주일에 두 번 수영장에서 수영한다."
+     }
+    },
+    {
+     "word": "porticus",
+     "pron": "포르티쿠스",
+     "korean": "주랑, 회랑 (복수 대격)",
+     "example": {
+      "foreign": "Multi cives per porticus urbis ambulare amant.",
+      "pron": "물티 키베스 페르 포르티쿠스 우르비스 암불라레 아만트.",
+      "korean": "많은 시민이 도시의 주랑을 따라 걷기를 좋아한다."
+     }
+    },
+    {
+     "word": "solitudine",
+     "pron": "솔리투디네",
+     "korean": "외로움, 고독 (탈격)",
+     "example": {
+      "foreign": "Senex ille solitudine vehementer premitur.",
+      "pron": "세넥스 일레 솔리투디네 베헤멘테르 프레미투르.",
+      "korean": "그 노인은 외로움에 몹시 시달린다."
+     }
+    },
+    {
+     "word": "remedium",
+     "pron": "레메디움",
+     "korean": "치료법, 약",
+     "example": {
+      "foreign": "Risus saepe optimum remedium est.",
+      "pron": "리수스 사에페 옵티뭄 레메디움 에스트.",
+      "korean": "웃음은 흔히 가장 좋은 치료법이다."
+     }
+    },
+    {
+     "word": "sine mercede",
+     "pron": "시네 메르케데",
+     "korean": "보수 없이, 무보수로",
+     "example": {
+      "foreign": "Iuvenes in bibliotheca sine mercede laborant.",
+      "pron": "이우베네스 인 비블리오테카 시네 메르케데 라보란트.",
+      "korean": "젊은이들이 도서관에서 무보수로 일한다."
+     }
+    },
+    {
+     "word": "pulsum cordis",
+     "pron": "풀숨 코르디스",
+     "korean": "심장 박동 (대격)",
+     "example": {
+      "foreign": "Medicus pulsum cordis mei diligenter mensus est.",
+      "pron": "메디쿠스 풀숨 코르디스 메이 딜리겐테르 멘수스 에스트.",
+      "korean": "의사가 내 심장 박동을 꼼꼼히 쟀다."
+     }
+    },
+    {
+     "word": "progressum",
+     "pron": "프로그레숨",
+     "korean": "진전, 발전 (progressus의 대격)",
+     "example": {
+      "foreign": "Magister progressum discipulorum laudavit.",
+      "pron": "마기스테르 프로그레숨 디스키풀로룸 라우다빗.",
+      "korean": "선생님은 학생들의 진전을 칭찬했다."
+     }
+    },
+    {
+     "word": "substituere",
+     "pron": "수브스티투에레",
+     "korean": "대신하다, 대체하다",
+     "example": {
+      "foreign": "Nihil somnum bonum substituere potest.",
+      "pron": "니힐 솜눔 보눔 수브스티투에레 포테스트.",
+      "korean": "그 무엇도 좋은 잠을 대신할 수 없다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "환자들은 얼마나 자주 함께 걷는가?",
+     "options": [
+      "매일",
+      "한 달에 두 번",
+      "일주일에 세 번",
+      "주말에만"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "6개월 뒤 의사들이 발표한 결과는 무엇인가?",
+     "options": [
+      "대부분의 환자에게서 혈압이 내려갔다",
+      "환자 수가 두 배로 늘었다",
+      "약 처방이 완전히 중단되었다",
+      "새 주랑이 지어졌다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "산책 인솔자는 주로 누구인가?",
+     "options": [
+      "시청 공무원",
+      "은퇴한 교사",
+      "전문 운동 코치",
+      "무보수로 일하는 의과대학 학생"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🏛️",
+   "category": "관광",
+   "anchor": "news_m",
+   "title": "Augustae Treverorum peregrinatores monumenta Romana noctu Latine visitant",
+   "titlePron": "아우구스타에 트레베로룸 페레그리나토레스 모누멘타 로마나 녹투 라티네 비시탄트",
+   "korean": "트리어, 라틴어로만 안내하는 로마 유적 야간 투어 인기",
+   "summary": "트리어에서 가이드가 로마 유적을 라틴어로만 설명하는 야간 투어가 생겨 석 달 치 예약이 모두 찼다. 시는 관광 비수기인 겨울에 손님을 끌 것으로 기대하지만, 일부 주민들은 밤의 소란을 걱정한다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Augustae Treverorum nova peregrinatio nocturna instituta est, in qua duces monumenta Romana Latine tantum explicant.",
+      "pron": "아우구스타에 트레베로룸 노바 페레그리나티오 녹투르나 인스티투타 에스트, 인 쿠아 두케스 모누멘타 로마나 라티네 탄툼 엑스플리칸트.",
+      "korean": "트리어에 새로운 야간 투어가 마련되었는데, 여기서는 가이드들이 로마 유적을 오직 라틴어로만 설명한다."
+     },
+     {
+      "foreign": "Peregrinatores, facibus electricis instructi, a Porta Nigra ad thermas imperiales per vias veteres ducuntur.",
+      "pron": "페레그리나토레스, 파키부스 엘렉트리키스 인스트룩티, 아 포르타 니그라 아드 테르마스 임페리알레스 페르 비아스 베테레스 두쿤투르.",
+      "korean": "관광객들은 전기 횃불을 손에 들고 포르타 니그라에서 황제 목욕장까지 옛길을 따라 안내를 받는다."
+     },
+     {
+      "foreign": "Iter duas horas durat et singulis vesperis circiter quadraginta hospites recipit.",
+      "pron": "이테르 두아스 호라스 두랏 에트 싱굴리스 베스페리스 키르키테르 쿠아드라긴타 호스피테스 레키핏.",
+      "korean": "코스는 두 시간 동안 이어지며, 매일 저녁 약 40명의 손님을 받는다."
+     }
+    ],
+    [
+     {
+      "foreign": "Inceptum a societate parva excogitatum est, quam tres magistri linguae Latinae ante biennium condiderunt.",
+      "pron": "인켑툼 아 소키에타테 파르바 엑스코기타툼 에스트, 쿠암 트레스 마기스트리 링구아에 라티나에 안테 비엔니움 콘디데룬트.",
+      "korean": "이 사업은 2년 전 라틴어 교사 세 명이 세운 작은 단체가 고안했다."
+     },
+     {
+      "foreign": "Dux Matthias Keller narrat plerosque hospites non Latine loqui, sed tamen multa verba intellegere.",
+      "pron": "둑스 마티아스 켈레르 나랏 플레로스쿠에 호스피테스 논 라티네 로퀴, 세드 타멘 물타 베르바 인텔레게레.",
+      "korean": "가이드 마티아스 켈러는 손님 대부분이 라틴어를 말하지는 못하지만 그래도 많은 단어를 알아듣는다고 전한다."
+     },
+     {
+      "foreign": "Ne quis tamen erret, tabellae cum versione Germanica et Anglica singulis hospitibus distribuuntur.",
+      "pron": "네 퀴스 타멘 에렛, 타벨라에 쿰 베르시오네 게르마니카 에트 앙글리카 싱굴리스 호스피티부스 디스트리부운투르.",
+      "korean": "그래도 아무도 헤매지 않도록, 독일어와 영어 번역이 적힌 안내 카드가 손님마다 나눠진다."
+     }
+    ],
+    [
+     {
+      "foreign": "Usque ad Kalendas Martias nullae sedes vacant, nam plurimi multis ante mensibus per interrete locum reservaverunt.",
+      "pron": "우스쿠에 아드 칼렌다스 마르티아스 눌라에 세데스 바칸트, 남 플루리미 물티스 안테 멘시부스 페르 인테레테 로쿰 레세르바베룬트.",
+      "korean": "3월 1일까지는 빈자리가 없는데, 대부분의 사람들이 몇 달 전에 이미 인터넷으로 자리를 예약했기 때문이다."
+     },
+     {
+      "foreign": "Inter hospites non solum Germani, sed etiam Franci, Hispani et nonnulli discipuli ex Corea numerantur.",
+      "pron": "인테르 호스피테스 논 솔룸 게르마니, 세드 에티암 프란키, 히스파니 에트 논눌리 디스키풀리 엑스 코레아 누메란투르.",
+      "korean": "손님 가운데에는 독일인뿐 아니라 프랑스인, 스페인인, 그리고 한국에서 온 학생 몇 명도 있다."
+     },
+     {
+      "foreign": "Caupones vicini gaudent, quod hospites post peregrinationem saepe cenam Romano more paratam poscunt.",
+      "pron": "카우포네스 비키니 가우덴트, 쿠오드 호스피테스 포스트 페레그리나티오넴 사에페 케남 로마노 모레 파라탐 포스쿤트.",
+      "korean": "인근 식당 주인들은 손님들이 투어가 끝난 뒤 로마식으로 차린 저녁을 자주 찾아 기뻐하고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Magistratus urbis sperant hanc rationem peregrinatores etiam hieme, cum urbs minus frequentatur, allecturam esse.",
+      "pron": "마기스트라투스 우르비스 스페란트 항크 라티오넴 페레그리나토레스 에티암 히에메, 쿰 우르브스 미누스 프레쿠엔타투르, 알렉투람 에세.",
+      "korean": "시 당국은 이 방식이 도시가 덜 붐비는 겨울에도 관광객을 끌어들이기를 기대하고 있다."
+     },
+     {
+      "foreign": "Quidam tamen incolae timent ne lumina et voces nocturnae quietem vicorum antiquorum perturbent.",
+      "pron": "퀴담 타멘 인콜라에 티멘트 네 루미나 에트 보케스 녹투르나에 퀴에템 비코룸 안티쿠오룸 페르투르벤트.",
+      "korean": "그러나 일부 주민들은 밤의 불빛과 사람들 목소리가 옛 동네의 고요를 어지럽힐까 걱정한다."
+     },
+     {
+      "foreign": "Societas igitur promisit singulas catervas numquam plures quam viginti homines habituras esse.",
+      "pron": "소키에타스 이기투르 프로미싯 싱굴라스 카테르바스 눔쿠암 플루레스 쿠암 비긴티 호미네스 하비투라스 에세.",
+      "korean": "이에 단체는 한 무리의 인원이 결코 20명을 넘지 않도록 하겠다고 약속했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "peregrinatio nocturna",
+     "pron": "페레그리나티오 녹투르나",
+     "korean": "야간 투어, 야간 여행",
+     "example": {
+      "foreign": "Haec peregrinatio nocturna in foro incipit.",
+      "pron": "하에크 페레그리나티오 녹투르나 인 포로 인키핏.",
+      "korean": "이 야간 투어는 광장에서 시작한다."
+     }
+    },
+    {
+     "word": "Latine",
+     "pron": "라티네",
+     "korean": "라틴어로 (부사)",
+     "example": {
+      "foreign": "Dux noster Latine et Graece loquitur.",
+      "pron": "둑스 노스테르 라티네 에트 그라에케 로퀴투르.",
+      "korean": "우리 가이드는 라틴어와 그리스어로 말한다."
+     }
+    },
+    {
+     "word": "thermas",
+     "pron": "테르마스",
+     "korean": "공중목욕장 (대격 복수)",
+     "example": {
+      "foreign": "Romani in thermas cotidie ibant.",
+      "pron": "로마니 인 테르마스 코티디에 이반트.",
+      "korean": "로마인들은 매일 공중목욕장에 갔다."
+     }
+    },
+    {
+     "word": "hospites",
+     "pron": "호스피테스",
+     "korean": "손님들",
+     "example": {
+      "foreign": "Multi hospites hodie in deversorio manent.",
+      "pron": "물티 호스피테스 호디에 인 데베르소리오 마넨트.",
+      "korean": "오늘은 많은 손님들이 여관에 묵고 있다."
+     }
+    },
+    {
+     "word": "ante biennium",
+     "pron": "안테 비엔니움",
+     "korean": "2년 전에",
+     "example": {
+      "foreign": "Soror mea ante biennium Romam migravit.",
+      "pron": "소로르 메아 안테 비엔니움 로맘 미그라빗.",
+      "korean": "내 여동생은 2년 전에 로마로 이사했다."
+     }
+    },
+    {
+     "word": "versione",
+     "pron": "베르시오네",
+     "korean": "번역, 번역본 (탈격)",
+     "example": {
+      "foreign": "Librum cum versione Coreana emi.",
+      "pron": "리브룸 쿰 베르시오네 코레아나 에미.",
+      "korean": "나는 한국어 번역이 달린 책을 샀다."
+     }
+    },
+    {
+     "word": "interrete",
+     "pron": "인테레테",
+     "korean": "인터넷",
+     "example": {
+      "foreign": "Tesseras per interrete emere possumus.",
+      "pron": "테세라스 페르 인테레테 에메레 포수무스.",
+      "korean": "우리는 인터넷으로 표를 살 수 있다."
+     }
+    },
+    {
+     "word": "reservaverunt",
+     "pron": "레세르바베룬트",
+     "korean": "예약했다 (3인칭 복수 완료)",
+     "example": {
+      "foreign": "Amici mei cubiculum in deversorio reservaverunt.",
+      "pron": "아미키 메이 쿠비쿨룸 인 데베르소리오 레세르바베룬트.",
+      "korean": "내 친구들이 여관에 방을 예약했다."
+     }
+    },
+    {
+     "word": "Caupones",
+     "pron": "카우포네스",
+     "korean": "식당·여관 주인들",
+     "example": {
+      "foreign": "Caupones huius vici cenas optimas parant.",
+      "pron": "카우포네스 후이우스 비키 케나스 옵티마스 파란트.",
+      "korean": "이 동네 식당 주인들은 훌륭한 저녁 식사를 차린다."
+     }
+    },
+    {
+     "word": "quietem",
+     "pron": "퀴에템",
+     "korean": "고요, 휴식 (quies의 대격)",
+     "example": {
+      "foreign": "Post laborem quietem ruris quaero.",
+      "pron": "포스트 라보렘 퀴에템 루리스 쿠아에로.",
+      "korean": "일을 마치면 나는 시골의 고요를 찾는다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 야간 투어에서 가이드는 어떤 언어로 설명하는가?",
+     "options": [
+      "독일어",
+      "영어",
+      "독일어와 라틴어를 번갈아",
+      "라틴어로만"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "손님들이 내용을 놓치지 않도록 어떤 조치를 하는가?",
+     "options": [
+      "투어 시간을 늘렸다",
+      "독일어·영어 번역이 적힌 카드를 나눠 준다",
+      "통역사가 함께 다닌다",
+      "낮에 한 번 더 설명해 준다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "주민들의 걱정에 대해 단체가 약속한 것은 무엇인가?",
+     "options": [
+      "투어를 낮에만 진행한다",
+      "요금을 올린다",
+      "한 무리를 20명 이하로 유지한다",
+      "투어를 당분간 중단한다"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🐟",
+   "category": "환경",
+   "anchor": "news_f",
+   "title": "Genuae piscatores materiam plasticam e mari colligunt",
+   "titlePron": "게누아에 피스카토레스 마테리암 플라스티캄 에 마리 콜리군트",
+   "korean": "제노바 어부들, 그물로 바다의 플라스틱 건져 올린다",
+   "summary": "제노바의 어부들이 지방 의회의 지원을 받아 고기잡이 그물로 바다의 플라스틱을 수거하고, 수거량에 따라 보상을 받고 있다. 첫 달에만 3톤이 넘게 모였으며, 성과가 좋으면 다른 항구로도 확대될 예정이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Genuae piscatores, consilio regionali adiuvante, non solum pisces sed etiam materiam plasticam retibus e mari extrahunt.",
+      "pron": "게누아에 피스카토레스, 콘실리오 레기오날리 아디우반테, 논 솔룸 피스케스 세드 에티암 마테리암 플라스티캄 레티부스 에 마리 엑스트라훈트.",
+      "korean": "제노바의 어부들이 지방 의회의 지원을 받아 그물로 물고기뿐 아니라 플라스틱까지 바다에서 건져 올리고 있다."
+     },
+     {
+      "foreign": "Quidquid in portum relatum est, in magnis vasis separatur atque ad officinas mittitur, ut denuo adhiberi possit.",
+      "pron": "퀴드퀴드 인 포르툼 렐라툼 에스트, 인 마그니스 바시스 세파라투르 앗쿠에 아드 오피키나스 미티투르, 우트 데누오 아드히베리 포싯.",
+      "korean": "항구로 가져온 것은 모두 큰 통에서 분류된 뒤, 다시 쓰일 수 있도록 공장으로 보내진다."
+     },
+     {
+      "foreign": "Pro singulis chiliogrammatis collectis piscatores parvam pecuniam accipiunt, quae damnum piscationis minoris aliquantum compensat.",
+      "pron": "프로 싱굴리스 킬리오그람마티스 콜렉티스 피스카토레스 파르밤 페쿠니암 악키피운트, 쿠아에 담눔 피스카티오니스 미노리스 알리쿠안툼 콤펜삿.",
+      "korean": "어부들은 수거한 1킬로그램마다 약간의 돈을 받는데, 이 돈이 줄어든 어획으로 인한 손실을 어느 정도 메워 준다."
+     }
+    ],
+    [
+     {
+      "foreign": "Primo mense plus quam tres tonnae materiae plasticae e sinu Genuensi extractae sunt.",
+      "pron": "프리모 멘세 플루스 쿠암 트레스 톤나에 마테리아에 플라스티카에 에 시누 게누엔시 엑스트락타에 순트.",
+      "korean": "첫 달에만 제노바만에서 3톤이 넘는 플라스틱이 건져 올려졌다."
+     },
+     {
+      "foreign": "Inter res inventas erant lagoenae, sacculi, retia vetera et etiam sella quaedam hortensis.",
+      "pron": "인테르 레스 인벤타스 에란트 라고에나에, 삭쿨리, 레티아 베테라 에트 에티암 셀라 쿠아에담 호르텐시스.",
+      "korean": "건져 올린 것들 가운데에는 병, 비닐봉지, 낡은 그물, 심지어 정원용 의자 하나도 있었다."
+     },
+     {
+      "foreign": "Piscator senex, Iohannes Costa nomine, dixit se numquam tantum purgamentorum in aqua vidisse.",
+      "pron": "피스카토르 세넥스, 이오한네스 코스타 노미네, 딕싯 세 눔쿠암 탄툼 푸르가멘토룸 인 아쿠아 비디세.",
+      "korean": "요하네스 코스타라는 나이 든 어부는 바닷속에서 이렇게 많은 쓰레기를 본 적이 한 번도 없다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Biologi marini monent particulas minimas materiae plasticae a piscibus devorari et sic in cibos hominum pervenire.",
+      "pron": "비올로기 마리니 모넨트 파르티쿨라스 미니마스 마테리아에 플라스티카에 아 피스키부스 데보라리 에트 시크 인 키보스 호미눔 페르베니레.",
+      "korean": "해양 생물학자들은 아주 작은 플라스틱 입자를 물고기가 삼키고, 그렇게 해서 사람의 음식에까지 들어온다고 경고한다."
+     },
+     {
+      "foreign": "Itaque putant non satis esse mare purgare, nisi etiam in terra minus materiae plasticae consumatur.",
+      "pron": "이타쿠에 푸탄트 논 사티스 에세 마레 푸르가레, 니시 에티암 인 테라 미누스 마테리아에 플라스티카에 콘수마투르.",
+      "korean": "그래서 그들은 육지에서도 플라스틱을 덜 쓰지 않는 한, 바다를 청소하는 것만으로는 충분하지 않다고 본다."
+     },
+     {
+      "foreign": "Nonnullae tabernae Genuenses iam sacculos plasticos removerunt et emptoribus saccos e lino textos praebent.",
+      "pron": "논눌라에 타베르나에 게누엔세스 이암 삭쿨로스 플라스티코스 레모베룬트 에트 엠프토리부스 삭코스 에 리노 텍스토스 프라에벤트.",
+      "korean": "제노바의 일부 상점은 이미 비닐봉지를 없애고 손님들에게 아마천으로 짠 가방을 내주고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Inceptum usque ad finem aestatis proximae producetur, deinde de eius fructu iudicabitur.",
+      "pron": "인켑툼 우스쿠에 아드 피넴 아에스타티스 프록시마에 프로두케투르, 데인데 데 에이우스 프룩투 이우디카비투르.",
+      "korean": "이 사업은 내년 여름이 끝날 때까지 연장되며, 그 뒤에 성과를 평가할 예정이다."
+     },
+     {
+      "foreign": "Si res prospere cesserit, etiam portus Savonae et Liburni eandem rationem adhibebunt.",
+      "pron": "시 레스 프로스페레 케세릿, 에티암 포르투스 사보나에 에트 리부르니 에안뎀 라티오넴 아드히베분트.",
+      "korean": "결과가 좋으면 사보나와 리보르노 항구도 같은 방식을 도입할 것이다."
+     },
+     {
+      "foreign": "Piscatores autem sperant mare Ligusticum in dies purius fieri et pisces rursus abundare.",
+      "pron": "피스카토레스 아우템 스페란트 마레 리구스티쿰 인 디에스 푸리우스 피에리 에트 피스케스 루르수스 아분다레.",
+      "korean": "어부들은 리구리아해가 날이 갈수록 깨끗해지고 물고기가 다시 풍부해지기를 바라고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "materiam plasticam",
+     "pron": "마테리암 플라스티캄",
+     "korean": "플라스틱 (대격)",
+     "example": {
+      "foreign": "Pueri in litore materiam plasticam colligebant.",
+      "pron": "푸에리 인 리토레 마테리암 플라스티캄 콜리게반트.",
+      "korean": "아이들이 해변에서 플라스틱을 줍고 있었다."
+     }
+    },
+    {
+     "word": "retibus",
+     "pron": "레티부스",
+     "korean": "그물로 (rete의 탈격 복수)",
+     "example": {
+      "foreign": "Piscatores retibus novis pisces capiunt.",
+      "pron": "피스카토레스 레티부스 노비스 피스케스 카피운트.",
+      "korean": "어부들이 새 그물로 물고기를 잡는다."
+     }
+    },
+    {
+     "word": "separatur",
+     "pron": "세파라투르",
+     "korean": "분리된다, 분류된다",
+     "example": {
+      "foreign": "Charta a vitro diligenter separatur.",
+      "pron": "카르타 아 비트로 딜리겐테르 세파라투르.",
+      "korean": "종이는 유리와 꼼꼼하게 분리된다."
+     }
+    },
+    {
+     "word": "denuo",
+     "pron": "데누오",
+     "korean": "다시, 새로",
+     "example": {
+      "foreign": "Epistulam denuo scribere debeo.",
+      "pron": "에피스툴람 데누오 스크리베레 데베오.",
+      "korean": "나는 편지를 다시 써야 한다."
+     }
+    },
+    {
+     "word": "damnum",
+     "pron": "담눔",
+     "korean": "손실, 피해",
+     "example": {
+      "foreign": "Tempestas magnum damnum agricolis attulit.",
+      "pron": "템페스타스 마그눔 담눔 아그리콜리스 아툴릿.",
+      "korean": "폭풍이 농부들에게 큰 피해를 입혔다."
+     }
+    },
+    {
+     "word": "sinu",
+     "pron": "시누",
+     "korean": "만(灣)에서 (sinus의 탈격)",
+     "example": {
+      "foreign": "Naves in sinu tranquillo manent.",
+      "pron": "나베스 인 시누 트란퀼로 마넨트.",
+      "korean": "배들이 잔잔한 만에 머물러 있다."
+     }
+    },
+    {
+     "word": "purgamentorum",
+     "pron": "푸르가멘토룸",
+     "korean": "쓰레기의 (속격 복수)",
+     "example": {
+      "foreign": "Post festum via plena purgamentorum erat.",
+      "pron": "포스트 페스툼 비아 플레나 푸르가멘토룸 에랏.",
+      "korean": "축제가 끝난 뒤 길은 쓰레기로 가득했다."
+     }
+    },
+    {
+     "word": "Biologi marini",
+     "pron": "비올로기 마리니",
+     "korean": "해양 생물학자들",
+     "example": {
+      "foreign": "Biologi marini delphinos in mari observant.",
+      "pron": "비올로기 마리니 델피노스 인 마리 오브세르반트.",
+      "korean": "해양 생물학자들이 바다에서 돌고래를 관찰한다."
+     }
+    },
+    {
+     "word": "devorari",
+     "pron": "데보라리",
+     "korean": "삼켜지다, 먹히다 (수동 부정사)",
+     "example": {
+      "foreign": "Pisces parvi a maioribus devorari solent.",
+      "pron": "피스케스 파르비 아 마이오리부스 데보라리 솔렌트.",
+      "korean": "작은 물고기는 흔히 더 큰 물고기에게 잡아먹힌다."
+     }
+    },
+    {
+     "word": "sacculos plasticos",
+     "pron": "삭쿨로스 플라스티코스",
+     "korean": "비닐봉지 (대격 복수)",
+     "example": {
+      "foreign": "Noli sacculos plasticos in mare iacere!",
+      "pron": "놀리 삭쿨로스 플라스티코스 인 마레 이아케레!",
+      "korean": "비닐봉지를 바다에 버리지 마라!"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "어부들은 수거한 플라스틱에 대해 무엇을 받는가?",
+     "options": [
+      "수거한 양에 따른 약간의 돈",
+      "새 어선",
+      "세금 면제",
+      "아무것도 받지 않는다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "해양 생물학자들은 무엇을 경고하는가?",
+     "options": [
+      "어부의 수가 줄고 있다",
+      "바닷물 온도가 오르고 있다",
+      "미세한 플라스틱이 물고기를 거쳐 사람의 음식에 들어온다",
+      "그물이 돌고래를 다치게 한다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "사업 결과가 좋으면 어떻게 되는가?",
+     "options": [
+      "사업이 곧바로 끝난다",
+      "사보나와 리보르노 항구도 같은 방식을 도입한다",
+      "어부들의 보상이 두 배가 된다",
+      "상점들이 비닐봉지를 다시 판다"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "📚",
+   "category": "교육",
+   "anchor": "news_m",
+   "title": "Bibliotheca Patavina noctu quoque patebit",
+   "titlePron": "비블리오테카 파타비나 녹투 쿠오쿠에 파테비트",
+   "korean": "파타비움 대학 도서관, 밤에도 문 연다",
+   "summary": "파타비움 대학이 학생들의 오랜 요구에 따라 다음 달부터 가장 큰 도서관을 밤새 개방하기로 했다. 대학은 안전을 위해 학생 도우미 20명을 고용하고, 시험 운영이 성공하면 내년에 다른 도서관으로도 확대할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Patavii universitas nuntiavit bibliothecam suam maximam a proximo mense etiam noctu studiosis patere.",
+      "pron": "파타비이 우니베르시타스 눈티아비트 비블리오테캄 수암 막시맘 아 프록시모 멘세 에티암 녹투 스투디오시스 파테레.",
+      "korean": "파타비움 대학은 다음 달부터 가장 큰 도서관을 밤에도 학생들에게 개방한다고 발표했다."
+     },
+     {
+      "foreign": "Haec decisio, a senatu academico heri probata, post longas studiosorum postulationes tandem facta est.",
+      "pron": "하에크 데키시오, 아 세나투 아카데미코 헤리 프로바타, 포스트 롱가스 스투디오소룸 포스툴라티오네스 탄뎀 팍타 에스트.",
+      "korean": "어제 대학 평의회에서 승인된 이 결정은 학생들의 오랜 요구 끝에 마침내 내려졌다."
+     },
+     {
+      "foreign": "Rectrix universitatis, Claudia Bellina, dixit studiosos saepe usque ad mediam noctem laborare neque locum quietum habere.",
+      "pron": "렉트릭스 우니베르시타티스, 클라우디아 벨리나, 딕시트 스투디오소스 사에페 우스쿠에 아드 메디암 녹템 라보라레 네쿠에 로쿰 퀴에툼 하베레.",
+      "korean": "클라우디아 벨리나 총장은 학생들이 종종 자정까지 공부하지만 조용한 장소가 없다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Multi enim studiosi in parvis cubiculis habitant, ubi cum sociis strepitum et lucem vitare non possunt.",
+      "pron": "물티 에님 스투디오시 인 파르비스 쿠비쿨리스 하비탄트, 우비 쿰 소키이스 스트레피툼 에트 루켐 비타레 논 포순트.",
+      "korean": "많은 학생이 좁은 방에 살고 있어, 함께 사는 친구들 곁에서는 소음과 불빛을 피할 수 없기 때문이다."
+     },
+     {
+      "foreign": "Superiore anno plus quam tria milia studiosorum libellum supplicem subscripserant, quo bibliothecam nocturnam petebant.",
+      "pron": "수페리오레 안노 플루스 쿠암 트리아 밀리아 스투디오소룸 리벨룸 수플리켐 수브스크립세란트, 쿠오 비블리오테캄 녹투르남 페테반트.",
+      "korean": "지난해 3천 명이 넘는 학생이 야간 도서관 개방을 요구하는 청원서에 서명했었다."
+     },
+     {
+      "foreign": "Consilio diu disputato, senatus tandem censuit commodum studiosorum impensis praeferendum esse.",
+      "pron": "콘실리오 디우 디스푸타토, 세나투스 탄뎀 켄수이트 콤모둠 스투디오소룸 임펜시스 프라에페렌둠 에세.",
+      "korean": "오랜 논의 끝에 평의회는 마침내 학생들의 편의를 비용보다 우선해야 한다고 판단했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Bibliotheca ab hora sexta vespertina usque ad septimam matutinam aperta erit, sed tantum studiosis tesseram monstrantibus.",
+      "pron": "비블리오테카 아브 호라 섹스타 베스페르티나 우스쿠에 아드 셉티맘 마투티남 아페르타 에리트, 세드 탄툼 스투디오시스 테세람 몬스트란티부스.",
+      "korean": "도서관은 저녁 6시부터 아침 7시까지 열리지만, 학생증을 제시하는 학생에게만 개방된다."
+     },
+     {
+      "foreign": "Ut securitas servetur, universitas viginti studiosos adiutores conducet, qui per noctem custodes et ministri erunt.",
+      "pron": "우트 세쿠리타스 세르베투르, 우니베르시타스 비긴티 스투디오소스 아디우토레스 콘두케트, 퀴 페르 녹템 쿠스토데스 에트 미니스트리 에룬트.",
+      "korean": "안전을 지키기 위해 대학은 학생 도우미 20명을 고용하며, 이들이 밤새 경비와 안내를 맡는다."
+     },
+     {
+      "foreign": "Impensae lucis electricae et custodiae ad centum milia nummorum Europaeorum per annum aestimantur.",
+      "pron": "임펜사에 루키스 엘렉트리카에 에트 쿠스토디아에 아드 켄툼 밀리아 눔모룸 에우로파에오룸 페르 안눔 아에스티만투르.",
+      "korean": "전기와 경비에 드는 비용은 한 해 약 10만 유로로 추산된다."
+     }
+    ],
+    [
+     {
+      "foreign": "Quidam professores tamen timent ne studiosi, noctu vigilantes, valetudinem suam neglegant.",
+      "pron": "퀴담 프로페소레스 타멘 티멘트 네 스투디오시, 녹투 비길란테스, 발레투디넴 수암 네글레간트.",
+      "korean": "그러나 일부 교수들은 학생들이 밤을 새우다 건강을 소홀히 할까 걱정한다."
+     },
+     {
+      "foreign": "Rectrix respondit bibliothecam non ad vigilias cogendas, sed ad libertatem studendi augendam aperiri.",
+      "pron": "렉트릭스 레스폰디트 비블리오테캄 논 아드 비길리아스 코겐다스, 세드 아드 리베르타템 스투덴디 아우겐담 아페리리.",
+      "korean": "총장은 도서관이 밤샘을 강요하려는 것이 아니라 공부할 자유를 넓히기 위해 문을 여는 것이라고 답했다."
+     },
+     {
+      "foreign": "Si experimentum successerit, etiam aliae bibliothecae urbis Patavii proximo anno noctu patebunt.",
+      "pron": "시 엑스페리멘툼 수케세리트, 에티암 알리아에 비블리오테카에 우르비스 파타비이 프록시모 안노 녹투 파테분트.",
+      "korean": "이번 시험 운영이 성공하면 내년에는 파타비움의 다른 도서관들도 밤에 문을 열 것이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "universitas",
+     "pron": "우니베르시타스",
+     "korean": "대학",
+     "example": {
+      "foreign": "Haec universitas antiquissima in Italia habetur.",
+      "pron": "하에크 우니베르시타스 안티퀴시마 인 이탈리아 하베투르.",
+      "korean": "이 대학은 이탈리아에서 가장 오래된 대학으로 여겨진다."
+     }
+    },
+    {
+     "word": "studiosis",
+     "pron": "스투디오시스",
+     "korean": "학생들에게 (studiosus의 여격 복수)",
+     "example": {
+      "foreign": "Magister libros novos studiosis distribuit.",
+      "pron": "마기스테르 리브로스 노보스 스투디오시스 디스트리부이트.",
+      "korean": "선생님이 학생들에게 새 책을 나누어 주었다."
+     }
+    },
+    {
+     "word": "senatu academico",
+     "pron": "세나투 아카데미코",
+     "korean": "대학 평의회 (탈격)",
+     "example": {
+      "foreign": "Lex nova a senatu academico probata est.",
+      "pron": "렉스 노바 아 세나투 아카데미코 프로바타 에스트.",
+      "korean": "새 규정이 대학 평의회에서 승인되었다."
+     }
+    },
+    {
+     "word": "libellum supplicem",
+     "pron": "리벨룸 수플리켐",
+     "korean": "청원서 (대격)",
+     "example": {
+      "foreign": "Cives libellum supplicem de schola nova scripserunt.",
+      "pron": "키베스 리벨룸 수플리켐 데 스콜라 노바 스크립세룬트.",
+      "korean": "시민들이 새 학교에 관한 청원서를 썼다."
+     }
+    },
+    {
+     "word": "impensis",
+     "pron": "임펜시스",
+     "korean": "비용 (impensae의 탈격·여격 복수)",
+     "example": {
+      "foreign": "Urbs impensis magnis viam novam aedificavit.",
+      "pron": "우르브스 임펜시스 마그니스 비암 노밤 아에디피카비트.",
+      "korean": "시는 많은 비용을 들여 새 도로를 건설했다."
+     }
+    },
+    {
+     "word": "tesseram",
+     "pron": "테세람",
+     "korean": "카드, 증 (대격)",
+     "example": {
+      "foreign": "In ianua tesseram tuam monstra, quaeso.",
+      "pron": "인 이아누아 테세람 투암 몬스트라, 쿠아에소.",
+      "korean": "입구에서 당신의 카드를 보여 주세요."
+     }
+    },
+    {
+     "word": "securitas",
+     "pron": "세쿠리타스",
+     "korean": "안전",
+     "example": {
+      "foreign": "In stadio securitas omnium spectatorum curatur.",
+      "pron": "인 스타디오 세쿠리타스 옴니움 스펙타토룸 쿠라투르.",
+      "korean": "경기장에서는 모든 관중의 안전이 관리된다."
+     }
+    },
+    {
+     "word": "adiutores",
+     "pron": "아디우토레스",
+     "korean": "도우미, 조수들",
+     "example": {
+      "foreign": "Magister duos adiutores ad laborem elegit.",
+      "pron": "마기스테르 두오스 아디우토레스 아드 라보렘 엘레기트.",
+      "korean": "선생님은 그 일을 위해 도우미 두 명을 뽑았다."
+     }
+    },
+    {
+     "word": "valetudinem",
+     "pron": "발레투디넴",
+     "korean": "건강 (대격)",
+     "example": {
+      "foreign": "Medicus me monuit ut valetudinem meam curarem.",
+      "pron": "메디쿠스 메 모누이트 우트 발레투디넴 메암 쿠라렘.",
+      "korean": "의사는 나에게 건강을 잘 돌보라고 충고했다."
+     }
+    },
+    {
+     "word": "experimentum",
+     "pron": "엑스페리멘툼",
+     "korean": "시험, 실험",
+     "example": {
+      "foreign": "Hoc experimentum tres menses durabit.",
+      "pron": "호크 엑스페리멘툼 트레스 멘세스 두라비트.",
+      "korean": "이 시험 운영은 석 달 동안 계속될 것이다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "대학이 야간 개방을 결정하게 된 주된 계기는?",
+     "options": [
+      "교수들의 요구",
+      "학생들의 오랜 요구와 청원",
+      "시청의 명령",
+      "기업의 기부"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "밤에 도서관을 이용할 수 있는 사람은?",
+     "options": [
+      "모든 시민",
+      "교수만",
+      "관광객",
+      "학생증을 제시한 학생"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "일부 교수들이 걱정하는 점은?",
+     "options": [
+      "학생들이 건강을 소홀히 할 것",
+      "책이 도난당할 것",
+      "비용이 너무 적게 들 것",
+      "도서관이 너무 붐빌 것"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "🏃",
+   "category": "스포츠",
+   "anchor": "news_f",
+   "title": "Ravennae iuvenis ignotus cursum longum vicit",
+   "titlePron": "라벤나에 이우베니스 이그노투스 쿠르숨 롱굼 비키트",
+   "korean": "라벤나 마라톤, 무명의 21세 청년 우승",
+   "summary": "라벤나에서 열린 마라톤 대회에서 무명의 21세 청년 루키우스 마리넬루스가 역대 최고 기록으로 우승했다. 무더위 속에 약 60명이 중도 포기하자, 주최 측은 내년에는 오전 5시에 경주를 시작하기로 했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Heri Ravennae cursus longus annuus habitus est, cui plus quam quinque milia cursorum ex multis nationibus interfuerunt.",
+      "pron": "헤리 라벤나에 쿠르수스 롱구스 안누우스 하비투스 에스트, 쿠이 플루스 쿠암 큉쿠에 밀리아 쿠르소룸 엑스 물티스 나티오니부스 인테르푸에룬트.",
+      "korean": "어제 라벤나에서 연례 마라톤 대회가 열렸으며, 여러 나라에서 온 5천 명이 넘는 주자가 참가했다."
+     },
+     {
+      "foreign": "Victoriam rettulit Lucius Marinellus, iuvenis unius et viginti annorum, quem ante certamen paucissimi noverant.",
+      "pron": "빅토리암 레툴리트 루키우스 마리넬루스, 이우베니스 우니우스 에트 비긴티 안노룸, 쿠엠 안테 케르타멘 파우키시미 노베란트.",
+      "korean": "우승은 대회 전에는 아는 사람이 거의 없던 21세 청년 루키우스 마리넬루스에게 돌아갔다."
+     },
+     {
+      "foreign": "Is spatium totum duabus horis et octo minutis confecit atque ita omnes priores huius certaminis victores celeritate superavit.",
+      "pron": "이스 스파티움 토툼 두아부스 호리스 에트 옥토 미누티스 콘페키트 아트쿠에 이타 옴네스 프리오레스 후이우스 케르타미니스 빅토레스 켈레리타테 수페라비트.",
+      "korean": "그는 전 구간을 2시간 8분에 완주해, 이 대회의 역대 우승자 모두를 기록에서 앞질렀다."
+     }
+    ],
+    [
+     {
+      "foreign": "Cursores prima luce a porta urbis profecti per vias antiquas ad litus maris et inde retro cucurrerunt.",
+      "pron": "쿠르소레스 프리마 루케 아 포르타 우르비스 프로펙티 페르 비아스 안티쿠아스 아드 리투스 마리스 에트 인데 레트로 쿠쿠레룬트.",
+      "korean": "주자들은 새벽에 성문을 출발해 옛 거리를 지나 바닷가까지 달린 뒤 되돌아왔다."
+     },
+     {
+      "foreign": "Sole per caelum serenum ardente, calor iam ante meridiem triginta gradus excessit.",
+      "pron": "솔레 페르 카엘룸 세레눔 아르덴테, 칼로르 이암 안테 메리디엠 트리긴타 그라두스 엑스케시트.",
+      "korean": "맑은 하늘에 태양이 내리쬐는 가운데, 기온은 정오 전에 이미 30도를 넘었다."
+     },
+     {
+      "foreign": "Quam ob rem circiter sexaginta cursores, aestu confecti, cursum ante metam relinquere coacti sunt.",
+      "pron": "쿠암 오브 렘 키르키테르 섹사긴타 쿠르소레스, 아에스투 콘펙티, 쿠르숨 안테 메탐 렐링쿠에레 코악티 순트.",
+      "korean": "이 때문에 주자 약 60명이 더위에 지쳐 결승선에 이르기 전에 경주를 포기해야 했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Medici, qui per totum iter in tabernaculis praesto erant, duodecim homines in valetudinarium miserunt.",
+      "pron": "메디키, 퀴 페르 토툼 이테르 인 타베르나쿨리스 프라에스토 에란트, 두오데킴 호미네스 인 발레투디나리움 미세룬트.",
+      "korean": "코스 곳곳의 천막에서 대기하던 의료진은 12명을 병원으로 보냈다."
+     },
+     {
+      "foreign": "Nuntiatum est neminem eorum graviter laesum esse omnesque vespere domum rediisse.",
+      "pron": "눈티아툼 에스트 네미넴 에오룸 그라비테르 라에숨 에세 옴네스쿠에 베스페레 도뭄 레디이세.",
+      "korean": "그들 가운데 크게 다친 사람은 없으며, 모두 저녁에 귀가한 것으로 전해졌다."
+     },
+     {
+      "foreign": "Marinellus autem post victoriam dixit se calorem vix sensisse, quod multos menses in collibus aestivis exercitatus esset.",
+      "pron": "마리넬루스 아우템 포스트 빅토리암 딕시트 세 칼로렘 빅스 센시세, 쿠오드 물토스 멘세스 인 콜리부스 아에스티비스 엑세르키타투스 에세트.",
+      "korean": "한편 마리넬루스는 우승 후, 여러 달 동안 한여름 언덕에서 훈련했기 때문에 더위를 거의 느끼지 못했다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Pater eius, olim ipse cursor, narravit se filium a puero cotidie ante scholam currere docuisse.",
+      "pron": "파테르 에이우스, 올림 입세 쿠르소르, 나라비트 세 필리움 아 푸에로 코티디에 안테 스콜람 쿠레레 도쿠이세.",
+      "korean": "한때 육상 선수였던 그의 아버지는 아들이 어릴 때부터 매일 등교 전에 달리기를 가르쳤다고 말했다."
+     },
+     {
+      "foreign": "Moderatores certaminis promiserunt proximo anno cursum hora quinta matutina incepturum esse, ne calor cursoribus noceret.",
+      "pron": "모데라토레스 케르타미니스 프로미세룬트 프록시모 안노 쿠르숨 호라 퀸타 마투티나 잉켑투룸 에세, 네 칼로르 쿠르소리부스 노케레트.",
+      "korean": "대회 주최 측은 더위가 주자들에게 해를 끼치지 않도록 내년에는 오전 5시에 경주를 시작하겠다고 약속했다."
+     },
+     {
+      "foreign": "Marinellus iam de certaminibus internationalibus cogitat et sperat se olim in Olympiis pro patria cursurum esse.",
+      "pron": "마리넬루스 이암 데 케르타미니부스 인테르나티오날리부스 코기타트 에트 스페라트 세 올림 인 올림피이스 프로 파트리아 쿠르수룸 에세.",
+      "korean": "마리넬루스는 벌써 국제 대회를 생각하고 있으며, 언젠가 올림픽에서 조국을 대표해 달리기를 바라고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "cursus longus",
+     "pron": "쿠르수스 롱구스",
+     "korean": "마라톤, 장거리 경주",
+     "example": {
+      "foreign": "Romae cursus longus mense Martio fieri solet.",
+      "pron": "로마에 쿠르수스 롱구스 멘세 마르티오 피에리 솔레트.",
+      "korean": "로마에서는 보통 3월에 마라톤 대회가 열린다."
+     }
+    },
+    {
+     "word": "cursorum",
+     "pron": "쿠르소룸",
+     "korean": "주자들의 (cursor의 속격 복수)",
+     "example": {
+      "foreign": "Numerus cursorum in dies crescit.",
+      "pron": "누메루스 쿠르소룸 인 디에스 크레스키트.",
+      "korean": "주자들의 수가 날이 갈수록 늘고 있다."
+     }
+    },
+    {
+     "word": "certamen",
+     "pron": "케르타멘",
+     "korean": "대회, 경기",
+     "example": {
+      "foreign": "Hoc certamen omnibus civibus patet.",
+      "pron": "호크 케르타멘 옴니부스 키비부스 파테트.",
+      "korean": "이 대회는 모든 시민에게 열려 있다."
+     }
+    },
+    {
+     "word": "spatium",
+     "pron": "스파티움",
+     "korean": "거리, 구간",
+     "example": {
+      "foreign": "Totum spatium pedibus confecimus.",
+      "pron": "토툼 스파티움 페디부스 콘페키무스.",
+      "korean": "우리는 전 구간을 걸어서 마쳤다."
+     }
+    },
+    {
+     "word": "confecit",
+     "pron": "콘페키트",
+     "korean": "마쳤다, 완주했다",
+     "example": {
+      "foreign": "Puer opus suum celeriter confecit.",
+      "pron": "푸에르 오푸스 수움 켈레리테르 콘페키트.",
+      "korean": "소년은 자기 일을 빨리 마쳤다."
+     }
+    },
+    {
+     "word": "profecti",
+     "pron": "프로펙티",
+     "korean": "출발하여 (proficiscor의 완료 분사)",
+     "example": {
+      "foreign": "Prima luce profecti, vespere Romam pervenimus.",
+      "pron": "프리마 루케 프로펙티, 베스페레 로맘 페르베니무스.",
+      "korean": "우리는 새벽에 출발해 저녁에 로마에 도착했다."
+     }
+    },
+    {
+     "word": "aestu",
+     "pron": "아에스투",
+     "korean": "더위로 (aestus의 탈격)",
+     "example": {
+      "foreign": "Agricolae aestu confecti sub arbore quieverunt.",
+      "pron": "아그리콜라에 아에스투 콘펙티 수브 아르보레 퀴에베룬트.",
+      "korean": "더위에 지친 농부들이 나무 아래에서 쉬었다."
+     }
+    },
+    {
+     "word": "metam",
+     "pron": "메탐",
+     "korean": "결승선, 목표 지점 (대격)",
+     "example": {
+      "foreign": "Cursor ultimus tandem metam attigit.",
+      "pron": "쿠르소르 울티무스 탄뎀 메탐 아티기트.",
+      "korean": "마지막 주자가 마침내 결승선에 닿았다."
+     }
+    },
+    {
+     "word": "valetudinarium",
+     "pron": "발레투디나리움",
+     "korean": "병원",
+     "example": {
+      "foreign": "Aegrotum in valetudinarium duximus.",
+      "pron": "아에그로툼 인 발레투디나리움 둑시무스.",
+      "korean": "우리는 환자를 병원으로 데려갔다."
+     }
+    },
+    {
+     "word": "exercitatus esset",
+     "pron": "엑세르키타투스 에세트",
+     "korean": "훈련했다 (접속법 과거완료, 이유를 나타냄)",
+     "example": {
+      "foreign": "Quod diu exercitatus esset, facile vicit.",
+      "pron": "쿠오드 디우 엑세르키타투스 에세트, 파킬레 비키트.",
+      "korean": "그는 오랫동안 훈련했기 때문에 쉽게 이겼다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "우승자 마리넬루스에 대한 설명으로 맞는 것은?",
+     "options": [
+      "지난 대회 우승자였다",
+      "외국에서 온 선수였다",
+      "대회 전에는 거의 알려지지 않은 21세 청년이었다",
+      "병원에 이송되었다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "약 60명의 주자가 경주를 포기한 이유는?",
+     "options": [
+      "더위에 지쳤기 때문에",
+      "길을 잃었기 때문에",
+      "비가 많이 내렸기 때문에",
+      "코스가 너무 짧았기 때문에"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "주최 측이 내년에 바꾸겠다고 약속한 것은?",
+     "options": [
+      "코스를 바닷가로 옮긴다",
+      "참가자 수를 줄인다",
+      "상금을 늘린다",
+      "경주를 오전 5시에 시작한다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "❄️",
+   "category": "날씨",
+   "anchor": "news_m",
+   "title": "Tridenti nix ingens: viae clausae, ferrivia impedita",
+   "titlePron": "트리덴티 닉스 잉겐스: 비아에 클라우사에, 페리비아 임페디타",
+   "korean": "트리덴툼에 폭설… 도로 통제, 철도 운행 차질",
+   "summary": "트리덴툼과 주변 계곡에 하루 만에 1미터 가까운 눈이 내려 도로가 통제되고 열차가 여러 시간 지연됐다. 기상청은 주말까지 혹독한 추위가 이어진다고 예보했으며, 전문가들은 눈사태 위험이 높다며 산행을 삼가 달라고 당부했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Nocte proxima Tridenti et in vallibus finitimis tanta nix cecidit quanta iam viginti annos non visa erat.",
+      "pron": "녹테 프록시마 트리덴티 에트 인 발리부스 피니티미스 탄타 닉스 케키디트 쿠안타 이암 비긴티 안노스 논 비사 에라트.",
+      "korean": "지난밤 트리덴툼과 인근 계곡에는 20년 동안 볼 수 없었던 만큼 많은 눈이 내렸다."
+     },
+     {
+      "foreign": "Intra unum diem fere metrum nivis in oppidis montanis mensum est, in urbe ipsa dimidium.",
+      "pron": "인트라 우눔 디엠 페레 메트룸 니비스 인 오피디스 몬타니스 멘숨 에스트, 인 우르베 입사 디미디움.",
+      "korean": "하루 사이에 산간 마을에서는 거의 1미터, 시내에서도 그 절반의 적설량이 측정되었다."
+     },
+     {
+      "foreign": "Mane multae viae clausae sunt, quod raedae per nivem altam progredi omnino non poterant.",
+      "pron": "마네 물타에 비아에 클라우사에 순트, 쿠오드 라에다에 페르 니벰 알탐 프로그레디 옴니노 논 포테란트.",
+      "korean": "아침에 많은 도로가 통제되었는데, 차량들이 깊은 눈 속을 전혀 나아갈 수 없었기 때문이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Etiam ferrivia graviter impedita est: tramina, quae Veronam et Bauzanum ducunt, plures horas moras habuerunt.",
+      "pron": "에티암 페리비아 그라비테르 임페디타 에스트: 트라미나, 쿠아에 베로남 에트 바우자눔 두쿤트, 플루레스 호라스 모라스 하부에룬트.",
+      "korean": "철도도 큰 차질을 빚어, 베로나와 바우자눔으로 가는 열차들이 여러 시간 지연되었다."
+     },
+     {
+      "foreign": "Complures viatores in statione per totam noctem exspectare coacti sunt, donec via ferrea purgaretur.",
+      "pron": "콤플루레스 비아토레스 인 스타티오네 페르 토탐 녹템 엑스펙타레 코악티 순트, 도네크 비아 페레아 푸르가레투르.",
+      "korean": "여러 승객이 선로가 치워질 때까지 역에서 밤새 기다려야 했다."
+     },
+     {
+      "foreign": "Magistratus urbani scholas hodie claudi iusserunt atque cives rogaverunt ut domi manerent.",
+      "pron": "마기스트라투스 우르바니 스콜라스 호디에 클라우디 이우세룬트 아트쿠에 키베스 로가베룬트 우트 도미 마네렌트.",
+      "korean": "시 당국은 오늘 학교를 휴교하도록 지시하고 시민들에게 집에 머물러 달라고 요청했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Centum fere operarii cum machinis nivem ex viis publicis tota nocte removerunt.",
+      "pron": "켄툼 페레 오페라리이 쿰 마키니스 니벰 엑스 비이스 푸블리키스 토타 녹테 레모베룬트.",
+      "korean": "작업자 100명가량이 장비를 동원해 밤새 공공 도로의 눈을 치웠다."
+     },
+     {
+      "foreign": "Sale per vias sparso, praecipuae urbis viae sub vesperum iterum patuerunt.",
+      "pron": "살레 페르 비아스 스파르소, 프라에키푸아에 우르비스 비아에 수브 베스페룸 이테룸 파투에룬트.",
+      "korean": "도로에 소금을 뿌린 끝에, 시내 주요 도로는 저녁 무렵 다시 통행이 가능해졌다."
+     },
+     {
+      "foreign": "In montibus autem nonnulla oppida adhuc a reliquo orbe seclusa sunt, electricitate quoque interrupta.",
+      "pron": "인 몬티부스 아우템 논눌라 오피다 아드후크 아 렐리쿠오 오르베 세클루사 순트, 엘렉트리키타테 쿠오쿠에 인테룹타.",
+      "korean": "그러나 산간 지역의 일부 마을은 전기마저 끊긴 채 여전히 바깥세상과 고립되어 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Officium meteorologicum praedicit frigus acre usque ad finem hebdomadis manere, noctu ad quindecim gradus infra nihil.",
+      "pron": "오피키움 메테오롤로기쿰 프라에디키트 프리구스 아크레 우스쿠에 아드 피넴 헤브도마디스 마네레, 녹투 아드 퀸데킴 그라두스 인프라 니힐.",
+      "korean": "기상청은 혹독한 추위가 주말까지 이어지고, 밤에는 영하 15도까지 내려갈 것이라고 예보했다."
+     },
+     {
+      "foreign": "Periti monent periculum labis nivalis in montibus nunc maximum esse.",
+      "pron": "페리티 모넨트 페리쿨룸 라비스 니발리스 인 몬티부스 눙크 막시뭄 에세.",
+      "korean": "전문가들은 지금 산악 지역의 눈사태 위험이 매우 높다고 경고한다."
+     },
+     {
+      "foreign": "Quam ob rem omnes rogantur ne his diebus ascensiones montanas aut itinera per saltus suscipiant.",
+      "pron": "쿠암 오브 렘 옴네스 로간투르 네 히스 디에부스 아스켄시오네스 몬타나스 아우트 이티네라 페르 살투스 수스키피안트.",
+      "korean": "이에 따라 당분간 등산이나 산길 여행을 삼가 달라는 요청이 모두에게 내려졌다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "nix",
+     "pron": "닉스",
+     "korean": "눈",
+     "example": {
+      "foreign": "Hieme multa nix in montibus iacet.",
+      "pron": "히에메 물타 닉스 인 몬티부스 이아케트.",
+      "korean": "겨울에는 산에 눈이 많이 쌓여 있다."
+     }
+    },
+    {
+     "word": "vallibus",
+     "pron": "발리부스",
+     "korean": "계곡들 (vallis의 탈격 복수)",
+     "example": {
+      "foreign": "In vallibus Alpium multa oppida parva sunt.",
+      "pron": "인 발리부스 알피움 물타 오피다 파르바 순트.",
+      "korean": "알프스의 계곡들에는 작은 마을이 많다."
+     }
+    },
+    {
+     "word": "clausae sunt",
+     "pron": "클라우사에 순트",
+     "korean": "폐쇄되었다, 닫혔다 (완료 수동)",
+     "example": {
+      "foreign": "Propter tempestatem omnes scholae clausae sunt.",
+      "pron": "프롭테르 템페스타템 옴네스 스콜라에 클라우사에 순트.",
+      "korean": "폭풍 때문에 모든 학교가 문을 닫았다."
+     }
+    },
+    {
+     "word": "ferrivia",
+     "pron": "페리비아",
+     "korean": "철도",
+     "example": {
+      "foreign": "Nova ferrivia duas urbes coniunget.",
+      "pron": "노바 페리비아 두아스 우르베스 코니웅게트.",
+      "korean": "새 철도가 두 도시를 연결할 것이다."
+     }
+    },
+    {
+     "word": "moras",
+     "pron": "모라스",
+     "korean": "지연, 지체 (mora의 대격 복수)",
+     "example": {
+      "foreign": "Tramen nostrum magnas moras habuit.",
+      "pron": "트라멘 노스트룸 마그나스 모라스 하부이트.",
+      "korean": "우리 열차가 크게 지연되었다."
+     }
+    },
+    {
+     "word": "statione",
+     "pron": "스타티오네",
+     "korean": "역 (statio의 탈격)",
+     "example": {
+      "foreign": "Amicum meum in statione exspectabam.",
+      "pron": "아미쿰 메움 인 스타티오네 엑스펙타밤.",
+      "korean": "나는 역에서 친구를 기다리고 있었다."
+     }
+    },
+    {
+     "word": "seclusa",
+     "pron": "세클루사",
+     "korean": "고립된, 차단된",
+     "example": {
+      "foreign": "Insula hieme a continenti seclusa est.",
+      "pron": "인술라 히에메 아 콘티넨티 세클루사 에스트.",
+      "korean": "그 섬은 겨울에 본토와 고립된다."
+     }
+    },
+    {
+     "word": "frigus",
+     "pron": "프리구스",
+     "korean": "추위",
+     "example": {
+      "foreign": "Hodie frigus acerrimum est.",
+      "pron": "호디에 프리구스 아케리뭄 에스트.",
+      "korean": "오늘은 추위가 아주 혹독하다."
+     }
+    },
+    {
+     "word": "infra nihil",
+     "pron": "인프라 니힐",
+     "korean": "영하 (영도 아래)",
+     "example": {
+      "foreign": "Heri noctu aer ad decem gradus infra nihil refrixit.",
+      "pron": "헤리 녹투 아에르 아드 데켐 그라두스 인프라 니힐 레프릭시트.",
+      "korean": "어젯밤 기온이 영하 10도까지 떨어졌다."
+     }
+    },
+    {
+     "word": "labis nivalis",
+     "pron": "라비스 니발리스",
+     "korean": "눈사태의 (labes nivalis의 속격)",
+     "example": {
+      "foreign": "Propter periculum labis nivalis via clausa est.",
+      "pron": "프롭테르 페리쿨룸 라비스 니발리스 비아 클라우사 에스트.",
+      "korean": "눈사태 위험 때문에 도로가 통제되었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "시내의 적설량은 어느 정도였는가?",
+     "options": [
+      "약 1미터",
+      "산간 마을의 절반 정도",
+      "약 2미터",
+      "거의 쌓이지 않았다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "시 당국이 취한 조치는?",
+     "options": [
+      "열차 운행을 전면 중단했다",
+      "관광객을 대피시켰다",
+      "전기를 차단했다",
+      "학교를 휴교하고 시민들에게 집에 머물라고 요청했다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "전문가들이 산행을 삼가라고 당부한 이유는?",
+     "options": [
+      "길이 너무 미끄러워서",
+      "산장이 문을 닫아서",
+      "눈사태 위험이 매우 높아서",
+      "구조대가 부족해서"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🤝",
+   "category": "국제 교류",
+   "anchor": "news_f",
+   "title": "Aquileia et Seulum: discipuli Coreani inter ruinas Romanas Latine discunt",
+   "titlePron": "아퀼레이아 에트 세울룸: 디스키풀리 코레아니 인테르 루이나스 로마나스 라티네 디스쿤트",
+   "korean": "아퀼레이아와 서울: 한국 학생들, 로마 유적 속에서 라틴어를 배우다",
+   "summary": "서울의 한 고등학교 학생 30명이 교류 프로그램으로 아퀼레이아를 찾아 2주 동안 라틴어를 배우고 발굴 작업을 체험하고 있다. 내년 봄에는 아퀼레이아 학생 20명이 서울을 방문해 한국의 언어와 문화를 배울 예정이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Triginta discipuli lycei Seulensis hac hebdomade Aquileiam advenerunt, ut duas hebdomades linguam Latinam in ipsis ruinis Romanis discerent.",
+      "pron": "트리긴타 디스키풀리 리케이 세울렌시스 하크 헤브도마데 아퀼레이암 아드베네룬트, 우트 두아스 헤브도마데스 링구암 라티남 인 입시스 루이니스 로마니스 디스케렌트.",
+      "korean": "서울의 한 고등학교 학생 30명이 2주 동안 로마 유적 한가운데서 라틴어를 배우기 위해 이번 주 아퀼레이아에 도착했다."
+     },
+     {
+      "foreign": "Commercium hoc scholasticum a duobus lyceis, altero Aquileiensi, altero Seulensi, ante tres annos institutum est.",
+      "pron": "콤메르키움 호크 스콜라스티쿰 아 두오부스 리케이스, 알테로 아퀼레이엔시, 알테로 세울렌시, 안테 트레스 안노스 인스티투툼 에스트.",
+      "korean": "이 학교 교류는 3년 전 아퀼레이아와 서울의 두 고등학교가 함께 시작했다."
+     },
+     {
+      "foreign": "Magistra Latinitatis Seulensis, Kim Sora nomine, dixit discipulos suos iam diu hoc iter exspectavisse.",
+      "pron": "마기스트라 라티니타티스 세울렌시스, 킴 소라 노미네, 딕시트 디스키풀로스 수오스 이암 디우 호크 이테르 엑스펙타비세.",
+      "korean": "서울 측 라틴어 교사 김소라 씨는 학생들이 오래전부터 이 여행을 기다려 왔다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Mane discipuli in schola grammaticam et colloquia Latina exercent, post meridiem autem cum archaeologis in effossionibus laborant.",
+      "pron": "마네 디스키풀리 인 스콜라 그람마티캄 에트 콜로퀴아 라티나 엑세르켄트, 포스트 메리디엠 아우템 쿰 아르카에올로기스 인 에포시오니부스 라보란트.",
+      "korean": "학생들은 오전에 학교에서 라틴어 문법과 회화를 연습하고, 오후에는 고고학자들과 함께 발굴 현장에서 일한다."
+     },
+     {
+      "foreign": "Heri puella Coreana, terram diligenter purgans, parvum nummum aereum saeculi quarti invenit.",
+      "pron": "헤리 푸엘라 코레아나, 테람 딜리겐테르 푸르간스, 파르붐 눔뭄 아에레움 사에쿨리 쿠아르티 인베니트.",
+      "korean": "어제 한 한국 여학생이 흙을 조심스럽게 털어 내다가 4세기의 작은 동전을 발견했다."
+     },
+     {
+      "foreign": "Archaeologi affirmaverunt nummum imaginem imperatoris ferre et in museo urbis mox exhibitum iri.",
+      "pron": "아르카에올로기 아피르마베룬트 눔뭄 이마기넴 임페라토리스 페레 에트 인 무세오 우르비스 목스 엑스히비툼 이리.",
+      "korean": "고고학자들은 그 동전에 황제의 초상이 새겨져 있으며 곧 시립 박물관에 전시될 것이라고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Discipuli in familiis Aquileiensibus hospitio excipiuntur, ubi cotidie cibum Italicum cum hospitibus sumunt.",
+      "pron": "디스키풀리 인 파밀리이스 아퀼레이엔시부스 호스피티오 엑스키피운투르, 우비 코티디에 키붐 이탈리쿰 쿰 호스피티부스 수문트.",
+      "korean": "학생들은 아퀼레이아 가정에서 홈스테이를 하며, 매일 호스트 가족과 함께 이탈리아 음식을 먹는다."
+     },
+     {
+      "foreign": "Vicissim discipuli Coreani hospitibus suis cibos Coreanos parant et eos verba Coreana docent.",
+      "pron": "비키심 디스키풀리 코레아니 호스피티부스 수이스 키보스 코레아노스 파란트 에트 에오스 베르바 코레아나 도켄트.",
+      "korean": "그 대신 한국 학생들은 호스트 가족에게 한국 음식을 만들어 주고 한국어 단어를 가르친다."
+     },
+     {
+      "foreign": "Una mater hospita narravit filium suum sermonem Coreanum magis magisque amare coepisse.",
+      "pron": "우나 마테르 호스피타 나라비트 필리움 수움 세르모넴 코레아눔 마기스 마기스쿠에 아마레 코에피세.",
+      "korean": "한 호스트 어머니는 아들이 한국어를 점점 더 좋아하게 되었다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Proximo vere viginti discipuli Aquileienses Seulum proficiscentur, ut linguam et artes Coreae cognoscant.",
+      "pron": "프록시모 베레 비긴티 디스키풀리 아퀼레이엔세스 세울룸 프로피키스켄투르, 우트 링구암 에트 아르테스 코레아에 코그노스칸트.",
+      "korean": "내년 봄에는 아퀼레이아 학생 20명이 한국의 언어와 문화를 배우기 위해 서울로 떠난다."
+     },
+     {
+      "foreign": "Magistratus urbis Aquileiae sperant commercium hoc amicitiam inter duas urbes in dies firmiorem redditurum esse.",
+      "pron": "마기스트라투스 우르비스 아퀼레이아에 스페란트 콤메르키움 호크 아미키티암 인테르 두아스 우르베스 인 디에스 피르미오렘 레디투룸 에세.",
+      "korean": "아퀼레이아 시 당국은 이 교류가 두 도시의 우정을 날이 갈수록 더욱 굳건하게 해 주기를 기대한다."
+     },
+     {
+      "foreign": "Discipuli autem die ultimo carmen Latinum in foro antiquo cantare et ita hospitibus gratias agere constituerunt.",
+      "pron": "디스키풀리 아우템 디에 울티모 카르멘 라티눔 인 포로 안티쿠오 칸타레 에트 이타 호스피티부스 그라티아스 아게레 콘스티투에룬트.",
+      "korean": "한편 학생들은 마지막 날 옛 포룸에서 라틴어 노래를 불러 호스트 가족들에게 감사를 전하기로 했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "lycei",
+     "pron": "리케이",
+     "korean": "고등학교의 (lyceum의 속격)",
+     "example": {
+      "foreign": "Frater meus discipulus lycei est.",
+      "pron": "프라테르 메우스 디스키풀루스 리케이 에스트.",
+      "korean": "내 남동생은 고등학생이다."
+     }
+    },
+    {
+     "word": "ruinis",
+     "pron": "루이니스",
+     "korean": "유적, 폐허 (ruinae의 탈격 복수)",
+     "example": {
+      "foreign": "Multi peregrini in ruinis urbis antiquae ambulant.",
+      "pron": "물티 페레그리니 인 루이니스 우르비스 안티쿠아에 암불란트.",
+      "korean": "많은 외국인이 고대 도시의 유적 사이를 거닌다."
+     }
+    },
+    {
+     "word": "commercium",
+     "pron": "콤메르키움",
+     "korean": "교류",
+     "example": {
+      "foreign": "Inter duas scholas commercium utile est.",
+      "pron": "인테르 두아스 스콜라스 콤메르키움 우틸레 에스트.",
+      "korean": "두 학교 사이의 교류는 유익하다."
+     }
+    },
+    {
+     "word": "archaeologis",
+     "pron": "아르카에올로기스",
+     "korean": "고고학자들 (탈격·여격 복수)",
+     "example": {
+      "foreign": "Cum archaeologis per totam aestatem laboravi.",
+      "pron": "쿰 아르카에올로기스 페르 토탐 아에스타템 라보라비.",
+      "korean": "나는 여름 내내 고고학자들과 함께 일했다."
+     }
+    },
+    {
+     "word": "effossionibus",
+     "pron": "에포시오니부스",
+     "korean": "발굴 (현장) (effossio의 탈격 복수)",
+     "example": {
+      "foreign": "In effossionibus multa vasa antiqua inventa sunt.",
+      "pron": "인 에포시오니부스 물타 바사 안티쿠아 인벤타 순트.",
+      "korean": "발굴 현장에서 고대 그릇이 많이 발견되었다."
+     }
+    },
+    {
+     "word": "nummum aereum",
+     "pron": "눔뭄 아에레움",
+     "korean": "동전 (대격)",
+     "example": {
+      "foreign": "In via nummum aereum inveni.",
+      "pron": "인 비아 눔뭄 아에레움 인베니.",
+      "korean": "나는 길에서 동전 하나를 주웠다."
+     }
+    },
+    {
+     "word": "exhibitum iri",
+     "pron": "엑스히비툼 이리",
+     "korean": "전시될 것 (미래 수동 부정사)",
+     "example": {
+      "foreign": "Dicunt picturas novas mox exhibitum iri.",
+      "pron": "디쿤트 픽투라스 노바스 목스 엑스히비툼 이리.",
+      "korean": "새 그림들이 곧 전시될 것이라고 한다."
+     }
+    },
+    {
+     "word": "hospitio excipiuntur",
+     "pron": "호스피티오 엑스키피운투르",
+     "korean": "숙소를 제공받다, 손님으로 맞아들여지다",
+     "example": {
+      "foreign": "Peregrini in hac villa benigne hospitio excipiuntur.",
+      "pron": "페레그리니 인 하크 빌라 베니그네 호스피티오 엑스키피운투르.",
+      "korean": "이 집에서는 나그네들이 친절하게 손님으로 대접받는다."
+     }
+    },
+    {
+     "word": "magis magisque",
+     "pron": "마기스 마기스쿠에",
+     "korean": "점점 더",
+     "example": {
+      "foreign": "Urbs nostra magis magisque crescit.",
+      "pron": "우르브스 노스트라 마기스 마기스쿠에 크레스키트.",
+      "korean": "우리 도시는 점점 더 커지고 있다."
+     }
+    },
+    {
+     "word": "proficiscentur",
+     "pron": "프로피키스켄투르",
+     "korean": "떠날 것이다 (proficiscor의 미래 3인칭 복수)",
+     "example": {
+      "foreign": "Cras mane in Graeciam proficiscentur.",
+      "pron": "크라스 마네 인 그라에키암 프로피키스켄투르.",
+      "korean": "그들은 내일 아침 그리스로 떠날 것이다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "한국 학생들은 오후에 주로 무엇을 하는가?",
+     "options": [
+      "고고학자들과 발굴 현장에서 일한다",
+      "라틴어 문법을 공부한다",
+      "시내를 관광한다",
+      "한국 음식을 만든다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "한국 여학생이 발견한 것은?",
+     "options": [
+      "고대 그릇",
+      "대리석 조각상",
+      "4세기의 작은 동전",
+      "라틴어 비문"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "내년 봄에 예정된 일은?",
+     "options": [
+      "한국 학생들이 다시 아퀼레이아를 찾는다",
+      "아퀼레이아 학생 20명이 서울에 간다",
+      "두 학교가 교류를 중단한다",
+      "박물관이 서울에 동전을 빌려준다"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

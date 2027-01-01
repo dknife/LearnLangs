@@ -23,6 +23,9 @@ import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spoken_text import spoken  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 언어별 설정: foreign 필드, 화자별 음성, 말하기 속도(wpm)
@@ -51,6 +54,13 @@ LANG_CONFIG = {
         'field': 'french',
         'voices': {'A': {'voice': 'fr-FR-DeniseNeural', 'rate': '-10%', 'pitch': '+0Hz'},
                    'B': {'voice': 'fr-FR-HenriNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
+    # 라틴어: 라틴어 음성이 없어 이탈리아어 음성 + 철자 변환(spoken_text.py)으로 고전 발음에 가깝게 읽음
+    'la': {
+        'field': 'latin',
+        'voices': {'A': {'voice': 'it-IT-IsabellaNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'it-IT-DiegoNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
 }
@@ -85,7 +95,7 @@ def synth(voice, rate, text, out):
     import edge_tts
     for attempt in range(4):
         try:
-            asyncio.run(edge_tts.Communicate(text, voice['voice'], rate=voice['rate'], pitch=voice['pitch']).save(out))
+            asyncio.run(edge_tts.Communicate(spoken(voice['voice'], text), voice['voice'], rate=voice['rate'], pitch=voice['pitch']).save(out))
             if os.path.getsize(out) > 0:
                 return
         except Exception:

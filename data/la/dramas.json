@@ -1,0 +1,4862 @@
+{
+ "title": "드라마 대본 읽기",
+ "description": "현대 로마와 고대 로마를 배경으로 한 오리지널 미니 드라마 5편의 대본을 읽고 해석해요. 배역마다 다른 목소리로 듣고, 자막 재생으로 이어서 볼 수도 있어요.",
+ "series": [
+  {
+   "id": "roma",
+   "title": "Salve, Roma!",
+   "pron": "살베, 로마!",
+   "korean": "안녕, 로마!",
+   "genre": "일상",
+   "icon": "🏛️",
+   "description": "한국 대학생 민준이 여름 동안 로마의 라틴어 생활 학교에서 지내며 라틴어로만 생활한다. 기숙사, 카페, 시장, 콜로세움을 오가며 친구를 사귀고 작은 설렘도 만난다.",
+   "characters": [
+    {
+     "id": "rm_minius",
+     "name": "Minius",
+     "pron": "미니우스",
+     "korean": "미니우스(민준)",
+     "desc": "여름 방학에 로마의 라틴어 생활 학교로 온 한국 대학생",
+     "icon": "🧑‍🎓",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rm_iulia",
+     "name": "Iulia",
+     "pron": "이울리아",
+     "korean": "율리아",
+     "desc": "피렌체에서 온 차분하고 다정한 같은 반 친구",
+     "icon": "👩‍🎓",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rm_aurelius",
+     "name": "Aurelius",
+     "pron": "아우렐리우스",
+     "korean": "아우렐리우스 선생님",
+     "desc": "'라틴어로만 말하기' 규칙을 지키는 너그러운 노선생",
+     "icon": "👨‍🏫",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-20%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "rm_lucas",
+     "name": "Lucas",
+     "pron": "루카스",
+     "korean": "루카스",
+     "desc": "브라질에서 온 장난기 많은 룸메이트",
+     "icon": "🧑",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+5%",
+      "pitch": "+8Hz"
+     }
+    },
+    {
+     "id": "rm_sophia",
+     "name": "Sophia",
+     "pron": "소피아",
+     "korean": "소피아",
+     "desc": "아테네에서 온 활발한 같은 반 친구",
+     "icon": "👧",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+5%",
+      "pitch": "+8Hz"
+     }
+    },
+    {
+     "id": "rm_flavia",
+     "name": "Flavia",
+     "pron": "플라비아",
+     "korean": "플라비아",
+     "desc": "학교 근처 카페 겸 식당을 운영하는 인심 좋은 주인",
+     "icon": "👩‍🍳",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-20%",
+      "pitch": "-6Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🧳",
+     "title": "Pars I: Adventus",
+     "titlePron": "파르스 프리마: 아드벤투스",
+     "korean": "제1화 도착",
+     "summary": "로마의 라틴어 생활 학교에 도착한 민준(미니우스). 아우렐리우스 선생님에게서 '라틴어로만 말하기' 규칙을 듣고, 브라질에서 온 룸메이트 루카스를 만난다.",
+     "lines": [
+      {
+       "direction": "7월 초, 로마의 한 골목. 여행 가방을 끌고 온 민준이 '라틴어 생활 학교' 기숙사 문 앞에 선다."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Salve! Nomen mihi est Minius. Ex Corea veni ut Latine loquar.",
+       "pron": "살베! 노멘 미히 에스트 미니우스. 엑스 코레아 베니 우트 라티네 로쿠아르.",
+       "korean": "안녕하세요! 제 이름은 미니우스예요. 라틴어로 말하려고 한국에서 왔어요."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Salve, Mini! Ego sum Aurelius, magister tuus. Bene venisti Romam!",
+       "pron": "살베, 미니! 에고 숨 아우렐리우스, 마기스테르 투우스. 베네 베니스티 로맘!",
+       "korean": "반가워요, 미니우스! 나는 아우렐리우스, 자네 선생이라네. 로마에 잘 왔네!"
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Hic una lex est: omnibus Latine loquendum est, etiam in cubiculo.",
+       "pron": "힉 우나 렉스 에스트: 옴니부스 라티네 로쿠엔둠 에스트, 에티암 인 쿠비쿨로.",
+       "korean": "여기엔 규칙이 하나뿐이네. 모두 라틴어로 말해야 해. 방 안에서도 말이지."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Etiam in cubiculo? Quamquam diu studui, adhuc timeo.",
+       "pron": "에티암 인 쿠비쿨로? 쿠암쿠암 디우 스투두이, 아드훅 티메오.",
+       "korean": "방 안에서도요? 오래 공부하긴 했지만 아직 겁나요."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Noli timere. Si erraveris, nemo ridebit. Ecce socius tuus!",
+       "pron": "놀리 티메레. 시 에라베리스, 네모 리데비트. 에케 소키우스 투우스!",
+       "korean": "겁내지 말게. 틀려도 아무도 웃지 않아. 자, 자네 룸메이트가 왔군!"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Salve, Mini! Ego sum Lucas, ex Brasilia. Iam duos menses Romae habito.",
+       "pron": "살베, 미니! 에고 숨 루카스, 엑스 브라실리아. 이암 두오스 멘세스 로마에 하비토.",
+       "korean": "안녕, 미니! 난 루카스, 브라질에서 왔어. 로마에 산 지 벌써 두 달 됐어."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Duos menses? Ergo bene Latine loqui potes!",
+       "pron": "두오스 멘세스? 에르고 베네 라티네 로쿠이 포테스!",
+       "korean": "두 달이나? 그럼 라틴어 잘하겠네!"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Paulum. Sed magis magisque amo hanc linguam. Veni, cubiculum tibi monstrabo.",
+       "pron": "파울룸. 세드 마기스 마기스쿠에 아모 한크 링구암. 베니, 쿠비쿨룸 티비 몬스트라보.",
+       "korean": "조금. 그래도 이 언어가 점점 더 좋아져. 와, 방 보여 줄게."
+      },
+      {
+       "direction": "작은 2인실. 창밖으로 주황빛 지붕들이 보인다. 민준은 침대에 털썩 앉는다."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Quam pulchrum est! Sed valde fessus sum; dormire volo.",
+       "pron": "쿠암 풀크룸 에스트! 세드 발데 페수스 숨; 도르미레 볼로.",
+       "korean": "정말 멋지다! 그런데 너무 피곤해. 자고 싶어."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Nondum! Primum debemus cenare. Fame pereo!",
+       "pron": "논둠! 프리뭄 데베무스 케나레. 파메 페레오!",
+       "korean": "아직 안 돼! 먼저 저녁을 먹어야지. 배고파 죽겠어!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Recte dicis. Ubi cenare possumus?",
+       "pron": "렉테 디키스. 우비 케나레 포수무스?",
+       "korean": "맞는 말이야. 어디서 먹을 수 있어?"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Prope est taberna Flaviae. Puto eam optimam esse totius urbis.",
+       "pron": "프로페 에스트 타베르나 플라비아에. 푸토 에암 옵티맘 에세 토티우스 우르비스.",
+       "korean": "근처에 플라비아네 가게가 있어. 내 생각엔 온 도시에서 제일 좋은 곳이야."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Age, eamus! Spero me hic multos amicos inventurum esse.",
+       "pron": "아게, 에아무스! 스페로 메 힉 물토스 아미코스 인벤투룸 에세.",
+       "korean": "좋아, 가자! 여기서 친구를 많이 사귀면 좋겠다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Bene venisti Romam!",
+       "pron": "베네 베니스티 로맘!",
+       "korean": "로마에 잘 왔어요!",
+       "note": "환영 인사. venisti는 venio(오다)의 완료 2인칭 단수. 도시 이름은 전치사 없이 대격(Romam)만으로 '~로'를 나타낸다."
+      },
+      {
+       "foreign": "omnibus Latine loquendum est",
+       "pron": "옴니부스 라티네 로쿠엔둠 에스트",
+       "korean": "모두 라틴어로 말해야 한다",
+       "note": "동형사(gerundivum) + est의 비인칭 당위 표현. 의무를 지는 사람은 여격(omnibus 모두에게)으로 쓴다."
+      },
+      {
+       "foreign": "Iam duos menses Romae habito.",
+       "pron": "이암 두오스 멘세스 로마에 하비토.",
+       "korean": "로마에 산 지 벌써 두 달 됐어요.",
+       "note": "Iam + 기간(대격 duos menses) + 현재형으로 '~한 지 ~ 되었다'. Romae는 '로마에서'를 뜻하는 처소격."
+      },
+      {
+       "foreign": "magis magisque amo hanc linguam",
+       "pron": "마기스 마기스쿠에 아모 한크 링구암",
+       "korean": "이 언어가 점점 더 좋아진다",
+       "note": "magis magisque는 '점점 더'. hanc linguam은 hic(이)의 여성 대격 + lingua의 대격."
+      },
+      {
+       "foreign": "Spero me hic multos amicos inventurum esse.",
+       "pron": "스페로 메 힉 물토스 아미코스 인벤투룸 에세.",
+       "korean": "여기서 친구를 많이 사귀길 바라요.",
+       "note": "Spero + 대격(me) + 미래 부정사(inventurum esse). 주어가 자기 자신이어도 me를 꼭 쓴다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "이 학교의 규칙은 무엇인가요?",
+       "options": [
+        "기숙사에서만 이탈리아어를 쓴다",
+        "어디서든 모두 라틴어로만 말한다",
+        "수업 시간에만 라틴어를 쓴다",
+        "밤에는 말하지 않는다"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "루카스는 로마에 산 지 얼마나 되었나요?",
+       "options": [
+        "두 달",
+        "두 해",
+        "두 주",
+        "사흘"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "두 사람은 저녁을 먹으러 어디로 가기로 하나요?",
+       "options": [
+        "학교 식당",
+        "시장",
+        "플라비아의 가게",
+        "콜로세움 근처 식당"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "📚",
+     "title": "Pars II: In schola",
+     "titlePron": "파르스 세쿤다: 인 스콜라",
+     "korean": "제2화 첫 수업",
+     "summary": "첫 수업에서 자기소개를 하는 학생들. 민준은 피렌체에서 온 율리아에게 마음이 쓰이고, 눈치 빠른 루카스와 소피아가 카페 약속을 꾸민다.",
+     "lines": [
+      {
+       "direction": "다음 날 아침, 학교 교실. 열 명 남짓한 학생들이 둥글게 앉아 있다."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Salvete, discipuli! Hodie quisque de se pauca dicere debet.",
+       "pron": "살베테, 디스키풀리! 호디에 퀴스쿠에 데 세 파우카 디케레 데베트.",
+       "korean": "학생 여러분, 안녕하세요! 오늘은 각자 자기에 대해 몇 마디씩 해야 해요."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Ego incipiam! Sophia sum, ex Athenis. Graece et Latine loqui possum.",
+       "pron": "에고 인키피암! 소피아 숨, 엑스 아테니스. 그라에케 에트 라티네 로쿠이 포숨.",
+       "korean": "제가 먼저 할게요! 저는 소피아, 아테네에서 왔어요. 그리스어와 라틴어를 할 수 있어요."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Ego sum Iulia, Florentina. Quamquam in Italia habito, numquam Romae fui.",
+       "pron": "에고 숨 이울리아, 플로렌티나. 쿠암쿠암 인 이탈리아 하비토, 눔쿠암 로마에 푸이.",
+       "korean": "저는 율리아, 피렌체 사람이에요. 이탈리아에 살지만 로마에는 한 번도 와 본 적이 없어요."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Et tu, Mini? Dic nobis cur linguae Latinae studeas.",
+       "pron": "에트 투, 미니? 딕 노비스 쿠르 링구아에 라티나에 스투데아스.",
+       "korean": "미니우스는요? 왜 라틴어를 공부하는지 말해 주세요."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "In Corea historiam Romanam didici. Volo antiquos libros ipse legere.",
+       "pron": "인 코레아 히스토리암 로마남 디디키. 볼로 안티쿠오스 리브로스 입세 레게레.",
+       "korean": "한국에서 로마 역사를 배웠어요. 옛 책들을 직접 읽고 싶어요."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Corea? Puto te primum Coreanum esse quem video!",
+       "pron": "코레아? 푸토 테 프리뭄 코레아눔 에세 쿠엠 비데오!",
+       "korean": "한국이요? 제가 처음 보는 한국 사람인 것 같아요!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Fortasse... Et tu prima Florentina es quam ego video.",
+       "pron": "포르타세... 에트 투 프리마 플로렌티나 에스 쿠암 에고 비데오.",
+       "korean": "아마도요... 그리고 당신도 제가 처음 보는 피렌체 사람이에요."
+      },
+      {
+       "direction": "수업이 끝난 쉬는 시간. 루카스가 민준의 옆구리를 쿡 찌르며 웃는다."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Mini, cur rubes? Iuliam spectabas, nonne?",
+       "pron": "미니, 쿠르 루베스? 이울리암 스펙타바스, 노네?",
+       "korean": "미니, 왜 얼굴이 빨개? 율리아 쳐다보고 있었지, 그렇지?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Minime! Solum... eius pronuntiatio mihi placet.",
+       "pron": "미니메! 솔룸... 에이우스 프로눈티아티오 미히 플라케트.",
+       "korean": "절대 아니야! 그냥... 그 애 발음이 마음에 들 뿐이야."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Certe, certe. Si vis, cras eam ad tabernam invitare possumus.",
+       "pron": "케르테, 케르테. 시 비스, 크라스 에암 아드 타베르남 인비타레 포수무스.",
+       "korean": "그래, 그래. 원하면 내일 그 애를 카페에 초대할 수 있어."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Bene! Sed tu loqui debes; ego nimis timidus sum.",
+       "pron": "베네! 세드 투 로쿠이 데베스; 에고 니미스 티미두스 숨.",
+       "korean": "좋아! 근데 네가 말해야 돼. 난 너무 소심하거든."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Audivi omnia! Ego quoque veniam. Cafeum amo!",
+       "pron": "아우디비 옴니아! 에고 쿠오쿠에 베니암. 카페움 아모!",
+       "korean": "다 들었어! 나도 갈래. 난 커피 좋아하거든!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Graece et Latine loqui possum.",
+       "pron": "그라에케 에트 라티네 로쿠이 포숨.",
+       "korean": "그리스어와 라틴어를 할 수 있어요.",
+       "note": "Possum + 부정사로 '~할 수 있다'. loqui는 이태동사 loquor(말하다)의 부정사. Graece/Latine는 '그리스어로/라틴어로'라는 부사."
+      },
+      {
+       "foreign": "Quamquam in Italia habito, numquam Romae fui.",
+       "pron": "쿠암쿠암 인 이탈리아 하비토, 눔쿠암 로마에 푸이.",
+       "korean": "이탈리아에 살지만 로마에는 가 본 적이 없어요.",
+       "note": "Quamquam + 직설법으로 '비록 ~지만'. fui는 sum의 완료형으로 '~에 있었던 적이 있다'."
+      },
+      {
+       "foreign": "Volo antiquos libros ipse legere.",
+       "pron": "볼로 안티쿠오스 리브로스 입세 레게레.",
+       "korean": "옛 책들을 직접 읽고 싶어요.",
+       "note": "Volo + 부정사로 '~하고 싶다'. ipse는 '내가 직접'이라는 강조."
+      },
+      {
+       "foreign": "Puto te primum Coreanum esse quem video!",
+       "pron": "푸토 테 프리뭄 코레아눔 에세 쿠엠 비데오!",
+       "korean": "내가 처음 보는 한국 사람인 것 같아요!",
+       "note": "Puto + 대격(te) + 부정사(esse)로 '내 생각엔 ~인 것 같다'. 보어 primum Coreanum도 대격으로 맞춘다."
+      },
+      {
+       "foreign": "Si vis, cras eam ad tabernam invitare possumus.",
+       "pron": "시 비스, 크라스 에암 아드 타베르남 인비타레 포수무스.",
+       "korean": "원하면 내일 그 애를 카페에 초대할 수 있어.",
+       "note": "Si vis는 '원한다면'이라는 관용 표현(vis는 volo의 2인칭 단수). ad + 대격은 '~로'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "소피아는 어디에서 왔나요?",
+       "options": [
+        "피렌체",
+        "브라질",
+        "아테네",
+        "한국"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "민준이 라틴어를 공부하는 이유는 무엇인가요?",
+       "options": [
+        "옛 책을 직접 읽고 싶어서",
+        "로마에서 일하고 싶어서",
+        "율리아를 만나려고",
+        "부모님이 권해서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "쉬는 시간에 루카스가 제안한 것은 무엇인가요?",
+       "options": [
+        "함께 도서관에 가자",
+        "율리아를 내일 카페에 초대하자",
+        "선생님께 질문하자",
+        "소피아에게 비밀로 하자"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "☕",
+     "title": "Pars III: In taberna Flaviae",
+     "titlePron": "파르스 테르티아: 인 타베르나 플라비아에",
+     "korean": "제3화 플라비아의 가게에서",
+     "summary": "아침의 플라비아 가게에서 라틴어로 커피를 주문하는 민준과 루카스. 율리아와 소피아가 합류하고, 루카스의 폭로에 민준은 진땀을 흘린다.",
+     "lines": [
+      {
+       "direction": "학교 근처 작은 카페 겸 식당 '플라비아의 가게'. 아침 햇살 속에 커피 향이 가득하다."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Salvete, iuvenes! Quid vobis ministrare possum?",
+       "pron": "살베테, 이우베네스! 퀴드 보비스 미니스트라레 포숨?",
+       "korean": "어서 와요, 젊은이들! 뭘 가져다줄까요?"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Salve, Flavia! Mihi cafeum nigrum, quaeso, et crustulum.",
+       "pron": "살베, 플라비아! 미히 카페움 니그룸, 쿠아에소, 에트 크루스툴룸.",
+       "korean": "안녕하세요, 플라비아! 저는 블랙커피하고 과자 하나 주세요."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Ego cafeum cum lacte spumoso volo.",
+       "pron": "에고 카페움 쿰 락테 스푸모소 볼로.",
+       "korean": "저는 거품 우유를 넣은 커피를 원해요."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Latine optime loqueris! Quamdiu Romae es?",
+       "pron": "라티네 옵티메 로쿠에리스! 쿠암디우 로마에 에스?",
+       "korean": "라틴어를 아주 잘하네요! 로마에 온 지 얼마나 됐어요?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Iam tres dies hic sum, sed Latine loqui magis magisque amo.",
+       "pron": "이암 트레스 디에스 힉 숨, 세드 라티네 로쿠이 마기스 마기스쿠에 아모.",
+       "korean": "여기 온 지 사흘 됐어요. 그런데 라틴어로 말하는 게 점점 더 좋아요."
+      },
+      {
+       "direction": "문이 열리고 율리아와 소피아가 들어온다. 민준이 순간 얼어붙는다."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Ecce nos! Lucas dixit vos hic esse.",
+       "pron": "에케 노스! 루카스 딕시트 보스 힉 에세.",
+       "korean": "우리 왔어! 루카스가 너희가 여기 있다고 했거든."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Salve, Mini. Licetne mihi hic sedere?",
+       "pron": "살베, 미니. 리케트네 미히 힉 세데레?",
+       "korean": "안녕, 미니. 여기 앉아도 돼?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Certe, certe! Sede, quaeso. Quid bibere vis?",
+       "pron": "케르테, 케르테! 세데, 쿠아에소. 퀴드 비베레 비스?",
+       "korean": "무, 물론이지! 앉아. 뭐 마시고 싶어?"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Nihil calidum; aestus est. Si habes, Flavia, sucum aurantiorum volo.",
+       "pron": "니힐 칼리둠; 아에스투스 에스트. 시 하베스, 플라비아, 수쿰 아우란티오룸 볼로.",
+       "korean": "뜨거운 건 싫어, 너무 더워. 플라비아, 있으면 오렌지 주스 주세요."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Habeo, cara. Statim tibi afferam.",
+       "pron": "하베오, 카라. 스타팀 티비 아페람.",
+       "korean": "있지요, 아가씨. 금방 가져다줄게요."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Iulia, Minius dicit tuam pronuntiationem sibi placere!",
+       "pron": "이울리아, 미니우스 디키트 투암 프로눈티아티오넴 시비 플라케레!",
+       "korean": "율리아, 미니우스가 네 발음이 마음에 든대!"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Vere? Gratias, Mini. Spero nos amicos bonos futuros esse.",
+       "pron": "베레? 그라티아스, 미니. 스페로 노스 아미코스 보노스 푸투로스 에세.",
+       "korean": "정말? 고마워, 미니. 우리 좋은 친구가 되면 좋겠다."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Et ego idem spero... Luca, postea tecum loqui debeo!",
+       "pron": "에트 에고 이뎀 스페로... 루카, 포스테아 테쿰 로쿠이 데베오!",
+       "korean": "나도 그러길 바라... 루카스, 너 이따가 나랑 얘기 좀 해!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Quid vobis ministrare possum?",
+       "pron": "퀴드 보비스 미니스트라레 포숨?",
+       "korean": "무엇을 가져다드릴까요?",
+       "note": "가게에서 손님을 맞는 표현. vobis는 '너희에게'(여격 복수), possum + 부정사로 '~할 수 있다'."
+      },
+      {
+       "foreign": "Ego cafeum cum lacte spumoso volo.",
+       "pron": "에고 카페움 쿰 락테 스푸모소 볼로.",
+       "korean": "저는 거품 우유를 넣은 커피를 원해요.",
+       "note": "주문할 때 쓰는 Volo + 대격. cum + 탈격(lacte spumoso)은 '~와 함께, ~을 넣은'."
+      },
+      {
+       "foreign": "Licetne mihi hic sedere?",
+       "pron": "리케트네 미히 힉 세데레?",
+       "korean": "여기 앉아도 될까요?",
+       "note": "licet + 여격(mihi) + 부정사는 '~해도 된다'. -ne는 의문을 나타내는 접미사."
+      },
+      {
+       "foreign": "Si habes, Flavia, sucum aurantiorum volo.",
+       "pron": "시 하베스, 플라비아, 수쿰 아우란티오룸 볼로.",
+       "korean": "플라비아, 있으면 오렌지 주스 주세요.",
+       "note": "Si + 직설법 현재로 '만약 ~하면'. aurantiorum은 aurantium(오렌지)의 속격 복수로 '오렌지들의 즙'."
+      },
+      {
+       "foreign": "Spero nos amicos bonos futuros esse.",
+       "pron": "스페로 노스 아미코스 보노스 푸투로스 에세.",
+       "korean": "우리가 좋은 친구가 되길 바라요.",
+       "note": "Spero + 대격(nos) + 미래 부정사(futuros esse). futuros는 주어 nos에 맞춰 남성 대격 복수."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 무엇을 주문했나요?",
+       "options": [
+        "블랙커피와 과자",
+        "오렌지 주스",
+        "거품 우유를 넣은 커피",
+        "차가운 물"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "율리아가 뜨거운 음료를 원하지 않은 이유는?",
+       "options": [
+        "날씨가 더워서",
+        "커피를 싫어해서",
+        "돈이 없어서",
+        "배가 불러서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "루카스가 율리아에게 한 말은 무엇인가요?",
+       "options": [
+        "민준이 곧 한국으로 돌아간다",
+        "민준이 율리아의 발음을 좋아한다",
+        "민준이 커피를 산다",
+        "민준이 라틴어를 못한다"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🍎",
+     "title": "Pars IV: In foro",
+     "titlePron": "파르스 쿠아르타: 인 포로",
+     "korean": "제4화 시장에서",
+     "summary": "라틴어로만 장보기 과제를 받은 민준과 율리아. 라틴어를 모르는 상인 앞에서 쩔쩔매는데, 마침 장을 보던 플라비아가 통역을 맡아 준다.",
+     "lines": [
+      {
+       "direction": "오후 수업 과제: 짝을 지어 시장에서 라틴어로만 장을 봐 올 것. 민준은 율리아와 짝이 되었다."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Hodie ad forum ibitis ut cibum ematis. Nemini Italice loquendum est!",
+       "pron": "호디에 아드 포룸 이비티스 우트 키붐 에마티스. 네미니 이탈리케 로쿠엔둠 에스트!",
+       "korean": "오늘은 음식을 사러 시장에 갈 거예요. 아무도 이탈리아어로 말하면 안 돼요!"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Quamquam mercatores Latine non intellegunt, nos conari debemus.",
+       "pron": "쿠암쿠암 메르카토레스 라티네 논 인텔레군트, 노스 코나리 데베무스.",
+       "korean": "상인들은 라틴어를 못 알아듣지만, 우리는 해 봐야 해."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Recte. Quid nobis emendum est?",
+       "pron": "렉테. 퀴드 노비스 에멘둠 에스트?",
+       "korean": "맞아. 우리 뭘 사야 하지?"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Poma, caseum, panem et olivas. Cena nostra hodie vespere erit.",
+       "pron": "포마, 카세움, 파넴 에트 올리바스. 케나 노스트라 호디에 베스페레 에리트.",
+       "korean": "과일, 치즈, 빵, 올리브. 그게 오늘 저녁 우리 식사야."
+      },
+      {
+       "direction": "시장의 과일 가판대 앞. 주인이 빠른 이탈리아어로 말하자 두 사람이 당황하는데, 마침 장을 보던 플라비아가 다가온다."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Mini! Iulia! Quid hic facitis? Vos iuvare possum.",
+       "pron": "미니! 이울리아! 퀴드 힉 파키티스? 보스 이우바레 포숨.",
+       "korean": "미니! 율리아! 여기서 뭐 해요? 내가 도와줄 수 있어요."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Flavia! Poma emere volumus, sed mercator nos non intellegit.",
+       "pron": "플라비아! 포마 에메레 볼루무스, 세드 메르카토르 노스 논 인텔레기트.",
+       "korean": "플라비아! 과일을 사고 싶은데 상인이 우리 말을 못 알아들어요."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Dicite mihi Latine; ego ei Italice reddam. Quot poma vultis?",
+       "pron": "디키테 미히 라티네; 에고 에이 이탈리케 레담. 쿠오트 포마 불티스?",
+       "korean": "나한테 라틴어로 말해요. 내가 이탈리아어로 전해 줄게요. 과일 몇 개 원해요?"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Sex poma et duas libras casei, quaeso. Quanti constant?",
+       "pron": "섹스 포마 에트 두아스 리브라스 카세이, 쿠아에소. 쿠안티 콘스탄트?",
+       "korean": "과일 여섯 개하고 치즈 두 근 주세요. 얼마예요?"
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Omnia simul decem nummis constant. Non carum est.",
+       "pron": "옴니아 시물 데켐 누미스 콘스탄트. 논 카룸 에스트.",
+       "korean": "전부 합쳐서 10유로래요. 비싸지 않네요."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Ecce decem nummi. Gratias tibi ago, Flavia!",
+       "pron": "에케 데켐 누미. 그라티아스 티비 아고, 플라비아!",
+       "korean": "여기 10유로요. 고마워요, 플라비아!"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Mini, puto nos bene laboravisse. Magister nos laudabit!",
+       "pron": "미니, 푸토 노스 베네 라보라비세. 마기스테르 노스 라우다비트!",
+       "korean": "미니, 우리 잘 해낸 것 같아. 선생님이 칭찬하실 거야!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Spero. Sed sine Flavia nihil emere potuissemus.",
+       "pron": "스페로. 세드 시네 플라비아 니힐 에메레 포투이세무스.",
+       "korean": "그러길 바라. 근데 플라비아가 없었으면 아무것도 못 샀을 거야."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "ut cibum ematis",
+       "pron": "우트 키붐 에마티스",
+       "korean": "음식을 사기 위해",
+       "note": "Ut + 접속법으로 목적 '~하기 위해'. ematis는 emo(사다)의 접속법 현재 2인칭 복수."
+      },
+      {
+       "foreign": "Quamquam mercatores Latine non intellegunt, nos conari debemus.",
+       "pron": "쿠암쿠암 메르카토레스 라티네 논 인텔레군트, 노스 코나리 데베무스.",
+       "korean": "상인들은 라틴어를 못 알아듣지만, 우리는 해 봐야 해.",
+       "note": "Quamquam(비록 ~지만) + Debeo + 부정사(~해야 한다). conari는 이태동사 conor(시도하다)의 부정사."
+      },
+      {
+       "foreign": "Quid nobis emendum est?",
+       "pron": "퀴드 노비스 에멘둠 에스트?",
+       "korean": "우리는 무엇을 사야 하나요?",
+       "note": "동형사 emendum + est로 '사야 할 것'. 행위자는 여격 nobis로 쓴다."
+      },
+      {
+       "foreign": "Quanti constant?",
+       "pron": "쿠안티 콘스탄트?",
+       "korean": "얼마예요?",
+       "note": "값을 묻는 표현. quanti는 값을 나타내는 속격, 물건이 하나면 Quanti constat?"
+      },
+      {
+       "foreign": "puto nos bene laboravisse",
+       "pron": "푸토 노스 베네 라보라비세",
+       "korean": "우리가 잘 해낸 것 같다",
+       "note": "Puto + 대격(nos) + 완료 부정사(laboravisse)로 '~했던 것 같다'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "오늘 과제의 규칙은 무엇인가요?",
+       "options": [
+        "이탈리아어로만 말한다",
+        "혼자 장을 본다",
+        "이탈리아어로 말하면 안 된다",
+        "돈을 쓰지 않는다"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "시장에서 두 사람을 도와준 사람은 누구인가요?",
+       "options": [
+        "아우렐리우스 선생님",
+        "플라비아",
+        "루카스",
+        "소피아"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "과일과 치즈는 모두 얼마였나요?",
+       "options": [
+        "10유로",
+        "6유로",
+        "2유로",
+        "20유로"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🏟️",
+     "title": "Pars V: In Colosseo",
+     "titlePron": "파르스 퀸타: 인 콜로세오",
+     "korean": "제5화 콜로세움에서",
+     "summary": "선생님과 함께 콜로세움을 찾은 학생들. 자유 시간에 율리아는 민준에게 라틴어를 가르쳐 주던 할아버지 이야기를 꺼낸다.",
+     "lines": [
+      {
+       "direction": "주말, 선생님과 학생들이 콜로세움 앞에 모였다. 거대한 돌벽 위로 여름 햇빛이 쏟아진다."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Ecce amphitheatrum Flavium, quod hodie Colosseum appellatur.",
+       "pron": "에케 암피테아트룸 플라비움, 쿠오드 호디에 콜로세움 아펠라투르.",
+       "korean": "이것이 플라비우스 원형경기장, 오늘날 콜로세움이라 불리는 곳이라네."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Quam magnum est! Cum hoc aedificium primum viderem, obstupui.",
+       "pron": "쿠암 마그눔 에스트! 쿰 혹 아에디피키움 프리뭄 비데렘, 옵스투푸이.",
+       "korean": "정말 크다! 이 건물을 처음 봤을 때 깜짝 놀랐어요."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Olim quinquaginta milia spectatorum hic sedere poterant.",
+       "pron": "올림 퀸쿠아긴타 밀리아 스펙타토룸 힉 세데레 포테란트.",
+       "korean": "옛날에는 관객 5만 명이 여기 앉을 수 있었다네."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Quinquaginta milia! Puto gladiatores valde timuisse.",
+       "pron": "퀸쿠아긴타 밀리아! 푸토 글라디아토레스 발데 티무이세.",
+       "korean": "5만 명이나요! 검투사들은 무척 무서웠을 것 같아요."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Certe. Cum in harenam intrarent, saepe de vita sua desperabant.",
+       "pron": "케르테. 쿰 인 하레남 인트라렌트, 사에페 데 비타 수아 데스페라반트.",
+       "korean": "물론이지. 경기장에 들어설 때 그들은 종종 목숨을 포기하곤 했지."
+      },
+      {
+       "direction": "설명이 끝나고 자유 시간. 율리아가 아치 그늘에 앉아 있는 민준 옆으로 온다."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Mini, cur tam tacitus es? Num aestus te vexat?",
+       "pron": "미니, 쿠르 탐 타키투스 에스? 눔 아에스투스 테 벡사트?",
+       "korean": "미니, 왜 그렇게 조용해? 설마 더위 먹은 거야?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Minime. Dum haec saxa tango, historiam ipsam tangere mihi videor.",
+       "pron": "미니메. 둠 하에크 삭사 탕고, 히스토리암 입삼 탕게레 미히 비데오르.",
+       "korean": "아니. 이 돌들을 만지고 있으면 역사 자체를 만지는 것 같아서."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Magis magisque intellego cur Latinam ames.",
+       "pron": "마기스 마기스쿠에 인텔레고 쿠르 라티남 아메스.",
+       "korean": "네가 왜 라틴어를 좋아하는지 점점 더 알 것 같아."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Et tu? Cur Latinam discere voluisti?",
+       "pron": "에트 투? 쿠르 라티남 디스케레 볼루이스티?",
+       "korean": "너는? 왜 라틴어를 배우고 싶었어?"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Avus meus me docebat, cum parva essem. Nunc eum valde desidero.",
+       "pron": "아부스 메우스 메 도케바트, 쿰 파르바 에셈. 눙크 에움 발데 데시데로.",
+       "korean": "어렸을 때 할아버지가 가르쳐 주셨어. 지금은 할아버지가 정말 그리워."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Heus, vos duo! Venite huc ut imaginem photographicam faciamus!",
+       "pron": "헤우스, 보스 두오! 베니테 훅 우트 이마기넴 포토그라피캄 파키아무스!",
+       "korean": "어이, 너희 둘! 사진 찍게 이리 와!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Venimus! Iulia, sta prope me... si vis.",
+       "pron": "베니무스! 이울리아, 스타 프로페 메... 시 비스.",
+       "korean": "가요! 율리아, 내 옆에 서... 괜찮으면."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Cum hoc aedificium primum viderem, obstupui.",
+       "pron": "쿰 혹 아에디피키움 프리뭄 비데렘, 옵스투푸이.",
+       "korean": "이 건물을 처음 봤을 때 깜짝 놀랐어요.",
+       "note": "Cum + 접속법 미완료(viderem)로 '~했을 때'(상황의 cum). 주절은 완료형 obstupui."
+      },
+      {
+       "foreign": "Puto gladiatores valde timuisse.",
+       "pron": "푸토 글라디아토레스 발데 티무이세.",
+       "korean": "검투사들은 무척 무서웠을 것 같아요.",
+       "note": "Puto + 대격(gladiatores) + 완료 부정사(timuisse)로 과거 일에 대한 추측."
+      },
+      {
+       "foreign": "Magis magisque intellego cur Latinam ames.",
+       "pron": "마기스 마기스쿠에 인텔레고 쿠르 라티남 아메스.",
+       "korean": "네가 왜 라틴어를 좋아하는지 점점 더 알겠어.",
+       "note": "magis magisque는 '점점 더'. cur 뒤 간접의문문이라 동사가 접속법(ames)."
+      },
+      {
+       "foreign": "Avus meus me docebat, cum parva essem.",
+       "pron": "아부스 메우스 메 도케바트, 쿰 파르바 에셈.",
+       "korean": "어렸을 때 할아버지가 가르쳐 주셨어.",
+       "note": "Cum + 접속법 미완료(essem)로 '~였을 때'. 주절의 미완료 docebat는 반복·지속된 과거 행동."
+      },
+      {
+       "foreign": "ut imaginem photographicam faciamus",
+       "pron": "우트 이마기넴 포토그라피캄 파키아무스",
+       "korean": "사진을 찍기 위해",
+       "note": "Ut + 접속법(faciamus)으로 목적. imago photographica는 현대 라틴어로 '사진'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "옛날 콜로세움에는 관객이 몇 명 앉을 수 있었나요?",
+       "options": [
+        "5천 명",
+        "5만 명",
+        "50만 명",
+        "500명"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준이 조용했던 이유는 무엇인가요?",
+       "options": [
+        "더위를 먹어서",
+        "율리아에게 화가 나서",
+        "돌을 만지며 역사를 느끼고 있어서",
+        "배가 고파서"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "율리아에게 라틴어를 처음 가르쳐 준 사람은?",
+       "options": [
+        "할아버지",
+        "아우렐리우스 선생님",
+        "어머니",
+        "학교 친구"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "icon": "🧭",
+     "title": "Pars VI: Erravi!",
+     "titlePron": "파르스 섹스타: 에라비!",
+     "korean": "제6화 길을 잃다",
+     "summary": "율리아의 생일 선물을 사러 혼자 나갔다가 길을 잃은 민준. 휴대전화 배터리까지 꺼져 막막한 순간, 근처에 사는 소피아를 우연히 만난다.",
+     "lines": [
+      {
+       "direction": "저녁 무렵, 민준은 혼자 선물을 사러 나갔다가 낯선 골목에 들어섰다. 휴대전화를 꺼내 루카스에게 전화를 건다."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Luca, audisne me? Erravi! Nescio ubi sim.",
+       "pron": "루카, 아우디스네 메? 에라비! 네스키오 우비 심.",
+       "korean": "루카스, 내 말 들려? 길을 잃었어! 여기가 어딘지 모르겠어."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Quid vides circum te? Si mihi dicis, te adiuvare possum.",
+       "pron": "퀴드 비데스 키르쿰 테? 시 미히 디키스, 테 아디우바레 포숨.",
+       "korean": "주변에 뭐가 보여? 말해 주면 도와줄 수 있어."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Fontem parvum video et ecclesiam veterem... sed telephonum meum moritur!",
+       "pron": "폰템 파르붐 비데오 에트 에클레시암 베테렘... 세드 텔레포눔 메움 모리투르!",
+       "korean": "작은 분수랑 오래된 성당이 보여... 그런데 휴대전화가 꺼지려고 해!"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Noli te movere! Debes manere ubi es, ne magis erres!",
+       "pron": "놀리 테 모베레! 데베스 마네레 우비 에스, 네 마기스 에레스!",
+       "korean": "움직이지 마! 더 헤매지 않게 지금 있는 곳에 있어야 해!"
+      },
+      {
+       "direction": "전화가 끊긴다. 해가 지고 골목에 가로등이 켜진다. 그때 익숙한 목소리가 들린다."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Mini? Tune es? Quid hic solus facis?",
+       "pron": "미니? 투네 에스? 퀴드 힉 솔루스 파키스?",
+       "korean": "미니? 너야? 여기서 혼자 뭐 해?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Sophia! Di te servent! Cum telephonum meum mortuum esset, nihil facere poteram.",
+       "pron": "소피아! 디 테 세르벤트! 쿰 텔레포눔 메움 모르투움 에세트, 니힐 파케레 포테람.",
+       "korean": "소피아! 살았다! 휴대전화가 꺼져서 아무것도 할 수가 없었어."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Ego prope hunc fontem habito. Sed cur in hanc partem urbis venisti?",
+       "pron": "에고 프로페 훙크 폰템 하비토. 세드 쿠르 인 한크 파르템 우르비스 베니스티?",
+       "korean": "나 이 분수 근처에 살아. 그런데 왜 이 동네까지 왔어?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Donum emere volebam. Cras enim dies natalis Iuliae est.",
+       "pron": "도눔 에메레 볼레밤. 크라스 에님 디에스 나탈리스 이울리아에 에스트.",
+       "korean": "선물을 사고 싶었어. 내일이 율리아 생일이거든."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Ah, scio! Quamquam tarde est, taberna librorum hic prope adhuc aperta est.",
+       "pron": "아, 스키오! 쿠암쿠암 타르데 에스트, 타베르나 리브로룸 힉 프로페 아드훅 아페르타 에스트.",
+       "korean": "아, 알아! 늦긴 했지만 이 근처 서점이 아직 열려 있어."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Liber Latinus! Puto eam librum veterem amaturam esse.",
+       "pron": "리베르 라티누스! 푸토 에암 리브룸 베테렘 아마투람 에세.",
+       "korean": "라틴어 책! 율리아는 오래된 책을 좋아할 것 같아."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Eamus ergo. Telephono meo Lucae statim scribam, ne sollicitus sit.",
+       "pron": "에아무스 에르고. 텔레포노 메오 루카에 스타팀 스크리밤, 네 솔리키투스 시트.",
+       "korean": "그럼 가자. 루카스가 걱정하지 않게 내 전화로 바로 문자 보낼게."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Gratias maximas, Sophia! Sine te hic pernoctare debuissem.",
+       "pron": "그라티아스 막시마스, 소피아! 시네 테 힉 페르녹타레 데부이셈.",
+       "korean": "정말 고마워, 소피아! 네가 없었으면 여기서 밤을 새워야 했을 거야."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Erravi! Nescio ubi sim.",
+       "pron": "에라비! 네스키오 우비 심.",
+       "korean": "길을 잃었어요! 여기가 어딘지 모르겠어요.",
+       "note": "erravi는 erro(헤매다)의 완료형. nescio 뒤 간접의문문이라 sum이 접속법 sim이 된다."
+      },
+      {
+       "foreign": "Si mihi dicis, te adiuvare possum.",
+       "pron": "시 미히 디키스, 테 아디우바레 포숨.",
+       "korean": "말해 주면 도와줄 수 있어.",
+       "note": "Si + 직설법 현재의 단순 조건문 + Possum + 부정사(~할 수 있다)."
+      },
+      {
+       "foreign": "ne magis erres",
+       "pron": "네 마기스 에레스",
+       "korean": "더 헤매지 않도록",
+       "note": "Ne + 접속법은 부정 목적 '~하지 않도록'. erres는 erro의 접속법 현재 2인칭 단수."
+      },
+      {
+       "foreign": "Cum telephonum meum mortuum esset, nihil facere poteram.",
+       "pron": "쿰 텔레포눔 메움 모르투움 에세트, 니힐 파케레 포테람.",
+       "korean": "휴대전화가 꺼져서 아무것도 할 수 없었어.",
+       "note": "Cum + 접속법 미완료(esset)로 이유 '~이므로'. telephonum mortuum은 '죽은(꺼진) 전화'."
+      },
+      {
+       "foreign": "Puto eam librum veterem amaturam esse.",
+       "pron": "푸토 에암 리브룸 베테렘 아마투람 에세.",
+       "korean": "그녀는 오래된 책을 좋아할 것 같아.",
+       "note": "Puto + 대격(eam) + 미래 부정사(amaturam esse). amaturam은 eam에 맞춘 여성 대격."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 왜 혼자 밖에 나갔나요?",
+       "options": [
+        "율리아의 생일 선물을 사려고",
+        "저녁을 먹으려고",
+        "콜로세움에 가려고",
+        "루카스를 찾으려고"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "민준이 길을 잃었을 때 주변에 보인 것은?",
+       "options": [
+        "큰 시장과 다리",
+        "작은 분수와 오래된 성당",
+        "학교와 카페",
+        "기차역"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "소피아가 알려 준 곳은 어디인가요?",
+       "options": [
+        "약국",
+        "경찰서",
+        "아직 열려 있는 서점",
+        "플라비아의 가게"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "icon": "🎂",
+     "title": "Pars VII: Dies natalis",
+     "titlePron": "파르스 셉티마: 디에스 나탈리스",
+     "korean": "제7화 생일",
+     "summary": "플라비아의 가게에서 율리아의 깜짝 생일 파티가 열린다. 민준은 떨리는 마음으로 오래된 라틴어 책을 선물한다.",
+     "lines": [
+      {
+       "direction": "다음 날 저녁, 플라비아의 가게. 불을 끈 채 친구들이 숨어서 율리아를 기다린다."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Tacete, iuvenes! Iulia mox veniet. Placenta parata est.",
+       "pron": "타케테, 이우베네스! 이울리아 목스 베니에트. 플라켄타 파라타 에스트.",
+       "korean": "쉿, 조용히들 해요! 율리아가 곧 올 거예요. 케이크는 준비됐어요."
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Mini, donum tuum habesne? Ne id oblitus sis!",
+       "pron": "미니, 도눔 투움 하베스네? 네 이드 오블리투스 시스!",
+       "korean": "미니, 선물 챙겼어? 잊어버리면 안 돼!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Habeo. Sed quid dicam? Volo aliquid pulchrum dicere.",
+       "pron": "하베오. 세드 퀴드 디캄? 볼로 알리퀴드 풀크룸 디케레.",
+       "korean": "챙겼어. 그런데 뭐라고 말하지? 뭔가 멋진 말을 하고 싶은데."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Simpliciter loquere, Mini. Verba ex corde optima sunt.",
+       "pron": "심플리키테르 로쿠에레, 미니. 베르바 엑스 코르데 옵티마 순트.",
+       "korean": "그냥 솔직하게 말하게, 미니우스. 마음에서 나온 말이 제일 좋은 법이야."
+      },
+      {
+       "direction": "문이 열리고 율리아가 들어온다. 불이 켜지고 모두가 외친다."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Felicem diem natalem, Iulia!",
+       "pron": "펠리켐 디엠 나탈렘, 이울리아!",
+       "korean": "생일 축하해, 율리아!"
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Di immortales! Quomodo sciebatis? Nemini dixeram!",
+       "pron": "디 이모르탈레스! 쿠오모도 스키에바티스? 네미니 딕세람!",
+       "korean": "세상에! 어떻게 알았어? 아무한테도 말 안 했는데!"
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Minius cognovit, et omnia paravimus ut te laetam faceremus.",
+       "pron": "미니우스 코그노비트, 에트 옴니아 파라비무스 우트 테 라에탐 파케레무스.",
+       "korean": "미니우스가 알아냈어. 그래서 널 기쁘게 해 주려고 우리가 전부 준비했지."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Nunc placenta edenda est! Sed primum candelae exstinguendae sunt.",
+       "pron": "눙크 플라켄타 에덴다 에스트! 세드 프리뭄 칸델라에 엑스스팅구엔다에 순트.",
+       "korean": "이제 케이크를 먹어야죠! 그 전에 촛불부터 꺼야 해요."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Optatum facere debeo... Factum est!",
+       "pron": "옵타툼 파케레 데베오... 팍툼 에스트!",
+       "korean": "소원을 빌어야지... 다 빌었어!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Iulia, hoc donum tibi est. Liber vetus est de poetis Romanis.",
+       "pron": "이울리아, 혹 도눔 티비 에스트. 리베르 베투스 에스트 데 포에티스 로마니스.",
+       "korean": "율리아, 이건 너한테 주는 선물이야. 로마 시인들에 관한 오래된 책이야."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "O Mini, quam pulcher est! Avus meus similem librum habebat.",
+       "pron": "오 미니, 쿠암 풀케르 에스트! 아부스 메우스 시밀렘 리브룸 하베바트.",
+       "korean": "아, 미니, 정말 예쁘다! 우리 할아버지도 비슷한 책을 갖고 계셨어."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Spero te eum libenter lecturam esse. Et... spero nos semper amicos mansuros esse.",
+       "pron": "스페로 테 에움 리벤테르 렉투람 에세. 에트... 스페로 노스 셈페르 아미코스 만수로스 에세.",
+       "korean": "즐겁게 읽으면 좋겠어. 그리고... 우리가 언제까지나 친구로 남으면 좋겠어."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Optime, Mini! Si sic loqueris, Latinitas tua in dies melior fit.",
+       "pron": "옵티메, 미니! 시 식 로쿠에리스, 라티니타스 투아 인 디에스 멜리오르 피트.",
+       "korean": "훌륭하네, 미니우스! 그렇게 말하다 보면 자네 라틴어는 날마다 나아질 걸세."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Ne id oblitus sis!",
+       "pron": "네 이드 오블리투스 시스!",
+       "korean": "그거 잊어버리면 안 돼!",
+       "note": "Ne + 접속법 완료(oblitus sis)는 '~하지 마라'라는 금지 표현. obliviscor(잊다)는 이태동사."
+      },
+      {
+       "foreign": "Felicem diem natalem, Iulia!",
+       "pron": "펠리켐 디엠 나탈렘, 이울리아!",
+       "korean": "생일 축하해, 율리아!",
+       "note": "'행복한 생일을 (바란다)'는 뜻으로 대격을 쓴다. dies natalis = 생일."
+      },
+      {
+       "foreign": "ut te laetam faceremus",
+       "pron": "우트 테 라에탐 파케레무스",
+       "korean": "너를 기쁘게 해 주려고",
+       "note": "Ut + 접속법 미완료(faceremus)로 과거의 목적. 주절이 과거(paravimus)라 미완료 접속법을 쓴다."
+      },
+      {
+       "foreign": "Nunc placenta edenda est!",
+       "pron": "눙크 플라켄타 에덴다 에스트!",
+       "korean": "이제 케이크를 먹어야 해요!",
+       "note": "동형사 edenda + est로 '먹어야 한다'. 동형사는 주어 placenta(여성 단수)에 성·수를 맞춘다."
+      },
+      {
+       "foreign": "Spero te eum libenter lecturam esse.",
+       "pron": "스페로 테 에움 리벤테르 렉투람 에세.",
+       "korean": "네가 그 책을 즐겁게 읽으면 좋겠어.",
+       "note": "Spero + 대격(te) + 미래 부정사(lecturam esse). 상대가 여성이라 lecturam."
+      }
+     ],
+     "questions": [
+      {
+       "q": "파티는 어디에서 열렸나요?",
+       "options": [
+        "학교 교실",
+        "플라비아의 가게",
+        "율리아의 집",
+        "콜로세움"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "아우렐리우스 선생님이 민준에게 해 준 조언은?",
+       "options": [
+        "시를 외워서 말하라",
+        "선물을 숨겨라",
+        "마음에서 나온 말을 솔직하게 하라",
+        "이탈리아어로 말하라"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "민준의 선물은 무엇이었나요?",
+       "options": [
+        "로마 시인들에 관한 오래된 책",
+        "케이크",
+        "꽃다발",
+        "사진첩"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "icon": "👋",
+     "title": "Pars VIII: Vale, Roma!",
+     "titlePron": "파르스 옥타바: 발레, 로마!",
+     "korean": "제8화 안녕, 로마!",
+     "summary": "여름 학기 마지막 날, 친구들과 작별 인사를 나누는 민준. 분수 옆에서 율리아와 다시 만나기로 약속한다.",
+     "lines": [
+      {
+       "direction": "여름 학기 마지막 날. 수료식을 마친 학생들이 플라비아의 가게에 모였다."
+      },
+      {
+       "speaker": "rm_aurelius",
+       "foreign": "Discipuli, iam sex hebdomades Latine loquimini. Vobis gratulor!",
+       "pron": "디스키풀리, 이암 섹스 헤브도마데스 라티네 로쿠이미니. 보비스 그라툴로르!",
+       "korean": "학생 여러분, 라틴어로 말한 지 벌써 6주가 되었군요. 축하합니다!"
+      },
+      {
+       "speaker": "rm_lucas",
+       "foreign": "Mini, cum primum venisti, vix 'salve' dicere poteras!",
+       "pron": "미니, 쿰 프리뭄 베니스티, 빅스 '살베' 디케레 포테라스!",
+       "korean": "미니, 너 처음 왔을 땐 '살베'도 겨우 말했잖아!"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Verum est. Sed in dies facilius loquor. Vobis omnibus gratias ago.",
+       "pron": "베룸 에스트. 세드 인 디에스 파킬리우스 로쿠오르. 보비스 옴니부스 그라티아스 아고.",
+       "korean": "맞아. 그런데 날이 갈수록 말하기가 쉬워져. 모두에게 고마워."
+      },
+      {
+       "speaker": "rm_flavia",
+       "foreign": "Mini, quamquam abis, semper hic tibi mensa parata erit.",
+       "pron": "미니, 쿠암쿠암 아비스, 셈페르 힉 티비 멘사 파라타 에리트.",
+       "korean": "미니, 떠나더라도 여기엔 언제나 자네 자리가 준비돼 있을 거예요."
+      },
+      {
+       "speaker": "rm_sophia",
+       "foreign": "Debemus iterum convenire! Fortasse proxima aestate Athenis?",
+       "pron": "데베무스 이테룸 콘베니레! 포르타세 프록시마 아에스타테 아테니스?",
+       "korean": "우리 꼭 다시 만나야 해! 내년 여름엔 아테네에서 어때?"
+      },
+      {
+       "direction": "해 질 녘, 가게 밖 작은 광장. 민준과 율리아가 분수 옆에 나란히 선다."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Cras mane in Coream redis, nonne? Tempus celerrime fugit.",
+       "pron": "크라스 마네 인 코레암 레디스, 노네? 템푸스 켈레리메 푸기트.",
+       "korean": "내일 아침에 한국으로 돌아가지? 시간이 정말 빨리 가네."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Ita. Nolo abire, sed debeo. Studia mea me exspectant.",
+       "pron": "이타. 놀로 아비레, 세드 데베오. 스투디아 메아 메 엑스스펙탄트.",
+       "korean": "응. 떠나고 싶지 않지만 가야 해. 공부가 날 기다리고 있거든."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Si Coream visitavero, mihi urbem tuam monstrabis?",
+       "pron": "시 코레암 비시타베로, 미히 우르벰 투암 몬스트라비스?",
+       "korean": "내가 한국에 가면 너희 도시 구경시켜 줄 거야?"
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Libentissime! Spero te mox in Coream venturam esse.",
+       "pron": "리벤티시메! 스페로 테 목스 인 코레암 벤투람 에세.",
+       "korean": "물론이지! 네가 곧 한국에 오면 좋겠어."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Promitto. Et interea epistulas Latinas inter nos mittere possumus.",
+       "pron": "프로미토. 에트 인테레아 에피스툴라스 라티나스 인테르 노스 미테레 포수무스.",
+       "korean": "약속할게. 그리고 그동안 우리끼리 라틴어로 편지를 주고받을 수 있잖아."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Optime! Sic Latine loqui numquam desinemus.",
+       "pron": "옵티메! 식 라티네 로쿠이 눔쿠암 데시네무스.",
+       "korean": "좋아! 그럼 우린 라틴어로 말하기를 절대 멈추지 않겠네."
+      },
+      {
+       "speaker": "rm_iulia",
+       "foreign": "Vale, Mini. Roma te exspectabit... et ego quoque.",
+       "pron": "발레, 미니. 로마 테 엑스스펙타비트... 에트 에고 쿠오쿠에.",
+       "korean": "잘 가, 미니. 로마가 널 기다릴 거야... 나도."
+      },
+      {
+       "speaker": "rm_minius",
+       "foreign": "Vale, Iulia! Vale, Roma! Redibo.",
+       "pron": "발레, 이울리아! 발레, 로마! 레디보.",
+       "korean": "잘 있어, 율리아! 잘 있어, 로마! 꼭 돌아올게."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "iam sex hebdomades Latine loquimini",
+       "pron": "이암 섹스 헤브도마데스 라티네 로쿠이미니",
+       "korean": "라틴어로 말한 지 벌써 6주가 되었다",
+       "note": "Iam + 기간(대격 sex hebdomades) + 현재형으로 '~한 지 ~ 되었다'. loquimini는 loquor의 2인칭 복수."
+      },
+      {
+       "foreign": "in dies facilius loquor",
+       "pron": "인 디에스 파킬리우스 로쿠오르",
+       "korean": "날이 갈수록 더 쉽게 말한다",
+       "note": "in dies는 '날마다, 점점 더'. facilius는 facile(쉽게)의 비교급 부사."
+      },
+      {
+       "foreign": "Nolo abire, sed debeo.",
+       "pron": "놀로 아비레, 세드 데베오.",
+       "korean": "떠나고 싶지 않지만 가야 해요.",
+       "note": "Nolo + 부정사(~하고 싶지 않다)와 Debeo(~해야 한다). debeo 뒤의 abire는 반복을 피해 생략."
+      },
+      {
+       "foreign": "Si Coream visitavero, mihi urbem tuam monstrabis?",
+       "pron": "시 코레암 비시타베로, 미히 우르벰 투암 몬스트라비스?",
+       "korean": "내가 한국에 가면 너희 도시를 보여 줄래?",
+       "note": "미래 조건문: Si + 미래완료(visitavero), 주절은 미래(monstrabis). 라틴어는 조건절의 시점을 정확히 맞춘다."
+      },
+      {
+       "foreign": "Spero te mox in Coream venturam esse.",
+       "pron": "스페로 테 목스 인 코레암 벤투람 에세.",
+       "korean": "네가 곧 한국에 오길 바라.",
+       "note": "Spero + 대격(te) + 미래 부정사(venturam esse). 나라 이름은 in + 대격으로 '~로'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "학생들이 라틴어로 말한 지 얼마나 되었나요?",
+       "options": [
+        "6주",
+        "6개월",
+        "6일",
+        "1년"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "소피아가 제안한 것은 무엇인가요?",
+       "options": [
+        "한국에서 만나자",
+        "내년 여름 아테네에서 다시 만나자",
+        "로마에 남자",
+        "편지를 쓰자"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "율리아와 민준은 헤어진 동안 무엇을 하기로 했나요?",
+       "options": [
+        "매일 영상 통화하기",
+        "이탈리아어 공부하기",
+        "라틴어로 편지 주고받기",
+        "사진 보내기"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompeii",
+   "title": "Tiro in Thermopolio",
+   "pron": "티로 인 테르모폴리오",
+   "korean": "폼페이 분식집 신입",
+   "genre": "직장",
+   "icon": "🍲",
+   "description": "화산 폭발 전의 평화로운 폼페이, 길거리 음식점 '황금 암탉'에 신입 티투스가 들어온다. 깐깐한 여주인, 노련한 요리사, 단골손님, 길 건너 라이벌 가게와 함께 좌충우돌하며 축제 날 백 인분 주문에 도전한다.",
+   "characters": [
+    {
+     "id": "pm_titus",
+     "name": "Titus",
+     "pron": "티투스",
+     "korean": "티투스",
+     "desc": "'황금 암탉'에 갓 들어온 의욕 넘치는 신입",
+     "icon": "🧑",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "pm_fortunata",
+     "name": "Fortunata",
+     "pron": "포르투나타",
+     "korean": "포르투나타",
+     "desc": "잔소리는 많지만 속은 따뜻한 가게 여주인",
+     "icon": "👩",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-12%",
+      "pitch": "-4Hz"
+     }
+    },
+    {
+     "id": "pm_felix",
+     "name": "Felix",
+     "pron": "펠릭스",
+     "korean": "펠릭스",
+     "desc": "이 가게에서 20년 일한 늙은 요리사",
+     "icon": "👨‍🍳",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-20%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "pm_lucilla",
+     "name": "Lucilla",
+     "pron": "루킬라",
+     "korean": "루킬라",
+     "desc": "직물 공방에서 일하는 명랑한 단골손님",
+     "icon": "👧",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+     }
+    },
+    {
+     "id": "pm_gallus",
+     "name": "Gallus",
+     "pron": "갈루스",
+     "korean": "갈루스",
+     "desc": "길 건너 '사자 가게'의 주인, 예전에 이 가게 요리사였다",
+     "icon": "🦁",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+5%",
+      "pitch": "-5Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🐔",
+     "title": "Pars I: Dies primus",
+     "titlePron": "파르스 프리마: 디에스 프리무스",
+     "korean": "제1화 첫 출근",
+     "summary": "폼페이의 길거리 음식점 '황금 암탉'에 첫 출근한 티투스. 깐깐한 여주인 포르투나타에게 지각으로 혼나고, 늙은 요리사 펠릭스에게 첫 임무를 받는다.",
+     "lines": [
+      {
+       "direction": "폼페이의 아침, 큰길가의 작은 테르모폴리움 '황금 암탉'. 카운터에 박힌 항아리들에서 김이 오른다. 신입 티투스가 문 앞에서 머뭇거린다."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Salve! Titus sum. Hic laborare volo, si locus est.",
+       "pron": "살베! 티투스 숨. 힉 라보라레 볼로, 시 로쿠스 에스트.",
+       "korean": "안녕하세요! 저는 티투스예요. 자리가 있다면 여기서 일하고 싶어요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Tu es novus tiro? Tarde venis! Sol iam altus est.",
+       "pron": "투 에스 노부스 티로? 타르데 베니스! 솔 이암 알투스 에스트.",
+       "korean": "네가 그 신입이야? 늦었잖아! 해가 벌써 높이 떴어."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Ignosce mihi, domina. Viam in foro non inveni.",
+       "pron": "이그노스케 미히, 도미나. 비암 인 포로 논 인베니.",
+       "korean": "죄송합니다, 주인님. 광장에서 길을 못 찾았어요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Hic cotidie prima luce adesse debes. Intellegisne?",
+       "pron": "힉 코티디에 프리마 루케 아데세 데베스. 인텔레기스네?",
+       "korean": "여기선 매일 동틀 녘에 나와 있어야 해. 알겠어?"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Intellego. Cras ante solis ortum veniam, promitto.",
+       "pron": "인텔레고. 크라스 안테 솔리스 오르툼 베니암, 프로미토.",
+       "korean": "알겠습니다. 내일은 해 뜨기 전에 오겠습니다, 약속해요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Bene. Felix, hunc iuvenem doce. Ego ad macellum eo.",
+       "pron": "베네. 펠릭스, 훙크 이우베넴 도케. 에고 아드 마켈룸 에오.",
+       "korean": "좋아. 펠릭스, 이 젊은이 좀 가르쳐. 나는 시장에 다녀올 테니."
+      },
+      {
+       "direction": "포르투나타가 바구니를 들고 나가자, 화덕 앞에서 늙은 요리사 펠릭스가 껄껄 웃는다."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Noli timere, puer. Domina clamat, sed cor bonum habet.",
+       "pron": "놀리 티메레, 푸에르. 도미나 클라마트, 세드 코르 보눔 하베트.",
+       "korean": "겁먹지 마라, 얘야. 주인님은 소리는 질러도 마음은 착하시단다."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Quam diu hic coquus es, Felix?",
+       "pron": "쿠암 디우 힉 코쿠스 에스, 펠릭스?",
+       "korean": "여기서 요리사로 일하신 지 얼마나 되셨어요, 펠릭스 씨?"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Iam viginti annos in hoc thermopolio laboro. Omnia vidi!",
+       "pron": "이암 비긴티 안노스 인 혹 테르모폴리오 라보로. 옴니아 비디!",
+       "korean": "이 테르모폴리움에서 일한 지 벌써 20년이지. 별일을 다 봤단다!"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Ego coquere discere volo. Quid primum facere debeo?",
+       "pron": "에고 코쿠에레 디스케레 볼로. 퀴드 프리뭄 파케레 데베오?",
+       "korean": "저는 요리를 배우고 싶어요. 제일 먼저 뭘 해야 하나요?"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Primum dolia lavare debes. Deinde lentes cum cepis coquemus.",
+       "pron": "프리뭄 돌리아 라바레 데베스. 데인데 렌테스 쿰 케피스 코쿠에무스.",
+       "korean": "먼저 항아리를 씻어야 해. 그다음에 렌틸콩을 양파랑 같이 끓이자."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Dolia lavare? Hoc non est coquere!",
+       "pron": "돌리아 라바레? 혹 논 에스트 코쿠에레!",
+       "korean": "항아리 씻기요? 이건 요리가 아니잖아요!"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Ita incipit omnis coquus, mi amice. Age, cape spongiam!",
+       "pron": "이타 인키피트 옴니스 코쿠스, 미 아미케. 아게, 카페 스폰기암!",
+       "korean": "모든 요리사는 그렇게 시작하는 거야, 친구. 자, 스펀지 들어!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Hic laborare volo",
+       "pron": "힉 라보라레 볼로",
+       "korean": "여기서 일하고 싶어요",
+       "note": "volo(원하다) + 부정사 laborare(일하다) = '~하고 싶다'. hic는 '여기서'라는 부사."
+      },
+      {
+       "foreign": "adesse debes",
+       "pron": "아데세 데베스",
+       "korean": "와 있어야 한다",
+       "note": "debeo(~해야 한다) + 부정사. adesse는 adsum(출석하다, 와 있다)의 부정사, debes는 2인칭 단수."
+      },
+      {
+       "foreign": "Noli timere, puer.",
+       "pron": "놀리 티메레, 푸에르.",
+       "korean": "겁먹지 마라, 얘야.",
+       "note": "noli + 부정사는 부드러운 금지 명령 '~하지 마라'. 여러 명에게는 nolite를 쓴다. puer는 호격."
+      },
+      {
+       "foreign": "Iam viginti annos in hoc thermopolio laboro.",
+       "pron": "이암 비긴티 안노스 인 혹 테르모폴리오 라보로.",
+       "korean": "이 가게에서 일한 지 벌써 20년이다.",
+       "note": "iam + 기간(대격 annos) + 현재형 = '~한 지 ~ 되었다(지금도 계속)'. 라틴어는 현재형으로 계속을 나타낸다."
+      },
+      {
+       "foreign": "Quid primum facere debeo?",
+       "pron": "퀴드 프리뭄 파케레 데베오?",
+       "korean": "제일 먼저 뭘 해야 하나요?",
+       "note": "의문사 quid(무엇을) + debeo + 부정사. 일을 처음 배울 때 쓰기 좋은 질문. primum은 '먼저, 처음에'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "티투스가 첫날 늦은 이유는 무엇인가요?",
+       "options": [
+        "광장에서 길을 못 찾아서",
+        "늦잠을 자서",
+        "비가 와서",
+        "시장에 들렀다 와서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "펠릭스는 이 가게에서 얼마나 일했나요?",
+       "options": [
+        "5년",
+        "10년",
+        "20년",
+        "30년"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "펠릭스가 티투스에게 맡긴 첫 번째 일은 무엇인가요?",
+       "options": [
+        "렌틸콩 끓이기",
+        "손님 주문 받기",
+        "시장 보기",
+        "항아리 씻기"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🧀",
+     "title": "Pars II: Cliens cotidiana",
+     "titlePron": "파르스 세쿤다: 클리엔스 코티디아나",
+     "korean": "제2화 단골손님",
+     "summary": "점심시간, 처음으로 주문을 받게 된 티투스. 매일 같은 메뉴를 시키는 단골 루킬라와 친해지지만, 주인 포르투나타의 잔소리는 끝이 없다.",
+     "lines": [
+      {
+       "direction": "점심 무렵, 카운터 앞이 손님들로 붐빈다. 티투스가 처음으로 주문을 받게 되었다."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Salve! Novus es, nonne? Ubi est Felix meus?",
+       "pron": "살베! 노부스 에스, 논네? 우비 에스트 펠릭스 메우스?",
+       "korean": "안녕! 새로 왔지? 우리 펠릭스 아저씨는 어디 있어?"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Felix in culina est. Ego Titus sum. Quid tibi dare possum?",
+       "pron": "펠릭스 인 쿨리나 에스트. 에고 티투스 숨. 퀴드 티비 다레 포숨?",
+       "korean": "펠릭스 씨는 주방에 계세요. 저는 티투스예요. 무엇을 드릴까요?"
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Cotidie idem edo: panem, caseum et poculum vini calidi.",
+       "pron": "코티디에 이뎀 에도: 파넴, 카세움 에트 포쿨룸 비니 칼리디.",
+       "korean": "난 매일 같은 걸 먹어. 빵, 치즈, 그리고 따뜻한 포도주 한 잔."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Statim! Sed caseus hodie paulo carior est.",
+       "pron": "스타팀! 세드 카세우스 호디에 파울로 카리오르 에스트.",
+       "korean": "바로 드릴게요! 그런데 오늘은 치즈가 조금 더 비싸요."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Si caseus carior est, minus edam!",
+       "pron": "시 카세우스 카리오르 에스트, 미누스 에담!",
+       "korean": "치즈가 더 비싸다면, 덜 먹을래!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Tite! Cur tam lente laboras? Alii clientes exspectant!",
+       "pron": "티테! 쿠르 탐 렌테 라보라스? 알리이 클리엔테스 엑스펙탄트!",
+       "korean": "티투스! 왜 그렇게 느릿느릿 일해? 다른 손님들이 기다리잖아!"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Ignosce, domina! Celerius laborare non possum; duas tantum manus habeo!",
+       "pron": "이그노스케, 도미나! 켈레리우스 라보라레 논 포숨; 두아스 탄툼 마누스 하베오!",
+       "korean": "죄송해요, 주인님! 더 빨리는 못 해요. 손이 두 개뿐이라고요!"
+      },
+      {
+       "direction": "손님들이 웃음을 터뜨린다. 루킬라도 빵을 받아 들며 빙그레 웃는다."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Puto te bonum tironem esse. Saltem risum nobis moves.",
+       "pron": "푸토 테 보눔 티로넴 에세. 살템 리숨 노비스 모베스.",
+       "korean": "내 생각엔 너 좋은 신입인 것 같아. 적어도 우릴 웃게 해 주잖아."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Gratias! Tu cotidie huc venis?",
+       "pron": "그라티아스! 투 코티디에 훅 베니스?",
+       "korean": "고마워요! 매일 여기 오세요?"
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Ita. In officina textoria prope forum laboro, et hic cibus optimus est.",
+       "pron": "이타. 인 오피키나 텍스토리아 프로페 포룸 라보로, 에트 힉 키부스 옵티무스 에스트.",
+       "korean": "응. 광장 근처 직물 공방에서 일하는데, 여기 음식이 최고거든."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Audisne, Tite? Si clientes laeti sunt, domina quoque laeta est.",
+       "pron": "아우디스네, 티테? 시 클리엔테스 라에티 순트, 도미나 쿠오쿠에 라에타 에스트.",
+       "korean": "들었지, 티투스? 손님들이 기뻐하면 주인님도 기뻐하시는 거야."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Credo dominam numquam laetam esse!",
+       "pron": "크레도 도미남 눔쿠암 라에탐 에세!",
+       "korean": "제 생각엔 주인님은 절대 기뻐하지 않으실 것 같은데요!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Audio omnia, Tite! Lava calices, si cenam hodie habere vis!",
+       "pron": "아우디오 옴니아, 티테! 라바 칼리케스, 시 케남 호디에 하베레 비스!",
+       "korean": "다 들린다, 티투스! 오늘 저녁밥 먹고 싶으면 잔이나 씻어!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Quid tibi dare possum?",
+       "pron": "퀴드 티비 다레 포숨?",
+       "korean": "무엇을 드릴까요?",
+       "note": "possum(~할 수 있다) + 부정사 dare(주다). 직역은 '당신에게 무엇을 줄 수 있을까요?'로, 가게에서 주문을 받을 때 쓰는 표현. tibi는 여격."
+      },
+      {
+       "foreign": "Si caseus carior est, minus edam!",
+       "pron": "시 카세우스 카리오르 에스트, 미누스 에담!",
+       "korean": "치즈가 더 비싸다면, 덜 먹을래!",
+       "note": "si + 직설법 현재, 주절은 미래(edam). 실제로 일어날 수 있는 조건. carior는 carus(비싼)의 비교급."
+      },
+      {
+       "foreign": "Puto te bonum tironem esse.",
+       "pron": "푸토 테 보눔 티로넴 에세.",
+       "korean": "내 생각엔 너는 좋은 신입인 것 같아.",
+       "note": "puto + 대격 부정사: 주어 te와 보어 bonum tironem이 모두 대격, 동사는 esse. '~라고 생각한다'."
+      },
+      {
+       "foreign": "Celerius laborare non possum",
+       "pron": "켈레리우스 라보라레 논 포숨",
+       "korean": "더 빨리 일할 수 없어요",
+       "note": "non possum + 부정사 = '~할 수 없다'. celerius는 부사 celeriter(빨리)의 비교급."
+      },
+      {
+       "foreign": "si cenam hodie habere vis",
+       "pron": "시 케남 호디에 하베레 비스",
+       "korean": "오늘 저녁을 먹고 싶다면",
+       "note": "vis는 volo의 2인칭 단수. si 조건절 안에 volo + 부정사를 넣은 표현. cenam habere는 '저녁 식사를 하다'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "루킬라가 매일 주문하는 것은 무엇인가요?",
+       "options": [
+        "렌틸콩 수프",
+        "빵과 치즈, 따뜻한 포도주",
+        "생선과 빵",
+        "고기 꼬치"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "루킬라는 어디에서 일하나요?",
+       "options": [
+        "빵집",
+        "시장",
+        "목욕탕",
+        "광장 근처 직물 공방"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "티투스가 더 빨리 일할 수 없다며 든 이유는 무엇인가요?",
+       "options": [
+        "손이 두 개뿐이라서",
+        "항아리를 씻어야 해서",
+        "배가 고파서",
+        "주방에 불이 약해서"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🦁",
+     "title": "Pars III: Vicinus aemulus",
+     "titlePron": "파르스 테르티아: 비키누스 아에물루스",
+     "korean": "제3화 길 건너 라이벌",
+     "summary": "길 건너편에 값싼 '사자 가게'가 문을 열고 손님들이 그리로 몰린다. 몰래 맛을 보고 온 티투스는 새로운 요리를 만들자고 제안한다.",
+     "lines": [
+      {
+       "direction": "며칠 뒤, 길 건너편에 새 테르모폴리움 '사자 가게'가 문을 열었다. 주인 갈루스가 큰 소리로 손님을 부른다."
+      },
+      {
+       "speaker": "pm_gallus",
+       "foreign": "Venite, cives! Apud Leonem cibus melior et vilior est!",
+       "pron": "베니테, 키베스! 아푸드 레오넴 키부스 멜리오르 에트 빌리오르 에스트!",
+       "korean": "오세요, 시민 여러분! 사자 가게 음식이 더 맛있고 더 쌉니다!"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Domina, ecce! Magis magisque clientes ad Leonem eunt.",
+       "pron": "도미나, 엑케! 마기스 마기스쿠에 클리엔테스 아드 레오넴 에운트.",
+       "korean": "주인님, 보세요! 점점 더 많은 손님이 사자 가게로 가요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Video, video. Ille Gallus olim hic apud nos coquebat!",
+       "pron": "비데오, 비데오. 일레 갈루스 올림 힉 아푸드 노스 코쿠에바트!",
+       "korean": "보인다, 보여. 저 갈루스는 예전에 여기서 우리랑 요리하던 녀석이야!"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Verum est. Cum hic laboraret, semper garum nostrum furabatur.",
+       "pron": "베룸 에스트. 쿰 힉 라보라레트, 셈페르 가룸 노스트룸 푸라바투르.",
+       "korean": "맞아. 여기서 일할 때 늘 우리 가룸을 훔쳐 갔지."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Quamquam illius cibus vilior est, noster certe melior est!",
+       "pron": "쿠암쿠암 일리우스 키부스 빌리오르 에스트, 노스테르 케르테 멜리오르 에스트!",
+       "korean": "비록 저 집 음식이 더 싸긴 해도, 우리 음식이 분명 더 맛있어요!"
+      },
+      {
+       "direction": "티투스가 몰래 길을 건너 사자 가게 음식을 사러 간다. 갈루스가 그를 알아보고 능글맞게 웃는다."
+      },
+      {
+       "speaker": "pm_gallus",
+       "foreign": "Salve, iuvenis! Nonne tu apud Fortunatam laboras? Hic plus pecuniae accipies.",
+       "pron": "살베, 이우베니스! 논네 투 아푸드 포르투나탐 라보라스? 힉 플루스 페쿠니아에 아키피에스.",
+       "korean": "안녕, 젊은이! 자네 포르투나타네서 일하지 않나? 여기 오면 돈을 더 받을 텐데."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Gratias, sed domina mea me iam exspectat.",
+       "pron": "그라티아스, 세드 도미나 메아 메 이암 엑스펙타트.",
+       "korean": "고맙지만, 주인님이 벌써 절 기다리세요."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Felix, gusta! Cum hoc edissem, statim aquam bibere debui.",
+       "pron": "펠릭스, 구스타! 쿰 혹 에디셈, 스타팀 아쿠암 비베레 데부이.",
+       "korean": "펠릭스 씨, 맛보세요! 이걸 먹고 나서 바로 물을 마셔야 했어요."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Eheu! Nimium salis! Puto eum garum vetus adhibere.",
+       "pron": "에헤우! 니미움 살리스! 푸토 에움 가룸 베투스 아드히베레.",
+       "korean": "어이쿠! 소금이 너무 많아! 내 생각엔 그 녀석이 오래된 가룸을 쓰는 것 같아."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Bene! Quamquam vilior est, clientes mox redibunt.",
+       "pron": "베네! 쿠암쿠암 빌리오르 에스트, 클리엔테스 목스 레디분트.",
+       "korean": "잘됐네! 저 집이 더 싸긴 해도, 손님들은 곧 돌아올 거야."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Sed exspectare non possumus. Aliquid novum coquere debemus!",
+       "pron": "세드 엑스펙타레 논 포수무스. 알리퀴드 노붐 코쿠에레 데베무스!",
+       "korean": "하지만 기다리고만 있을 순 없어요. 뭔가 새로운 걸 요리해야 해요!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Aliquid novum? Tiro noster magis magisque audax fit!",
+       "pron": "알리퀴드 노붐? 티로 노스테르 마기스 마기스쿠에 아우닥스 피트!",
+       "korean": "새로운 거? 우리 신입이 점점 대담해지는구먼!"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Placet mihi. Cras, Tite, tibi meam patinam secretam ostendam.",
+       "pron": "플라케트 미히. 크라스, 티테, 티비 메암 파티남 세크레탐 오스텐담.",
+       "korean": "마음에 든다. 내일, 티투스, 내 비밀 요리를 보여 주마."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Magis magisque clientes ad Leonem eunt.",
+       "pron": "마기스 마기스쿠에 클리엔테스 아드 레오넴 에운트.",
+       "korean": "점점 더 많은 손님이 사자 가게로 간다.",
+       "note": "magis magisque = '점점 더'. 반복으로 변화가 커지는 느낌을 준다. eunt는 eo(가다)의 3인칭 복수."
+      },
+      {
+       "foreign": "Cum hic laboraret",
+       "pron": "쿰 힉 라보라레트",
+       "korean": "그가 여기서 일하던 때에",
+       "note": "cum + 접속법 미완료(laboraret) = '~하던 때에'. 과거의 배경 상황을 나타내는 cum 구문."
+      },
+      {
+       "foreign": "Quamquam illius cibus vilior est",
+       "pron": "쿠암쿠암 일리우스 키부스 빌리오르 에스트",
+       "korean": "비록 저 사람 음식이 더 싸긴 하지만",
+       "note": "quamquam + 직설법 = '비록 ~지만'(사실인 양보). illius는 ille의 속격 '저 사람의', vilior는 vilis(싼)의 비교급."
+      },
+      {
+       "foreign": "Hic plus pecuniae accipies.",
+       "pron": "힉 플루스 페쿠니아에 아키피에스.",
+       "korean": "여기서는 돈을 더 받을 것이다.",
+       "note": "plus + 속격(pecuniae) = '더 많은 ~'. accipies는 accipio(받다)의 미래 2인칭 단수."
+      },
+      {
+       "foreign": "Aliquid novum coquere debemus!",
+       "pron": "알리퀴드 노붐 코쿠에레 데베무스!",
+       "korean": "뭔가 새로운 것을 요리해야 해요!",
+       "note": "debemus(우리는 ~해야 한다) + 부정사 coquere. aliquid novum은 '뭔가 새로운 것'으로, 형용사가 중성 단수로 따라온다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "갈루스는 예전에 무슨 일을 했나요?",
+       "options": [
+        "생선 장수였다",
+        "군인이었다",
+        "포르투나타의 가게에서 요리했다",
+        "펠릭스의 스승이었다"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "펠릭스가 맛본 사자 가게 음식의 문제는 무엇인가요?",
+       "options": [
+        "소금이 너무 많다",
+        "너무 차갑다",
+        "양이 너무 적다",
+        "너무 달다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "갈루스가 티투스에게 한 제안은 무엇인가요?",
+       "options": [
+        "음식을 공짜로 주겠다",
+        "비밀 요리를 가르쳐 주겠다",
+        "함께 축제에 가자",
+        "자기 가게에 오면 돈을 더 주겠다"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🍯",
+     "title": "Pars IV: Centum patinae",
+     "titlePron": "파르스 쿠아르타: 켄툼 파티나에",
+     "korean": "제4화 백 인분 주문",
+     "summary": "베누스 축제 날 일꾼 백 명의 저녁을 맡는 큰 주문이 들어온다. 세 사람은 펠릭스의 비밀 요리로 갈루스를 이기기 위해 밤늦도록 준비한다.",
+     "lines": [
+      {
+       "direction": "베누스 축제를 사흘 앞둔 아침. 루킬라가 숨을 헐떡이며 가게로 뛰어 들어온다."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Fortunata! Dominus officinae nostrae cenam centum operariis in festo Veneris dare vult!",
+       "pron": "포르투나타! 도미누스 오피키나에 노스트라에 케남 켄툼 오페라리이스 인 페스토 베네리스 다레 불트!",
+       "korean": "포르투나타 아주머니! 우리 공방 주인이 베누스 축제 날 일꾼 백 명에게 저녁을 대접하고 싶대요!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Centum? Per Venerem! Hoc opus magnum est.",
+       "pron": "켄툼? 페르 베네렘! 혹 오푸스 마그눔 에스트.",
+       "korean": "백 명? 세상에! 이건 큰일이네."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Ille Gallus quoque cenam offert, sed ego vos commendavi.",
+       "pron": "일레 갈루스 쿠오쿠에 케남 오페르트, 세드 에고 보스 코멘다비.",
+       "korean": "그 갈루스도 저녁을 맡겠다고 했지만, 제가 여러분을 추천했어요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Gratias, Lucilla! Tite, Felix, nunc nobis diligenter laborandum est.",
+       "pron": "그라티아스, 루킬라! 티테, 펠릭스, 눙크 노비스 딜리겐테르 라보란둠 에스트.",
+       "korean": "고마워, 루킬라! 티투스, 펠릭스, 이제 우린 열심히 일해야 해."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Centum patinae... Multae lentes nobis emendae sunt, et multae cepae.",
+       "pron": "켄툼 파티나에... 물타에 렌테스 노비스 에멘다에 순트, 에트 물타에 케파에.",
+       "korean": "백 인분이라... 렌틸콩을 많이 사야겠군. 양파도 많이."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Ego ad macellum curram, ut omnia hodie emam.",
+       "pron": "에고 아드 마켈룸 쿠람, 우트 옴니아 호디에 에맘.",
+       "korean": "제가 시장에 뛰어갈게요. 오늘 전부 사 오려고요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Cave ne pecuniam amittas! Ecce, haec est crumena mea.",
+       "pron": "카베 네 페쿠니암 아미타스! 엑케, 하엑 에스트 크루메나 메아.",
+       "korean": "돈 잃어버리지 않게 조심해! 자, 이게 내 돈주머니야."
+      },
+      {
+       "direction": "밤이 깊도록 세 사람은 화덕 앞에서 펠릭스의 비밀 요리를 시험해 본다."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Haec est patina mea secreta: lentes cum melle et pauco garo.",
+       "pron": "하엑 에스트 파티나 메아 세크레타: 렌테스 쿰 멜레 에트 파우코 가로.",
+       "korean": "이게 내 비밀 요리야. 꿀과 가룸을 조금 넣은 렌틸콩이지."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Mirabile! Spero clientes hanc patinam amaturos esse.",
+       "pron": "미라빌레! 스페로 클리엔테스 항크 파티남 아마투로스 에세.",
+       "korean": "놀라워요! 손님들이 이 요리를 좋아하면 좋겠어요."
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Ne nimis laeti simus. Adhuc multa nobis paranda sunt.",
+       "pron": "네 니미스 라에티 시무스. 아드훅 물타 노비스 파란다 순트.",
+       "korean": "너무 들뜨지는 말자. 아직 준비할 게 많아."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Ut cena parata sit, tota nocte laborabo!",
+       "pron": "우트 케나 파라타 시트, 토타 녹테 라보라보!",
+       "korean": "저녁이 다 준비되도록 밤새 일할게요!"
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Bene dicis, sed etiam dormire debes, ne in festo dormias!",
+       "pron": "베네 디키스, 세드 에티암 도르미레 데베스, 네 인 페스토 도르미아스!",
+       "korean": "말은 좋다만, 잠도 자야 해. 축제 날 졸지 않으려면!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Felix recte dicit. Spero nos Gallum vincere posse.",
+       "pron": "펠릭스 렉테 디키트. 스페로 노스 갈룸 빙케레 포세.",
+       "korean": "펠릭스 말이 맞아. 우리가 갈루스를 이길 수 있으면 좋겠구나."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "nunc nobis diligenter laborandum est",
+       "pron": "눙크 노비스 딜리겐테르 라보란둠 에스트",
+       "korean": "이제 우리는 열심히 일해야 한다",
+       "note": "동형사(gerundivum) 중성 laborandum + est = '일해야 한다'. 해야 하는 사람은 여격 nobis로 나타낸다."
+      },
+      {
+       "foreign": "ut omnia hodie emam",
+       "pron": "우트 옴니아 호디에 에맘",
+       "korean": "오늘 전부 사기 위해",
+       "note": "ut + 접속법(emam) = '~하기 위해' 목적절. emam은 emo(사다)의 접속법 현재 1인칭 단수."
+      },
+      {
+       "foreign": "Cave ne pecuniam amittas!",
+       "pron": "카베 네 페쿠니암 아미타스!",
+       "korean": "돈을 잃어버리지 않게 조심해!",
+       "note": "cave ne + 접속법 = '~하지 않도록 조심해라'. ne는 부정 목적절을 이끈다. amittas는 amitto(잃다)의 접속법."
+      },
+      {
+       "foreign": "Spero clientes hanc patinam amaturos esse.",
+       "pron": "스페로 클리엔테스 항크 파티남 아마투로스 에세.",
+       "korean": "손님들이 이 요리를 좋아하길 바란다.",
+       "note": "spero + 대격 부정사. 앞으로의 일이므로 미래 부정사 amaturos esse를 쓰고, amaturos는 주어 clientes에 맞춰 남성 복수 대격."
+      },
+      {
+       "foreign": "Adhuc multa nobis paranda sunt.",
+       "pron": "아드훅 물타 노비스 파란다 순트.",
+       "korean": "아직 우리가 준비해야 할 것이 많다.",
+       "note": "동형사 paranda(준비되어야 할) + sunt. multa(많은 것들, 중성 복수)에 맞춰 paranda도 중성 복수. 행위자는 여격 nobis."
+      }
+     ],
+     "questions": [
+      {
+       "q": "백 인분 저녁을 주문한 사람은 누구인가요?",
+       "options": [
+        "갈루스",
+        "루킬라가 일하는 공방의 주인",
+        "동네 조합장",
+        "펠릭스의 옛 친구"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "펠릭스의 비밀 요리는 무엇인가요?",
+       "options": [
+        "양파를 넣은 생선 수프",
+        "치즈를 올린 빵",
+        "따뜻한 포도주",
+        "꿀과 가룸을 조금 넣은 렌틸콩"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "펠릭스가 티투스에게 잠도 자라고 한 이유는 무엇인가요?",
+       "options": [
+        "시장이 일찍 열려서",
+        "주인님이 화낼까 봐",
+        "축제 날 졸지 않도록",
+        "화덕이 꺼져서"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🎉",
+     "title": "Pars V: Festum Veneris",
+     "titlePron": "파르스 퀸타: 페스툼 베네리스",
+     "korean": "제5화 축제 날의 오해",
+     "summary": "축제 날 아침, 사자 가게에서 나오는 티투스를 본 루킬라는 그가 가게를 옮긴다고 오해한다. 오해가 풀리고, 백 인분 저녁은 대성공으로 끝난다.",
+     "lines": [
+      {
+       "direction": "축제 날 아침. 그릇이 모자라자 티투스가 급히 길 건너 사자 가게에 다녀온다. 마침 그 모습을 루킬라가 본다."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Tite! Cur ex taberna Galli exis? Num nos relinquis?",
+       "pron": "티테! 쿠르 엑스 타베르나 갈리 엑시스? 눔 노스 렐린쿠이스?",
+       "korean": "티투스! 왜 갈루스 가게에서 나와? 설마 우릴 떠나는 건 아니지?"
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Minime! Cum patellae nobis deessent, Gallum auxilium rogavi.",
+       "pron": "미니메! 쿰 파텔라에 노비스 데에센트, 갈룸 아욱실리움 로가비.",
+       "korean": "절대 아니에요! 그릇이 모자라서 갈루스 씨에게 도움을 청했어요."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Gallum? Illum aemulum vestrum? Non tibi credo!",
+       "pron": "갈룸? 일룸 아에물룸 베스트룸? 논 티비 크레도!",
+       "korean": "갈루스한테? 너희 라이벌한테? 못 믿겠어!"
+      },
+      {
+       "speaker": "pm_gallus",
+       "foreign": "Verum dicit, puella. Quamquam aemuli sumus, vicini quoque sumus.",
+       "pron": "베룸 디키트, 푸엘라. 쿠암쿠암 아에물리 수무스, 비키니 쿠오쿠에 수무스.",
+       "korean": "사실이야, 아가씨. 우린 라이벌이긴 하지만 이웃이기도 하거든."
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Ignosce mihi, Tite. Putabam te ad Leonem transire.",
+       "pron": "이그노스케 미히, 티테. 푸타밤 테 아드 레오넴 트란시레.",
+       "korean": "미안해, 티투스. 네가 사자 가게로 옮기는 줄 알았어."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Numquam! Iam tres menses apud Fortunatam laboro, et hic manere volo.",
+       "pron": "눔쿠암! 이암 트레스 멘세스 아푸드 포르투나탐 라보로, 에트 힉 마네레 볼로.",
+       "korean": "절대요! 포르투나타 주인님 가게에서 일한 지 벌써 석 달인걸요. 전 여기 있고 싶어요."
+      },
+      {
+       "direction": "해 질 녘, 공방 일꾼 백 명이 가게 앞 거리를 가득 메운다. 펠릭스의 꿀 렌틸콩이 순식간에 동난다."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Tite, plures patinas affer! Clientes magis magisque esuriunt!",
+       "pron": "티테, 플루레스 파티나스 아페르! 클리엔테스 마기스 마기스쿠에 에수리운트!",
+       "korean": "티투스, 접시 더 가져와! 손님들이 점점 더 배고파한다!"
+      },
+      {
+       "speaker": "pm_lucilla",
+       "foreign": "Omnes operarii laudant cibum. Dominus meus iterum vos vocare vult!",
+       "pron": "옴네스 오페라리이 라우단트 키붐. 도미누스 메우스 이테룸 보스 보카레 불트!",
+       "korean": "일꾼들이 모두 음식을 칭찬해. 우리 주인이 또 여러분을 부르고 싶대요!"
+      },
+      {
+       "speaker": "pm_gallus",
+       "foreign": "Eheu! Si hoc ita pergit, ego quoque lentes cum melle coquere debebo.",
+       "pron": "에헤우! 시 혹 이타 페르기트, 에고 쿠오쿠에 렌테스 쿰 멜레 코쿠에레 데베보.",
+       "korean": "아이고! 이대로 가면 나도 꿀 렌틸콩을 만들어야겠군."
+      },
+      {
+       "speaker": "pm_felix",
+       "foreign": "Ha! Garum nostrum iterum furari non poteris, Galle!",
+       "pron": "하! 가룸 노스트룸 이테룸 푸라리 논 포테리스, 갈레!",
+       "korean": "하! 이번엔 우리 가룸 못 훔쳐 갈 거다, 갈루스!"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Tite, veni huc. Credo te hodie verum thermopolii socium factum esse.",
+       "pron": "티테, 베니 훅. 크레도 테 호디에 베룸 테르모폴리이 소키움 팍툼 에세.",
+       "korean": "티투스, 이리 와. 넌 오늘 우리 가게의 진짜 식구가 된 것 같구나."
+      },
+      {
+       "speaker": "pm_titus",
+       "foreign": "Domina! Nonne hoc dicis ut me iterum dolia lavare cogas?",
+       "pron": "도미나! 논네 혹 디키스 우트 메 이테룸 돌리아 라바레 코가스?",
+       "korean": "주인님! 혹시 또 항아리 씻기시려고 그런 말씀 하시는 거죠?"
+      },
+      {
+       "speaker": "pm_fortunata",
+       "foreign": "Ha ha! Cras dolia lavabis, sed hodie tecum cenabimus.",
+       "pron": "하 하! 크라스 돌리아 라바비스, 세드 호디에 테쿰 케나비무스.",
+       "korean": "하하! 항아리는 내일 씻어. 하지만 오늘은 다 같이 저녁을 먹자꾸나."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Num nos relinquis?",
+       "pron": "눔 노스 렐린쿠이스?",
+       "korean": "설마 우리를 떠나는 거야?",
+       "note": "num은 '아니오'라는 대답을 기대하는 의문사 '설마 ~하는 건 아니지?'. 반대로 nonne는 '그렇다'는 대답을 기대한다."
+      },
+      {
+       "foreign": "Cum patellae nobis deessent",
+       "pron": "쿰 파텔라에 노비스 데에센트",
+       "korean": "우리에게 그릇이 모자랐기 때문에",
+       "note": "cum + 접속법 미완료 = '~이므로'(이유). desum(모자라다)은 부족한 사람을 여격 nobis로 나타낸다."
+      },
+      {
+       "foreign": "Quamquam aemuli sumus, vicini quoque sumus.",
+       "pron": "쿠암쿠암 아에물리 수무스, 비키니 쿠오쿠에 수무스.",
+       "korean": "비록 우리는 라이벌이지만, 이웃이기도 하다.",
+       "note": "quamquam + 직설법 = '비록 ~지만'. 보어 aemuli, vicini는 주어 '우리'에 맞춰 주격 복수."
+      },
+      {
+       "foreign": "Iam tres menses apud Fortunatam laboro",
+       "pron": "이암 트레스 멘세스 아푸드 포르투나탐 라보로",
+       "korean": "포르투나타 가게에서 일한 지 벌써 석 달이다",
+       "note": "iam + 기간 대격(tres menses) + 현재형 = '~한 지 ~ 되었다'. apud + 대격은 '~의 집(가게)에서'."
+      },
+      {
+       "foreign": "Credo te hodie verum thermopolii socium factum esse.",
+       "pron": "크레도 테 호디에 베룸 테르모폴리이 소키움 팍툼 에세.",
+       "korean": "너는 오늘 이 가게의 진짜 식구가 된 것 같다.",
+       "note": "credo + 대격 부정사. factum esse는 fio(되다)의 완료 부정사로 '~이 되었다'. 보어 verum socium도 대격으로 맞춘다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "티투스가 축제 날 아침 사자 가게에 간 이유는 무엇인가요?",
+       "options": [
+        "가게를 옮기려고",
+        "갈루스의 요리를 맛보려고",
+        "그릇이 모자라 도움을 청하려고",
+        "돈을 빌리려고"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "루킬라는 무엇을 오해했나요?",
+       "options": [
+        "티투스가 사자 가게로 옮긴다고",
+        "티투스가 돈주머니를 잃어버렸다고",
+        "펠릭스가 가게를 그만둔다고",
+        "축제가 취소되었다고"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "티투스는 포르투나타의 가게에서 얼마나 일했나요?",
+       "options": [
+        "사흘",
+        "한 달",
+        "1년",
+        "석 달"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iter",
+   "title": "Per Viam Appiam",
+   "pron": "페르 비암 아피암",
+   "korean": "아피아 가도를 따라",
+   "genre": "여행",
+   "icon": "🛤️",
+   "description": "고대 로마 시대, 상인의 남매가 해방노예 출신 안내인 펠릭스와 함께 아피아 가도를 따라 로마에서 브룬디시움까지 여행한다. 여관과 시장, 산길과 항구에서 만나는 사람들과 라틴어로 이야기하며 길 위의 모험을 즐겨 보자.",
+   "characters": [
+    {
+     "id": "it_lucius",
+     "name": "Lucius",
+     "pron": "루키우스",
+     "korean": "루키우스",
+     "desc": "상인의 아들. 호기심 많고 모험을 좋아하는 남동생",
+     "icon": "👦",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "it_claudia",
+     "name": "Claudia",
+     "pron": "클라우디아",
+     "korean": "클라우디아",
+     "desc": "상인의 딸. 꼼꼼하고 야무진 누나",
+     "icon": "👧",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "it_felix",
+     "name": "Felix",
+     "pron": "펠릭스",
+     "korean": "펠릭스",
+     "desc": "아버지가 해방시켜 준 해방노예. 길을 훤히 아는 존경받는 노(老)안내인",
+     "icon": "👴",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-20%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "it_fortunata",
+     "name": "Fortunata",
+     "pron": "포르투나타",
+     "korean": "포르투나타",
+     "desc": "포룸 아피이 여관의 수다스러운 여주인",
+     "icon": "🍲",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "it_balbus",
+     "name": "Balbus",
+     "pron": "발부스",
+     "korean": "발부스",
+     "desc": "배를 끄는 노새를 모는 유쾌한 노새 몰이꾼",
+     "icon": "🐴",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+0%",
+      "pitch": "-5Hz"
+     }
+    },
+    {
+     "id": "it_tertius",
+     "name": "Tertius",
+     "pron": "테르티우스",
+     "korean": "테르티우스",
+     "desc": "타라키나 바닷가에서 물고기를 파는 소년",
+     "icon": "🐟",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+5%",
+      "pitch": "+12Hz"
+     }
+    },
+    {
+     "id": "it_prisca",
+     "name": "Prisca",
+     "pron": "프리스카",
+     "korean": "프리스카",
+     "desc": "카푸아 시장의 흥정 잘하는 향유 장수",
+     "icon": "🌹",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+     }
+    },
+    {
+     "id": "it_hostilius",
+     "name": "Hostilius",
+     "pron": "호스틸리우스",
+     "korean": "호스틸리우스",
+     "desc": "브룬디시움 항구의 목소리 큰 선장",
+     "icon": "⚓",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-5%",
+      "pitch": "-14Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🏨",
+     "title": "Pars I: In caupona",
+     "titlePron": "파르스 프리마: 인 카우포나",
+     "korean": "제1화 포룸 아피이의 여관",
+     "summary": "로마를 떠나 브룬디시움의 부모님께 가는 루키우스와 클라우디아 남매. 안내인 펠릭스와 함께 포룸 아피이의 여관에 묵으며 노새 몰이꾼 발부스를 만나 밤배를 타기로 한다.",
+     "lines": [
+      {
+       "direction": "로마를 떠난 지 이틀째 저녁. 상인의 아들 루키우스와 딸 클라우디아, 해방노예 출신의 안내인 펠릭스가 포룸 아피이의 붐비는 여관에 들어선다."
+      },
+      {
+       "speaker": "it_fortunata",
+       "foreign": "Salvete, viatores! Cenam et lectos quaeritis? Hodie caupona plena est.",
+       "pron": "살베테, 비아토레스! 케남 에트 렉토스 쿠아에리티스? 호디에 카우포나 플레나 에스트.",
+       "korean": "어서 오세요, 길손들! 저녁과 잠자리를 찾으시나요? 오늘은 여관이 꽉 찼어요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Salve, hospita. Tres lectos volumus, si fieri potest. Pueri valde fessi sunt.",
+       "pron": "살베, 호스피타. 트레스 렉토스 볼루무스, 시 피에리 포테스트. 푸에리 발데 페시 순트.",
+       "korean": "안녕하시오, 주인장. 가능하다면 침상 세 개를 원하오. 아이들이 몹시 지쳤다오."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Fessus sum, sed non dormire volo. Volo navem in canali videre!",
+       "pron": "페수스 숨, 세드 논 도르미레 볼로. 볼로 나벰 인 카날리 비데레!",
+       "korean": "피곤하긴 한데 자고 싶지 않아요. 운하에 있는 배를 보고 싶어요!"
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Frater, iam duos dies iter facimus. Nobis quiescendum est.",
+       "pron": "프라테르, 이암 두오스 디에스 이테르 파키무스. 노비스 퀴에스켄둠 에스트.",
+       "korean": "얘, 우리 벌써 이틀째 여행 중이야. 우리는 쉬어야 해."
+      },
+      {
+       "speaker": "it_fortunata",
+       "foreign": "Si lectos vultis, in cenaculo parvo dormire potestis. Sed culices multi sunt!",
+       "pron": "시 렉토스 불티스, 인 케나쿨로 파르보 도르미레 포테스티스. 세드 쿨리케스 물티 순트!",
+       "korean": "침상을 원하시면 작은 다락방에서 주무실 수 있어요. 하지만 모기가 많답니다!"
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Culices non timemus. Quamquam cubiculum parvum est, satis nobis erit.",
+       "pron": "쿨리케스 논 티메무스. 쿠암쿠암 쿠비쿨룸 파르붐 에스트, 사티스 노비스 에리트.",
+       "korean": "모기는 무섭지 않소. 방이 작긴 해도 우리에겐 충분할 거요."
+      },
+      {
+       "direction": "그때 진흙투성이 신발을 신은 노새 몰이꾼이 껄껄 웃으며 옆 탁자에 앉는다."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Vos Brundisium itis? Ego mulum duco qui navem per paludes trahit.",
+       "pron": "보스 브룬디시움 이티스? 에고 물룸 두코 퀴 나벰 페르 팔루데스 트라히트.",
+       "korean": "브룬디시움으로 가시오? 나는 늪지대를 지나 배를 끄는 노새를 몬다오."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Navis nocte proficiscitur? Possumusne hac nocte navigare?",
+       "pron": "나비스 녹테 프로피키스키투르? 포수무스네 학 녹테 나비가레?",
+       "korean": "배가 밤에 떠나요? 우리 오늘 밤에 배를 탈 수 있어요?"
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Possumus. Si hora secunda noctis proficiscimur, mane Tarracinam perveniemus.",
+       "pron": "포수무스. 시 호라 세쿤다 녹티스 프로피키스키무르, 마네 타라키남 페르베니에무스.",
+       "korean": "할 수 있지. 밤 둘째 시에 출발하면 아침에 타라키나에 도착할 거요."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Felix, quid tu putas? Credo iter nocturnum periculosum esse.",
+       "pron": "펠릭스, 퀴드 투 푸타스? 크레도 이테르 녹투르눔 페리쿨로숨 에세.",
+       "korean": "펠릭스, 어떻게 생각하세요? 밤길 여행은 위험할 것 같아요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Noli timere, domina. Hanc viam iam triginta annos novi; Balbus homo fidus est.",
+       "pron": "놀리 티메레, 도미나. 한크 비암 이암 트리긴타 안노스 노비; 발부스 호모 피두스 에스트.",
+       "korean": "걱정 마세요, 아가씨. 이 길을 안 지 벌써 서른 해입니다. 발부스는 믿을 만한 사람이에요."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Optime! Cenemus celeriter, deinde ad navem curramus!",
+       "pron": "옵티메! 케네무스 켈레리테르, 데인데 아드 나벰 쿠라무스!",
+       "korean": "좋아요! 얼른 저녁 먹고 배로 달려가요!"
+      },
+      {
+       "speaker": "it_fortunata",
+       "foreign": "Ecce panis, caseus et vinum. Spero vos bene navigaturos esse!",
+       "pron": "엑케 파니스, 카세우스 에트 비눔. 스페로 보스 베네 나비가투로스 에세!",
+       "korean": "자, 빵과 치즈와 포도주예요. 무사히 배 여행 하시길 바라요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Volo navem in canali videre!",
+       "pron": "볼로 나벰 인 카날리 비데레!",
+       "korean": "운하에 있는 배를 보고 싶어요!",
+       "note": "volo(원하다) + 부정사 videre = '~하고 싶다'. 반대는 nolo/non volo + 부정사. navem은 navis(배)의 대격."
+      },
+      {
+       "foreign": "Nobis quiescendum est.",
+       "pron": "노비스 퀴에스켄둠 에스트.",
+       "korean": "우리는 쉬어야 한다.",
+       "note": "동형사(gerundivum) 비인칭 용법 quiescendum est = '쉬어야 한다'. 행위자는 여격 nobis(우리에게)로 나타낸다."
+      },
+      {
+       "foreign": "Quamquam cubiculum parvum est, satis nobis erit.",
+       "pron": "쿠암쿠암 쿠비쿨룸 파르붐 에스트, 사티스 노비스 에리트.",
+       "korean": "방이 작긴 해도 우리에겐 충분할 것이다.",
+       "note": "quamquam + 직설법 = '비록 ~지만'. erit는 sum의 미래형."
+      },
+      {
+       "foreign": "Credo iter nocturnum periculosum esse.",
+       "pron": "크레도 이테르 녹투르눔 페리쿨로숨 에세.",
+       "korean": "밤길 여행은 위험할 것 같다.",
+       "note": "credo + 대격 부정사: 주어 iter(대격, 중성이라 주격과 같은 꼴) + esse. 형용사도 중성 대격 periculosum."
+      },
+      {
+       "foreign": "Spero vos bene navigaturos esse!",
+       "pron": "스페로 보스 베네 나비가투로스 에세!",
+       "korean": "무사히 항해하길 바라요!",
+       "note": "spero + 대격 부정사. 바라는 일은 미래라서 미래 부정사 navigaturos esse를 쓰고, 분사는 주어 vos에 맞춰 남성 복수 대격."
+      }
+     ],
+     "questions": [
+      {
+       "q": "여관 주인 포르투나타가 말한 다락방의 단점은 무엇인가요?",
+       "options": [
+        "모기가 많다",
+        "너무 비싸다",
+        "창문이 없다",
+        "너무 시끄럽다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "발부스는 어떤 일을 하는 사람인가요?",
+       "options": [
+        "여관 주인",
+        "배의 선장",
+        "늪지대를 지나 배를 끄는 노새를 모는 사람",
+        "물고기 장수"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "펠릭스는 이 길을 안 지 얼마나 되었나요?",
+       "options": [
+        "10년",
+        "30년",
+        "40년",
+        "2년"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🐟",
+     "title": "Pars II: Tarracina",
+     "titlePron": "파르스 세쿤다: 타라키나",
+     "korean": "제2화 바닷가 마을 타라키나",
+     "summary": "밤배를 타고 늪지대를 지나 바닷가 마을 타라키나에 도착한 일행. 물고기를 파는 소년 테르티우스의 안내로 절벽 위 신전에 오르며, 남매는 펠릭스가 왜 늘 함께해 주는지 듣게 된다.",
+     "lines": [
+      {
+       "direction": "밤새 운하를 지나온 배가 아침 햇살 속에 타라키나에 닿는다. 바닷가 절벽 위로 하얀 신전이 보인다."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Ecce mare! Quamquam tota nocte non dormivi, nunc laeta sum.",
+       "pron": "엑케 마레! 쿠암쿠암 토타 녹테 논 도르미비, 눙크 라에타 숨.",
+       "korean": "바다다! 밤새 한숨도 못 잤지만 지금은 기뻐."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Quid est illud aedificium in summo monte? Templum esse puto.",
+       "pron": "퀴드 에스트 일루드 아에디피키움 인 숨모 몬테? 템플룸 에세 푸토.",
+       "korean": "산꼭대기에 있는 저 건물은 뭐예요? 신전인 것 같아요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Recte putas. Est templum Iovis Anxuris. Nautae ibi deos orant.",
+       "pron": "렉테 푸타스. 에스트 템플룸 이오비스 안크수리스. 나우타에 이비 데오스 오란트.",
+       "korean": "맞게 생각했구나. 유피테르 안크수르의 신전이란다. 뱃사람들이 거기서 신들께 기도하지."
+      },
+      {
+       "direction": "맨발의 소년이 물고기가 가득 든 바구니를 들고 달려온다."
+      },
+      {
+       "speaker": "it_tertius",
+       "foreign": "Pisces recentes! Domine, domina, pisces hodie mane captos emere vultis?",
+       "pron": "피스케스 레켄테스! 도미네, 도미나, 피스케스 호디에 마네 캅토스 에메레 불티스?",
+       "korean": "싱싱한 물고기요! 도련님, 아가씨, 오늘 아침에 잡은 물고기 사실래요?"
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Quanti constat unus piscis? Pecuniam nostram servare debemus.",
+       "pron": "쿠안티 콘스타트 우누스 피스키스? 페쿠니암 노스트람 세르바레 데베무스.",
+       "korean": "물고기 한 마리에 얼마니? 우리는 돈을 아껴야 하거든."
+      },
+      {
+       "speaker": "it_tertius",
+       "foreign": "Duo asses tantum. Pater meus iam decem annos in hoc litore piscatur.",
+       "pron": "두오 아세스 탄툼. 파테르 메우스 이암 데켐 안노스 인 혹 리토레 피스카투르.",
+       "korean": "딱 2아스예요. 우리 아버지는 이 바닷가에서 물고기를 잡은 지 벌써 10년이에요."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Emamus duos! Puer, potesne nobis viam ad templum monstrare?",
+       "pron": "에마무스 두오스! 푸에르, 포테스네 노비스 비암 아드 템플룸 몬스트라레?",
+       "korean": "두 마리 사자! 얘, 우리한테 신전 가는 길 알려 줄 수 있니?"
+      },
+      {
+       "speaker": "it_tertius",
+       "foreign": "Possum! Sed via ardua est; lente ascendere debetis.",
+       "pron": "포숨! 세드 비아 아르두아 에스트; 렌테 아스켄데레 데베티스.",
+       "korean": "할 수 있어요! 그런데 길이 가팔라서 천천히 올라가셔야 해요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Ego senex sum, sed si lente imus, ego quoque ascendere possum.",
+       "pron": "에고 세넥스 숨, 세드 시 렌테 이무스, 에고 쿠오쿠에 아스켄데레 포숨.",
+       "korean": "나는 늙었지만 천천히 가면 나도 올라갈 수 있단다."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Felix, cur tu semper nobiscum iter facis? Iam liber es.",
+       "pron": "펠릭스, 쿠르 투 셈페르 노비스쿰 이테르 파키스? 이암 리베르 에스.",
+       "korean": "펠릭스, 왜 늘 저희와 함께 여행해 주세요? 이제 자유로운 몸이시잖아요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Cum pater vester me liberavisset, amicus eius factus sum. Vos curare volo.",
+       "pron": "쿰 파테르 베스테르 메 리베라비세트, 아미쿠스 에이우스 팍투스 숨. 보스 쿠라레 볼로.",
+       "korean": "너희 아버지가 나를 해방시켜 주었을 때 나는 그의 친구가 되었단다. 너희를 돌보고 싶구나."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Gratias tibi agimus, Felix. Tu nobis quasi avus es.",
+       "pron": "그라티아스 티비 아기무스, 펠릭스. 투 노비스 쿠아시 아부스 에스.",
+       "korean": "고마워요, 펠릭스. 펠릭스는 저희한테 할아버지 같은 분이에요."
+      },
+      {
+       "speaker": "it_tertius",
+       "foreign": "Venite, sequimini me! Spero vos templum pulcherrimum inventuros esse.",
+       "pron": "베니테, 세퀴미니 메! 스페로 보스 템플룸 풀케리뭄 인벤투로스 에세.",
+       "korean": "오세요, 저를 따라오세요! 아주 아름다운 신전을 보시게 될 거예요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Templum esse puto.",
+       "pron": "템플룸 에세 푸토.",
+       "korean": "신전인 것 같다.",
+       "note": "puto + 대격 부정사: 생각하는 내용의 주어는 생략(illud)되고 보어 templum이 대격, 동사는 부정사 esse."
+      },
+      {
+       "foreign": "Pecuniam nostram servare debemus.",
+       "pron": "페쿠니암 노스트람 세르바레 데베무스.",
+       "korean": "우리는 돈을 아껴야 한다.",
+       "note": "debeo + 부정사 = '~해야 한다'. debemus는 1인칭 복수. pecuniam은 대격 목적어."
+      },
+      {
+       "foreign": "Pater meus iam decem annos in hoc litore piscatur.",
+       "pron": "파테르 메우스 이암 데켐 안노스 인 혹 리토레 피스카투르.",
+       "korean": "우리 아버지는 이 바닷가에서 물고기를 잡은 지 벌써 10년이다.",
+       "note": "iam + 기간의 대격(decem annos) + 현재형 = '~한 지 ~ 되었다(지금도 계속)'. piscatur는 형태는 수동, 뜻은 능동인 이태동사."
+      },
+      {
+       "foreign": "lente ascendere debetis",
+       "pron": "렌테 아스켄데레 데베티스",
+       "korean": "천천히 올라가야 한다",
+       "note": "debeo + 부정사. debetis는 2인칭 복수(너희는/여러분은). lente는 '천천히'라는 부사."
+      },
+      {
+       "foreign": "Cum pater vester me liberavisset, amicus eius factus sum.",
+       "pron": "쿰 파테르 베스테르 메 리베라비세트, 아미쿠스 에이우스 팍투스 숨.",
+       "korean": "너희 아버지가 나를 해방시켜 주었을 때 나는 그의 친구가 되었다.",
+       "note": "cum + 접속법 과거완료(liberavisset) = '~했을 때'. 주절보다 앞선 일. factus sum은 fio(되다)의 완료형."
+      }
+     ],
+     "questions": [
+      {
+       "q": "절벽 위에 있는 건물은 무엇인가요?",
+       "options": [
+        "등대",
+        "유피테르 안크수르의 신전",
+        "여관",
+        "성벽"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "테르티우스가 말한 물고기 한 마리 값은 얼마인가요?",
+       "options": [
+        "10데나리우스",
+        "1아스",
+        "8데나리우스",
+        "2아스"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "펠릭스가 남매와 늘 함께 여행하는 이유는 무엇인가요?",
+       "options": [
+        "돈을 받기 위해서",
+        "아직 노예라서",
+        "해방된 뒤 아버지의 친구가 되어 아이들을 돌보고 싶어서",
+        "브룬디시움에 집이 있어서"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🌹",
+     "title": "Pars III: Capua",
+     "titlePron": "파르스 테르티아: 카푸아",
+     "korean": "제3화 카푸아의 향유 시장",
+     "summary": "부유한 도시 카푸아의 시장. 클라우디아는 어머니께 드릴 향유를 사려고 향유 장수 프리스카와 흥정하고, 일행은 포룸 아피이에서 만난 발부스와 다시 만나 그의 수레를 타기로 한다.",
+     "lines": [
+      {
+       "direction": "며칠 뒤, 일행이 부유한 도시 카푸아에 도착한다. 향유 가게가 늘어선 시장이 사람들로 북적인다."
+      },
+      {
+       "speaker": "it_prisca",
+       "foreign": "Salvete! Unguenta optima totius Italiae hic vendo. Odorem rosae sentite!",
+       "pron": "살베테! 웅구엔타 옵티마 토티우스 이탈리아에 힉 벤도. 오도렘 로사에 센티테!",
+       "korean": "어서 오세요! 여기서 온 이탈리아에서 제일 좋은 향유를 팔아요. 장미 향을 맡아 보세요!"
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Matri nostrae, quae Brundisii nos exspectat, donum emere volo.",
+       "pron": "마트리 노스트라에, 쿠아에 브룬디시이 노스 엑스펙타트, 도눔 에메레 볼로.",
+       "korean": "브룬디시움에서 우리를 기다리시는 어머니께 선물을 사 드리고 싶어요."
+      },
+      {
+       "speaker": "it_prisca",
+       "foreign": "Haec ampulla decem denariis constat. Si duas emis, minus solves.",
+       "pron": "하에크 암풀라 데켐 데나리이스 콘스타트. 시 두아스 에미스, 미누스 솔베스.",
+       "korean": "이 작은 병은 10데나리우스예요. 두 병 사시면 덜 내셔도 돼요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Decem denarii? Nimium est. Quamquam unguentum bonum est, pretium magnum est.",
+       "pron": "데켐 데나리이? 니미움 에스트. 쿠암쿠암 웅구엔툼 보눔 에스트, 프레티움 마그눔 에스트.",
+       "korean": "10데나리우스라고요? 너무 비싸오. 향유가 좋긴 하지만 값이 너무 크오."
+      },
+      {
+       "speaker": "it_prisca",
+       "foreign": "Senex callidus es! Octo denariis tibi vendam, non minoris.",
+       "pron": "세넥스 칼리두스 에스! 옥토 데나리이스 티비 벤담, 논 미노리스.",
+       "korean": "영감님, 흥정 솜씨가 보통이 아니시네! 8데나리우스에 드릴게요. 그 밑으로는 안 돼요."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Accipe octo. Gratias, Prisca! Mater valde gaudebit.",
+       "pron": "악키페 옥토. 그라티아스, 프리스카! 마테르 발데 가우데비트.",
+       "korean": "여기 8데나리우스요. 고마워요, 프리스카! 어머니가 무척 기뻐하실 거예요."
+      },
+      {
+       "direction": "시장 한쪽에서 루키우스가 낯익은 얼굴을 발견한다. 포룸 아피이에서 만났던 노새 몰이꾼 발부스다."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Balbe! Tune hic es? Cum te vidissem, oculis meis non credidi!",
+       "pron": "발베! 투네 힉 에스? 쿰 테 비디셈, 오쿨리스 메이스 논 크레디디!",
+       "korean": "발부스 아저씨! 여기 계셨어요? 아저씨를 봤을 때 제 눈을 믿을 수가 없었어요!"
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Salvete, amici! Nunc raedam cum duobus mulis Beneventum duco.",
+       "pron": "살베테, 아미키! 눙크 라에담 쿰 두오부스 물리스 베네벤툼 두코.",
+       "korean": "반갑소, 친구들! 지금은 노새 두 마리가 끄는 수레를 몰고 베네벤툼으로 간다오."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Nobis quoque Beneventum eundum est. Possumusne tecum iter facere?",
+       "pron": "노비스 쿠오쿠에 베네벤툼 에운둠 에스트. 포수무스네 테쿰 이테르 파케레?",
+       "korean": "우리도 베네벤툼으로 가야 하오. 당신과 함께 갈 수 있겠소?"
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Si mihi viginti denarios dabitis, vos et sarcinas vestras vehet raeda mea.",
+       "pron": "시 미히 비긴티 데나리오스 다비티스, 보스 에트 사르키나스 베스트라스 베헤트 라에다 메아.",
+       "korean": "20데나리우스를 주면 내 수레가 당신들과 짐을 실어다 주지."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Felix, quid putas? Ego puto pretium aequum esse.",
+       "pron": "펠릭스, 퀴드 푸타스? 에고 푸토 프레티움 아에쿠움 에세.",
+       "korean": "펠릭스, 어떻게 생각하세요? 저는 값이 적당한 것 같아요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Aequum est. Balbe, cras prima luce proficiscemur, ut ante noctem montes transeamus.",
+       "pron": "아에쿠움 에스트. 발베, 크라스 프리마 루케 프로피키스케무르, 우트 안테 녹템 몬테스 트란세아무스.",
+       "korean": "적당하구나. 발부스, 밤이 되기 전에 산을 넘도록 내일 동틀 녘에 출발합시다."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Optime. Sed cavete fures in foro; multi sunt hic!",
+       "pron": "옵티메. 세드 카베테 푸레스 인 포로; 물티 순트 힉!",
+       "korean": "좋소. 그런데 시장에선 도둑을 조심하시오. 여기 많으니까!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "donum emere volo",
+       "pron": "도눔 에메레 볼로",
+       "korean": "선물을 사고 싶다",
+       "note": "volo + 부정사 emere(사다). 받는 사람은 여격 matri nostrae(우리 어머니께)로 나타낸다."
+      },
+      {
+       "foreign": "Quamquam unguentum bonum est, pretium magnum est.",
+       "pron": "쿠암쿠암 웅구엔툼 보눔 에스트, 프레티움 마그눔 에스트.",
+       "korean": "향유가 좋긴 하지만 값이 너무 비싸다.",
+       "note": "quamquam + 직설법 = '비록 ~지만'. 사실인 내용을 양보할 때 쓴다."
+      },
+      {
+       "foreign": "Cum te vidissem, oculis meis non credidi!",
+       "pron": "쿰 테 비디셈, 오쿨리스 메이스 논 크레디디!",
+       "korean": "당신을 봤을 때 내 눈을 믿을 수 없었다!",
+       "note": "cum + 접속법 과거완료(vidissem) = '~했을 때'. credo는 여격을 취하므로 oculis meis(내 눈에)."
+      },
+      {
+       "foreign": "Nobis quoque Beneventum eundum est.",
+       "pron": "노비스 쿠오쿠에 베네벤툼 에운둠 에스트.",
+       "korean": "우리도 베네벤툼으로 가야 한다.",
+       "note": "eo(가다)의 동형사 eundum est = '가야 한다'. 행위자는 여격 nobis. 도시 이름은 전치사 없이 대격으로 방향을 나타낸다."
+      },
+      {
+       "foreign": "ut ante noctem montes transeamus",
+       "pron": "우트 안테 녹템 몬테스 트란세아무스",
+       "korean": "밤이 되기 전에 산을 넘기 위해",
+       "note": "ut + 접속법(transeamus) = 목적절 '~하기 위해'. 주절이 미래(proficiscemur)라 접속법 현재를 쓴다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "클라우디아가 향유를 사려는 이유는 무엇인가요?",
+       "options": [
+        "자기가 쓰려고",
+        "펠릭스에게 주려고",
+        "브룬디시움에서 기다리는 어머니께 선물하려고",
+        "시장에 되팔려고"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "흥정 끝에 정한 향유 값은 얼마인가요?",
+       "options": [
+        "8데나리우스",
+        "10데나리우스",
+        "20데나리우스",
+        "2아스"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "일행이 내일 동틀 녘에 출발하려는 이유는 무엇인가요?",
+       "options": [
+        "도둑을 피하려고",
+        "배 시간에 맞추려고",
+        "시장이 일찍 닫아서",
+        "밤이 되기 전에 산을 넘으려고"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🛞",
+     "title": "Pars IV: Rota fracta",
+     "titlePron": "파르스 쿠아르타: 로타 프락타",
+     "korean": "제4화 부러진 수레바퀴",
+     "summary": "산길을 넘던 수레의 바퀴가 부러진다. 발부스와 펠릭스가 힘을 합쳐 바퀴를 고치지만 날이 저물어, 일행은 산속에서 별을 보며 하룻밤을 보내기로 한다.",
+     "lines": [
+      {
+       "direction": "베네벤툼을 지나 산맥을 넘는 좁은 길. 갑자기 '뚝' 하는 소리와 함께 수레가 한쪽으로 기운다."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Vae! Rota fracta est! Mulos statim sistere debeo.",
+       "pron": "바에! 로타 프락타 에스트! 물로스 스타팀 시스테레 데베오.",
+       "korean": "이런! 바퀴가 부러졌소! 당장 노새를 세워야겠소."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Estisne salvi? Luci, num vulneratus es?",
+       "pron": "에스티스네 살비? 루키, 눔 불네라투스 에스?",
+       "korean": "모두 괜찮아요? 루키우스, 설마 다친 건 아니지?"
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Salvus sum, soror. Sed quid nunc faciemus? Sol iam occidit.",
+       "pron": "살부스 숨, 소로르. 세드 퀴드 눙크 파키에무스? 솔 이암 옥키디트.",
+       "korean": "난 괜찮아, 누나. 그런데 이제 어떡하지? 벌써 해가 지고 있어."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Si ramum robustum invenero, rotam reficere potero.",
+       "pron": "시 라뭄 로부스툼 인베네로, 로탐 레피케레 포테로.",
+       "korean": "튼튼한 나뭇가지를 찾으면 바퀴를 고칠 수 있을 거요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Ego adiuvabo. Quamquam senex sum, manus meae adhuc fortes sunt.",
+       "pron": "에고 아디우바보. 쿠암쿠암 세넥스 숨, 마누스 메아에 아드훅 포르테스 순트.",
+       "korean": "내가 돕겠소. 늙긴 했어도 내 손은 아직 튼튼하다오."
+      },
+      {
+       "direction": "해가 저물고 바람이 점점 차가워진다. 남매는 나뭇가지를 모으고, 펠릭스는 불을 피운다."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Frigus magis magisque crescit. Ignem facere debemus, ne algeamus.",
+       "pron": "프리구스 마기스 마기스쿠에 크레스키트. 이그넴 파케레 데베무스, 네 알게아무스.",
+       "korean": "추위가 점점 더 심해지네. 얼지 않도록 불을 피워야 해."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Felix, tune timuisti, cum rota fracta esset?",
+       "pron": "펠릭스, 투네 티무이스티, 쿰 로타 프락타 에세트?",
+       "korean": "펠릭스, 바퀴가 부러졌을 때 무서우셨어요?"
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Non timui. Iam quadraginta annos iter facio; multas rotas fractas vidi.",
+       "pron": "논 티무이. 이암 쿠아드라긴타 안노스 이테르 파키오; 물타스 로타스 프락타스 비디.",
+       "korean": "무섭지 않았단다. 여행을 다닌 지 벌써 마흔 해야. 부러진 바퀴를 많이 봤지."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Ecce! Rota refecta est. Credo eam usque ad Brundisium duraturam esse.",
+       "pron": "엑케! 로타 레펙타 에스트. 크레도 에암 우스쿠에 아드 브룬디시움 두라투람 에세.",
+       "korean": "자 보시오! 바퀴를 고쳤소. 브룬디시움까지는 버틸 것 같소."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Euge, Balbe! Tu vere artifex es.",
+       "pron": "에우게, 발베! 투 베레 아르티펙스 에스.",
+       "korean": "잘했어요, 발부스 아저씨! 정말 솜씨가 좋으시네요."
+      },
+      {
+       "speaker": "it_balbus",
+       "foreign": "Sed nocte in montibus iter facere non possumus. Hic dormiendum est.",
+       "pron": "세드 녹테 인 몬티부스 이테르 파케레 논 포수무스. 힉 도르미엔둠 에스트.",
+       "korean": "하지만 밤에 산길을 갈 수는 없소. 여기서 자야 하오."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Sub stellis dormire volo! Hoc iter in dies magis mihi placet.",
+       "pron": "숩 스텔리스 도르미레 볼로! 혹 이테르 인 디에스 마기스 미히 플라케트.",
+       "korean": "별 아래서 자 보고 싶었어요! 이 여행이 날이 갈수록 더 좋아져요."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Dormite, pueri. Ego ignem custodiam. Spero nos brevi Brundisium visuros esse.",
+       "pron": "도르미테, 푸에리. 에고 이그넴 쿠스토디암. 스페로 노스 브레비 브룬디시움 비수로스 에세.",
+       "korean": "자거라, 얘들아. 불은 내가 지키마. 머지않아 브룬디시움을 보게 되길 바란다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Mulos statim sistere debeo.",
+       "pron": "물로스 스타팀 시스테레 데베오.",
+       "korean": "당장 노새를 세워야 한다.",
+       "note": "debeo + 부정사 = '~해야 한다'. sistere는 '세우다', mulos는 mulus(노새)의 복수 대격."
+      },
+      {
+       "foreign": "Quamquam senex sum, manus meae adhuc fortes sunt.",
+       "pron": "쿠암쿠암 세넥스 숨, 마누스 메아에 아드훅 포르테스 순트.",
+       "korean": "늙긴 했어도 내 손은 아직 튼튼하다.",
+       "note": "quamquam + 직설법 = '비록 ~지만'. manus(손)는 여성 4변화 명사라 형용사도 여성 복수 meae."
+      },
+      {
+       "foreign": "Frigus magis magisque crescit.",
+       "pron": "프리구스 마기스 마기스쿠에 크레스키트.",
+       "korean": "추위가 점점 더 심해진다.",
+       "note": "magis magisque = '점점 더'. -que는 '그리고'를 뜻하는 접미 접속사로 두 번째 magis에 붙는다."
+      },
+      {
+       "foreign": "ne algeamus",
+       "pron": "네 알게아무스",
+       "korean": "얼지 않도록",
+       "note": "ne + 접속법 = '~하지 않도록'(부정 목적절). ut의 부정형으로, ut non이 아니라 ne를 쓴다."
+      },
+      {
+       "foreign": "Hoc iter in dies magis mihi placet.",
+       "pron": "혹 이테르 인 디에스 마기스 미히 플라케트.",
+       "korean": "이 여행이 날이 갈수록 더 좋아진다.",
+       "note": "in dies = '날마다, 나날이'. 비교급과 함께 '점점 더'. placet(마음에 들다)은 여격 mihi를 취한다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "발부스가 바퀴를 고치려면 무엇이 필요하다고 했나요?",
+       "options": [
+        "새 노새",
+        "튼튼한 나뭇가지",
+        "대장장이",
+        "밧줄"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "펠릭스는 여행을 다닌 지 몇 년이 되었나요?",
+       "options": [
+        "10년",
+        "20년",
+        "30년",
+        "40년"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "바퀴를 고친 뒤 일행은 어떻게 하기로 했나요?",
+       "options": [
+        "산에서 별 아래 자기로 했다",
+        "밤새 산길을 가기로 했다",
+        "베네벤툼으로 돌아가기로 했다",
+        "근처 여관을 찾기로 했다"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "⚓",
+     "title": "Pars V: Portus Brundisinus",
+     "titlePron": "파르스 퀸타: 포르투스 브룬디시누스",
+     "korean": "제5화 브룬디시움 항구",
+     "summary": "마침내 아피아 가도의 끝 브룬디시움에 도착한 일행. 선장 호스틸리우스의 배에서 부모님이 기다리고, 바다를 싫어하는 펠릭스도 남매와 함께 그리스로 가기로 한다.",
+     "lines": [
+      {
+       "direction": "며칠 뒤, 아피아 가도의 끝. 브룬디시움 항구에는 그리스로 떠날 배들이 돛을 올리고 있다."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Ecce portus! Tandem Brundisium pervenimus!",
+       "pron": "엑케 포르투스! 탄뎀 브룬디시움 페르베니무스!",
+       "korean": "항구다! 드디어 브룬디시움에 도착했어!"
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Iam duodecim dies in via sumus. Numquam tantum iter feci!",
+       "pron": "이암 두오데킴 디에스 인 비아 수무스. 눙쿠암 탄툼 이테르 페키!",
+       "korean": "길에 나선 지 벌써 12일째야. 이렇게 긴 여행은 처음이야!"
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Hic via Appia finitur. Nunc parentes vestros invenire debemus.",
+       "pron": "힉 비아 아피아 피니투르. 눙크 파렌테스 베스트로스 인베니레 데베무스.",
+       "korean": "여기서 아피아 가도가 끝난단다. 이제 너희 부모님을 찾아야지."
+      },
+      {
+       "direction": "부두에서 뱃사람들에게 소리치던 선장이 일행을 돌아본다."
+      },
+      {
+       "speaker": "it_hostilius",
+       "foreign": "Vos estis liberi Marci mercatoris? Parentes vestri in nave mea vos exspectant.",
+       "pron": "보스 에스티스 리베리 마르키 메르카토리스? 파렌테스 베스트리 인 나베 메아 보스 엑스펙탄트.",
+       "korean": "너희가 상인 마르쿠스의 아이들이냐? 부모님이 내 배에서 너희를 기다리고 계신다."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Ita, nos sumus! Quando navis in Graeciam proficiscetur?",
+       "pron": "이타, 노스 수무스! 쿠안도 나비스 인 그라에키암 프로피키스케투르?",
+       "korean": "네, 저희예요! 배는 언제 그리스로 떠나요?"
+      },
+      {
+       "speaker": "it_hostilius",
+       "foreign": "Cras mane, si ventus secundus erit. Nautis enim ventus exspectandus est.",
+       "pron": "크라스 마네, 시 벤투스 세쿤두스 에리트. 나우티스 에님 벤투스 엑스펙탄두스 에스트.",
+       "korean": "순풍이 불면 내일 아침이다. 뱃사람은 바람을 기다려야 하거든."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Felix, tu quoque nobiscum in Graeciam venire vis?",
+       "pron": "펠릭스, 투 쿠오쿠에 노비스쿰 인 그라에키암 베니레 비스?",
+       "korean": "펠릭스, 할아버지도 저희와 함께 그리스에 가고 싶으세요?"
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Quamquam mare non amo, vos relinquere nolo. Veniam!",
+       "pron": "쿠암쿠암 마레 논 아모, 보스 렐링쿠에레 놀로. 베니암!",
+       "korean": "바다는 좋아하지 않지만 너희를 두고 떠나고 싶지는 않구나. 같이 가마!"
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Euge! Cum in via essemus, tu nos semper servavisti.",
+       "pron": "에우게! 쿰 인 비아 에세무스, 투 노스 셈페르 세르바비스티.",
+       "korean": "만세! 길 위에 있는 동안 할아버지는 늘 저희를 지켜 주셨어요."
+      },
+      {
+       "speaker": "it_hostilius",
+       "foreign": "Ascendite navem, ut parentes vestros salutetis. Diu vos exspectant.",
+       "pron": "아스켄디테 나벰, 우트 파렌테스 베스트로스 살루테티스. 디우 보스 엑스펙탄트.",
+       "korean": "부모님께 인사드리게 배에 오르거라. 오래 기다리셨다."
+      },
+      {
+       "speaker": "it_claudia",
+       "foreign": "Puto hoc iter optimum vitae nostrae fuisse.",
+       "pron": "푸토 혹 이테르 옵티뭄 비타에 노스트라에 푸이세.",
+       "korean": "이번 여행이 우리 인생 최고의 여행이었던 것 같아."
+      },
+      {
+       "speaker": "it_felix",
+       "foreign": "Ita et ego puto. Sed iter vestrum non finitur; novum iter incipit.",
+       "pron": "이타 에트 에고 푸토. 세드 이테르 베스트룸 논 피니투르; 노붐 이테르 인키피트.",
+       "korean": "나도 그렇게 생각한다. 하지만 너희 여행은 끝나지 않았어. 새 여행이 시작되는 거란다."
+      },
+      {
+       "speaker": "it_lucius",
+       "foreign": "Spero nos Athenas mox visuros esse. Vale, via Appia!",
+       "pron": "스페로 노스 아테나스 목스 비수로스 에세. 발레, 비아 아피아!",
+       "korean": "곧 아테네를 보게 되면 좋겠어요. 잘 있어, 아피아 가도야!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Iam duodecim dies in via sumus.",
+       "pron": "이암 두오데킴 디에스 인 비아 수무스.",
+       "korean": "길에 나선 지 벌써 12일째다.",
+       "note": "iam + 기간의 대격(duodecim dies) + 현재형 = '~한 지 ~ 되었다'. 지금도 계속되는 일이라 현재형 sumus를 쓴다."
+      },
+      {
+       "foreign": "Nautis enim ventus exspectandus est.",
+       "pron": "나우티스 에님 벤투스 엑스펙탄두스 에스트.",
+       "korean": "뱃사람은 바람을 기다려야 한다.",
+       "note": "동형사 + est = '~되어야 한다'. ventus(남성 주격)에 맞춰 exspectandus. 행위자는 여격 nautis."
+      },
+      {
+       "foreign": "Quamquam mare non amo, vos relinquere nolo.",
+       "pron": "쿠암쿠암 마레 논 아모, 보스 렐링쿠에레 놀로.",
+       "korean": "바다는 좋아하지 않지만 너희를 두고 떠나고 싶지 않다.",
+       "note": "quamquam + 직설법(양보) 과 nolo + 부정사(~하고 싶지 않다)가 함께 쓰인 문장."
+      },
+      {
+       "foreign": "ut parentes vestros salutetis",
+       "pron": "우트 파렌테스 베스트로스 살루테티스",
+       "korean": "부모님께 인사드리기 위해",
+       "note": "ut + 접속법 현재(salutetis) = 목적 '~하기 위해'. 주절이 명령법(ascendite)이라 접속법 현재."
+      },
+      {
+       "foreign": "Spero nos Athenas mox visuros esse.",
+       "pron": "스페로 노스 아테나스 목스 비수로스 에세.",
+       "korean": "곧 아테네를 보게 되길 바란다.",
+       "note": "spero + 대격 부정사(미래 부정사 visuros esse). Athenae(아테네)는 늘 복수형인 도시 이름이라 대격 Athenas."
+      }
+     ],
+     "questions": [
+      {
+       "q": "남매의 부모님은 어디에서 기다리고 있나요?",
+       "options": [
+        "항구 여관",
+        "아피아 가도의 끝 기둥 앞",
+        "호스틸리우스 선장의 배",
+        "로마의 집"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "배는 언제 그리스로 떠나나요?",
+       "options": [
+        "내일 아침, 순풍이 불면",
+        "오늘 밤",
+        "12일 뒤",
+        "바람과 상관없이 지금 바로"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "펠릭스는 어떻게 하기로 했나요?",
+       "options": [
+        "로마로 돌아간다",
+        "바다를 좋아하지 않지만 남매와 함께 그리스로 간다",
+        "브룬디시움에 남는다",
+        "발부스와 함께 일한다"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "detective",
+   "title": "Aenigmata Suburae",
+   "pron": "아에니그마타 수부라에",
+   "korean": "수부라의 수수께끼",
+   "genre": "추리",
+   "icon": "🔍",
+   "description": "고대 로마의 서민 동네 수부라, 은퇴한 서기 플라비아와 조카 마르쿠스가 부잣집 만찬에서 사라진 은잔의 행방을 쫓는다. 포도주 얼룩과 발자국, 밀랍 서판 같은 단서를 따라 요리사와 손님, 집사를 차례로 만나며 진실에 다가간다.",
+   "characters": [
+    {
+     "id": "dt_flavia",
+     "name": "Flavia",
+     "pron": "플라비아",
+     "korean": "플라비아",
+     "desc": "은퇴한 서기. 날카로운 눈과 기억력으로 수수께끼를 푸는 노부인",
+     "icon": "👵",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_marcus",
+     "name": "Marcus",
+     "pron": "마르쿠스",
+     "korean": "마르쿠스",
+     "desc": "플라비아의 조카. 호기심 많고 눈이 밝은 청년",
+     "icon": "👦",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_pomponia",
+     "name": "Pomponia",
+     "pron": "폼포니아",
+     "korean": "폼포니아",
+     "desc": "부유한 귀부인. 은잔을 잃어버린 저택의 안주인",
+     "icon": "💍",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "dt_syra",
+     "name": "Syra",
+     "pron": "시라",
+     "korean": "시라",
+     "desc": "폼포니아 집의 요리사. 도둑으로 의심받아 불안해한다",
+     "icon": "🍲",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "+0%",
+      "pitch": "+8Hz"
+     }
+    },
+    {
+     "id": "dt_felix",
+     "name": "Felix",
+     "pron": "펠릭스",
+     "korean": "펠릭스",
+     "desc": "해방노예 출신 집사. 집안 살림과 장부를 맡고 있다",
+     "icon": "🗝️",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "dt_balbus",
+     "name": "Balbus",
+     "pron": "발부스",
+     "korean": "발부스",
+     "desc": "포도주 상인. 그날 밤 만찬에 초대된 손님",
+     "icon": "🍷",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-20%",
+      "pitch": "-12Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🏺",
+     "title": "Pars prima: Poculum evanuit",
+     "titlePron": "파르스 프리마: 포쿨룸 에바누이트",
+     "korean": "제1화 사라진 은잔",
+     "summary": "수부라의 작은 셋집에 사는 은퇴한 서기 플라비아와 조카 마르쿠스. 어느 아침 부유한 귀부인 폼포니아가 찾아와 만찬 중에 사라진 은잔을 찾아 달라고 부탁한다.",
+     "lines": [
+      {
+       "direction": "로마 수부라 지구의 작은 셋집. 은퇴한 서기 플라비아가 조카 마르쿠스와 아침 죽을 먹고 있는데, 누군가 문을 급히 두드린다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, aliquis ianuam pulsat. Tam mane quis venire potest?",
+       "pron": "아미타, 알리퀴스 이아누암 풀사트. 탐 마네 퀴스 베니레 포테스트?",
+       "korean": "고모, 누가 문을 두드려요. 이렇게 이른 아침에 누가 올 수 있죠?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Aperi, Marce. Si hospes tam mane venit, res gravis est.",
+       "pron": "아페리, 마르케. 시 호스페스 탐 마네 베니트, 레스 그라비스 에스트.",
+       "korean": "열어 보렴, 마르쿠스. 손님이 이렇게 일찍 온다면 심각한 일이란다."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Salve, Flavia! Pomponia sum. Auxilium tuum petere volo.",
+       "pron": "살베, 플라비아! 폼포니아 숨. 아우크실리움 투움 페테레 볼로.",
+       "korean": "안녕하세요, 플라비아! 저는 폼포니아예요. 당신의 도움을 청하고 싶어요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Intra, Pomponia, et conside. Quid tibi accidit?",
+       "pron": "인트라, 폼포니아, 에트 콘시데. 퀴드 티비 아키디트?",
+       "korean": "들어와 앉으세요, 폼포니아. 무슨 일이 있었나요?"
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Heri, cum cenam amicis darem, poculum argenteum e mensa evanuit.",
+       "pron": "헤리, 쿰 케남 아미키스 다렘, 포쿨룸 아르겐테움 에 멘사 에바누이트.",
+       "korean": "어제 친구들에게 만찬을 베풀고 있을 때, 은잔이 식탁에서 사라졌어요."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Poculum argenteum? Fortasse unus e servis id surripuit.",
+       "pron": "포쿨룸 아르겐테움? 포르타세 우누스 에 세르비스 이드 수리푸이트.",
+       "korean": "은잔이요? 어쩌면 하인 중 하나가 훔쳤을지도 몰라요."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Ita credunt omnes. Sed Syram coquam innocentem esse puto.",
+       "pron": "이타 크레둔트 옴네스. 세드 시람 코쿠암 이노켄템 에세 푸토.",
+       "korean": "다들 그렇게 믿어요. 하지만 저는 요리사 시라가 결백하다고 생각해요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Poculumne illud magni pretii erat? Quis id ultimus vidit?",
+       "pron": "포쿨룸네 일루드 마그니 프레티이 에라트? 퀴스 이드 울티무스 비디트?",
+       "korean": "그 잔은 값이 많이 나갔나요? 누가 그것을 마지막으로 봤죠?"
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Erat donum mariti mei. Felix, libertus meus, id in mensa posuit.",
+       "pron": "에라트 도눔 마리티 메이. 펠릭스, 리베르투스 메우스, 이드 인 멘사 포수이트.",
+       "korean": "남편이 준 선물이었어요. 우리 집 해방노예 펠릭스가 그것을 식탁에 놓았고요."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, nonne hoc aenigma solvere possumus? Iam diu nihil agimus!",
+       "pron": "아미타, 논네 혹 아에니그마 솔베레 포수무스? 이암 디우 니힐 아기무스!",
+       "korean": "고모, 우리가 이 수수께끼를 풀 수 있지 않을까요? 벌써 한참 동안 아무것도 안 했잖아요!"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Quamquam anus sum, mens mea adhuc acuta est. Veniemus, Pomponia.",
+       "pron": "쿠암쿠암 아누스 숨, 멘스 메아 아드훅 아쿠타 에스트. 베니에무스, 폼포니아.",
+       "korean": "비록 늙었지만 내 머리는 아직 날카롭지요. 가겠어요, 폼포니아."
+      },
+      {
+       "direction": "플라비아가 낡은 밀랍 서판과 철필을 챙기고, 세 사람은 폼포니아의 저택으로 향한다."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Gratias tibi ago! Spero vos furem cito inventuros esse.",
+       "pron": "그라티아스 티비 아고! 스페로 보스 푸렘 키토 인벤투로스 에세.",
+       "korean": "정말 고마워요! 두 분이 도둑을 빨리 찾아내시길 바라요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Noli timere. Nobis primum omnes domestici interrogandi sunt.",
+       "pron": "놀리 티메레. 노비스 프리뭄 옴네스 도메스티키 인테로간디 순트.",
+       "korean": "걱정 마세요. 우리는 먼저 집안 사람들을 모두 심문해야 해요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Auxilium tuum petere volo.",
+       "pron": "아우크실리움 투움 페테레 볼로.",
+       "korean": "당신의 도움을 청하고 싶어요.",
+       "note": "volo + 부정사(petere)로 '~하고 싶다'. auxilium tuum은 petere의 목적어(대격)."
+      },
+      {
+       "foreign": "cum cenam amicis darem",
+       "pron": "쿰 케남 아미키스 다렘",
+       "korean": "친구들에게 만찬을 베풀고 있을 때",
+       "note": "cum + 접속법 미완료(darem)는 과거의 '~하고 있을 때'. amicis는 '~에게'를 뜻하는 여격."
+      },
+      {
+       "foreign": "Syram coquam innocentem esse puto",
+       "pron": "시람 코쿠암 이노켄템 에세 푸토",
+       "korean": "요리사 시라가 결백하다고 생각해요",
+       "note": "puto + 대격 부정사: 주어(Syram)와 보어(innocentem)가 모두 대격이 되고 동사는 부정사(esse)."
+      },
+      {
+       "foreign": "Quamquam anus sum",
+       "pron": "쿠암쿠암 아누스 숨",
+       "korean": "비록 늙었지만",
+       "note": "quamquam + 직설법으로 '비록 ~이지만'. anus는 '노파, 늙은 여자'."
+      },
+      {
+       "foreign": "Spero vos furem cito inventuros esse.",
+       "pron": "스페로 보스 푸렘 키토 인벤투로스 에세.",
+       "korean": "두 분이 도둑을 빨리 찾아내시길 바라요.",
+       "note": "spero 뒤에는 보통 미래 부정사(inventuros esse)를 쓴다. vos가 부정사의 주어(대격)."
+      }
+     ],
+     "questions": [
+      {
+       "q": "폼포니아의 집에서 사라진 물건은 무엇인가요?",
+       "options": [
+        "금반지",
+        "은잔",
+        "청동 등잔",
+        "밀랍 서판"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "잔을 식탁에 놓은 사람은 누구인가요?",
+       "options": [
+        "요리사 시라",
+        "손님 발부스",
+        "해방노예 펠릭스",
+        "조카 마르쿠스"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "폼포니아는 요리사 시라에 대해 어떻게 생각하나요?",
+       "options": [
+        "결백하다고 생각한다",
+        "범인이라고 확신한다",
+        "이미 집에서 내보냈다",
+        "시라를 모른다"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🍲",
+     "title": "Pars secunda: Coqua in culina",
+     "titlePron": "파르스 세쿤다: 코쿠아 인 쿨리나",
+     "korean": "제2화 부엌의 요리사",
+     "summary": "플라비아와 마르쿠스는 의심받는 요리사 시라를 만난다. 손님이 포도주를 쏟았다는 증언과 함께, 창고로 이어진 작은 붉은 발자국이 발견된다.",
+     "lines": [
+      {
+       "direction": "폼포니아 저택의 부엌. 연기 자욱한 화덕 앞에서 요리사 시라가 불안한 얼굴로 냄비를 젓고 있다."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Salve, Syra. Pauca de cena hesterna te rogare volo.",
+       "pron": "살베, 시라. 파우카 데 케나 헤스테르나 테 로가레 볼로.",
+       "korean": "안녕, 시라. 어젯밤 만찬에 대해 몇 가지 묻고 싶구나."
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Domina, ego nihil surripui! Tota nocte in culina laboravi.",
+       "pron": "도미나, 에고 니힐 수리푸이! 토타 녹테 인 쿨리나 라보라비.",
+       "korean": "마님, 저는 아무것도 훔치지 않았어요! 밤새 부엌에서 일했어요."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Nemo te accusat. Sed dic nobis: quid post cenam vidisti?",
+       "pron": "네모 테 아쿠사트. 세드 딕 노비스: 퀴드 포스트 케남 비디스티?",
+       "korean": "아무도 당신을 탓하지 않아요. 그런데 말해 봐요. 만찬 뒤에 무엇을 봤어요?"
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Cum fercula in triclinium portarem, Balbus hospes vinum in pavimentum effudit.",
+       "pron": "쿰 페르쿨라 인 트리클리니움 포르타렘, 발부스 호스페스 비눔 인 파비멘툼 에푸디트.",
+       "korean": "제가 요리 접시를 식당으로 나르고 있을 때, 손님 발부스가 포도주를 바닥에 쏟았어요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Vinum effudit? Fortasse id consulto fecit, ut omnes distraheret.",
+       "pron": "비눔 에푸디트? 포르타세 이드 콘술토 페키트, 우트 옴네스 디스트라헤레트.",
+       "korean": "포도주를 쏟았다고? 어쩌면 모두의 주의를 돌리려고 일부러 그랬을지도 모르지."
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Nescio, domina. Omnes clamabant et ridebant, ego pavimentum tergere debebam.",
+       "pron": "네스키오, 도미나. 옴네스 클라마반트 에트 리데반트, 에고 파비멘툼 테르게레 데베밤.",
+       "korean": "모르겠어요, 마님. 다들 소리치고 웃고 있었고, 저는 바닥을 닦아야 했어요."
+      },
+      {
+       "direction": "마르쿠스가 등불을 들고 부엌 뒷문 쪽 바닥을 살피다가 걸음을 멈춘다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, specta! Hic vestigia rubra sunt, quasi aliquis per vinum ambulaverit.",
+       "pron": "아미타, 스펙타! 힉 베스티기아 루브라 순트, 쿠아시 알리퀴스 페르 비눔 암불라베리트.",
+       "korean": "고모, 보세요! 여기 붉은 발자국이 있어요. 마치 누가 포도주를 밟고 걸어간 것처럼요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Optime, Marce. Vestigia ad cellam ducunt, non ad ianuam.",
+       "pron": "옵티메, 마르케. 베스티기아 아드 켈람 두쿤트, 논 아드 이아누암.",
+       "korean": "아주 잘했다, 마르쿠스. 발자국이 대문이 아니라 창고로 이어져 있구나."
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Sed in cellam soli Felix et domina intrare possunt. Clavem habent.",
+       "pron": "세드 인 켈람 솔리 펠릭스 에트 도미나 인트라레 포순트. 클라벰 하벤트.",
+       "korean": "하지만 창고에는 펠릭스와 마님만 들어갈 수 있어요. 열쇠를 갖고 계시거든요."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Et haec vestigia parva sunt. Non sunt vestigia viri magni.",
+       "pron": "에트 하에크 베스티기아 파르바 순트. 논 순트 베스티기아 비리 마그니.",
+       "korean": "그리고 이 발자국은 작아요. 덩치 큰 남자의 발자국이 아니에요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Recte dicis. Puto furem soleas tenues gessisse, non calceos.",
+       "pron": "렉테 디키스. 푸토 푸렘 솔레아스 테누에스 게시세, 논 칼케오스.",
+       "korean": "맞는 말이다. 내 생각엔 도둑이 바깥 신발이 아니라 얇은 실내 샌들을 신었던 것 같구나."
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Soleas? In hac domo soleas gerunt qui intra domum laborant.",
+       "pron": "솔레아스? 인 학 도모 솔레아스 게룬트 퀴 인트라 도뭄 라보란트.",
+       "korean": "실내 샌들이요? 이 집에서는 집 안에서 일하는 사람들이 실내 샌들을 신어요."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Bene. Cras hospitem Balbum interrogare debemus.",
+       "pron": "베네. 크라스 호스피템 발붐 인테로가레 데베무스.",
+       "korean": "좋아. 내일은 손님 발부스를 심문해야겠구나."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Pauca de cena hesterna te rogare volo.",
+       "pron": "파우카 데 케나 헤스테르나 테 로가레 볼로.",
+       "korean": "어젯밤 만찬에 대해 몇 가지 묻고 싶어요.",
+       "note": "rogo는 '사람(te)'과 '묻는 내용(pauca)'을 둘 다 대격으로 받는다. de + 탈격 = '~에 관하여'."
+      },
+      {
+       "foreign": "ut omnes distraheret",
+       "pron": "우트 옴네스 디스트라헤레트",
+       "korean": "모두의 주의를 돌리려고",
+       "note": "ut + 접속법 미완료로 과거 행동의 목적 '~하기 위해'. 주절이 과거(fecit)라 미완료 접속법."
+      },
+      {
+       "foreign": "ego pavimentum tergere debebam",
+       "pron": "에고 파비멘툼 테르게레 데베밤",
+       "korean": "저는 바닥을 닦아야 했어요",
+       "note": "debeo + 부정사 '~해야 한다'. 미완료 debebam은 '~해야 했다'."
+      },
+      {
+       "foreign": "quasi aliquis per vinum ambulaverit",
+       "pron": "쿠아시 알리퀴스 페르 비눔 암불라베리트",
+       "korean": "마치 누가 포도주를 밟고 걸어간 것처럼",
+       "note": "quasi + 접속법으로 '마치 ~인 것처럼'. ambulaverit는 완료 접속법."
+      },
+      {
+       "foreign": "Puto furem soleas tenues gessisse",
+       "pron": "푸토 푸렘 솔레아스 테누에스 게시세",
+       "korean": "도둑이 얇은 실내 샌들을 신었던 것 같아요",
+       "note": "puto + 대격 부정사. 완료 부정사 gessisse는 '~했었다'는 과거 사실을 나타낸다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "시라에 따르면 만찬 중에 손님 발부스는 무엇을 했나요?",
+       "options": [
+        "잔을 들고 나갔다",
+        "부엌에 들어왔다",
+        "노래를 불렀다",
+        "포도주를 바닥에 쏟았다"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "마르쿠스가 발견한 붉은 발자국은 어디로 이어져 있나요?",
+       "options": [
+        "대문",
+        "창고",
+        "식당",
+        "정원"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "창고에 들어갈 수 있는 사람은 누구인가요?",
+       "options": [
+        "시라와 발부스",
+        "마르쿠스와 플라비아",
+        "펠릭스와 폼포니아",
+        "모든 하인"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🍷",
+     "title": "Pars tertia: Hospes mercator",
+     "titlePron": "파르스 테르티아: 호스페스 메르카토르",
+     "korean": "제3화 손님으로 온 상인",
+     "summary": "포도주를 쏟은 손님 발부스를 찾아간 두 사람. 토가에 남은 포도주 얼룩을 단서로 묻자, 발부스는 펠릭스가 잔을 식탁에서 집어 가는 것을 보았다고 털어놓는다.",
+     "lines": [
+      {
+       "direction": "다음 날 오후, 포룸 근처. 포도주 상인 발부스가 자기 가게 앞에서 암포라를 세고 있다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Salve, Balbe! Pomponia nos misit. De poculo argenteo loqui volumus.",
+       "pron": "살베, 발베! 폼포니아 노스 미시트. 데 포쿨로 아르겐테오 로퀴 볼루무스.",
+       "korean": "안녕하세요, 발부스 씨! 폼포니아 님이 우리를 보냈어요. 은잔에 대해 이야기하고 싶어요."
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Poculum? Ego mercator honestus sum! Cur me suspicamini?",
+       "pron": "포쿨룸? 에고 메르카토르 호네스투스 숨! 쿠르 메 수스피카미니?",
+       "korean": "잔이라고? 나는 정직한 상인이오! 왜 나를 의심하는 거요?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Nemo te suspicatur, Balbe. Sed cur vinum in pavimentum effudisti?",
+       "pron": "네모 테 수스피카투르, 발베. 세드 쿠르 비눔 인 파비멘툼 에푸디스티?",
+       "korean": "아무도 당신을 의심하지 않아요, 발부스. 그런데 왜 포도주를 바닥에 쏟았죠?"
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Pudet me! Quamquam vinum bene fero, heri nimium bibi.",
+       "pron": "푸데트 메! 쿠암쿠암 비눔 베네 페로, 헤리 니미움 비비.",
+       "korean": "부끄럽소! 나는 술이 센 편이지만, 어젯밤엔 너무 많이 마셨소."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Toga tua adhuc maculam rubram habet. Eratne vinum Falernum?",
+       "pron": "토가 투아 아드훅 마쿨람 루브람 하베트. 에라트네 비눔 팔레르눔?",
+       "korean": "토가에 아직 붉은 얼룩이 있네요. 팔레르눔 포도주였나요?"
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Ita, optimum Falernum. Cum poculum meum tollerem, manus mea tremebat.",
+       "pron": "이타, 옵티뭄 팔레르눔. 쿰 포쿨룸 메움 톨레렘, 마누스 메아 트레메바트.",
+       "korean": "그렇소, 최고급 팔레르눔이었지. 내 잔을 들어 올릴 때 손이 떨렸다오."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Tuum poculum? Nonne poculum argenteum tunc in mensa videbas?",
+       "pron": "투움 포쿨룸? 논네 포쿨룸 아르겐테움 퉁크 인 멘사 비데바스?",
+       "korean": "당신 잔이요? 그때 식탁 위에 은잔이 보이지 않았나요?"
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Vidi! Felix id e mensa sustulit, cum vinum effusum esset.",
+       "pron": "비디! 펠릭스 이드 에 멘사 수스툴리트, 쿰 비눔 에푸숨 에세트.",
+       "korean": "봤소! 포도주가 쏟아진 뒤에 펠릭스가 그것을 식탁에서 집어 갔소."
+      },
+      {
+       "direction": "플라비아가 서판에 무언가를 적고, 마르쿠스는 놀란 얼굴로 고모를 바라본다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Felix? Sed Pomponia dicit Felicem poculum in mensa posuisse!",
+       "pron": "펠릭스? 세드 폼포니아 디키트 펠리켐 포쿨룸 인 멘사 포수이세!",
+       "korean": "펠릭스요? 하지만 폼포니아 님은 펠릭스가 잔을 식탁에 놓았다고 했어요!"
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Posuit et deinde sustulit. Hoc certe vidi, etsi ebrius eram.",
+       "pron": "포수이트 에트 데인데 수스툴리트. 혹 케르테 비디, 에트시 에브리우스 에람.",
+       "korean": "놓았다가 그다음에 집어 갔소. 취해 있긴 했어도 그건 분명히 봤소."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Gratias, Balbe. Spero te verum dixisse.",
+       "pron": "그라티아스, 발베. 스페로 테 베룸 딕시세.",
+       "korean": "고마워요, 발부스. 당신이 진실을 말했기를 바라요."
+      },
+      {
+       "speaker": "dt_balbus",
+       "foreign": "Per Iovem, verum dixi! Magis magisque me pudet illius noctis.",
+       "pron": "페르 이오벰, 베룸 딕시! 마기스 마기스쿠에 메 푸데트 일리우스 녹티스.",
+       "korean": "유피테르께 맹세코 진실이오! 그날 밤 일이 점점 더 부끄럽구려."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, nobis Felix statim interrogandus est!",
+       "pron": "아미타, 노비스 펠릭스 스타팀 인테로간두스 에스트!",
+       "korean": "고모, 우리 당장 펠릭스를 심문해야 해요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Quamquam vinum bene fero, heri nimium bibi.",
+       "pron": "쿠암쿠암 비눔 베네 페로, 헤리 니미움 비비.",
+       "korean": "나는 술이 센 편이지만, 어젯밤엔 너무 많이 마셨소.",
+       "note": "quamquam + 직설법 '비록 ~지만'. vinum bene fero는 직역하면 '포도주를 잘 견딘다' = 술이 세다."
+      },
+      {
+       "foreign": "Cum poculum meum tollerem, manus mea tremebat.",
+       "pron": "쿰 포쿨룸 메움 톨레렘, 마누스 메아 트레메바트.",
+       "korean": "내 잔을 들어 올릴 때 손이 떨렸다오.",
+       "note": "cum + 접속법 미완료(tollerem) '~하고 있을 때'. tremebat는 과거에 계속된 상태를 나타내는 미완료."
+      },
+      {
+       "foreign": "Spero te verum dixisse.",
+       "pron": "스페로 테 베룸 딕시세.",
+       "korean": "당신이 진실을 말했기를 바라요.",
+       "note": "spero + 대격 부정사. 이미 일어난 일에 대한 바람이라 완료 부정사(dixisse)를 썼다."
+      },
+      {
+       "foreign": "Magis magisque me pudet illius noctis.",
+       "pron": "마기스 마기스쿠에 메 푸데트 일리우스 녹티스.",
+       "korean": "그날 밤 일이 점점 더 부끄럽구려.",
+       "note": "magis magisque '점점 더'. pudet는 비인칭 동사로 부끄러운 사람은 대격(me), 부끄러운 대상은 속격(illius noctis)."
+      },
+      {
+       "foreign": "nobis Felix statim interrogandus est",
+       "pron": "노비스 펠릭스 스타팀 인테로간두스 에스트",
+       "korean": "우리는 당장 펠릭스를 심문해야 한다",
+       "note": "동형사(gerundivum) + est로 당위 '~되어야 한다'. 해야 하는 사람은 여격(nobis)."
+      }
+     ],
+     "questions": [
+      {
+       "q": "발부스의 직업은 무엇인가요?",
+       "options": [
+        "은세공인",
+        "서기",
+        "포도주 상인",
+        "요리사"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "마르쿠스가 발부스의 토가에서 발견한 것은 무엇인가요?",
+       "options": [
+        "붉은 포도주 얼룩",
+        "찢어진 자국",
+        "은가루",
+        "밀랍 조각"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "발부스는 그날 밤 무엇을 보았다고 증언하나요?",
+       "options": [
+        "시라가 잔을 숨기는 것",
+        "폼포니아가 잔을 치우는 것",
+        "도둑이 창문으로 들어오는 것",
+        "펠릭스가 잔을 식탁에서 집어 가는 것"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "📜",
+     "title": "Pars quarta: Tabula cerata",
+     "titlePron": "파르스 쿠아르타: 타불라 케라타",
+     "korean": "제4화 밀랍 서판",
+     "summary": "집사 펠릭스를 만난 두 사람. 책상 밑에서 발견된 밀랍 서판의 글씨를 플라비아가 알아보자, 펠릭스의 얼굴이 하얗게 질린다.",
+     "lines": [
+      {
+       "direction": "폼포니아 저택의 작은 사무실(타블리눔). 해방노예 집사 펠릭스가 장부를 정리하고 있다."
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Salvete. Domina dixit vos venturos esse. Quid vultis?",
+       "pron": "살베테. 도미나 딕시트 보스 벤투로스 에세. 퀴드 불티스?",
+       "korean": "어서 오십시오. 마님께서 두 분이 오실 거라고 하셨습니다. 무엇을 원하십니까?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Felix, quam diu iam in hac domo laboras?",
+       "pron": "펠릭스, 쿠암 디우 이암 인 학 도모 라보라스?",
+       "korean": "펠릭스, 이 집에서 일한 지 얼마나 되었나요?"
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Iam viginti annos hic laboro. Domina me ante quinque annos manumisit.",
+       "pron": "이암 비긴티 아노스 힉 라보로. 도미나 메 안테 퀸쿠에 아노스 마누미시트.",
+       "korean": "여기서 일한 지 벌써 20년입니다. 마님께서 5년 전에 저를 해방해 주셨지요."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Balbus dicit te poculum e mensa sustulisse. Verumne est?",
+       "pron": "발부스 디키트 테 포쿨룸 에 멘사 수스툴리세. 베룸네 에스트?",
+       "korean": "발부스 씨가 당신이 식탁에서 잔을 집어 갔다고 하던데요. 사실인가요?"
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Sustuli, ut vinum ab eo abstergerem. Deinde in mensa reposui.",
+       "pron": "수스툴리, 우트 비눔 아브 에오 압스테르게렘. 데인데 인 멘사 레포수이.",
+       "korean": "집었지요. 거기 묻은 포도주를 닦으려고요. 그러고는 다시 식탁에 놓았습니다."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Intellego. Et post cenam, ubi eras? Debes nobis verum dicere.",
+       "pron": "인텔레고. 에트 포스트 케남, 우비 에라스? 데베스 노비스 베룸 디케레.",
+       "korean": "알겠어요. 그럼 만찬 뒤에는 어디 있었죠? 우리에게 진실을 말해야 해요."
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "In tablino eram, rationes domus scribebam. Nihil aliud.",
+       "pron": "인 타블리노 에람, 라티오네스 도무스 스크리베밤. 니힐 알리우드.",
+       "korean": "사무실에서 집안 장부를 쓰고 있었습니다. 그게 전부입니다."
+      },
+      {
+       "direction": "마르쿠스가 책상 밑에 떨어진 밀랍 서판 하나를 주워 고모에게 건넨다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, haec tabula cerata sub mensa iacebat. Legere potes?",
+       "pron": "아미타, 하에크 타불라 케라타 숩 멘사 이아케바트. 레게레 포테스?",
+       "korean": "고모, 이 밀랍 서판이 책상 밑에 떨어져 있었어요. 읽으실 수 있어요?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Possum, nam triginta annos scriba fui. Hic scriptum est: 'Pro poculo, denarii trecenti.'",
+       "pron": "포숨, 남 트리긴타 아노스 스크리바 푸이. 힉 스크립툼 에스트: '프로 포쿨로, 데나리이 트레켄티.'",
+       "korean": "읽을 수 있지. 30년 동안 서기였으니까. 여기 이렇게 적혀 있구나. '잔 값으로 300데나리우스.'"
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Illa tabula rationes veteres continet. Nihil significat.",
+       "pron": "일라 타불라 라티오네스 베테레스 콘티네트. 니힐 시그니피카트.",
+       "korean": "그 서판은 예전 장부일 뿐입니다. 아무 의미도 없습니다."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Sed cera recens est, Felix, et haec manus tua est.",
+       "pron": "세드 케라 레켄스 에스트, 펠릭스, 에트 하에크 마누스 투아 에스트.",
+       "korean": "하지만 밀랍이 새것이에요, 펠릭스. 그리고 이건 당신 글씨예요."
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Quaeso, non possum nunc loqui. Cras omnia explicabo.",
+       "pron": "쿠아에소, 논 포숨 눙크 로퀴. 크라스 옴니아 엑스플리카보.",
+       "korean": "제발요, 지금은 말씀드릴 수 없습니다. 내일 모두 설명하겠습니다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, credo eum aliquid celare. Vultus eius pallidus est.",
+       "pron": "아미타, 크레도 에움 알리퀴드 켈라레. 불투스 에이우스 팔리두스 에스트.",
+       "korean": "고모, 저 사람 뭔가 숨기고 있는 것 같아요. 얼굴이 창백해요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Iam viginti annos hic laboro.",
+       "pron": "이암 비긴티 아노스 힉 라보로.",
+       "korean": "여기서 일한 지 벌써 20년입니다.",
+       "note": "iam + 기간(대격 viginti annos) + 현재형으로 '~한 지 ~ 되었다'. 지금도 계속 일한다는 뜻이라 현재형."
+      },
+      {
+       "foreign": "ut vinum ab eo abstergerem",
+       "pron": "우트 비눔 아브 에오 압스테르게렘",
+       "korean": "거기 묻은 포도주를 닦으려고",
+       "note": "ut + 접속법 미완료로 과거 행동(sustuli)의 목적. ab eo는 '그것(잔)에서'."
+      },
+      {
+       "foreign": "Debes nobis verum dicere.",
+       "pron": "데베스 노비스 베룸 디케레.",
+       "korean": "우리에게 진실을 말해야 해요.",
+       "note": "debeo + 부정사 '~해야 한다'. nobis는 '우리에게'(여격), verum은 '진실'(대격)."
+      },
+      {
+       "foreign": "Legere potes?",
+       "pron": "레게레 포테스?",
+       "korean": "읽을 수 있어요?",
+       "note": "possum + 부정사 '~할 수 있다'. potes는 possum의 2인칭 단수."
+      },
+      {
+       "foreign": "credo eum aliquid celare",
+       "pron": "크레도 에움 알리퀴드 켈라레",
+       "korean": "그가 뭔가 숨기고 있는 것 같아요",
+       "note": "credo + 대격 부정사. eum이 부정사 celare의 주어, aliquid가 목적어."
+      }
+     ],
+     "questions": [
+      {
+       "q": "펠릭스는 이 집에서 일한 지 얼마나 되었나요?",
+       "options": [
+        "5년",
+        "20년",
+        "30년",
+        "300일"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "밀랍 서판에는 무엇이 적혀 있었나요?",
+       "options": [
+        "만찬 손님 명단",
+        "요리 재료 목록",
+        "발부스에게 보내는 편지",
+        "'잔 값으로 300데나리우스'"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "플라비아가 서판의 글씨를 읽고 알아볼 수 있었던 이유는 무엇인가요?",
+       "options": [
+        "30년 동안 서기였기 때문에",
+        "펠릭스의 친척이기 때문에",
+        "마르쿠스가 읽어 주었기 때문에",
+        "서판에 그림이 있었기 때문에"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🔍",
+     "title": "Pars quinta: Aenigma solutum",
+     "titlePron": "파르스 퀸타: 아에니그마 솔루툼",
+     "korean": "제5화 풀린 수수께끼",
+     "summary": "모두가 모인 아트리움에서 플라비아가 단서를 하나씩 맞춰 나간다. 펠릭스는 빚 때문에 은잔을 맡겼다고 고백하고, 잔은 무사히 주인에게 돌아온다.",
+     "lines": [
+      {
+       "direction": "다음 날 아침, 폼포니아 저택의 아트리움. 모든 사람이 모인 가운데 플라비아가 서판을 들고 앞으로 나선다."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Flavia, omnes convocavi, sicut tu voluisti. Quis poculum surripuit?",
+       "pron": "플라비아, 옴네스 콘보카비, 시쿠트 투 볼루이스티. 퀴스 포쿨룸 수리푸이트?",
+       "korean": "플라비아, 원하신 대로 모두 불러 모았어요. 누가 잔을 훔쳤나요?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Audite omnes. Vinum effusum, vestigia parva, tabula cerata: haec tria rem aperiunt.",
+       "pron": "아우디테 옴네스. 비눔 에푸숨, 베스티기아 파르바, 타불라 케라타: 하에크 트리아 렘 아페리운트.",
+       "korean": "모두 들어 보세요. 쏟아진 포도주, 작은 발자국, 밀랍 서판. 이 세 가지가 사건을 밝혀 줍니다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Vestigia rubra ad cellam ducebant. Ea soleis domesticis facta erant.",
+       "pron": "베스티기아 루브라 아드 켈람 두케반트. 에아 솔레이스 도메스티키스 팍타 에란트.",
+       "korean": "붉은 발자국은 창고로 이어져 있었어요. 집 안에서 신는 실내 샌들 자국이었죠."
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Et clavem cellae soli habent Pomponia et Felix. Felix, tempus est verum dicere.",
+       "pron": "에트 클라벰 켈라에 솔리 하벤트 폼포니아 에트 펠릭스. 펠릭스, 템푸스 에스트 베룸 디케레.",
+       "korean": "그리고 창고 열쇠는 폼포니아와 펠릭스만 갖고 있지요. 펠릭스, 이제 진실을 말할 때예요."
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Ita est... Cum magnum aes alienum haberem, poculum argentario pignori dedi.",
+       "pron": "이타 에스트... 쿰 마그눔 아에스 알리에눔 하베렘, 포쿨룸 아르겐타리오 피그노리 데디.",
+       "korean": "그렇습니다... 큰 빚이 있어서, 잔을 은세공인에게 저당으로 맡겼습니다."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Felix! Tu, cui tantum confidebam? Cur mihi nihil dixisti?",
+       "pron": "펠릭스! 투, 쿠이 탄툼 콘피데밤? 쿠르 미히 니힐 딕시스티?",
+       "korean": "펠릭스! 내가 그토록 믿었던 네가? 왜 나한테 아무 말도 안 했니?"
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Pudebat me, domina. Volebam poculum redimere, antequam quisquam animadverteret.",
+       "pron": "푸데바트 메, 도미나. 볼레밤 포쿨룸 레디메레, 안테쿠암 퀴스쿠암 아니마드베르테레트.",
+       "korean": "부끄러웠습니다, 마님. 누가 알아채기 전에 잔을 되찾아 오고 싶었습니다."
+      },
+      {
+       "speaker": "dt_syra",
+       "foreign": "Ergo ego innocens sum! Dis gratias ago!",
+       "pron": "에르고 에고 이노켄스 숨! 디스 그라티아스 아고!",
+       "korean": "그럼 저는 결백한 거네요! 신들께 감사드려요!"
+      },
+      {
+       "direction": "마르쿠스가 은세공인의 가게에서 찾아온 은잔을 천에 싸서 폼포니아에게 건넨다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Ecce poculum, Pomponia. Argentarius id nobis reddidit, cum rem audivisset.",
+       "pron": "에케 포쿨룸, 폼포니아. 아르겐타리우스 이드 노비스 레디디트, 쿰 렘 아우디비세트.",
+       "korean": "여기 잔이 있어요, 폼포니아 님. 은세공인이 사정을 듣고 나서 우리에게 돌려주었어요."
+      },
+      {
+       "speaker": "dt_pomponia",
+       "foreign": "Gratias vobis ago! Felix, quamquam me fefellisti, te non expellam.",
+       "pron": "그라티아스 보비스 아고! 펠릭스, 쿠암쿠암 메 페펠리스티, 테 논 엑스펠람.",
+       "korean": "두 분 정말 고마워요! 펠릭스, 네가 나를 속였지만 내쫓지는 않겠다."
+      },
+      {
+       "speaker": "dt_felix",
+       "foreign": "Gratias, domina! Pecuniam laborando reddam, ut fidem tuam recuperem.",
+       "pron": "그라티아스, 도미나! 페쿠니암 라보란도 레담, 우트 피뎀 투암 레쿠페렘.",
+       "korean": "감사합니다, 마님! 마님의 신뢰를 되찾기 위해 일해서 돈을 갚겠습니다."
+      },
+      {
+       "speaker": "dt_marcus",
+       "foreign": "Amita, quomodo omnia tam cito intellexisti?",
+       "pron": "아미타, 쿠오모도 옴니아 탐 키토 인텔렉시스티?",
+       "korean": "고모, 어떻게 그렇게 빨리 모든 걸 알아내셨어요?"
+      },
+      {
+       "speaker": "dt_flavia",
+       "foreign": "Oculis et cera, Marce. Tu in dies acutior fis; spero te mox sine me aenigmata soluturum esse.",
+       "pron": "오쿨리스 에트 케라, 마르케. 투 인 디에스 아쿠티오르 피스; 스페로 테 목스 시네 메 아에니그마타 솔루투룸 에세.",
+       "korean": "눈과 밀랍 덕분이지, 마르쿠스. 너도 날이 갈수록 예리해지는구나. 머지않아 나 없이도 수수께끼를 풀게 되길 바란다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Cum magnum aes alienum haberem",
+       "pron": "쿰 마그눔 아에스 알리에눔 하베렘",
+       "korean": "큰 빚이 있어서",
+       "note": "cum + 접속법이 이유 '~이므로'를 나타낸다. aes alienum은 직역하면 '남의 돈' = 빚."
+      },
+      {
+       "foreign": "Volebam poculum redimere",
+       "pron": "볼레밤 포쿨룸 레디메레",
+       "korean": "잔을 되찾아 오고 싶었습니다",
+       "note": "volo + 부정사 '~하고 싶다'. 미완료 volebam은 과거에 계속 품었던 바람."
+      },
+      {
+       "foreign": "quamquam me fefellisti",
+       "pron": "쿠암쿠암 메 페펠리스티",
+       "korean": "네가 나를 속였지만",
+       "note": "quamquam + 직설법 '비록 ~지만'. fefellisti는 fallo(속이다)의 완료 2인칭 단수."
+      },
+      {
+       "foreign": "ut fidem tuam recuperem",
+       "pron": "우트 피뎀 투암 레쿠페렘",
+       "korean": "당신의 신뢰를 되찾기 위해",
+       "note": "ut + 접속법 현재로 목적 '~하기 위해'. 주절이 미래(reddam)라 현재 접속법을 쓴다."
+      },
+      {
+       "foreign": "Tu in dies acutior fis",
+       "pron": "투 인 디에스 아쿠티오르 피스",
+       "korean": "너는 날이 갈수록 예리해지는구나",
+       "note": "in dies + 비교급 '날마다 점점 더 ~'. fis는 fio(되다)의 2인칭 단수."
+      }
+     ],
+     "questions": [
+      {
+       "q": "은잔을 가져간 사람은 누구인가요?",
+       "options": [
+        "요리사 시라",
+        "손님 발부스",
+        "집사 펠릭스",
+        "조카 마르쿠스"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "펠릭스는 왜 은잔을 가져갔나요?",
+       "options": [
+        "팔아서 여행을 떠나려고",
+        "빚 때문에 은세공인에게 저당으로 맡기려고",
+        "발부스에게 선물하려고",
+        "깨진 잔을 고치려고"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "폼포니아는 펠릭스를 어떻게 하기로 하나요?",
+       "options": [
+        "당장 집에서 내쫓는다",
+        "법정에 고발한다",
+        "시라에게 벌을 맡긴다",
+        "내쫓지 않고, 펠릭스는 일해서 돈을 갚기로 한다"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gladiator",
+   "title": "Gladius et Harena",
+   "pron": "글라디우스 에트 하레나",
+   "korean": "검과 모래",
+   "genre": "검투사 활극",
+   "icon": "⚔️",
+   "description": "카푸아의 검투사 양성소에 들어온 시골 청년 아울루스가 엄한 교관, 맞수 티투스와 함께 훈련하며 성장하는 이야기입니다. 경기를 조작하려는 음모를 함께 물리치고 정정당당한 승부로 영예의 나무 검을 얻기까지를 따라가 봅니다.",
+   "characters": [
+    {
+     "id": "gl_aulus",
+     "name": "Aulus",
+     "pron": "아울루스",
+     "korean": "아울루스",
+     "desc": "가족을 돕기 위해 검투사 양성소에 들어온 시골 출신 신병",
+     "icon": "🗡️",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "gl_titus",
+     "name": "Titus",
+     "pron": "티투스",
+     "korean": "티투스",
+     "desc": "양성소 최고의 신병을 자처하는 힘센 맞수, 훗날 아울루스의 친구",
+     "icon": "🛡️",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+0%",
+      "pitch": "+6Hz"
+     }
+    },
+    {
+     "id": "gl_ferox",
+     "name": "Ferox",
+     "pron": "페록스",
+     "korean": "페록스",
+     "desc": "엄하지만 공정한 노련한 교관(독토르), 전직 검투사",
+     "icon": "🏛️",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "-20%",
+      "pitch": "-10Hz"
+     }
+    },
+    {
+     "id": "gl_camilla",
+     "name": "Camilla",
+     "pron": "카밀라",
+     "korean": "카밀라",
+     "desc": "로마에 간 아버지 대신 양성소를 꾸려 가는 라니스타의 영리한 딸",
+     "icon": "🏺",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "gl_galla",
+     "name": "Galla",
+     "pron": "갈라",
+     "korean": "갈라",
+     "desc": "양성소의 나이 지긋한 치료사, 신병들의 든든한 어머니 같은 존재",
+     "icon": "🌿",
+     "voice": {
+      "voice": "it-IT-IsabellaNeural",
+      "rate": "-20%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "gl_nummius",
+     "name": "Nummius",
+     "pron": "눔미우스",
+     "korean": "눔미우스",
+     "desc": "경기 결과에 돈을 거는 수상한 도박꾼",
+     "icon": "💰",
+     "voice": {
+      "voice": "it-IT-DiegoNeural",
+      "rate": "+5%",
+      "pitch": "-5Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🚪",
+     "title": "Pars I: Tiro novus",
+     "titlePron": "파르스 프리마: 티로 노부스",
+     "korean": "제1화 새로 온 신병",
+     "summary": "가족을 돕기 위해 카푸아의 검투사 양성소를 찾아온 시골 청년 아울루스. 라니스타의 딸 카밀라와 엄한 교관 페록스를 만나고, 거만한 신병 티투스에게 비웃음을 산다.",
+     "lines": [
+      {
+       "direction": "카푸아의 검투사 양성소(루두스). 이른 아침, 시골에서 올라온 청년 아울루스가 보따리를 메고 문 앞에 서 있다."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Salve, adulescens! Quis es, et quid hic quaeris?",
+       "pron": "살베, 아둘레스켄스! 퀴스 에스, 에트 퀴드 히크 쿠아에리스?",
+       "korean": "안녕하세요, 젊은이! 누구시고, 여기서 무엇을 찾나요?"
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Aulus appellor. Gladiator fieri volo, ut familiam meam adiuvem.",
+       "pron": "아울루스 아펠로르. 글라디아토르 피에리 볼로, 우트 파밀리암 메암 아디우벰.",
+       "korean": "아울루스라고 합니다. 가족을 돕기 위해 검투사가 되고 싶어요."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Ego sum Camilla, filia lanistae. Pater meus Romae est, itaque ego ludum curo.",
+       "pron": "에고 숨 카밀라, 필리아 라니스타에. 파테르 메우스 로마에 에스트, 이타쿠에 에고 루둠 쿠로.",
+       "korean": "저는 카밀라, 라니스타(양성소 주인)의 딸이에요. 아버지가 로마에 계셔서 제가 양성소를 맡고 있어요."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Ecce Ferox, doctor noster. Iam viginti annos gladiatores docet.",
+       "pron": "에케 페록스, 독토르 노스테르. 이암 비긴티 안노스 글라디아토레스 도케트.",
+       "korean": "이분은 페록스, 우리 교관이에요. 검투사를 가르친 지 벌써 20년이 되었죠."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Tiro, cur hic es? Ludus non est locus pueris timidis.",
+       "pron": "티로, 쿠르 히크 에스? 루두스 논 에스트 로쿠스 푸에리스 티미디스.",
+       "korean": "신병, 왜 여기 왔나? 양성소는 겁 많은 아이들이 있을 곳이 아니다."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Timidus non sum, doctor. Omnia discere volo, quae me docere potes.",
+       "pron": "티미두스 논 숨, 독토르. 옴니아 디스케레 볼로, 쿠아에 메 도케레 포테스.",
+       "korean": "저는 겁쟁이가 아닙니다, 교관님. 가르쳐 주실 수 있는 것은 전부 배우고 싶습니다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Bene. Primum debes gladium ligneum tenere et palum centies ferire.",
+       "pron": "베네. 프리뭄 데베스 글라디움 리그네움 테네레 에트 팔룸 켄티에스 페리레.",
+       "korean": "좋다. 우선 목검을 쥐고 말뚝을 백 번 쳐야 한다."
+      },
+      {
+       "direction": "아울루스가 말뚝을 치기 시작하자, 근처에서 훈련하던 건장한 청년 티투스가 비웃으며 다가온다."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Ha! Ecce rusticus novus! Gladium tenes sicut falcem, amice.",
+       "pron": "하! 에케 루스티쿠스 노부스! 글라디움 테네스 시쿠트 팔켐, 아미케.",
+       "korean": "하! 새로 온 촌뜨기 좀 봐! 칼을 낫처럼 쥐는군, 친구."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Fortasse. Sed cotidie exercebor, ut te aliquando vincam.",
+       "pron": "포르타세. 세드 코티디에 엑세르케보르, 우트 테 알리쿠안도 빙캄.",
+       "korean": "그럴지도. 하지만 언젠가 너를 이기려고 매일 훈련할 거야."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Me vincere? Titus sum, optimus tiro huius ludi!",
+       "pron": "메 빙케레? 티투스 숨, 옵티무스 티로 후이우스 루디!",
+       "korean": "나를 이긴다고? 나는 티투스, 이 양성소 최고의 신병이다!"
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Tacete ambo! Verba non pugnant. Aule, perge ferire!",
+       "pron": "타케테 암보! 베르바 논 푸그난트. 아울레, 페르게 페리레!",
+       "korean": "둘 다 조용! 말은 싸우지 못한다. 아울루스, 계속 쳐라!"
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Noli timere, Aule. Ferox severus est, sed iustus.",
+       "pron": "놀리 티메레, 아울레. 페록스 세베루스 에스트, 세드 이우스투스.",
+       "korean": "겁내지 마요, 아울루스. 페록스는 엄하지만 공정한 분이에요."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Gratias tibi, Camilla. Puto me hic multa discere posse.",
+       "pron": "그라티아스 티비, 카밀라. 푸토 메 히크 물타 디스케레 포세.",
+       "korean": "고마워요, 카밀라. 여기서 많은 것을 배울 수 있을 것 같아요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Gladiator fieri volo",
+       "pron": "글라디아토르 피에리 볼로",
+       "korean": "검투사가 되고 싶어요",
+       "note": "volo(원하다) + 부정사. fieri는 fio(되다)의 부정사로, 주어와 같은 격인 주격 보어 gladiator를 취한다."
+      },
+      {
+       "foreign": "ut familiam meam adiuvem",
+       "pron": "우트 파밀리암 메암 아디우벰",
+       "korean": "내 가족을 돕기 위해",
+       "note": "목적을 나타내는 ut + 접속법. adiuvem은 adiuvo(돕다)의 현재 접속법 1인칭 단수."
+      },
+      {
+       "foreign": "Iam viginti annos gladiatores docet",
+       "pron": "이암 비긴티 안노스 글라디아토레스 도케트",
+       "korean": "검투사를 가르친 지 벌써 20년이 되었다",
+       "note": "iam + 기간(대격) + 현재형은 '~한 지 ~ 되었다(지금도 계속)'. annos는 기간을 나타내는 대격."
+      },
+      {
+       "foreign": "Primum debes gladium ligneum tenere",
+       "pron": "프리뭄 데베스 글라디움 리그네움 테네레",
+       "korean": "우선 목검을 쥐어야 한다",
+       "note": "debeo + 부정사 = ~해야 한다. gladius ligneus(나무 칼)는 훈련용 목검."
+      },
+      {
+       "foreign": "Puto me hic multa discere posse",
+       "pron": "푸토 메 히크 물타 디스케레 포세",
+       "korean": "여기서 많은 것을 배울 수 있을 것 같다",
+       "note": "puto + 대격 부정사. 주어 '나'도 대격 me로 쓰고, posse(할 수 있다)가 discere를 다시 취한다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "아울루스가 검투사가 되려는 이유는 무엇인가요?",
+       "options": [
+        "유명해지고 싶어서",
+        "티투스를 이기고 싶어서",
+        "가족을 돕기 위해서",
+        "로마에 가고 싶어서"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "페록스가 검투사를 가르친 지 얼마나 되었나요?",
+       "options": [
+        "20년",
+        "10년",
+        "30년",
+        "2년"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "티투스는 아울루스가 칼을 쥔 모습을 무엇에 비유했나요?",
+       "options": [
+        "방패",
+        "창",
+        "말뚝",
+        "낫"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "⚔️",
+     "title": "Pars II: Aemulus",
+     "titlePron": "파르스 세쿤다: 아에물루스",
+     "korean": "제2화 맞수",
+     "summary": "처음으로 목검을 들고 맞붙은 아울루스와 티투스. 패배한 아울루스는 치료사 갈라에게 위로를 받고, 티투스가 왜 그토록 이기려 하는지 알게 된다.",
+     "lines": [
+      {
+       "direction": "몇 주 뒤, 모래가 깔린 훈련장. 페록스가 아울루스와 티투스를 처음으로 맞붙게 한다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Hodie Aulus et Titus inter se pugnabunt. Gladiis ligneis, non ferro!",
+       "pron": "호디에 아울루스 에트 티투스 인테르 세 푸그나분트. 글라디이스 리그네이스, 논 페로!",
+       "korean": "오늘 아울루스와 티투스가 맞붙는다. 쇠칼이 아니라 목검으로!"
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Tandem! Nunc omnes videbunt quis sit melior.",
+       "pron": "탄뎀! 눙크 옴네스 비데분트 퀴스 시트 멜리오르.",
+       "korean": "드디어! 이제 누가 더 나은지 모두가 보게 되겠지."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Quamquam tu fortior es, ego celerior sum.",
+       "pron": "쿠암쿠암 투 포르티오르 에스, 에고 켈레리오르 숨.",
+       "korean": "네가 힘은 더 세지만, 나는 더 빨라."
+      },
+      {
+       "direction": "치열한 연습 시합. 티투스의 목검이 아울루스의 팔을 스치고, 아울루스는 모래 위에 넘어진다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Satis! Titus hodie vicit. Aule, i ad Gallam medicam.",
+       "pron": "사티스! 티투스 호디에 비키트. 아울레, 이 아드 갈람 메디캄.",
+       "korean": "그만! 오늘은 티투스가 이겼다. 아울루스, 치료사 갈라에게 가 봐라."
+      },
+      {
+       "speaker": "gl_galla",
+       "foreign": "Sede, mi fili. Vulnus parvum est; cras iterum pugnare poteris.",
+       "pron": "세데, 미 필리. 불누스 파르붐 에스트; 크라스 이테룸 푸그나레 포테리스.",
+       "korean": "앉거라, 얘야. 상처는 작단다. 내일이면 다시 싸울 수 있을 게다."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Gratias, Galla. Sed Titus me facile vicit. Pudet me.",
+       "pron": "그라티아스, 갈라. 세드 티투스 메 파킬레 비키트. 푸데트 메.",
+       "korean": "고맙습니다, 갈라. 하지만 티투스가 저를 쉽게 이겼어요. 부끄러워요."
+      },
+      {
+       "speaker": "gl_galla",
+       "foreign": "Noli tristis esse. Tu magis magisque fortis fis; omnes id vident.",
+       "pron": "놀리 트리스티스 에세. 투 마기스 마기스쿠에 포르티스 피스; 옴네스 이드 비덴트.",
+       "korean": "슬퍼하지 마라. 너는 점점 더 강해지고 있어. 다들 그걸 안단다."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Aule... bene pugnavisti. Numquam tiro tam celeriter me oppugnavit.",
+       "pron": "아울레... 베네 푸그나비스티. 눔쿠암 티로 탐 켈레리테르 메 오푸그나비트.",
+       "korean": "아울루스… 잘 싸웠어. 그렇게 빨리 나를 공격한 신병은 없었어."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Tu quoque. Sed cur tam durus es, Tite?",
+       "pron": "투 쿠오쿠에. 세드 쿠르 탐 두루스 에스, 티테?",
+       "korean": "너도야. 그런데 왜 그렇게 거칠게 구는 거야, 티투스?"
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Pater meus multa debet. Si victor ero, pecuniam ei mittere potero.",
+       "pron": "파테르 메우스 물타 데베트. 시 빅토르 에로, 페쿠니암 에이 미테레 포테로.",
+       "korean": "우리 아버지가 빚이 많아. 내가 이기면 아버지께 돈을 보내 드릴 수 있어."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Ergo similes sumus. Et ego propter familiam hic sum.",
+       "pron": "에르고 시밀레스 수무스. 에트 에고 프롭테르 파밀리암 히크 숨.",
+       "korean": "그럼 우린 비슷하구나. 나도 가족 때문에 여기 있어."
+      },
+      {
+       "speaker": "gl_galla",
+       "foreign": "Videte, pueri! Aemuli estis, sed hostes esse non debetis.",
+       "pron": "비데테, 푸에리! 아에물리 에스티스, 세드 호스테스 에세 논 데베티스.",
+       "korean": "보거라, 얘들아! 너희는 맞수이지만, 원수가 되어서는 안 된단다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Quamquam tu fortior es, ego celerior sum",
+       "pron": "쿠암쿠암 투 포르티오르 에스, 에고 켈레리오르 숨",
+       "korean": "네가 힘은 더 세지만, 나는 더 빠르다",
+       "note": "quamquam(비록 ~지만) + 직설법. fortior, celerior는 fortis, celer의 비교급."
+      },
+      {
+       "foreign": "cras iterum pugnare poteris",
+       "pron": "크라스 이테룸 푸그나레 포테리스",
+       "korean": "내일 다시 싸울 수 있을 것이다",
+       "note": "possum + 부정사. poteris는 possum의 미래 2인칭 단수."
+      },
+      {
+       "foreign": "Tu magis magisque fortis fis",
+       "pron": "투 마기스 마기스쿠에 포르티스 피스",
+       "korean": "너는 점점 더 강해지고 있다",
+       "note": "magis magisque(점점 더) + 형용사. fis는 fio(되다)의 현재 2인칭 단수."
+      },
+      {
+       "foreign": "Si victor ero, pecuniam ei mittere potero",
+       "pron": "시 빅토르 에로, 페쿠니암 에이 미테레 포테로",
+       "korean": "내가 이기면 그분께 돈을 보낼 수 있다",
+       "note": "미래의 조건은 si절과 주절 모두 미래형(ero, potero)을 쓴다. ei는 is의 여격 '그에게'."
+      },
+      {
+       "foreign": "Pudet me",
+       "pron": "푸데트 메",
+       "korean": "부끄럽다",
+       "note": "비인칭 동사 pudet + 대격(부끄러움을 느끼는 사람). '나는 부끄럽다'를 me로 나타낸다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "아울루스와 티투스는 무엇으로 연습 시합을 했나요?",
+       "options": [
+        "쇠칼",
+        "목검",
+        "창",
+        "맨손"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "티투스가 꼭 이기려는 이유는 무엇인가요?",
+       "options": [
+        "카밀라에게 잘 보이려고",
+        "페록스를 이기려고",
+        "로마에 가려고",
+        "아버지의 빚 때문에 돈을 보내려고"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "갈라는 아울루스에게 무엇이라고 했나요?",
+       "options": [
+        "점점 더 강해지고 있다",
+        "상처가 커서 쉬어야 한다",
+        "티투스와 싸우지 마라",
+        "고향으로 돌아가라"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🕯️",
+     "title": "Pars III: Insidiae",
+     "titlePron": "파르스 테르티아: 인시디아에",
+     "korean": "제3화 음모",
+     "summary": "도박꾼 눔미우스가 큰 경기에서 일부러 져 달라며 티투스에게 큰돈을 제안한다. 몰래 이를 엿들은 카밀라는 페록스에게 알린다.",
+     "lines": [
+      {
+       "direction": "밤, 양성소 뒤편 골목. 화려한 옷을 입은 도박꾼 눔미우스가 티투스를 몰래 불러낸다."
+      },
+      {
+       "speaker": "gl_nummius",
+       "foreign": "Salve, Tite. Audivi te in ludis magnis cum Aulo pugnaturum esse.",
+       "pron": "살베, 티테. 아우디비 테 인 루디스 마그니스 쿰 아울로 푸그나투룸 에세.",
+       "korean": "안녕하신가, 티투스. 큰 경기에서 자네가 아울루스와 싸운다고 들었네."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Verum est. Quid tibi vis, Nummi?",
+       "pron": "베룸 에스트. 퀴드 티비 비스, 눔미?",
+       "korean": "맞소. 원하는 게 뭐요, 눔미우스?"
+      },
+      {
+       "speaker": "gl_nummius",
+       "foreign": "Multam pecuniam in Aulum posui. Si in harena cecideris, tibi mille nummos dabo.",
+       "pron": "물탐 페쿠니암 인 아울룸 포수이. 시 인 하레나 케키데리스, 티비 밀레 눔모스 다보.",
+       "korean": "아울루스에게 큰돈을 걸었지. 자네가 경기장에서 쓰러져 주면 천 눔무스를 주겠네."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Mille nummos? Pater meus tantam pecuniam numquam vidit...",
+       "pron": "밀레 눔모스? 파테르 메우스 탄탐 페쿠니암 눔쿠암 비디트...",
+       "korean": "천 눔무스? 우리 아버지는 그런 큰돈을 본 적도 없는데…"
+      },
+      {
+       "speaker": "gl_nummius",
+       "foreign": "Cogita, amice. Nemo sciet. Debes modo lente pugnare.",
+       "pron": "코기타, 아미케. 네모 스키에트. 데베스 모도 렌테 푸그나레.",
+       "korean": "잘 생각해 보게, 친구. 아무도 모를 걸세. 그저 천천히 싸우기만 하면 돼."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Cras tibi respondebo. Nunc abi, ne quis nos videat.",
+       "pron": "크라스 티비 레스폰데보. 눙크 아비, 네 퀴스 노스 비데아트.",
+       "korean": "내일 대답하겠소. 지금은 가시오, 누가 우리를 보지 않도록."
+      },
+      {
+       "direction": "기둥 뒤에 숨어 있던 카밀라가 숨을 죽인다. 눔미우스가 떠나자 카밀라는 서둘러 페록스를 찾아간다."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Ferox! Nummium cum Tito loquentem audivi. Pugnam corrumpere vult.",
+       "pron": "페록스! 눔미움 쿰 티토 로쿠엔템 아우디비. 푸그남 코룸페레 불트.",
+       "korean": "페록스! 눔미우스가 티투스와 이야기하는 걸 들었어요. 시합을 조작하려고 해요."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Nummius? Ille vir iam multos annos ludos corrumpit.",
+       "pron": "눔미우스? 일레 비르 이암 물토스 안노스 루도스 코룸피트.",
+       "korean": "눔미우스라고? 그자는 벌써 여러 해째 경기를 조작하고 있지."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Puto Titum pecuniam accepturum esse. Pater eius pauper est.",
+       "pron": "푸토 티툼 페쿠니암 아켑투룸 에세. 파테르 에이우스 파우페르 에스트.",
+       "korean": "제 생각엔 티투스가 그 돈을 받을 것 같아요. 그의 아버지가 가난하거든요."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Fortasse. Sed non credo eum amicum prodere velle.",
+       "pron": "포르타세. 세드 논 크레도 에움 아미쿰 프로데레 벨레.",
+       "korean": "그럴지도 모르지. 하지만 그 녀석이 친구를 배신하려 한다고는 생각하지 않는다."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Quid faciemus? Aulus nihil de hac re scit.",
+       "pron": "퀴드 파키에무스? 아울루스 니힐 데 하크 레 스키트.",
+       "korean": "우린 어떻게 하죠? 아울루스는 이 일을 전혀 몰라요."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Taceamus et vigilemus. Si Titus fidelis est, ipse ad nos veniet.",
+       "pron": "타케아무스 에트 비길레무스. 시 티투스 피델리스 에스트, 입세 아드 노스 베니에트.",
+       "korean": "입을 다물고 지켜보자. 티투스가 의리 있는 녀석이라면 스스로 우리를 찾아올 거다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "Si in harena cecideris, tibi mille nummos dabo",
+       "pron": "시 인 하레나 케키데리스, 티비 밀레 눔모스 다보",
+       "korean": "경기장에서 쓰러지면 천 눔무스를 주겠다",
+       "note": "미래 조건문. si절의 cecideris는 미래완료(먼저 일어날 일), 주절 dabo는 미래. harena는 경기장의 모래밭."
+      },
+      {
+       "foreign": "ne quis nos videat",
+       "pron": "네 퀴스 노스 비데아트",
+       "korean": "누가 우리를 보지 않도록",
+       "note": "ne + 접속법 = ~하지 않도록. ne 뒤에서는 aliquis(누군가)가 quis로 줄어든다."
+      },
+      {
+       "foreign": "iam multos annos ludos corrumpit",
+       "pron": "이암 물토스 안노스 루도스 코룸피트",
+       "korean": "벌써 여러 해째 경기를 조작하고 있다",
+       "note": "iam + 기간(대격) + 현재형. 지금까지 계속되는 일을 현재형으로 나타낸다."
+      },
+      {
+       "foreign": "Puto Titum pecuniam accepturum esse",
+       "pron": "푸토 티툼 페쿠니암 아켑투룸 에세",
+       "korean": "티투스가 돈을 받을 것 같다",
+       "note": "puto + 대격 부정사. accepturum esse는 미래 부정사로, 주어 Titum에 맞춰 남성 대격 단수."
+      },
+      {
+       "foreign": "non credo eum amicum prodere velle",
+       "pron": "논 크레도 에움 아미쿰 프로데레 벨레",
+       "korean": "그가 친구를 배신하려 한다고는 생각하지 않는다",
+       "note": "credo + 대격 부정사의 부정. velle(원하다)가 다시 prodere(배신하다)를 취한다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "눔미우스가 티투스에게 제안한 것은 무엇인가요?",
+       "options": [
+        "함께 양성소를 떠나자",
+        "아울루스를 다치게 하라",
+        "경기장에서 쓰러져 주면 천 눔무스를 주겠다",
+        "자기 양성소로 옮기라"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "두 사람의 대화를 몰래 엿들은 사람은 누구인가요?",
+       "options": [
+        "카밀라",
+        "갈라",
+        "아울루스",
+        "페록스"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "페록스는 어떻게 하자고 했나요?",
+       "options": [
+        "당장 관리에게 알리자",
+        "티투스를 양성소에서 내쫓자",
+        "아울루스에게 모두 말하자",
+        "입을 다물고 지켜보자"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🤝",
+     "title": "Pars IV: Fides",
+     "titlePron": "파르스 쿠아르타: 피데스",
+     "korean": "제4화 의리",
+     "summary": "티투스는 고민 끝에 아울루스에게 눔미우스의 제안을 털어놓는다. 카밀라, 페록스와 함께 네 사람은 큰 경기 날 눔미우스를 붙잡을 계획을 세운다.",
+     "lines": [
+      {
+       "direction": "다음 날 새벽, 아무도 없는 훈련장. 티투스가 한참 망설이다가 아울루스에게 다가간다."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Aule, mihi tecum loquendum est. Res gravis est.",
+       "pron": "아울레, 미히 테쿰 로쿠엔둠 에스트. 레스 그라비스 에스트.",
+       "korean": "아울루스, 너와 얘기 좀 해야겠어. 중요한 일이야."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Quid accidit? Vultus tuus tristis est.",
+       "pron": "퀴드 아키디트? 불투스 투우스 트리스티스 에스트.",
+       "korean": "무슨 일이야? 표정이 어두운데."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Cum Nummius mihi pecuniam offerret, paene accepi. Volebat me in harena cadere.",
+       "pron": "쿰 눔미우스 미히 페쿠니암 오페레트, 파에네 아케피. 볼레바트 메 인 하레나 카데레.",
+       "korean": "눔미우스가 나한테 돈을 내밀었을 때 하마터면 받을 뻔했어. 내가 경기장에서 쓰러지길 바랐거든."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Et tu? Quid ei respondisti?",
+       "pron": "에트 투? 퀴드 에이 레스폰디스티?",
+       "korean": "그래서 너는? 뭐라고 대답했어?"
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Nihil adhuc. Sed amicum vendere nolo, etiam si pater pauper est.",
+       "pron": "니힐 아드훅. 세드 아미쿰 벤데레 놀로, 에티암 시 파테르 파우페르 에스트.",
+       "korean": "아직 아무 말도 안 했어. 하지만 아버지가 가난하다 해도 친구를 팔고 싶진 않아."
+      },
+      {
+       "direction": "기둥 뒤에서 카밀라와 페록스가 모습을 드러낸다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Bene dixisti, Tite. Nunc vir es, non tiro.",
+       "pron": "베네 딕시스티, 티테. 눙크 비르 에스, 논 티로.",
+       "korean": "말 잘했다, 티투스. 이제 너는 신병이 아니라 사내다."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Nummius puniendus est. Sed testes nobis necessarii sunt.",
+       "pron": "눔미우스 푸니엔두스 에스트. 세드 테스테스 노비스 네케사리이 순트.",
+       "korean": "눔미우스는 처벌받아야 해요. 하지만 우리에겐 증인이 필요해요."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Habeo consilium. Tite, dic Nummio te pecuniam accepturum esse.",
+       "pron": "하베오 콘실리움. 티테, 딕 눔미오 테 페쿠니암 아켑투룸 에세.",
+       "korean": "나한테 계획이 있어. 티투스, 눔미우스에게 돈을 받겠다고 말해."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Quid? Cur id facere debeo?",
+       "pron": "퀴드? 쿠르 이드 파케레 데베오?",
+       "korean": "뭐? 내가 왜 그래야 하는데?"
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Ut eum in ludis magnis coram magistratu capiamus.",
+       "pron": "우트 에움 인 루디스 마그니스 코람 마기스트라투 카피아무스.",
+       "korean": "큰 경기 날 관리 앞에서 그를 붙잡기 위해서야."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Callidum consilium! Ego magistratum de hac re monebo.",
+       "pron": "칼리둠 콘실리움! 에고 마기스트라툼 데 하크 레 모네보.",
+       "korean": "영리한 계획이네요! 제가 관리님께 이 일을 미리 알려 둘게요."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Spero vos ambos fortiter et honeste pugnaturos esse.",
+       "pron": "스페로 보스 암보스 포르티테르 에트 호네스테 푸그나투로스 에세.",
+       "korean": "너희 둘 다 용감하고 정정당당하게 싸우길 바란다."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Promitto, doctor. Pugnabimus ut amici, non ut hostes.",
+       "pron": "프로미토, 독토르. 푸그나비무스 우트 아미키, 논 우트 호스테스.",
+       "korean": "약속합니다, 교관님. 원수가 아니라 친구로서 싸우겠습니다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "mihi tecum loquendum est",
+       "pron": "미히 테쿰 로쿠엔둠 에스트",
+       "korean": "너와 이야기해야 한다",
+       "note": "동형사(gerundivum) + est = ~해야 한다. 해야 하는 사람은 여격 mihi. tecum은 cum te(너와 함께)."
+      },
+      {
+       "foreign": "Cum Nummius mihi pecuniam offerret, paene accepi",
+       "pron": "쿰 눔미우스 미히 페쿠니암 오페레트, 파에네 아케피",
+       "korean": "눔미우스가 돈을 내밀었을 때 하마터면 받을 뻔했다",
+       "note": "cum + 미완료 접속법 = ~했을 때(상황). paene(거의) + 완료형은 '하마터면 ~할 뻔했다'."
+      },
+      {
+       "foreign": "amicum vendere nolo",
+       "pron": "아미쿰 벤데레 놀로",
+       "korean": "친구를 팔고 싶지 않다",
+       "note": "nolo(원하지 않다) + 부정사. nolo는 non volo가 합쳐진 형태."
+      },
+      {
+       "foreign": "Nummius puniendus est",
+       "pron": "눔미우스 푸니엔두스 에스트",
+       "korean": "눔미우스는 처벌받아야 한다",
+       "note": "동형사 + est의 수동 당위 용법. puniendus는 주어 Nummius에 맞춰 남성 주격 단수."
+      },
+      {
+       "foreign": "Spero vos ambos fortiter et honeste pugnaturos esse",
+       "pron": "스페로 보스 암보스 포르티테르 에트 호네스테 푸그나투로스 에세",
+       "korean": "너희 둘 다 용감하고 정정당당하게 싸우길 바란다",
+       "note": "spero + 대격 부정사(보통 미래 부정사). pugnaturos esse는 vos ambos에 맞춰 남성 대격 복수."
+      }
+     ],
+     "questions": [
+      {
+       "q": "티투스가 아울루스에게 털어놓은 것은 무엇인가요?",
+       "options": [
+        "양성소를 떠나겠다는 결심",
+        "눔미우스가 돈을 주며 져 달라고 한 일",
+        "아버지가 병에 걸린 일",
+        "카밀라를 좋아한다는 마음"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "아울루스가 세운 계획은 무엇인가요?",
+       "options": [
+        "경기에 나가지 않는다",
+        "눔미우스의 돈을 훔친다",
+        "로마로 도망친다",
+        "티투스가 돈을 받겠다고 하고, 큰 경기 날 관리 앞에서 눔미우스를 붙잡는다"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "카밀라는 무엇을 하기로 했나요?",
+       "options": [
+        "관리에게 이 일을 미리 알린다",
+        "눔미우스를 직접 붙잡는다",
+        "아버지에게 편지를 보낸다",
+        "갈라에게 도움을 청한다"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🏆",
+     "title": "Pars V: Rudis",
+     "titlePron": "파르스 퀸타: 루디스",
+     "korean": "제5화 나무 검",
+     "summary": "큰 경기 날, 티투스가 관중 앞에서 눔미우스의 음모를 폭로한다. 이어진 정정당당한 승부 끝에 두 사람은 영예의 나무 검(루디스)을 받는다.",
+     "lines": [
+      {
+       "direction": "큰 경기 날, 카푸아 원형경기장. 관중의 함성 속에 아울루스와 티투스가 마주 선다. 관람석에는 눔미우스가 흐뭇한 얼굴로 앉아 있다."
+      },
+      {
+       "speaker": "gl_nummius",
+       "foreign": "Tite, memento pacti nostri! Cade, et dives eris!",
+       "pron": "티테, 메멘토 팍티 노스트리! 카데, 에트 디베스 에리스!",
+       "korean": "티투스, 우리 약속 잊지 말게! 쓰러지기만 하면 부자가 될 걸세!"
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Audite omnes! Hic vir mihi pecuniam dedit, ut pugnam perderem!",
+       "pron": "아우디테 옴네스! 히크 비르 미히 페쿠니암 데디트, 우트 푸그남 페르데렘!",
+       "korean": "모두 들으시오! 이자가 시합에서 지라고 나에게 돈을 주었소!"
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Magistratus omnia audivit. Milites, capite Nummium!",
+       "pron": "마기스트라투스 옴니아 아우디비트. 밀리테스, 카피테 눔미움!",
+       "korean": "관리님께서 모두 들으셨어요. 병사들이여, 눔미우스를 붙잡으세요!"
+      },
+      {
+       "speaker": "gl_nummius",
+       "foreign": "Non ego! Mentiuntur omnes! Dimittite me!",
+       "pron": "논 에고! 멘티운투르 옴네스! 디미티테 메!",
+       "korean": "난 아니야! 다들 거짓말을 하고 있어! 이거 놔라!"
+      },
+      {
+       "direction": "병사들이 눔미우스를 끌고 나간다. 나팔 소리와 함께 아울루스와 티투스의 진짜 승부가 시작된다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Nunc pugnate! Populus spectaculum honestum videre vult.",
+       "pron": "눙크 푸그나테! 포풀루스 스펙타쿨룸 호네스툼 비데레 불트.",
+       "korean": "이제 싸워라! 관중은 정정당당한 승부를 보고 싶어 한다."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Quamquam amici sumus, non cedam, Tite!",
+       "pron": "쿠암쿠암 아미키 수무스, 논 케담, 티테!",
+       "korean": "우리가 친구이긴 하지만 물러서지 않을 거야, 티투스!"
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Nec ego! Ostende mihi quid didiceris!",
+       "pron": "넥 에고! 오스텐데 미히 퀴드 디디케리스!",
+       "korean": "나도 마찬가지야! 네가 배운 걸 보여 줘!"
+      },
+      {
+       "speaker": "gl_galla",
+       "foreign": "Vide, Camilla! In dies melius pugnabant; hodie pares sunt.",
+       "pron": "비데, 카밀라! 인 디에스 멜리우스 푸그나반트; 호디에 파레스 순트.",
+       "korean": "보렴, 카밀라! 나날이 더 잘 싸우더니, 오늘은 막상막하구나."
+      },
+      {
+       "speaker": "gl_camilla",
+       "foreign": "Populus clamat! Omnes rudem pro ambobus postulant!",
+       "pron": "포풀루스 클라마트! 옴네스 루뎀 프로 암보부스 포스툴란트!",
+       "korean": "관중이 외쳐요! 모두 두 사람 다 나무 검을 받아야 한다고 외치고 있어요!"
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Cum tam fortiter pugnaveritis, rudes meruistis.",
+       "pron": "쿰 탐 포르티테르 푸그나베리티스, 루데스 메루이스티스.",
+       "korean": "너희가 그토록 용감하게 싸웠으니, 나무 검을 받을 자격이 있다."
+      },
+      {
+       "speaker": "gl_aulus",
+       "foreign": "Doctor, sine te numquam hoc consecuti essemus.",
+       "pron": "독토르, 시네 테 눔쿠암 혹 콘세쿠티 에세무스.",
+       "korean": "교관님, 교관님이 안 계셨다면 저희는 결코 이것을 이루지 못했을 겁니다."
+      },
+      {
+       "speaker": "gl_ferox",
+       "foreign": "Iam triginta annos in harena vivo. Numquam tam superbus fui.",
+       "pron": "이암 트리긴타 안노스 인 하레나 비보. 눔쿠암 탐 수페르부스 푸이.",
+       "korean": "경기장에서 산 지 벌써 30년이다. 이렇게 자랑스러웠던 적은 없었다."
+      },
+      {
+       "speaker": "gl_titus",
+       "foreign": "Spero nos semper amicos futuros esse, Aule.",
+       "pron": "스페로 노스 셈페르 아미코스 푸투로스 에세, 아울레.",
+       "korean": "우리가 언제까지나 친구이길 바라, 아울루스."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "ut pugnam perderem",
+       "pron": "우트 푸그남 페르데렘",
+       "korean": "내가 시합에서 지도록",
+       "note": "목적의 ut + 접속법. 주절이 과거(dedit)이므로 미완료 접속법 perderem을 쓴다(시제 일치)."
+      },
+      {
+       "foreign": "Quamquam amici sumus, non cedam",
+       "pron": "쿠암쿠암 아미키 수무스, 논 케담",
+       "korean": "우리가 친구이긴 하지만 물러서지 않겠다",
+       "note": "quamquam + 직설법 = 비록 ~지만. cedam은 cedo(물러서다)의 미래 1인칭 단수."
+      },
+      {
+       "foreign": "In dies melius pugnabant",
+       "pron": "인 디에스 멜리우스 푸그나반트",
+       "korean": "나날이 더 잘 싸웠다",
+       "note": "in dies + 비교급 = 날마다 점점 더. melius는 bene(잘)의 비교급 부사, pugnabant는 반복된 과거의 미완료."
+      },
+      {
+       "foreign": "Cum tam fortiter pugnaveritis, rudes meruistis",
+       "pron": "쿰 탐 포르티테르 푸그나베리티스, 루데스 메루이스티스",
+       "korean": "그토록 용감하게 싸웠으니 나무 검을 받을 자격이 있다",
+       "note": "이유를 나타내는 cum + 접속법(~이므로). rudis는 영예를 얻은 검투사에게 주는 나무 검."
+      },
+      {
+       "foreign": "Spero nos semper amicos futuros esse",
+       "pron": "스페로 노스 셈페르 아미코스 푸투로스 에세",
+       "korean": "우리가 언제까지나 친구이길 바란다",
+       "note": "spero + 대격 부정사. futuros esse는 sum의 미래 부정사, 보어 amicos도 대격."
+      }
+     ],
+     "questions": [
+      {
+       "q": "눔미우스는 어떻게 되었나요?",
+       "options": [
+        "돈을 잃고 도망쳤다",
+        "시합의 심판이 되었다",
+        "병사들에게 붙잡혀 끌려 나갔다",
+        "티투스에게 사과했다"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "관중은 무엇을 요구했나요?",
+       "options": [
+        "두 사람 모두에게 나무 검을 줄 것",
+        "시합을 다시 할 것",
+        "티투스를 벌할 것",
+        "페록스가 직접 싸울 것"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "페록스는 경기장에서 몇 년을 살았다고 했나요?",
+       "options": [
+        "10년",
+        "20년",
+        "5년",
+        "30년"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

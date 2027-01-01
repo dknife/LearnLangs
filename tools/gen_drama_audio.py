@@ -24,6 +24,9 @@ import sys
 
 import edge_tts
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spoken_text import spoken  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 핵심 표현(expressions)을 읽는 내레이터 — 앱의 DRAMA_EXPR_SPEAKER와 같아야 함
@@ -36,6 +39,7 @@ EXPR_VOICE = {
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'la': {'voice': 'it-IT-IsabellaNeural', 'rate': '-15%', 'pitch': '+0Hz'},  # 이탈리아어 음성 + 철자 변환
 }
 
 CONCURRENCY = 4
@@ -57,7 +61,7 @@ async def render(sem, cfg, text, out):
         tmp = out + '.tmp.mp3'
         for attempt in range(5):  # 서비스가 가끔 연결을 끊으므로 재시도
             try:
-                await edge_tts.Communicate(text, cfg['voice'], rate=cfg['rate'], pitch=cfg['pitch']).save(tmp)
+                await edge_tts.Communicate(spoken(cfg['voice'], text), cfg['voice'], rate=cfg['rate'], pitch=cfg['pitch']).save(tmp)
                 break
             except Exception:
                 if attempt == 4:

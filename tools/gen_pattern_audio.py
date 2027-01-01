@@ -22,6 +22,9 @@ import sys
 
 import edge_tts
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spoken_text import spoken  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 언어별 edge-tts 음성 설정
@@ -30,6 +33,8 @@ LANG_CONFIG = {
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-10%'},
     'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-10%'},
+    # 라틴어 음성이 없어 이탈리아어 음성으로 읽음 (spoken_text.py가 고전 발음에 맞게 철자 변환)
+    'la': {'voice': 'it-IT-IsabellaNeural', 'rate': '-10%'},
 }
 
 CONCURRENCY = 4
@@ -44,7 +49,14 @@ async def render(sem, voice, rate, text, out):
         return False
     async with sem:
         tmp = out + '.tmp.mp3'
-        await edge_tts.Communicate(text, voice, rate=rate).save(tmp)
+        for attempt in range(5):  # 서비스가 가끔 연결을 끊으므로 재시도
+            try:
+                await edge_tts.Communicate(spoken(voice, text), voice, rate=rate).save(tmp)
+                break
+            except Exception:
+                if attempt == 4:
+                    raise
+                await asyncio.sleep(3 * (attempt + 1))
         os.replace(tmp, out)
     return True
 

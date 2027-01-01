@@ -1,0 +1,618 @@
+{
+ "title": "유형별 연습",
+ "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+ "patterns": [
+  {
+   "id": 1,
+   "icon": "🙋",
+   "pattern": "Volo / Nolo + 부정사",
+   "pron": "볼로 / 놀로",
+   "korean": "~하고 싶다 / ~하고 싶지 않다",
+   "structure": "Volo(Nolo) + 동사 부정사 (+ 목적어)",
+   "explanation": "volo(원하다)는 불규칙 동사로 volo, vis, vult, volumus, vultis, volunt처럼 변하고, 뒤에 부정사(-re)가 바로 옵니다. nolo는 non volo가 합쳐진 말로 '~하고 싶지 않다'는 뜻이며 nolo, non vis, non vult, nolumus…로 변합니다. 명령형 Noli(복수 Nolite) + 부정사는 '~하지 마'라는 부드러운 금지 표현입니다. 예: Volo dormire. 자고 싶어요.",
+   "examples": [
+    {
+     "foreign": "Volo aquam frigidam bibere.",
+     "pron": "볼로 아쿠암 프리기담 비베레.",
+     "korean": "차가운 물을 마시고 싶어요."
+    },
+    {
+     "foreign": "Hodie in foro ambulare volo.",
+     "pron": "호디에 인 포로 암불라레 볼로.",
+     "korean": "오늘은 광장에서 산책하고 싶어요."
+    },
+    {
+     "foreign": "Nolo hodie domi manere.",
+     "pron": "놀로 호디에 도미 마네레.",
+     "korean": "오늘은 집에 있고 싶지 않아요."
+    },
+    {
+     "foreign": "Visne mecum cenare?",
+     "pron": "비스네 메쿰 케나레?",
+     "korean": "나랑 저녁 먹을래요?"
+    },
+    {
+     "foreign": "Volumus Romam ferrivia proficisci.",
+     "pron": "볼루무스 로맘 페리비아 프로피키스키.",
+     "korean": "우리는 기차로 로마에 가고 싶어요."
+    },
+    {
+     "foreign": "Filius meus computatro ludere vult.",
+     "pron": "필리우스 메우스 콤푸타트로 루데레 불트.",
+     "korean": "제 아들은 컴퓨터로 놀고 싶어 해요."
+    },
+    {
+     "foreign": "Noli timere, amice!",
+     "pron": "놀리 티메레, 아미케!",
+     "korean": "두려워하지 마, 친구야!"
+    },
+    {
+     "foreign": "Nolumus in pluvia exspectare.",
+     "pron": "놀루무스 인 플루비아 엑스스펙타레.",
+     "korean": "우리는 빗속에서 기다리고 싶지 않아요."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "📌",
+   "pattern": "Debeo + 부정사",
+   "pron": "데베오",
+   "korean": "~해야 한다",
+   "structure": "Debeo + 동사 부정사 (+ 목적어)",
+   "explanation": "debeo(~해야 하다, 빚지다)는 제2활용 동사로 debeo, debes, debet, debemus, debetis, debent처럼 변하며, 뒤에 부정사가 옵니다. 앞에 non을 붙인 non debeo는 '~하면 안 된다, ~할 필요가 없다'는 뜻이 됩니다. 원래 '빚지다'라는 뜻도 있어서 pecuniam debeo는 '돈을 빚지고 있다'입니다.",
+   "examples": [
+    {
+     "foreign": "Debeo cras mane surgere.",
+     "pron": "데베오 크라스 마네 수르게레.",
+     "korean": "내일 아침 일찍 일어나야 해요."
+    },
+    {
+     "foreign": "Debes plus aquae bibere.",
+     "pron": "데베스 플루스 아쿠아에 비베레.",
+     "korean": "너는 물을 더 많이 마셔야 해."
+    },
+    {
+     "foreign": "Debemus epistulam matri scribere.",
+     "pron": "데베무스 에피스툴람 마트리 스크리베레.",
+     "korean": "우리는 어머니께 편지를 써야 해요."
+    },
+    {
+     "foreign": "Discipuli hos libros legere debent.",
+     "pron": "디스키풀리 호스 리브로스 레게레 데벤트.",
+     "korean": "학생들은 이 책들을 읽어야 해요."
+    },
+    {
+     "foreign": "Ante cenam manus lavare debes.",
+     "pron": "안테 케남 마누스 라바레 데베스.",
+     "korean": "저녁 먹기 전에 손을 씻어야 해."
+    },
+    {
+     "foreign": "Non debes tam celeriter raedam gubernare.",
+     "pron": "논 데베스 탐 켈레리테르 라에담 구베르나레.",
+     "korean": "그렇게 빨리 차를 몰면 안 돼."
+    },
+    {
+     "foreign": "Hodie ad medicum ire debeo.",
+     "pron": "호디에 아드 메디쿰 이레 데베오.",
+     "korean": "오늘 의사에게 가 봐야 해요."
+    },
+    {
+     "foreign": "Pecuniam amico meo reddere debeo.",
+     "pron": "페쿠니암 아미코 메오 레데레 데베오.",
+     "korean": "친구에게 돈을 돌려줘야 해요."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "💪",
+   "pattern": "Possum + 부정사",
+   "pron": "포숨",
+   "korean": "~할 수 있다",
+   "structure": "Possum + 동사 부정사 (+ 목적어)",
+   "explanation": "possum은 pot-(할 수 있는) + sum(이다)이 합쳐진 불규칙 동사로 possum, potes, potest, possumus, potestis, possunt처럼 변합니다. 뒤에 부정사가 와서 능력이나 허락을 나타내고, 의문 소사 -ne를 붙인 Possumne…?은 '~해도 될까요?'라는 공손한 부탁이 됩니다. 부정은 non possum(~할 수 없다)입니다.",
+   "examples": [
+    {
+     "foreign": "Possumne hic sedere?",
+     "pron": "포숨네 힉 세데레?",
+     "korean": "여기 앉아도 될까요?"
+    },
+    {
+     "foreign": "Latine loqui possum, sed lente.",
+     "pron": "라티네 로퀴 포숨, 세드 렌테.",
+     "korean": "라틴어를 할 수 있지만 천천히 해요."
+    },
+    {
+     "foreign": "Potesne me adiuvare?",
+     "pron": "포테스네 메 아디우바레?",
+     "korean": "저 좀 도와줄 수 있어요?"
+    },
+    {
+     "foreign": "Hodie venire non possum.",
+     "pron": "호디에 베니레 논 포숨.",
+     "korean": "오늘은 갈 수 없어요."
+    },
+    {
+     "foreign": "Frater meus celerrime currere potest.",
+     "pron": "프라테르 메우스 켈레리메 쿠레레 포테스트.",
+     "korean": "우리 형은 아주 빨리 달릴 수 있어요."
+    },
+    {
+     "foreign": "Sine te vivere non possum.",
+     "pron": "시네 테 비베레 논 포숨.",
+     "korean": "당신 없이는 살 수 없어요."
+    },
+    {
+     "foreign": "Possumusne hic telephono uti?",
+     "pron": "포수무스네 힉 텔레포노 우티?",
+     "korean": "여기서 전화를 써도 되나요?"
+    },
+    {
+     "foreign": "Nemo omnia scire potest.",
+     "pron": "네모 옴니아 스키레 포테스트.",
+     "korean": "누구도 모든 것을 알 수는 없어요."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🔀",
+   "pattern": "Si …, …",
+   "pron": "시",
+   "korean": "만약 ~하면, …",
+   "structure": "Si + 조건(직설법/접속법), + 결과",
+   "explanation": "si는 '만약 ~하면'이라는 뜻의 접속사입니다. 실제로 일어날 수 있는 일은 직설법을 쓰고, 미래의 조건은 Si pluet(비가 오면)처럼 미래 시제를 쓰는 것이 라틴어의 특징입니다. 사실과 반대되는 가정은 접속법 반과거를 써서 Si dives essem, …emerem(내가 부자라면 …살 텐데)처럼 말합니다.",
+   "examples": [
+    {
+     "foreign": "Si pluet, domi manebimus.",
+     "pron": "시 플루에트, 도미 마네비무스.",
+     "korean": "비가 오면 우리는 집에 있을 거예요."
+    },
+    {
+     "foreign": "Si vis, tecum veniam.",
+     "pron": "시 비스, 테쿰 베니암.",
+     "korean": "원하면 너랑 같이 갈게."
+    },
+    {
+     "foreign": "Si tempus habes, ad me veni.",
+     "pron": "시 템푸스 하베스, 아드 메 베니.",
+     "korean": "시간 있으면 우리 집에 와."
+    },
+    {
+     "foreign": "Si esuris, panem tibi dabo.",
+     "pron": "시 에수리스, 파넴 티비 다보.",
+     "korean": "배고프면 빵을 줄게."
+    },
+    {
+     "foreign": "Si statim discedimus, tempori adveniemus.",
+     "pron": "시 스타팀 디스케디무스, 템포리 아드베니에무스.",
+     "korean": "지금 바로 출발하면 제시간에 도착할 거예요."
+    },
+    {
+     "foreign": "Si aegrotas, ad medicum i.",
+     "pron": "시 아에그로타스, 아드 메디쿰 이.",
+     "korean": "아프면 의사에게 가 봐."
+    },
+    {
+     "foreign": "Si dives essem, villam ad mare emerem.",
+     "pron": "시 디베스 에셈, 빌람 아드 마레 에메렘.",
+     "korean": "내가 부자라면 바닷가에 별장을 살 텐데."
+    },
+    {
+     "foreign": "Si Romam veneris, amphitheatrum Flavium videbis.",
+     "pron": "시 로맘 베네리스, 암피테아트룸 플라비움 비데비스.",
+     "korean": "로마에 오면 콜로세움을 보게 될 거예요."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "⏳",
+   "pattern": "Cum + 접속법",
+   "pron": "쿰",
+   "korean": "~했을 때 / ~이므로",
+   "structure": "Cum + 접속법 동사, + 주절",
+   "explanation": "접속사 cum 뒤에 접속법이 오면 '~했을 때'(상황) 또는 '~이므로'(이유)라는 뜻이 됩니다. 과거 이야기에서는 접속법 반과거(esset, haberet)나 과거완료(venissem, advenissemus)를 씁니다. 전치사 cum(~와 함께, 탈격 지배)과 모양이 같으니 뒤에 동사가 오는지 명사가 오는지로 구분하세요.",
+   "examples": [
+    {
+     "foreign": "Cum domum venissem, mater cenam parabat.",
+     "pron": "쿰 도뭄 베니셈, 마테르 케남 파라바트.",
+     "korean": "내가 집에 왔을 때 어머니는 저녁을 준비하고 계셨어요."
+    },
+    {
+     "foreign": "Cum pluat, in taberna manebimus.",
+     "pron": "쿰 플루아트, 인 타베르나 마네비무스.",
+     "korean": "비가 오니까 우리는 가게 안에 있을게요."
+    },
+    {
+     "foreign": "Cum fessus essem, mature dormivi.",
+     "pron": "쿰 페수스 에셈, 마투레 도르미비.",
+     "korean": "피곤해서 일찍 잤어요."
+    },
+    {
+     "foreign": "Cum in urbem advenissemus, hospitium quaesivimus.",
+     "pron": "쿰 인 우르벰 아드베니세무스, 호스피티움 쿠아에시비무스.",
+     "korean": "도시에 도착했을 때 우리는 숙소를 찾았어요."
+    },
+    {
+     "foreign": "Cum pecuniam non haberet, nihil emit.",
+     "pron": "쿰 페쿠니암 논 하베레트, 니힐 에미트.",
+     "korean": "그는 돈이 없어서 아무것도 사지 않았어요."
+    },
+    {
+     "foreign": "Cum telephonum sonuisset, ego in balneo eram.",
+     "pron": "쿰 텔레포눔 소누이세트, 에고 인 발네오 에람.",
+     "korean": "전화가 울렸을 때 나는 목욕탕에 있었어요."
+    },
+    {
+     "foreign": "Cum amicus meus aegrotaret, eum visi.",
+     "pron": "쿰 아미쿠스 메우스 아에그로타레트, 에움 비시.",
+     "korean": "친구가 아파서 병문안을 갔어요."
+    },
+    {
+     "foreign": "Cum sol occidisset, milites castra posuerunt.",
+     "pron": "쿰 솔 오키디세트, 밀리테스 카스트라 포수에룬트.",
+     "korean": "해가 지자 병사들은 진지를 세웠어요."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "🌧️",
+   "pattern": "Quamquam …",
+   "pron": "쿠암쿠암",
+   "korean": "비록 ~지만",
+   "structure": "Quamquam + 직설법 동사, + 주절",
+   "explanation": "quamquam은 '비록 ~지만'이라는 양보의 접속사로, 실제 사실을 인정하며 말하므로 보통 직설법을 씁니다. 주절은 그 사실에도 불구하고 일어나는 일을 나타냅니다. 예: Quamquam fessus sum, laboro. 피곤하지만 일해요. 비슷한 뜻의 etsi(~일지라도)도 함께 알아 두세요.",
+   "examples": [
+    {
+     "foreign": "Quamquam fessus sum, laborare pergo.",
+     "pron": "쿠암쿠암 페수스 숨, 라보라레 페르고.",
+     "korean": "피곤하지만 계속 일해요."
+    },
+    {
+     "foreign": "Quamquam pluit, pueri in via ludunt.",
+     "pron": "쿠암쿠암 플루이트, 푸에리 인 비아 루둔트.",
+     "korean": "비가 오는데도 아이들은 길에서 놀아요."
+    },
+    {
+     "foreign": "Quamquam dives est, non est beatus.",
+     "pron": "쿠암쿠암 디베스 에스트, 논 에스트 베아투스.",
+     "korean": "그는 부자지만 행복하지 않아요."
+    },
+    {
+     "foreign": "Quamquam cibus bonus erat, parum edi.",
+     "pron": "쿠암쿠암 키부스 보누스 에라트, 파룸 에디.",
+     "korean": "음식은 맛있었지만 조금만 먹었어요."
+    },
+    {
+     "foreign": "Quamquam lingua Latina difficilis est, eam libenter disco.",
+     "pron": "쿠암쿠암 링구아 라티나 디피킬리스 에스트, 에암 리벤테르 디스코.",
+     "korean": "라틴어는 어렵지만 즐겁게 배우고 있어요."
+    },
+    {
+     "foreign": "Quamquam sero erat, amici non discesserunt.",
+     "pron": "쿠암쿠암 세로 에라트, 아미키 논 디스케세룬트.",
+     "korean": "늦었지만 친구들은 돌아가지 않았어요."
+    },
+    {
+     "foreign": "Quamquam raeda mea vetus est, bene currit.",
+     "pron": "쿠암쿠암 라에다 메아 베투스 에스트, 베네 쿠리트.",
+     "korean": "제 차는 오래됐지만 잘 달려요."
+    },
+    {
+     "foreign": "Quamquam hostes plures erant, Romani vicerunt.",
+     "pron": "쿠암쿠암 호스테스 플루레스 에란트, 로마니 비케룬트.",
+     "korean": "적이 더 많았지만 로마군이 이겼어요."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🎯",
+   "pattern": "Ut / Ne + 접속법",
+   "pron": "우트 / 네",
+   "korean": "~하기 위해 / ~하지 않도록",
+   "structure": "주절 + ut(ne) + 접속법 동사",
+   "explanation": "ut + 접속법은 '~하기 위해, ~하도록'이라는 목적을 나타내고, 부정 목적은 ut non이 아니라 ne + 접속법('~하지 않도록')을 씁니다. 주절이 현재면 접속법 현재(discam, emam), 과거면 접속법 반과거를 씁니다. 예: Laboro ut vivam. 먹고살려고 일해요.",
+   "examples": [
+    {
+     "foreign": "Romam venio ut linguam Latinam discam.",
+     "pron": "로맘 베니오 우트 링구암 라티남 디스캄.",
+     "korean": "라틴어를 배우려고 로마에 왔어요."
+    },
+    {
+     "foreign": "Mane surgo ut currere possim.",
+     "pron": "마네 수르고 우트 쿠레레 포심.",
+     "korean": "달리기를 하려고 아침 일찍 일어나요."
+    },
+    {
+     "foreign": "Pecuniam servo ut birotam novam emam.",
+     "pron": "페쿠니암 세르보 우트 비로탐 노밤 에맘.",
+     "korean": "새 자전거를 사려고 돈을 모으고 있어요."
+    },
+    {
+     "foreign": "Lente loquere ut omnes intellegant.",
+     "pron": "렌테 로쿠에레 우트 옴네스 인텔레간트.",
+     "korean": "모두가 알아듣도록 천천히 말해 줘."
+    },
+    {
+     "foreign": "Fenestram claudo ne frigus intret.",
+     "pron": "페네스트람 클라우도 네 프리구스 인트레트.",
+     "korean": "찬 바람이 들어오지 않도록 창문을 닫아요."
+    },
+    {
+     "foreign": "Celeriter curramus ne sero adveniamus.",
+     "pron": "켈레리테르 쿠라무스 네 세로 아드베니아무스.",
+     "korean": "늦지 않도록 빨리 뛰자."
+    },
+    {
+     "foreign": "Magister clare loquitur ut discipuli audiant.",
+     "pron": "마기스테르 클라레 로퀴투르 우트 디스키풀리 아우디안트.",
+     "korean": "선생님은 학생들이 들을 수 있도록 또렷하게 말씀하세요."
+    },
+    {
+     "foreign": "Epistulam tibi mitto ut scias me valere.",
+     "pron": "에피스툴람 티비 미토 우트 스키아스 메 발레레.",
+     "korean": "내가 잘 지낸다는 걸 알리려고 편지를 보내."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🤔",
+   "pattern": "Puto / Credo + 대격 부정사",
+   "pron": "푸토 / 크레도",
+   "korean": "내 생각엔 ~인 것 같다",
+   "structure": "Puto(Credo) + 주어(대격) + 부정사",
+   "explanation": "라틴어에서는 '~라고 생각하다'의 내용을 that절 대신 '대격 + 부정사' 구문으로 씁니다. 속문의 주어를 대격(eum, te, Marcum)으로, 동사를 부정사(esse, dicere)로 바꾸는 것이 핵심입니다. 형용사·분사도 대격 주어에 맞춰 bonam futuram esse처럼 성·수·격을 일치시킵니다. 부정은 보통 Non puto / Non credo(~인 것 같지 않다)로 합니다.",
+   "examples": [
+    {
+     "foreign": "Puto eum domi esse.",
+     "pron": "푸토 에움 도미 에세.",
+     "korean": "그는 집에 있는 것 같아요."
+    },
+    {
+     "foreign": "Credo te recte dicere.",
+     "pron": "크레도 테 렉테 디케레.",
+     "korean": "네 말이 맞는 것 같아."
+    },
+    {
+     "foreign": "Puto tempestatem cras bonam futuram esse.",
+     "pron": "푸토 템페스타템 크라스 보남 푸투람 에세.",
+     "korean": "내일은 날씨가 좋을 것 같아요."
+    },
+    {
+     "foreign": "Credo hanc tabernam optimam esse.",
+     "pron": "크레도 한크 타베르남 옵티맘 에세.",
+     "korean": "이 가게가 제일 좋은 것 같아요."
+    },
+    {
+     "foreign": "Putasne hunc librum utilem esse?",
+     "pron": "푸타스네 훈크 리브룸 우틸렘 에세?",
+     "korean": "이 책이 쓸모 있다고 생각해요?"
+    },
+    {
+     "foreign": "Puto Marcum nos exspectare.",
+     "pron": "푸토 마르쿰 노스 엑스스펙타레.",
+     "korean": "마르쿠스가 우리를 기다리고 있는 것 같아요."
+    },
+    {
+     "foreign": "Non credo eam hoc scire.",
+     "pron": "논 크레도 에암 혹 스키레.",
+     "korean": "그녀는 이걸 모르는 것 같아요."
+    },
+    {
+     "foreign": "Puto cenam iam paratam esse.",
+     "pron": "푸토 케남 이암 파라탐 에세.",
+     "korean": "저녁이 벌써 준비된 것 같아요."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "📋",
+   "pattern": "Mihi + 동형사(-ndum) + est",
+   "pron": "미히 … 에스트",
+   "korean": "(나는) ~해야 한다",
+   "structure": "(행위자 여격) + 동형사 + est",
+   "explanation": "동형사(gerundivum, -ndus/-nda/-ndum)에 est를 붙이면 '~되어야 한다'는 당위를 나타내고, 해야 하는 사람은 여격(mihi, tibi, nobis)으로 씁니다. 목적어가 없는 동사는 중성 -ndum est로 Mihi laborandum est(나는 일해야 한다)처럼 말하고, 목적어가 있으면 그 명사가 주어가 되어 성·수를 맞춥니다: Epistula scribenda est(편지를 써야 한다). 여격을 지배하는 동사(pareo 등)는 Legibus parendum est처럼 여격을 그대로 둡니다.",
+   "examples": [
+    {
+     "foreign": "Mihi hodie laborandum est.",
+     "pron": "미히 호디에 라보란둠 에스트.",
+     "korean": "나는 오늘 일해야 해요."
+    },
+    {
+     "foreign": "Nobis statim discedendum est.",
+     "pron": "노비스 스타팀 디스케덴둠 에스트.",
+     "korean": "우리는 지금 바로 떠나야 해요."
+    },
+    {
+     "foreign": "Tibi diligenter studendum est.",
+     "pron": "티비 딜리겐테르 스투덴둠 에스트.",
+     "korean": "너는 열심히 공부해야 해."
+    },
+    {
+     "foreign": "Haec epistula hodie scribenda est.",
+     "pron": "하에크 에피스툴라 호디에 스크리벤다 에스트.",
+     "korean": "이 편지는 오늘 써야 해요."
+    },
+    {
+     "foreign": "Mihi domus purganda est.",
+     "pron": "미히 도무스 푸르간다 에스트.",
+     "korean": "나는 집을 청소해야 해요."
+    },
+    {
+     "foreign": "Aestate multa aqua bibenda est.",
+     "pron": "아에스타테 물타 아쿠아 비벤다 에스트.",
+     "korean": "여름에는 물을 많이 마셔야 해요."
+    },
+    {
+     "foreign": "Legibus semper parendum est.",
+     "pron": "레기부스 셈페르 파렌둠 에스트.",
+     "korean": "법은 언제나 지켜야 해요."
+    },
+    {
+     "foreign": "Tibi medicus adeundus est.",
+     "pron": "티비 메디쿠스 아데운두스 에스트.",
+     "korean": "너는 의사에게 가 봐야 해."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "📅",
+   "pattern": "Iam + 기간(대격) …",
+   "pron": "이암",
+   "korean": "~한 지 ~ 되었다",
+   "structure": "Iam + 기간(대격) + 현재 시제 동사",
+   "explanation": "라틴어에서 시간의 길이(동안)는 대격으로 나타냅니다: tres annos(3년 동안), duas horas(두 시간 동안). 여기에 iam(이미)을 붙이고 동사를 현재 시제로 쓰면 '~한 지 벌써 ~ 되었다(지금도 계속 중)'라는 뜻이 됩니다. 한국어나 영어처럼 완료형을 쓰지 않는다는 점에 주의하세요.",
+   "examples": [
+    {
+     "foreign": "Iam tres annos Romae habito.",
+     "pron": "이암 트레스 아노스 로마에 하비토.",
+     "korean": "로마에 산 지 3년 되었어요."
+    },
+    {
+     "foreign": "Iam duas horas te exspecto.",
+     "pron": "이암 두아스 호라스 테 엑스스펙토.",
+     "korean": "너를 기다린 지 벌써 두 시간이야."
+    },
+    {
+     "foreign": "Iam sex menses linguam Latinam disco.",
+     "pron": "이암 섹스 멘세스 링구암 라티남 디스코.",
+     "korean": "라틴어를 배운 지 6개월 되었어요."
+    },
+    {
+     "foreign": "Iam multos dies pluit.",
+     "pron": "이암 물토스 디에스 플루이트.",
+     "korean": "벌써 여러 날째 비가 와요."
+    },
+    {
+     "foreign": "Iam viginti annos in hac officina laborat.",
+     "pron": "이암 비긴티 아노스 인 학 오피키나 라보라트.",
+     "korean": "그는 이 공방에서 일한 지 20년 되었어요."
+    },
+    {
+     "foreign": "Iam tres dies aegroto.",
+     "pron": "이암 트레스 디에스 아에그로토.",
+     "korean": "아픈 지 벌써 사흘째예요."
+    },
+    {
+     "foreign": "Iam quinque annos amici sumus.",
+     "pron": "이암 퀸쿠에 아노스 아미키 수무스.",
+     "korean": "우리는 친구가 된 지 5년 되었어요."
+    },
+    {
+     "foreign": "Iam unam horam in via haeremus.",
+     "pron": "이암 우남 호람 인 비아 하에레무스.",
+     "korean": "길에서 꼼짝 못 한 지 벌써 한 시간이에요."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "🌈",
+   "pattern": "Spero + 대격 부정사",
+   "pron": "스페로",
+   "korean": "~하길 바란다",
+   "structure": "Spero + 주어(대격) + 부정사(주로 미래 부정사)",
+   "explanation": "spero(바라다)도 puto처럼 '대격 + 부정사' 구문을 씁니다. 앞으로 일어날 일을 바랄 때는 미래 부정사(미래분사 -turus + esse)를 써서 Spero te venturum esse(네가 오길 바라)처럼 말하며, 분사는 대격 주어의 성·수에 맞춥니다(matrem … convalituram). 주어가 자기 자신이면 재귀대명사 se를 씁니다: sperat se … lucraturum esse.",
+   "examples": [
+    {
+     "foreign": "Spero te mox venturum esse.",
+     "pron": "스페로 테 목스 벤투룸 에세.",
+     "korean": "네가 곧 오길 바라."
+    },
+    {
+     "foreign": "Spero te bene valere.",
+     "pron": "스페로 테 베네 발레레.",
+     "korean": "잘 지내시길 바라요."
+    },
+    {
+     "foreign": "Spero tempestatem cras serenam futuram esse.",
+     "pron": "스페로 템페스타템 크라스 세레남 푸투람 에세.",
+     "korean": "내일 날씨가 맑았으면 좋겠어요."
+    },
+    {
+     "foreign": "Speramus nos victuros esse.",
+     "pron": "스페라무스 노스 빅투로스 에세.",
+     "korean": "우리가 이기길 바라요."
+    },
+    {
+     "foreign": "Spero vos iter iucundum habituros esse.",
+     "pron": "스페로 보스 이테르 이우쿤둠 하비투로스 에세.",
+     "korean": "여러분이 즐거운 여행을 하길 바라요."
+    },
+    {
+     "foreign": "Spero matrem meam mox convalituram esse.",
+     "pron": "스페로 마트렘 메암 목스 콘발리투람 에세.",
+     "korean": "어머니가 곧 회복하시길 바라요."
+    },
+    {
+     "foreign": "Spero eum epistulam meam legisse.",
+     "pron": "스페로 에움 에피스툴람 메암 레기세.",
+     "korean": "그가 내 편지를 읽었길 바라요."
+    },
+    {
+     "foreign": "Mercator sperat se multam pecuniam lucraturum esse.",
+     "pron": "메르카토르 스페라트 세 물탐 페쿠니암 루크라투룸 에세.",
+     "korean": "상인은 큰돈을 벌 수 있기를 바라요."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "📈",
+   "pattern": "Magis magisque / In dies …",
+   "pron": "마기스 마기스쿠에 / 인 디에스",
+   "korean": "점점 더 ~ / 나날이 ~",
+   "structure": "Magis magisque + 동사(형용사) / In dies + 비교급·동사",
+   "explanation": "magis magisque는 magis(더)를 -que(그리고)로 겹친 말로 '점점 더'라는 뜻입니다. in dies는 '날이 갈수록, 나날이'라는 뜻으로 calidius(더 덥게), maior(더 큰)처럼 비교급이나 crescere(자라다) 같은 변화 동사와 자주 어울립니다. fit(~이 되다)와 함께 쓰면 In dies calidius fit(날이 갈수록 더워진다)처럼 변화를 표현할 수 있습니다.",
+   "examples": [
+    {
+     "foreign": "Lingua Latina mihi magis magisque placet.",
+     "pron": "링구아 라티나 미히 마기스 마기스쿠에 플라케트.",
+     "korean": "라틴어가 점점 더 좋아져요."
+    },
+    {
+     "foreign": "In dies calidius fit.",
+     "pron": "인 디에스 칼리디우스 피트.",
+     "korean": "날이 갈수록 더워져요."
+    },
+    {
+     "foreign": "Urbs nostra in dies maior fit.",
+     "pron": "우르브스 노스트라 인 디에스 마이오르 피트.",
+     "korean": "우리 도시는 나날이 커지고 있어요."
+    },
+    {
+     "foreign": "In silva magis magisque timebam.",
+     "pron": "인 실바 마기스 마기스쿠에 티메밤.",
+     "korean": "숲속에서 나는 점점 더 무서워졌어요."
+    },
+    {
+     "foreign": "Pretia in dies crescunt.",
+     "pron": "프레티아 인 디에스 크레스쿤트.",
+     "korean": "물가가 나날이 오르고 있어요."
+    },
+    {
+     "foreign": "Filia mea in dies melius Latine loquitur.",
+     "pron": "필리아 메아 인 디에스 멜리우스 라티네 로퀴투르.",
+     "korean": "제 딸은 날마다 라틴어를 더 잘해요."
+    },
+    {
+     "foreign": "Magis magisque homines birotis utuntur.",
+     "pron": "마기스 마기스쿠에 호미네스 비로티스 우툰투르.",
+     "korean": "점점 더 많은 사람이 자전거를 이용해요."
+    },
+    {
+     "foreign": "Exercitus hostium magis magisque appropinquabat.",
+     "pron": "엑세르키투스 호스티움 마기스 마기스쿠에 아프로핀쿠아바트.",
+     "korean": "적군이 점점 더 가까이 다가오고 있었어요."
+    }
+   ]
+  }
+ ]
+}
