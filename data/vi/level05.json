@@ -9,7 +9,7 @@
       "variants": [
         { "vietnamese": "Xin lỗi, cho tôi hỏi đường đến bưu điện.", "pronunciation": "신 로이, 쪼 또이 호이 드엉 덴 브우 디엔.", "korean": "실례합니다, 우체국 가는 길 좀 알려주세요." },
         { "vietnamese": "Làm ơn chỉ giúp tôi đường đến bệnh viện.", "pronunciation": "람 언 찌 줍 또이 드엉 덴 벵 비엔.", "korean": "병원 가는 길 좀 알려주세요." },
-        { "vietnamese": "Từ đây đến chợ Bến Thành đi thế nào?", "pronunciation": "뜨 더이 덴 쩌 벤 탄 디 테 나오?", "korean": "여기서 벤탄 시장까지 어떻게 가요?" }
+        { "vietnamese": "Từ đây đến chợ Bến Thành đi thế nào?", "pronunciation": "뜨 더이 덴 쩌 벤 타잉 디 테 나오?", "korean": "여기서 벤탄 시장까지 어떻게 가요?" }
       ]
     },
     {
@@ -47,7 +47,7 @@
     {
       "speaker": "B",
       "variants": [
-        { "vietnamese": "Có, ở bên phải, cạnh ngân hàng.", "pronunciation": "꼬, 어 벤 파이, 깐 응언 항.", "korean": "네, 오른쪽에 은행 옆에 있어요." },
+        { "vietnamese": "Có, ở bên phải, cạnh ngân hàng.", "pronunciation": "꼬, 어 벤 파이, 까잉 응언 항.", "korean": "네, 오른쪽에 은행 옆에 있어요." },
         { "vietnamese": "Đi qua cầu rồi rẽ trái là thấy.", "pronunciation": "디 꾸아 거우 로이 레 짜이 라 터이.", "korean": "다리를 건너서 좌회전하면 보여요." },
         { "vietnamese": "Ở đối diện khách sạn kia.", "pronunciation": "어 도이 지엔 칵 산 끼아.", "korean": "저기 호텔 맞은편에 있어요." }
       ]

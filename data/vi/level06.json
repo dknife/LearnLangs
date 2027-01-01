@@ -55,9 +55,9 @@
     {
       "speaker": "A",
       "variants": [
-        { "vietnamese": "Tôi lấy cái này. Thanh toán ở đâu?", "pronunciation": "또이 러이 까이 나이. 탄 또안 어 더우?", "korean": "이걸로 할게요. 결제는 어디서 해요?" },
+        { "vietnamese": "Tôi lấy cái này. Thanh toán ở đâu?", "pronunciation": "또이 러이 까이 나이. 타잉 또안 어 더우?", "korean": "이걸로 할게요. 결제는 어디서 해요?" },
         { "vietnamese": "Được, tôi mua cái này. Bọc lại cho tôi.", "pronunciation": "드억, 또이 무아 까이 나이. 복 라이 쪼 또이.", "korean": "좋아요, 이걸 살게요. 포장해 주세요." },
-        { "vietnamese": "Thanh toán bằng thẻ được không?", "pronunciation": "탄 또안 방 테 드억 콩?", "korean": "카드로 결제할 수 있나요?" }
+        { "vietnamese": "Thanh toán bằng thẻ được không?", "pronunciation": "타잉 또안 방 테 드억 콩?", "korean": "카드로 결제할 수 있나요?" }
       ]
     }
   ],
@@ -69,6 +69,6 @@
     { "vietnamese": "giảm giá", "pronunciation": "잠 자", "korean": "할인" },
     { "vietnamese": "màu", "pronunciation": "마우", "korean": "색깔" },
     { "vietnamese": "size", "pronunciation": "사이즈", "korean": "사이즈" },
-    { "vietnamese": "thanh toán", "pronunciation": "탄 또안", "korean": "결제하다" }
+    { "vietnamese": "thanh toán", "pronunciation": "타잉 또안", "korean": "결제하다" }
   ]
 }

@@ -9,7 +9,7 @@
       "variants": [
         { "vietnamese": "Bạn làm nghề gì?", "pronunciation": "반 람 응에 지?", "korean": "무슨 일을 하세요?" },
         { "vietnamese": "Bạn làm việc ở đâu?", "pronunciation": "반 람 비엑 어 더우?", "korean": "어디서 일해요?" },
-        { "vietnamese": "Bạn làm trong ngành gì?", "pronunciation": "반 람 쫑 응안 지?", "korean": "어떤 분야에서 일해요?" }
+        { "vietnamese": "Bạn làm trong ngành gì?", "pronunciation": "반 람 쫑 응아잉 지?", "korean": "어떤 분야에서 일해요?" }
       ]
     },
     {
@@ -17,7 +17,7 @@
       "variants": [
         { "vietnamese": "Tôi là kỹ sư phần mềm.", "pronunciation": "또이 라 끼 스 펀 멤.", "korean": "저는 소프트웨어 엔지니어예요." },
         { "vietnamese": "Tôi làm việc ở một công ty Hàn Quốc.", "pronunciation": "또이 람 비엑 어 못 꽁 띠 한 꾸옥.", "korean": "한국 회사에서 일해요." },
-        { "vietnamese": "Tôi làm trong ngành thương mại.", "pronunciation": "또이 람 쫑 응안 트엉 마이.", "korean": "무역 분야에서 일해요." }
+        { "vietnamese": "Tôi làm trong ngành thương mại.", "pronunciation": "또이 람 쫑 응아잉 트엉 마이.", "korean": "무역 분야에서 일해요." }
       ]
     },
     {
@@ -55,7 +55,7 @@
     {
       "speaker": "A",
       "variants": [
-        { "vietnamese": "Được rồi, tôi sẽ hoàn thành đúng hạn.", "pronunciation": "드억 로이, 또이 세 호안 탄 둥 한.", "korean": "알겠어요, 기한 내에 완성할게요." },
+        { "vietnamese": "Được rồi, tôi sẽ hoàn thành đúng hạn.", "pronunciation": "드억 로이, 또이 세 호안 타잉 둥 한.", "korean": "알겠어요, 기한 내에 완성할게요." },
         { "vietnamese": "Chúng ta cùng cố gắng nhé!", "pronunciation": "쭝 따 꿍 꼬 강 녜!", "korean": "우리 함께 힘내요!" },
         { "vietnamese": "Hết giờ làm rồi! Về thôi.", "pronunciation": "헷 저 람 로이! 베 토이.", "korean": "퇴근 시간이다! 갑시다." }
       ]

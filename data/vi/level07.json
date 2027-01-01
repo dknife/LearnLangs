@@ -8,7 +8,7 @@
       "speaker": "A",
       "variants": [
         { "vietnamese": "Anh ơi, cho tôi đến sân bay Tân Sơn Nhất.", "pronunciation": "아잉 어이, 쪼 또이 덴 선 바이 떤 선 녓.", "korean": "기사님, 떤선녓 공항으로 가주세요." },
-        { "vietnamese": "Tôi muốn đi đến trung tâm thành phố.", "pronunciation": "또이 무온 디 덴 쭝 떰 탄 포.", "korean": "시내 중심으로 가고 싶어요." },
+        { "vietnamese": "Tôi muốn đi đến trung tâm thành phố.", "pronunciation": "또이 무온 디 덴 쭝 떰 타잉 포.", "korean": "시내 중심으로 가고 싶어요." },
         { "vietnamese": "Xin cho tôi đến khách sạn Rex.", "pronunciation": "신 쪼 또이 덴 칵 산 렉스.", "korean": "렉스 호텔까지 가주세요." }
       ]
     },
@@ -16,7 +16,7 @@
       "speaker": "B",
       "variants": [
         { "vietnamese": "Vâng, lên xe đi ạ. Khoảng ba mươi phút.", "pronunciation": "벙, 렌 쎄 디 아. 쾅 바 므어이 풋.", "korean": "네, 타세요. 약 30분 걸립니다." },
-        { "vietnamese": "Được ạ. Đi đường nào nhanh nhất?", "pronunciation": "드억 아. 디 드엉 나오 냔 녓?", "korean": "네. 가장 빠른 길로 갈까요?" },
+        { "vietnamese": "Được ạ. Đi đường nào nhanh nhất?", "pronunciation": "드억 아. 디 드엉 나오 냐잉 녓?", "korean": "네. 가장 빠른 길로 갈까요?" },
         { "vietnamese": "Bây giờ đang kẹt xe, có thể hơi lâu.", "pronunciation": "버이 저 당 겟 쎄, 꼬 테 허이 러우.", "korean": "지금 교통이 막혀서 좀 오래 걸릴 수 있어요." }
       ]
     },

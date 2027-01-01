@@ -103,7 +103,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 
 ### 중급·고급 코스 공통 (zh, es, ja, fr, la, vi, ar)
 - 모든 언어(중국어·스페인어·일본어·프랑스어·라틴어·베트남어·아랍어)가 같은 구성: 유형별 12개, 드라마 5편(28화), 뉴스 12편, 자동재생. 화면 코드는 언어 공통이고 데이터·오디오만 언어별
-- 발음 표기: zh는 병음, ar은 로마자(기존 레벨 데이터처럼, 단어 안 함자는 '), es·ja·fr·la·vi는 한글 발음(기존 레벨 데이터와 같은 방식). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
+- 발음 표기: zh는 병음, ar은 로마자(기존 레벨 데이터처럼, 단어 안 함자는 '), es·ja·fr·la·vi는 한글 발음(기존 레벨 데이터와 같은 방식, vi의 -anh은 '아잉'으로 통일: thành 타잉, bánh 바잉). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
 - es 드라마: `madrid`(일상, 8화)·`oficina`(직장)·`viaje`(여행)·`detective`(추리)·`telenovela`(텔레노벨라). 배역 id 접두어 `md_`/`of_`/`vj_`/`dt_`/`tn_`
 - ja 드라마: `tokyo`(일상, 8화)·`office`(직장, 오사카)·`travel`(규슈 여행)·`detective`(가마쿠라 추리)·`jidaigeki`(사극). 일본어 음성은 Keita(남)·Nanami(여) 둘뿐이라 배역은 pitch·rate로 구분(작품 안에서 같은 조합 금지)
 - fr 드라마: `paris`(일상, 8화)·`bureau`(리옹 직장)·`voyage`(남프랑스 여행)·`detective`(브르타뉴 추리)·`epee`(17세기 검객 활극). 배역 id 접두어 `pa_`/`bu_`/`vo_`/`dt_`/`ep_`. `fr-CH-FabriceNeural`은 edge-tts에서 생성이 실패해 쓰지 않음

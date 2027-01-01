@@ -40,7 +40,7 @@
       "speaker": "A",
       "variants": [
         { "vietnamese": "Bạn thích mùa nào nhất?", "pronunciation": "반 틱 무아 나오 녓?", "korean": "어떤 계절을 가장 좋아해요?" },
-        { "vietnamese": "Mùa đông ở Hà Nội có lạnh không?", "pronunciation": "무아 동 어 하 노이 꼬 란 콩?", "korean": "하노이 겨울은 추워요?" },
+        { "vietnamese": "Mùa đông ở Hà Nội có lạnh không?", "pronunciation": "무아 동 어 하 노이 꼬 라잉 콩?", "korean": "하노이 겨울은 추워요?" },
         { "vietnamese": "Khi nào đi Việt Nam là tốt nhất?", "pronunciation": "키 나오 디 비엣 남 라 톳 녓?", "korean": "베트남에 언제 가는 게 가장 좋아요?" }
       ]
     },
@@ -48,7 +48,7 @@
       "speaker": "B",
       "variants": [
         { "vietnamese": "Tôi thích mùa thu vì trời mát.", "pronunciation": "또이 틱 무아 투 비 쩌이 맛.", "korean": "가을이 좋아요, 시원하거든요." },
-        { "vietnamese": "Vâng, mùa đông Hà Nội khá lạnh, khoảng mười độ.", "pronunciation": "벙, 무아 동 하 노이 카 란, 쾅 므어이 도.", "korean": "네, 하노이 겨울은 꽤 추워요, 약 10도 정도예요." },
+        { "vietnamese": "Vâng, mùa đông Hà Nội khá lạnh, khoảng mười độ.", "pronunciation": "벙, 무아 동 하 노이 카 라잉, 쾅 므어이 도.", "korean": "네, 하노이 겨울은 꽤 추워요, 약 10도 정도예요." },
         { "vietnamese": "Tháng mười hai đến tháng hai là đẹp nhất.", "pronunciation": "탕 므어이 하이 덴 탕 하이 라 뎁 녓.", "korean": "12월부터 2월까지가 가장 좋아요." }
       ]
     },
@@ -64,7 +64,7 @@
   "vocabulary": [
     { "vietnamese": "thời tiết", "pronunciation": "터이 띠엣", "korean": "날씨" },
     { "vietnamese": "nóng", "pronunciation": "농", "korean": "더운" },
-    { "vietnamese": "lạnh", "pronunciation": "란", "korean": "추운" },
+    { "vietnamese": "lạnh", "pronunciation": "라잉", "korean": "추운" },
     { "vietnamese": "mưa", "pronunciation": "므어", "korean": "비" },
     { "vietnamese": "nắng", "pronunciation": "낭", "korean": "맑은, 햇볕" },
     { "vietnamese": "mùa", "pronunciation": "무아", "korean": "계절" },

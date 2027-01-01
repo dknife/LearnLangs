@@ -7,7 +7,7 @@
     {
       "speaker": "A",
       "variants": [
-        { "vietnamese": "Cuối tuần này bạn có rảnh không?", "pronunciation": "꾸오이 뚜언 나이 반 꼬 란 콩?", "korean": "이번 주말에 시간 있어요?" },
+        { "vietnamese": "Cuối tuần này bạn có rảnh không?", "pronunciation": "꾸오이 뚜언 나이 반 꼬 라잉 콩?", "korean": "이번 주말에 시간 있어요?" },
         { "vietnamese": "Thứ bảy bạn có bận gì không?", "pronunciation": "트 바이 반 꼬 번 지 콩?", "korean": "토요일에 바쁜 일 있어요?" },
         { "vietnamese": "Chúng ta đi chơi nhé?", "pronunciation": "쭝 따 디 쩌이 녜?", "korean": "우리 놀러 갈까요?" }
       ]
@@ -15,7 +15,7 @@
     {
       "speaker": "B",
       "variants": [
-        { "vietnamese": "Cuối tuần tôi rảnh. Đi đâu?", "pronunciation": "꾸오이 뚜언 또이 란. 디 더우?", "korean": "주말에 시간 있어요. 어디로 갈까요?" },
+        { "vietnamese": "Cuối tuần tôi rảnh. Đi đâu?", "pronunciation": "꾸오이 뚜언 또이 라잉. 디 더우?", "korean": "주말에 시간 있어요. 어디로 갈까요?" },
         { "vietnamese": "Thứ bảy tôi bận, nhưng chủ nhật được.", "pronunciation": "트 바이 또이 번, 느응 쭈 녓 드억.", "korean": "토요일은 바쁜데, 일요일은 돼요." },
         { "vietnamese": "Tốt quá! Đi đâu bây giờ?", "pronunciation": "톳 꾸아! 디 더우 버이 저?", "korean": "좋아요! 어디로 갈까요?" }
       ]
@@ -63,7 +63,7 @@
   ],
   "vocabulary": [
     { "vietnamese": "hẹn", "pronunciation": "헨", "korean": "약속하다" },
-    { "vietnamese": "rảnh", "pronunciation": "란", "korean": "한가한" },
+    { "vietnamese": "rảnh", "pronunciation": "라잉", "korean": "한가한" },
     { "vietnamese": "bận", "pronunciation": "번", "korean": "바쁜" },
     { "vietnamese": "cuối tuần", "pronunciation": "꾸오이 뚜언", "korean": "주말" },
     { "vietnamese": "gặp nhau", "pronunciation": "갑 냐우", "korean": "만나다" },

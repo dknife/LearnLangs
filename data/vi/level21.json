@@ -39,7 +39,7 @@
     {
       "speaker": "A",
       "variants": [
-        { "vietnamese": "Cảnh ở đây đẹp quá!", "pronunciation": "깐 어 더이 뎁 꾸아!", "korean": "여기 경치가 너무 아름다워요!" },
+        { "vietnamese": "Cảnh ở đây đẹp quá!", "pronunciation": "까잉 어 더이 뎁 꾸아!", "korean": "여기 경치가 너무 아름다워요!" },
         { "vietnamese": "Khu phố này rất thú vị.", "pronunciation": "쿠 포 나이 럿 투 비.", "korean": "이 거리가 아주 흥미로워요." },
         { "vietnamese": "Tôi muốn mua quà lưu niệm.", "pronunciation": "또이 무온 무아 꾸아 르우 니엠.", "korean": "기념품을 사고 싶어요." }
       ]
@@ -64,7 +64,7 @@
   "vocabulary": [
     { "vietnamese": "du lịch", "pronunciation": "주 릭", "korean": "관광, 여행" },
     { "vietnamese": "chụp ảnh", "pronunciation": "쭙 아잉", "korean": "사진 찍다" },
-    { "vietnamese": "cảnh đẹp", "pronunciation": "깐 뎁", "korean": "아름다운 경치" },
+    { "vietnamese": "cảnh đẹp", "pronunciation": "까잉 뎁", "korean": "아름다운 경치" },
     { "vietnamese": "tham quan", "pronunciation": "탐 꾸안", "korean": "관광하다" },
     { "vietnamese": "nổi tiếng", "pronunciation": "노이 띠엥", "korean": "유명한" },
     { "vietnamese": "quà lưu niệm", "pronunciation": "꾸아 르우 니엠", "korean": "기념품" },
