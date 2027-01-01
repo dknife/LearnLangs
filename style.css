@@ -2313,26 +2313,6 @@ html { scrollbar-width: thin; scrollbar-color: rgba(34,34,34,0.15) transparent; 
 }
 
 /* Quick level button after countries */
-.intro-quick-btn {
-  display: block;
-  text-align: center;
-  margin: 0.75rem 0;
-  padding: 0.7rem 1.5rem;
-  background: var(--bg-white);
-  color: var(--text-primary);
-  font-size: 0.95rem;
-  font-weight: 700;
-  border: 2px solid var(--text-primary);
-  border-radius: var(--radius-xl);
-  text-decoration: none;
-  transition: all var(--transition);
-}
-
-.intro-quick-btn:hover {
-  background: var(--text-primary);
-  color: #fff;
-}
-
 /* TTS button in sentences */
 .intro-tts-btn {
   cursor: pointer;
@@ -2369,6 +2349,14 @@ html { scrollbar-width: thin; scrollbar-color: rgba(34,34,34,0.15) transparent; 
   text-decoration: none;
   box-shadow: var(--shadow-md);
   transition: all var(--transition);
+}
+
+.intro-skip-sub {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  opacity: 0.8;
 }
 
 .intro-skip-btn:hover {

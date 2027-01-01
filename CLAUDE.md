@@ -113,7 +113,7 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 언어 추가 시: `data/{lang}/patterns.json`·`dramas.json`·`news.json` 생성, 세 `*_LANGS`에 코드 추가, 4개 생성 스크립트의 언어별 음성 설정(`LANG_CONFIG`/`EXPR_VOICE`/`VOCAB_VOICE`) 추가 후 오디오 생성
 
 ### 학습 모드 롤링 픽커 (언어 소개 페이지)
-- 🎧 자동재생 회화 학습 / 🧩 중급 회화 코스(유형별) / 🎬 중급 회화 코스(대본) / 📰 고급 회화 코스(뉴스)를 휠(스크롤 스냅 + rotateX)로 골라 "시작하기". 항목은 `courseOptions()` (`AUTOPLAY_LANGS`, `INTERMEDIATE_LANGS`, `ADVANCED_LANGS`에 따라 노출), 마지막 선택은 `learnLangs_coursePick`
+- 📘 초급 기초 회화(레벨 목록, 모든 언어) / 🎧 초급 자동 재생 회화 / 🧩 중급 회화 코스(유형별) / 🎬 중급 회화 코스(대본) / 📰 고급 회화 코스(뉴스)를 휠(스크롤 스냅 + rotateX)로 골라 "시작하기". 항목은 `courseOptions()` (`AUTOPLAY_LANGS`, `INTERMEDIATE_LANGS`, `ADVANCED_LANGS`에 따라 노출), 마지막 선택은 `learnLangs_coursePick`. 페이지 아래 "학습 시작하기"(`#introStart`)도 현재 선택을 따라감
 - 항목 높이 56px — `COURSE_PICK_ITEM_H`와 `style.css`의 `.cp-item`/`.cp-pad`/`.cp-band`가 같아야 함
 
 ### 중급 회화 코스 — 유형별 연습

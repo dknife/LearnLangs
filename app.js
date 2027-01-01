@@ -2227,8 +2227,6 @@ async function renderLangIntro(langCode) {
         <p class="intro-speakers">${intro.speakers}</p>
       </div>
 
-      <a class="intro-quick-btn" href="#/${langCode}/levels">바로 레벨 학습하기 →</a>
-
       <div class="intro-section">
         <h2 class="intro-section-title">언어의 특징</h2>
         <ul class="intro-list">${featuresHTML}</ul>
@@ -2250,7 +2248,7 @@ async function renderLangIntro(langCode) {
         <div class="intro-sentences">${sentenceHTML}</div>
       </div>
 
-      <a class="intro-skip-btn" href="#/${langCode}/levels">학습 시작하기</a>
+      <a class="intro-skip-btn" id="introStart" href="#/${langCode}/levels">학습 시작하기</a>
     </div>
   `;
   initCoursePicker(langCode);
@@ -2288,9 +2286,10 @@ const COURSE_PICK_KEY = 'learnLangs_coursePick';
 const COURSE_PICK_ITEM_H = 56; // .cp-item 높이(px) — style.css와 같아야 함
 
 function courseOptions(langCode) {
-  const opts = [];
+  // 모든 언어 공통: 초급 기초 회화(레벨 학습)가 맨 앞. 나머지는 준비된 언어만
+  const opts = [{ id: 'basic', icon: '📘', label: '초급 기초 회화', desc: '주제별 25단계 회화를 레벨마다 배우고 퀴즈로 확인해요.', href: `#/${langCode}/levels` }];
   if (AUTOPLAY_LANGS.includes(langCode)) {
-    opts.push({ id: 'autoplay', icon: '🎧', label: '자동재생 회화 학습', desc: '레벨을 고르고 듣기만 하세요. 화면이 꺼져도 계속 재생돼요.', href: `#/${langCode}/autoplay` });
+    opts.push({ id: 'autoplay', icon: '🎧', label: '초급 자동 재생 회화', desc: '레벨을 고르고 듣기만 하세요. 화면이 꺼져도 계속 재생돼요.', href: `#/${langCode}/autoplay` });
   }
   if (INTERMEDIATE_LANGS.includes(langCode)) {
     opts.push({ id: 'patterns', icon: '🧩', label: '중급 회화 코스 (유형별)', desc: '핵심 문장 유형 하나를 다양한 단어로 바꿔 가며 말해 봐요.', href: `#/${langCode}/intermediate` });
@@ -2329,6 +2328,7 @@ function initCoursePicker(langCode) {
   const items = [...wheel.querySelectorAll('.cp-item')];
   const desc = document.getElementById('cpDesc');
   const go = document.getElementById('cpGo');
+  const bottom = document.getElementById('introStart'); // 페이지 아래 "학습 시작하기"도 선택을 따라감
   let selected = -1;
 
   const select = i => {
@@ -2337,6 +2337,10 @@ function initCoursePicker(langCode) {
     items.forEach((el, j) => el.setAttribute('aria-selected', j === i ? 'true' : 'false'));
     desc.textContent = opts[i].desc;
     go.href = opts[i].href;
+    if (bottom) {
+      bottom.href = opts[i].href;
+      bottom.innerHTML = `학습 시작하기<span class="intro-skip-sub">${opts[i].icon} ${opts[i].label}</span>`;
+    }
     try { localStorage.setItem(COURSE_PICK_KEY, opts[i].id); } catch {}
   };
 
@@ -2800,7 +2804,7 @@ async function renderAutoPlay(langCode) {
   app.innerHTML = `
     <div class="ap-page">
       <a href="#/${langCode}" class="back-link">← ${lang.nameKr} 홈</a>
-      <h1 class="ap-title">🎧 자동재생 회화 학습</h1>
+      <h1 class="ap-title">🎧 초급 자동 재생 회화</h1>
       <div class="ap-select">
         <p class="ap-desc">시작할 레벨을 고르세요. 그 레벨부터 아직 듣지 않은 레벨을 무작위로 이어서 재생합니다.
           각 문장을 ${lang.nameKr} → 한국어 순으로 읽어 준 뒤, 마지막에 원문 대화를 들려드립니다.
