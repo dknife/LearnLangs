@@ -56,6 +56,18 @@ LANG_CONFIG = {
                    'B': {'voice': 'fr-FR-HenriNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
+    'vi': {
+        'field': 'vietnamese',
+        'voices': {'A': {'voice': 'vi-VN-HoaiMyNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'vi-VN-NamMinhNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
+    'ar': {
+        'field': 'arabic',
+        'voices': {'A': {'voice': 'ar-SA-ZariyahNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'ar-SA-HamedNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
     # 라틴어: 라틴어 음성이 없어 이탈리아어 음성 + 철자 변환(spoken_text.py)으로 고전 발음에 가깝게 읽음
     'la': {
         'field': 'latin',
@@ -89,18 +101,25 @@ def clip_id(role, text, voice):
 
 def synth(voice, rate, text, out):
     if isinstance(voice, str):
-        subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', out, text], check=True)
-        return
+        for attempt in range(3):  # say가 가끔 멈추므로 시간 제한 후 재시도
+            try:
+                subprocess.run(['say', '-v', voice, '-r', str(rate), '-o', out, text], check=True, timeout=60)
+                return
+            except subprocess.TimeoutExpired:
+                if attempt == 2:
+                    raise
     import asyncio
     import edge_tts
-    for attempt in range(4):
+    import time
+    for attempt in range(6):  # 서비스가 가끔 연결을 끊으므로 간격을 두고 재시도
         try:
             asyncio.run(edge_tts.Communicate(spoken(voice['voice'], text), voice['voice'], rate=voice['rate'], pitch=voice['pitch']).save(out))
             if os.path.getsize(out) > 0:
                 return
         except Exception:
-            if attempt == 3:
+            if attempt == 5:
                 raise
+        time.sleep(3 * (attempt + 1))
 
 
 def render(job):

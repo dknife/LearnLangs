@@ -35,6 +35,8 @@ VOCAB_VOICE = {
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'vi': {'voice': 'vi-VN-HoaiMyNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'ar': {'voice': 'ar-SA-ZariyahNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'la': {'voice': 'it-IT-IsabellaNeural', 'rate': '-15%', 'pitch': '+0Hz'},  # 이탈리아어 음성 + 철자 변환
 }
 
@@ -51,14 +53,14 @@ async def render(sem, cfg, text, out):
         return False
     async with sem:
         tmp = out + '.tmp.mp3'
-        for attempt in range(4):
+        for attempt in range(6):  # 서비스가 가끔 연결을 끊으므로 간격을 두고 재시도
             try:
                 await edge_tts.Communicate(spoken(cfg['voice'], text), cfg['voice'], rate=cfg['rate'], pitch=cfg['pitch']).save(tmp)
                 break
             except Exception:
-                if attempt == 3:
+                if attempt == 5:
                     raise
-                await asyncio.sleep(2)
+                await asyncio.sleep(3 * (attempt + 1))
         os.replace(tmp, out)
     return True
 

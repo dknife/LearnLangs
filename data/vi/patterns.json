@@ -1,0 +1,618 @@
+{
+ "title": "유형별 연습",
+ "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+ "patterns": [
+  {
+   "id": 1,
+   "icon": "🙋",
+   "pattern": "Muốn + 동사",
+   "pron": "무온",
+   "korean": "~하고 싶다",
+   "structure": "주어 + (không) muốn + 동사 (+ 목적어)",
+   "explanation": "muốn은 '원하다, ~하고 싶다'라는 뜻으로 뒤에 동사를 바로 붙입니다. Tôi muốn ăn phở(쌀국수 먹고 싶어요)처럼 쓰며, 부정은 không muốn, 질문은 'Anh có muốn … không?'처럼 có … không 틀에 넣습니다. 주어는 상대에 따라 tôi(나), em(손아랫사람의 '저'), con(부모에게 자식의 '저') 등으로 바뀝니다.",
+   "examples": [
+    {
+     "foreign": "Tôi muốn uống một ly cà phê sữa đá.",
+     "pron": "또이 무온 우옹 못 리 까 페 스어 다.",
+     "korean": "연유 아이스커피 한 잔 마시고 싶어요."
+    },
+    {
+     "foreign": "Cuối tuần này tôi muốn đi biển với gia đình.",
+     "pron": "꾸오이 뚜언 나이 또이 무온 디 비엔 버이 자 딩.",
+     "korean": "이번 주말에 가족과 바다에 가고 싶어요."
+    },
+    {
+     "foreign": "Em muốn học tiếng Việt thật giỏi.",
+     "pron": "엠 무온 혹 띠엥 비엣 텃 조이.",
+     "korean": "저는 베트남어를 정말 잘하고 싶어요."
+    },
+    {
+     "foreign": "Anh có muốn ăn phở không?",
+     "pron": "아잉 꼬 무온 안 퍼 콩?",
+     "korean": "쌀국수 드시고 싶으세요?"
+    },
+    {
+     "foreign": "Chị có muốn xem phòng trước không?",
+     "pron": "찌 꼬 무온 쎔 퐁 쯔억 콩?",
+     "korean": "먼저 방을 보시겠어요?"
+    },
+    {
+     "foreign": "Tôi muốn đổi tiền đô la sang tiền Việt.",
+     "pron": "또이 무온 도이 띠엔 도 라 상 띠엔 비엣.",
+     "korean": "달러를 베트남 돈으로 바꾸고 싶어요."
+    },
+    {
+     "foreign": "Tối nay tôi không muốn về nhà muộn.",
+     "pron": "또이 나이 또이 콩 무온 베 냐 무온.",
+     "korean": "오늘 밤에는 집에 늦게 들어가고 싶지 않아요."
+    },
+    {
+     "foreign": "Sau này con muốn trở thành bác sĩ.",
+     "pron": "사우 나이 꼰 무온 쩌 타잉 박 시.",
+     "korean": "나중에 저는 의사가 되고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "✅",
+   "pattern": "Phải + 동사 / Cần phải",
+   "pron": "파이 / 껀 파이",
+   "korean": "~해야 한다",
+   "structure": "주어 + phải / cần phải + 동사",
+   "explanation": "phải는 의무나 필요를 나타내 '~해야 한다'라는 뜻입니다. cần phải는 '꼭 ~할 필요가 있다'로 조금 더 필요성을 강조합니다. 부정 không phải + 동사는 '~하지 않아도 된다'라는 뜻이 되므로 주의하세요(Anh không phải trả tiền = 돈 안 내셔도 돼요).",
+   "examples": [
+    {
+     "foreign": "Tôi phải đi làm lúc bảy giờ sáng.",
+     "pron": "또이 파이 디 람 룩 바이 저 상.",
+     "korean": "저는 아침 7시에 출근해야 해요."
+    },
+    {
+     "foreign": "Bạn cần phải mang hộ chiếu khi ra sân bay.",
+     "pron": "반 껀 파이 망 호 찌에우 키 라 선 바이.",
+     "korean": "공항에 갈 때는 여권을 꼭 챙겨야 해요."
+    },
+    {
+     "foreign": "Hôm nay em phải làm xong bài tập.",
+     "pron": "홈 나이 엠 파이 람 쏭 바이 떱.",
+     "korean": "오늘 저는 숙제를 다 끝내야 해요."
+    },
+    {
+     "foreign": "Chúng ta phải đợi xe buýt thêm mười phút nữa.",
+     "pron": "쭝 따 파이 더이 쌔 부잇 템 므어이 풋 느어.",
+     "korean": "우리 버스를 10분 더 기다려야 해요."
+    },
+    {
+     "foreign": "Anh không phải trả tiền, hôm nay tôi mời.",
+     "pron": "아잉 콩 파이 짜 띠엔, 홈 나이 또이 머이.",
+     "korean": "돈 안 내셔도 돼요, 오늘은 제가 살게요."
+    },
+    {
+     "foreign": "Mẹ bị ốm nên tôi phải ở nhà chăm sóc mẹ.",
+     "pron": "메 비 옴 넨 또이 파이 어 냐 짬 속 메.",
+     "korean": "어머니가 아프셔서 집에서 돌봐 드려야 해요."
+    },
+    {
+     "foreign": "Trời sắp mưa, chúng ta cần phải về sớm.",
+     "pron": "쩌이 삽 므어, 쭝 따 껀 파이 베 섬.",
+     "korean": "곧 비가 오겠어요, 우리 일찍 돌아가야 해요."
+    },
+    {
+     "foreign": "Bạn cần phải uống thuốc sau bữa ăn.",
+     "pron": "반 껀 파이 우옹 투옥 사우 브어 안.",
+     "korean": "식사 후에 약을 드셔야 해요."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "⏱️",
+   "pattern": "Vừa mới + 동사",
+   "pron": "브어 머이",
+   "korean": "방금 ~했다",
+   "structure": "주어 + vừa mới / vừa / mới + 동사",
+   "explanation": "vừa mới는 동사 앞에 와서 어떤 일이 '방금, 막' 일어났음을 나타냅니다. vừa나 mới 하나만 써도 같은 뜻이고, 뒤에 xong(끝내다)을 붙이면 '막 다 ~했다'가 됩니다. 시간 표현과 함께 쓰면 Chị ấy vừa mới chuyển đến tháng trước(지난달에 막 이사 왔다)처럼 '얼마 전에'라는 느낌도 냅니다.",
+   "examples": [
+    {
+     "foreign": "Tôi vừa mới về đến nhà.",
+     "pron": "또이 브어 머이 베 덴 냐.",
+     "korean": "저 방금 집에 도착했어요."
+    },
+    {
+     "foreign": "Anh ấy vừa mới ra ngoài, chị đợi một chút nhé.",
+     "pron": "아잉 어이 브어 머이 라 응오아이, 찌 더이 못 쭛 녜.",
+     "korean": "그분 방금 나갔어요, 잠깐만 기다리세요."
+    },
+    {
+     "foreign": "Em vừa mới ăn cơm xong nên chưa đói.",
+     "pron": "엠 브어 머이 안 껌 쏭 넨 쯔어 도이.",
+     "korean": "방금 밥을 먹어서 아직 배가 안 고파요."
+    },
+    {
+     "foreign": "Chuyến tàu vừa mới rời ga.",
+     "pron": "쭈옌 따우 브어 머이 러이 가.",
+     "korean": "기차가 방금 역을 떠났어요."
+    },
+    {
+     "foreign": "Tôi vừa mới nhận được tin nhắn của bạn.",
+     "pron": "또이 브어 머이 년 드억 띤 냔 꾸어 반.",
+     "korean": "방금 네 메시지를 받았어."
+    },
+    {
+     "foreign": "Chị ấy vừa mới chuyển đến Hà Nội tháng trước.",
+     "pron": "찌 어이 브어 머이 쭈옌 덴 하 노이 탕 쯔억.",
+     "korean": "그녀는 지난달에 막 하노이로 이사 왔어요."
+    },
+    {
+     "foreign": "Mưa vừa mới tạnh, mình đi dạo đi.",
+     "pron": "므어 브어 머이 딴, 밍 디 자오 디.",
+     "korean": "비가 방금 그쳤어, 우리 산책 가자."
+    },
+    {
+     "foreign": "Bánh mì này vừa mới ra lò, còn nóng lắm.",
+     "pron": "바잉 미 나이 브어 머이 라 로, 꼰 농 럼.",
+     "korean": "이 빵은 방금 구워 나와서 아직 아주 따끈해요."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "📅",
+   "pattern": "… được + 기간 + rồi / Đã … bao lâu rồi?",
+   "pron": "드억 … 로이 / 바오 러우 로이",
+   "korean": "~한 지 ~ 되었다 / ~한 지 얼마나 됐어요?",
+   "structure": "주어 + 동사 + được + 기간 + rồi / 주어 + đã + 동사 + bao lâu rồi?",
+   "explanation": "어떤 일을 시작해서 지금까지 이어진 기간을 말할 때 씁니다. Tôi học tiếng Việt được hai năm rồi(베트남어를 배운 지 2년 됐어요)처럼 동사 뒤에 được + 기간 + rồi를 붙이고, 물을 때는 bao lâu rồi?(얼마나 됐어요?)를 씁니다. 끝의 rồi는 '벌써 그렇게 되었다'는 완료의 느낌을 줍니다.",
+   "examples": [
+    {
+     "foreign": "Tôi học tiếng Việt được hai năm rồi.",
+     "pron": "또이 혹 띠엥 비엣 드억 하이 남 로이.",
+     "korean": "베트남어를 배운 지 2년 됐어요."
+    },
+    {
+     "foreign": "Anh đã sống ở Sài Gòn bao lâu rồi?",
+     "pron": "아잉 다 송 어 사이 곤 바오 러우 로이?",
+     "korean": "사이공에 사신 지 얼마나 됐어요?"
+    },
+    {
+     "foreign": "Chúng tôi quen nhau được mười năm rồi.",
+     "pron": "쭝 또이 꾸엔 냐우 드억 므어이 남 로이.",
+     "korean": "우리는 알고 지낸 지 10년 됐어요."
+    },
+    {
+     "foreign": "Chị đã làm ở công ty này bao lâu rồi?",
+     "pron": "찌 다 람 어 꽁 띠 나이 바오 러우 로이?",
+     "korean": "이 회사에서 일하신 지 얼마나 되셨어요?"
+    },
+    {
+     "foreign": "Em đợi anh được nửa tiếng rồi đấy.",
+     "pron": "엠 더이 아잉 드억 느어 띠엥 로이 더이.",
+     "korean": "나 오빠 기다린 지 벌써 30분 됐어."
+    },
+    {
+     "foreign": "Bé nhà tôi đi học được ba tháng rồi.",
+     "pron": "베 냐 또이 디 혹 드억 바 탕 로이.",
+     "korean": "우리 애가 학교에 다닌 지 3개월 됐어요."
+    },
+    {
+     "foreign": "Bạn đã bỏ thuốc lá bao lâu rồi?",
+     "pron": "반 다 보 투옥 라 바오 러우 로이?",
+     "korean": "담배 끊은 지 얼마나 됐어요?"
+    },
+    {
+     "foreign": "Tôi đến Việt Nam được một tuần rồi.",
+     "pron": "또이 덴 비엣 남 드억 못 뚜언 로이.",
+     "korean": "베트남에 온 지 일주일 됐어요."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🔀",
+   "pattern": "Nếu … thì …",
+   "pron": "네우 … 티",
+   "korean": "만약 ~하면 ~",
+   "structure": "Nếu + 조건, thì + 결과",
+   "explanation": "nếu는 '만약 ~라면'이라는 조건을, thì는 '그러면'이라는 결과를 이어 줍니다. 회화에서는 thì를 생략하기도 하지만 함께 쓰면 문장이 분명해집니다. 결과 부분에 sẽ(~할 것이다), nhé(~하자), đi(~해)를 붙여 예정·제안·권유를 나타낼 수 있습니다.",
+   "examples": [
+    {
+     "foreign": "Nếu trời mưa thì chúng ta ở nhà xem phim.",
+     "pron": "네우 쩌이 므어 티 쭝 따 어 냐 쎔 핌.",
+     "korean": "비가 오면 우리 집에서 영화 봐요."
+    },
+    {
+     "foreign": "Nếu bạn rảnh thì tối nay đi ăn với tôi nhé.",
+     "pron": "네우 반 라잉 티 또이 나이 디 안 버이 또이 녜.",
+     "korean": "시간 있으면 오늘 저녁에 같이 밥 먹어요."
+    },
+    {
+     "foreign": "Nếu có vấn đề gì thì cứ gọi cho tôi.",
+     "pron": "네우 꼬 번 데 지 티 끄 고이 쪼 또이.",
+     "korean": "무슨 문제가 있으면 언제든 전화 주세요."
+    },
+    {
+     "foreign": "Nếu đi taxi thì mất khoảng hai mươi phút.",
+     "pron": "네우 디 택시 티 멋 쾅 하이 므어이 풋.",
+     "korean": "택시를 타면 20분쯤 걸려요."
+    },
+    {
+     "foreign": "Nếu em là anh thì em sẽ không mua cái đó.",
+     "pron": "네우 엠 라 아잉 티 엠 세 콩 무어 까이 도.",
+     "korean": "내가 오빠라면 그거 안 살 거예요."
+    },
+    {
+     "foreign": "Nếu mệt quá thì anh nghỉ một lát đi.",
+     "pron": "네우 멧 꾸아 티 아잉 응이 못 랏 디.",
+     "korean": "너무 피곤하면 잠깐 쉬세요."
+    },
+    {
+     "foreign": "Nếu không đặt bàn trước thì cuối tuần khó có chỗ.",
+     "pron": "네우 콩 닷 반 쯔억 티 꾸오이 뚜언 코 꼬 쪼.",
+     "korean": "미리 예약하지 않으면 주말엔 자리 잡기 어려워요."
+    },
+    {
+     "foreign": "Nếu ngày mai nắng thì mình đi leo núi.",
+     "pron": "네우 응아이 마이 낭 티 밍 디 레오 누이.",
+     "korean": "내일 날씨가 맑으면 우리 등산 가자."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "⚖️",
+   "pattern": "Mặc dù … nhưng …",
+   "pron": "막 주 … 늉",
+   "korean": "비록 ~지만 ~",
+   "structure": "Mặc dù + 사실, nhưng + 반대되는 결과",
+   "explanation": "mặc dù는 '비록 ~이지만'이라는 양보를, nhưng은 '그러나'라는 반전을 나타내며 둘을 짝지어 씁니다. 한국어와 달리 두 말을 함께 쓰는 것이 자연스럽습니다. 뒤 절에 vẫn(여전히, 그래도)을 넣으면 '그래도 ~했다'는 느낌이 더 살아납니다.",
+   "examples": [
+    {
+     "foreign": "Mặc dù trời mưa nhưng anh ấy vẫn đi làm đúng giờ.",
+     "pron": "막 주 쩌이 므어 늉 아잉 어이 번 디 람 둥 저.",
+     "korean": "비가 왔지만 그는 제시간에 출근했어요."
+    },
+    {
+     "foreign": "Mặc dù món này cay nhưng rất ngon.",
+     "pron": "막 주 몬 나이 까이 늉 럿 응온.",
+     "korean": "이 음식은 맵지만 아주 맛있어요."
+    },
+    {
+     "foreign": "Mặc dù tôi đã cố gắng nhưng vẫn không kịp.",
+     "pron": "막 주 또이 다 꼬 강 늉 번 콩 낍.",
+     "korean": "열심히 했지만 그래도 시간에 못 맞췄어요."
+    },
+    {
+     "foreign": "Mặc dù nhà xa nhưng chị ấy chưa bao giờ đến muộn.",
+     "pron": "막 주 냐 싸 늉 찌 어이 쯔어 바오 저 덴 무온.",
+     "korean": "집이 멀지만 그녀는 한 번도 늦은 적이 없어요."
+    },
+    {
+     "foreign": "Mặc dù đã khuya nhưng đường phố vẫn còn đông.",
+     "pron": "막 주 다 쿠야 늉 드엉 포 번 꼰 동.",
+     "korean": "밤이 깊었지만 거리는 아직도 붐벼요."
+    },
+    {
+     "foreign": "Mặc dù tiếng Việt khó nhưng tôi rất thích học.",
+     "pron": "막 주 띠엥 비엣 코 늉 또이 럿 틱 혹.",
+     "korean": "베트남어는 어렵지만 배우는 게 정말 좋아요."
+    },
+    {
+     "foreign": "Mặc dù giá hơi đắt nhưng chất lượng rất tốt.",
+     "pron": "막 주 자 허이 닷 늉 쩟 르엉 럿 똣.",
+     "korean": "값이 좀 비싸지만 품질이 아주 좋아요."
+    },
+    {
+     "foreign": "Mặc dù mới gặp lần đầu nhưng chúng tôi nói chuyện rất hợp.",
+     "pron": "막 주 머이 갑 런 더우 늉 쭝 또이 노이 쭈옌 럿 헙.",
+     "korean": "처음 만났지만 우리는 얘기가 아주 잘 통했어요."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "📈",
+   "pattern": "Càng ngày càng …",
+   "pron": "깡 응아이 깡",
+   "korean": "점점 더 ~",
+   "structure": "주어 + càng ngày càng + 형용사/동사",
+   "explanation": "càng ngày càng은 '날이 갈수록 더'라는 뜻으로 상태가 점점 변해 감을 나타냅니다. 뒤에 형용사나 thích(좋아하다) 같은 동사를 씁니다. 같은 구조로 'càng A càng B'(A할수록 B하다)도 자주 쓰여, Càng học càng thấy thú vị(배울수록 재미있다)처럼 말합니다.",
+   "examples": [
+    {
+     "foreign": "Trời càng ngày càng lạnh.",
+     "pron": "쩌이 깡 응아이 깡 라잉.",
+     "korean": "날씨가 점점 추워져요."
+    },
+    {
+     "foreign": "Tiếng Việt của bạn càng ngày càng giỏi.",
+     "pron": "띠엥 비엣 꾸어 반 깡 응아이 깡 조이.",
+     "korean": "베트남어 실력이 점점 좋아지네요."
+    },
+    {
+     "foreign": "Thành phố này càng ngày càng đông người.",
+     "pron": "타잉 포 나이 깡 응아이 깡 동 응으어이.",
+     "korean": "이 도시는 점점 사람이 많아져요."
+    },
+    {
+     "foreign": "Giá nhà ở Hà Nội càng ngày càng đắt.",
+     "pron": "자 냐 어 하 노이 깡 응아이 깡 닷.",
+     "korean": "하노이 집값이 점점 비싸지고 있어요."
+    },
+    {
+     "foreign": "Con bé càng ngày càng giống mẹ.",
+     "pron": "꼰 베 깡 응아이 깡 종 메.",
+     "korean": "그 아이는 점점 엄마를 닮아 가요."
+    },
+    {
+     "foreign": "Công việc của tôi càng ngày càng bận.",
+     "pron": "꽁 비엑 꾸어 또이 깡 응아이 깡 번.",
+     "korean": "제 일이 점점 바빠지고 있어요."
+    },
+    {
+     "foreign": "Ông nội càng ngày càng khỏe hơn.",
+     "pron": "옹 노이 깡 응아이 깡 쾨 헌.",
+     "korean": "할아버지께서 점점 더 건강해지세요."
+    },
+    {
+     "foreign": "Tôi càng ngày càng thích món ăn Việt Nam.",
+     "pron": "또이 깡 응아이 깡 틱 몬 안 비엣 남.",
+     "korean": "베트남 음식이 점점 더 좋아져요."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "⏳",
+   "pattern": "Đang + 동사",
+   "pron": "당",
+   "korean": "~하는 중이다",
+   "structure": "주어 + đang + 동사 (+ 목적어)",
+   "explanation": "đang은 동사 앞에 와서 지금 진행 중인 동작을 나타냅니다. Anh đang làm gì đấy?(뭐 하고 있어요?)는 안부처럼 자주 쓰는 질문입니다. 베트남어 동사는 형태가 변하지 않으므로 đang(진행), đã(과거), sẽ(미래) 같은 말로 시제를 나타냅니다.",
+   "examples": [
+    {
+     "foreign": "Tôi đang ăn trưa với đồng nghiệp.",
+     "pron": "또이 당 안 쯔어 버이 동 응이엡.",
+     "korean": "동료와 점심을 먹는 중이에요."
+    },
+    {
+     "foreign": "Anh đang làm gì đấy?",
+     "pron": "아잉 당 람 지 더이?",
+     "korean": "뭐 하고 있어요?"
+    },
+    {
+     "foreign": "Em đang trên đường đến, năm phút nữa em tới.",
+     "pron": "엠 당 쩬 드엉 덴, 남 풋 느어 엠 떠이.",
+     "korean": "가는 중이에요, 5분 뒤에 도착해요."
+    },
+    {
+     "foreign": "Bố tôi đang đọc báo trong phòng khách.",
+     "pron": "보 또이 당 독 바오 쫑 퐁 카익.",
+     "korean": "아버지는 거실에서 신문을 읽고 계세요."
+    },
+    {
+     "foreign": "Chị ấy đang nói chuyện điện thoại, chờ một chút nhé.",
+     "pron": "찌 어이 당 노이 쭈옌 디엔 토아이, 쩌 못 쭛 녜.",
+     "korean": "그녀는 통화 중이에요, 잠시만 기다려요."
+    },
+    {
+     "foreign": "Bên ngoài đang mưa to lắm.",
+     "pron": "벤 응오아이 당 므어 또 럼.",
+     "korean": "밖에 비가 아주 많이 오고 있어요."
+    },
+    {
+     "foreign": "Chúng tôi đang tìm một căn hộ gần trung tâm.",
+     "pron": "쭝 또이 당 띰 못 깐 호 건 쭝 떰.",
+     "korean": "저희는 시내 가까운 아파트를 찾고 있어요."
+    },
+    {
+     "foreign": "Bạn đang học ngành gì ở trường đại học?",
+     "pron": "반 당 혹 응아잉 지 어 쯔엉 다이 혹?",
+     "korean": "대학에서 무슨 전공을 공부하고 있어요?"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "➕",
+   "pattern": "Không những … mà còn …",
+   "pron": "콩 녕 … 마 꼰",
+   "korean": "~뿐만 아니라 ~도",
+   "structure": "주어 + không những + A + mà còn + B",
+   "explanation": "không những A mà còn B는 'A일 뿐만 아니라 B이기도 하다'라는 뜻으로 장점이나 특징을 하나 더 보탤 때 씁니다. A와 B에는 형용사나 동사구가 옵니다. 비슷한 표현으로 không chỉ … mà còn …도 자주 씁니다.",
+   "examples": [
+    {
+     "foreign": "Cô ấy không những xinh mà còn rất thông minh.",
+     "pron": "꼬 어이 콩 녕 씽 마 꼰 럿 통 밍.",
+     "korean": "그녀는 예쁠 뿐만 아니라 아주 똑똑해요."
+    },
+    {
+     "foreign": "Quán này không những rẻ mà còn ngon.",
+     "pron": "꾸안 나이 콩 녕 레 마 꼰 응온.",
+     "korean": "이 가게는 쌀 뿐만 아니라 맛도 있어요."
+    },
+    {
+     "foreign": "Anh ấy không những nói được tiếng Anh mà còn nói được tiếng Nhật.",
+     "pron": "아잉 어이 콩 녕 노이 드억 띠엥 아잉 마 꼰 노이 드억 띠엥 녓.",
+     "korean": "그는 영어뿐만 아니라 일본어도 할 줄 알아요."
+    },
+    {
+     "foreign": "Đi xe đạp không những tốt cho sức khỏe mà còn tiết kiệm tiền.",
+     "pron": "디 쌔 답 콩 녕 똣 쪼 슥 쾨 마 꼰 띠엣 끼엠 띠엔.",
+     "korean": "자전거 타기는 건강에 좋을 뿐만 아니라 돈도 아껴 줘요."
+    },
+    {
+     "foreign": "Khách sạn này không những sạch mà còn gần biển.",
+     "pron": "카익 산 나이 콩 녕 사익 마 꼰 건 비엔.",
+     "korean": "이 호텔은 깨끗할 뿐만 아니라 바다와도 가까워요."
+    },
+    {
+     "foreign": "Chị ấy không những giúp tôi mà còn giúp cả gia đình tôi.",
+     "pron": "찌 어이 콩 녕 줍 또이 마 꼰 줍 까 자 딩 또이.",
+     "korean": "그녀는 저뿐만 아니라 우리 가족 모두를 도와줬어요."
+    },
+    {
+     "foreign": "Hôm nay không những nóng mà còn rất ẩm.",
+     "pron": "홈 나이 콩 녕 농 마 꼰 럿 엄.",
+     "korean": "오늘은 더울 뿐만 아니라 아주 습해요."
+    },
+    {
+     "foreign": "Học ngoại ngữ không những thú vị mà còn rất có ích.",
+     "pron": "혹 응오아이 응으 콩 녕 투 비 마 꼰 럿 꼬 익.",
+     "korean": "외국어 공부는 재미있을 뿐만 아니라 아주 유익해요."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "💭",
+   "pattern": "Tôi nghĩ là … / Hình như …",
+   "pron": "또이 응이 라 / 힝 녀",
+   "korean": "내 생각엔 ~ / ~인 것 같다",
+   "structure": "Tôi nghĩ là + 문장 / Hình như + 문장",
+   "explanation": "tôi nghĩ là는 '내 생각에는 ~'이라고 의견을 부드럽게 말할 때 쓰고, 부정은 tôi không nghĩ là(~라고 생각하지 않아요)입니다. hình như는 확실하지 않은 추측으로 '~인 것 같다'라는 뜻이며, 문장 끝에 thì phải를 붙이면 더 조심스러운 느낌이 됩니다. 주어 tôi 대신 em, anh, chị 등 상황에 맞는 인칭을 씁니다.",
+   "examples": [
+    {
+     "foreign": "Tôi nghĩ là bạn nên nghỉ ngơi thêm.",
+     "pron": "또이 응이 라 반 넨 응이 응어이 템.",
+     "korean": "제 생각엔 좀 더 쉬는 게 좋겠어요."
+    },
+    {
+     "foreign": "Hình như anh ấy không đến hôm nay.",
+     "pron": "힝 녀 아잉 어이 콩 덴 홈 나이.",
+     "korean": "그 사람 오늘 안 오는 것 같아요."
+    },
+    {
+     "foreign": "Tôi nghĩ là món này hợp với khẩu vị của bạn.",
+     "pron": "또이 응이 라 몬 나이 헙 버이 커우 비 꾸어 반.",
+     "korean": "이 음식이 당신 입맛에 맞을 것 같아요."
+    },
+    {
+     "foreign": "Hình như tôi để quên ví ở quán cà phê.",
+     "pron": "힝 녀 또이 데 꾸엔 비 어 꾸안 까 페.",
+     "korean": "카페에 지갑을 두고 온 것 같아요."
+    },
+    {
+     "foreign": "Em nghĩ là chúng ta nên đi sớm một chút.",
+     "pron": "엠 응이 라 쭝 따 넨 디 섬 못 쭛.",
+     "korean": "제 생각엔 우리 조금 일찍 가는 게 좋겠어요."
+    },
+    {
+     "foreign": "Hình như sắp mưa rồi, trời tối quá.",
+     "pron": "힝 녀 삽 므어 로이, 쩌이 또이 꾸아.",
+     "korean": "곧 비가 올 것 같아요, 하늘이 너무 어두워요."
+    },
+    {
+     "foreign": "Tôi không nghĩ là anh ấy nói dối.",
+     "pron": "또이 콩 응이 라 아잉 어이 노이 조이.",
+     "korean": "그 사람이 거짓말을 한다고는 생각하지 않아요."
+    },
+    {
+     "foreign": "Hình như chị đã gặp em ở đâu rồi thì phải.",
+     "pron": "힝 녀 찌 다 갑 엠 어 더우 로이 티 파이.",
+     "korean": "어디선가 너를 본 적이 있는 것 같아."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "🎯",
+   "pattern": "Để + 동사",
+   "pron": "데",
+   "korean": "~하기 위해",
+   "structure": "주어 + 동사 + để + 목적 동사 / Để + 동사, …",
+   "explanation": "để는 동사 앞에 와서 '~하기 위해, ~하려고'라는 목적을 나타냅니다. 보통 행동 뒤에 목적을 붙이지만, Để đến phố cổ, …(구시가지에 가려면 …)처럼 문장 앞에 두어 방법을 안내할 때도 씁니다. 참고로 'Để tôi …'는 '제가 ~할게요'라는 전혀 다른 뜻이니 구별하세요.",
+   "examples": [
+    {
+     "foreign": "Tôi học tiếng Việt để làm việc ở Việt Nam.",
+     "pron": "또이 혹 띠엥 비엣 데 람 비엑 어 비엣 남.",
+     "korean": "베트남에서 일하려고 베트남어를 배워요."
+    },
+    {
+     "foreign": "Anh ấy dậy sớm để tập thể dục.",
+     "pron": "아잉 어이 저이 섬 데 떱 테 죽.",
+     "korean": "그는 운동하려고 일찍 일어나요."
+    },
+    {
+     "foreign": "Chúng tôi tiết kiệm tiền để mua nhà.",
+     "pron": "쭝 또이 띠엣 끼엠 띠엔 데 무어 냐.",
+     "korean": "저희는 집을 사려고 돈을 모으고 있어요."
+    },
+    {
+     "foreign": "Em ra chợ để mua rau và trái cây.",
+     "pron": "엠 라 쩌 데 무어 라우 바 짜이 꺼이.",
+     "korean": "채소랑 과일을 사러 시장에 가요."
+    },
+    {
+     "foreign": "Bạn nên đi sớm để tránh tắc đường.",
+     "pron": "반 넨 디 섬 데 짜잉 딱 드엉.",
+     "korean": "길 막히는 걸 피하려면 일찍 가는 게 좋아요."
+    },
+    {
+     "foreign": "Tôi gọi điện để đặt phòng cho hai người.",
+     "pron": "또이 고이 디엔 데 닷 퐁 쪼 하이 응으어이.",
+     "korean": "2인실을 예약하려고 전화했어요."
+    },
+    {
+     "foreign": "Chị ấy uống cà phê để tỉnh táo hơn.",
+     "pron": "찌 어이 우옹 까 페 데 띵 따오 헌.",
+     "korean": "그녀는 정신을 차리려고 커피를 마셔요."
+    },
+    {
+     "foreign": "Để đến phố cổ, anh đi thẳng đường này.",
+     "pron": "데 덴 포 꼬, 아잉 디 탕 드엉 나이.",
+     "korean": "구시가지에 가려면 이 길로 쭉 가세요."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🌟",
+   "pattern": "Hy vọng (là) …",
+   "pron": "히 봉 (라)",
+   "korean": "~하길 바란다",
+   "structure": "(주어 +) hy vọng (là) + 문장",
+   "explanation": "hy vọng은 '희망하다, ~하길 바라다'라는 뜻으로 뒤에 바라는 내용을 문장으로 붙입니다. là는 넣어도 빼도 되며, 주어를 생략하고 Hy vọng …으로 시작하면 가벼운 인사말이 됩니다. 앞으로의 일이므로 뒤 문장에 sẽ(~할 것이다)를 자주 함께 씁니다.",
+   "examples": [
+    {
+     "foreign": "Hy vọng ngày mai trời đẹp.",
+     "pron": "히 봉 응아이 마이 쩌이 뎁.",
+     "korean": "내일 날씨가 좋으면 좋겠어요."
+    },
+    {
+     "foreign": "Tôi hy vọng là bạn sẽ thích món quà này.",
+     "pron": "또이 히 봉 라 반 세 틱 몬 꾸아 나이.",
+     "korean": "이 선물이 마음에 들었으면 좋겠어요."
+    },
+    {
+     "foreign": "Hy vọng chúng ta sẽ sớm gặp lại nhau.",
+     "pron": "히 봉 쭝 따 세 섬 갑 라이 냐우.",
+     "korean": "우리 곧 다시 만나길 바라요."
+    },
+    {
+     "foreign": "Em hy vọng là anh sẽ thi đỗ.",
+     "pron": "엠 히 봉 라 아잉 세 티 도.",
+     "korean": "오빠가 시험에 붙길 바라요."
+    },
+    {
+     "foreign": "Chúng tôi hy vọng quý khách có một chuyến đi vui vẻ.",
+     "pron": "쭝 또이 히 봉 꾸이 카익 꼬 못 쭈옌 디 부이 베.",
+     "korean": "손님께서 즐거운 여행 되시길 바랍니다."
+    },
+    {
+     "foreign": "Hy vọng bà sớm khỏe lại.",
+     "pron": "히 봉 바 섬 쾨 라이.",
+     "korean": "할머니께서 빨리 나으시길 바라요."
+    },
+    {
+     "foreign": "Tôi hy vọng là năm nay công việc sẽ thuận lợi hơn.",
+     "pron": "또이 히 봉 라 남 나이 꽁 비엑 세 투언 러이 헌.",
+     "korean": "올해는 일이 더 순조롭길 바라요."
+    },
+    {
+     "foreign": "Mẹ hy vọng con sẽ luôn hạnh phúc.",
+     "pron": "메 히 봉 꼰 세 루온 한 푹.",
+     "korean": "엄마는 네가 늘 행복하길 바란다."
+    }
+   ]
+  }
+ ]
+}

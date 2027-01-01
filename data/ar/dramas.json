@@ -1,0 +1,4901 @@
+{
+ "title": "드라마 대본 읽기",
+ "description": "아랍 여러 나라를 배경으로 한 오리지널 미니 드라마 5편의 대본을 표준 아랍어로 읽고 해석해요. 배역마다 다른 목소리로 듣고, 자막 재생으로 이어서 볼 수도 있어요.",
+ "series": [
+  {
+   "id": "amman",
+   "title": "أهلاً بك في عمّان!",
+   "pron": "Ahlan bik fī ʿAmmān!",
+   "korean": "암만에 어서 와요!",
+   "genre": "일상",
+   "icon": "🌇",
+   "description": "한국 대학생 민준이 1년 동안 요르단 암만의 어학원에 다니며 홈스테이 가족, 친구들과 함께 지내는 따뜻한 일상 드라마입니다. 팔라펠과 아랍 커피, 택시와 수크, 라마단 이프타르까지 요르단의 생활 문화를 대사로 만나 봅니다.",
+   "characters": [
+    {
+     "id": "am_minjun",
+     "name": "مين جون",
+     "pron": "Min Jun",
+     "korean": "민준",
+     "desc": "1년 동안 암만에서 아랍어를 배우는 한국 대학생",
+     "icon": "🎒",
+     "voice": {
+      "voice": "ar-SA-HamedNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "am_nour",
+     "name": "نور",
+     "pron": "Nūr",
+     "korean": "누르",
+     "desc": "야스민 어학원의 도우미로 일하는 요르단 대학생",
+     "icon": "🌸",
+     "voice": {
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "am_ummsami",
+     "name": "أم سامي",
+     "pron": "Umm Sāmī",
+     "korean": "움 사미",
+     "desc": "민준의 홈스테이 어머니, 요리 솜씨가 좋다",
+     "icon": "🧕",
+     "voice": {
+      "voice": "ar-JO-SanaNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "am_yusuf",
+     "name": "الأستاذ يوسف",
+     "pron": "Al-ustādh Yūsuf",
+     "korean": "유수프 선생님",
+     "desc": "야스민 어학원의 다정한 아랍어 선생님",
+     "icon": "📚",
+     "voice": {
+      "voice": "ar-SY-LaithNeural",
+      "rate": "-10%",
+      "pitch": "-4Hz"
+     }
+    },
+    {
+     "id": "am_karim",
+     "name": "كريم",
+     "pron": "Karīm",
+     "korean": "카림",
+     "desc": "커피를 좋아하는 민준의 요르단 친구, 공대생",
+     "icon": "☕",
+     "voice": {
+      "voice": "ar-JO-TaimNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "am_elena",
+     "name": "إيلينا",
+     "pron": "Īlīnā",
+     "korean": "엘레나",
+     "desc": "스페인에서 온 같은 반 친구",
+     "icon": "📝",
+     "voice": {
+      "voice": "ar-LB-LaylaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+     }
+    },
+    {
+     "id": "am_abukhalil",
+     "name": "أبو خليل",
+     "pron": "Abū Khalīl",
+     "korean": "아부 할릴",
+     "desc": "어학원 앞 팔라펠 가게 주인",
+     "icon": "🧆",
+     "voice": {
+      "voice": "ar-EG-ShakirNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "am_abumazin",
+     "name": "أبو مازن",
+     "pron": "Abū Māzin",
+     "korean": "아부 마진",
+     "desc": "말하기 좋아하는 택시 기사",
+     "icon": "🚕",
+     "voice": {
+      "voice": "ar-KW-FahedNeural",
+      "rate": "-10%",
+      "pitch": "-3Hz"
+     }
+    },
+    {
+     "id": "am_ummkarim",
+     "name": "أم كريم",
+     "pron": "Umm Karīm",
+     "korean": "움 카림",
+     "desc": "카림의 어머니, 손님 대접을 좋아한다",
+     "icon": "🍲",
+     "voice": {
+      "voice": "ar-AE-FatimaNeural",
+      "rate": "-12%",
+      "pitch": "-5Hz"
+     }
+    },
+    {
+     "id": "am_suad",
+     "name": "الحاجة سعاد",
+     "pron": "Al-ḥājja Suʿād",
+     "korean": "수아드 할머니",
+     "desc": "시내 수크에서 비누와 향신료를 파는 할머니",
+     "icon": "🧼",
+     "voice": {
+      "voice": "ar-QA-AmalNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "✈️",
+     "title": "الحلقة الأولى: الوصول إلى عمّان",
+     "titlePron": "Al-ḥalqa al-ūlā: Al-wuṣūl ilā ʿAmmān",
+     "korean": "제1화 암만 도착",
+     "summary": "긴 비행 끝에 암만에 도착한 민준. 어학원 도우미 누르의 안내로 1년 동안 지낼 홈스테이 집에 가서 움 사미를 처음 만난다.",
+     "lines": [
+      {
+       "direction": "늦은 밤, 암만 공항. 민준이 큰 여행 가방을 끌고 나오자 '민준'이라고 쓴 종이를 든 누르가 손을 흔든다."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "مرحباً! هل أنت مين جون؟ أنا نور من معهد الياسمين.",
+       "pron": "Marhaban! Hal anta Min Jun? Anā Nūr min Maʿhad al-Yāsamīn.",
+       "korean": "안녕하세요! 민준 씨죠? 저는 야스민 어학원의 누르예요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "نعم، أنا مين جون. تشرفنا! لقد وصلت أخيراً.",
+       "pron": "Naʿam, anā Min Jun. Tasharrafnā! Laqad waṣaltu akhīran.",
+       "korean": "네, 민준이에요. 반가워요! 드디어 도착했네요."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "أهلاً بك في عمّان! كيف كانت الرحلة؟",
+       "pron": "Ahlan bik fī ʿAmmān! Kayfa kānat ar-riḥla?",
+       "korean": "암만에 온 걸 환영해요! 비행은 어땠어요?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "كانت طويلة جداً. أنا مستيقظ منذ عشرين ساعة.",
+       "pron": "Kānat ṭawīla jiddan. Anā mustayqiẓ mundhu ʿishrīn sāʿa.",
+       "korean": "정말 길었어요. 스무 시간째 깨어 있어요."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "مسكين! الآن سنذهب إلى بيت عائلتك الجديدة.",
+       "pron": "Miskīn! Al-ān sa-nadhhab ilā bayt ʿā'ilatik al-jadīda.",
+       "korean": "저런! 이제 새 가족의 집으로 가요."
+      },
+      {
+       "direction": "조용한 주택가의 하얀 돌집. 문이 열리고 움 사미가 환하게 웃으며 두 사람을 맞이한다."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "أهلاً وسهلاً يا ابني! تفضل، البيت بيتك.",
+       "pron": "Ahlan wa sahlan yā ibnī! Tafaḍḍal, al-bayt baytuk.",
+       "korean": "어서 와라, 아들아! 들어오렴. 내 집처럼 편하게 지내."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "شكراً جزيلاً يا خالة. هذه هدية صغيرة من كوريا.",
+       "pron": "Shukran jazīlan yā khāla. Hādhihi hadiyya ṣaghīra min Kūriyā.",
+       "korean": "정말 감사합니다, 이모님. 한국에서 가져온 작은 선물이에요."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "ما شاء الله! لماذا تعبت نفسك؟ هل أنت جائع؟",
+       "pron": "Mā shā'a Allāh! Limādhā taʿʿabta nafsak? Hal anta jā'iʿ?",
+       "korean": "어머나! 뭘 이런 걸 다. 배고프니?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "قليلاً، لكنني متعب أكثر من جائع.",
+       "pron": "Qalīlan, lākinnanī mutʿab akthar min jā'iʿ.",
+       "korean": "조금요. 그런데 배고픈 것보다 피곤한 게 더 커요."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "إذن تشرب كأس شاي بالنعناع ثم تنام.",
+       "pron": "Idhan tashrab ka's shāy bin-naʿnāʿ thumma tanām.",
+       "korean": "그럼 박하차 한 잔 마시고 자렴."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "غرفتك جاهزة منذ أسبوع. أتمنى أن تكون سعيداً معنا.",
+       "pron": "Ghurfatuk jāhiza mundhu usbūʿ. Atamannā an takūn saʿīdan maʿanā.",
+       "korean": "네 방은 일주일 전부터 준비해 뒀단다. 우리랑 행복하게 지내면 좋겠구나."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أنا متأكد من ذلك. شكراً لكِ على كل شيء.",
+       "pron": "Anā muta'akkid min dhālik. Shukran laki ʿalā kull shay'.",
+       "korean": "분명 그럴 거예요. 전부 감사합니다."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "تصبح على خير يا مين جون! أراك غداً في المعهد.",
+       "pron": "Tuṣbiḥ ʿalā khayr yā Min Jun! Arāk ghadan fī al-maʿhad.",
+       "korean": "잘 자요, 민준 씨! 내일 어학원에서 봐요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد وصلت",
+       "pron": "laqad waṣaltu",
+       "korean": "(드디어) 도착했다",
+       "note": "유형 10: لقد + 완료형은 '이미/정말 ~했다'라는 강조입니다. 여기서는 أخيراً(드디어)와 함께 안도감을 나타냅니다."
+      },
+      {
+       "foreign": "منذ عشرين ساعة",
+       "pron": "mundhu ʿishrīn sāʿa",
+       "korean": "스무 시간 전부터",
+       "note": "유형 6: منذ + 기간은 '~ 전부터, ~째'. 현재형 문장과 쓰면 지금까지 계속되는 상태를 말합니다."
+      },
+      {
+       "foreign": "البيت بيتك",
+       "pron": "al-bayt baytuk",
+       "korean": "내 집처럼 편하게 지내요",
+       "note": "직역은 '이 집은 너의 집'. 손님을 맞을 때 쓰는 대표적인 환대 표현입니다."
+      },
+      {
+       "foreign": "أتمنى أن تكون سعيداً",
+       "pron": "atamannā an takūn saʿīdan",
+       "korean": "행복하기를 바란다",
+       "note": "유형 12: أتمنى أن + 접속법. كان 동사 뒤의 형용사는 목적격이라 سعيداً가 됩니다."
+      },
+      {
+       "foreign": "تصبح على خير",
+       "pron": "tuṣbiḥ ʿalā khayr",
+       "korean": "잘 자요",
+       "note": "밤 인사. 직역은 '좋은 아침을 맞으세요'. 대답은 وأنت من أهله(당신도요)라고 합니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 암만에 도착했을 때 몇 시간째 깨어 있었나요?",
+       "options": [
+        "열 시간",
+        "열다섯 시간",
+        "스무 시간",
+        "스물네 시간"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "민준이 움 사미에게 건넨 것은 무엇인가요?",
+       "options": [
+        "한국에서 가져온 작은 선물",
+        "꽃다발",
+        "감사 편지",
+        "한국 과자"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "움 사미는 민준에게 자기 전에 무엇을 마시라고 했나요?",
+       "options": [
+        "커피",
+        "박하차",
+        "우유",
+        "주스"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "📖",
+     "title": "الحلقة الثانية: الدرس الأول",
+     "titlePron": "Al-ḥalqa ath-thāniya: Ad-dars al-awwal",
+     "korean": "제2화 첫 수업",
+     "summary": "야스민 어학원의 첫 수업. 스페인에서 온 엘레나와 친구가 되고, 유수프 선생님 앞에서 칠판의 속담을 읽는다.",
+     "lines": [
+      {
+       "direction": "야스민 어학원의 작은 교실. 민준이 자리에 앉자 옆자리의 엘레나가 먼저 말을 건다."
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "صباح الخير! أنا إيلينا من إسبانيا. هل أنت جديد هنا؟",
+       "pron": "Ṣabāḥ al-khayr! Anā Īlīnā min Isbāniyā. Hal anta jadīd hunā?",
+       "korean": "좋은 아침! 나는 스페인에서 온 엘레나야. 여기 처음이야?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "صباح النور! نعم، هذا يومي الأول. اسمي مين جون.",
+       "pron": "Ṣabāḥ an-nūr! Naʿam, hādhā yawmī al-awwal. Ismī Min Jun.",
+       "korean": "좋은 아침! 응, 오늘이 첫날이야. 내 이름은 민준이야."
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "أهلاً! الأستاذ يوسف لطيف، لكن يجب أن نتكلم بالعربية فقط في الصف.",
+       "pron": "Ahlan! Al-ustādh Yūsuf laṭīf, lākin yajibu an natakallam bil-ʿarabiyya faqaṭ fī aṣ-ṣaff.",
+       "korean": "반가워! 유수프 선생님은 친절하신데, 수업 시간엔 아랍어로만 말해야 해."
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "السلام عليكم يا شباب. عندنا طالب جديد اليوم. عرّف نفسك يا مين جون.",
+       "pron": "As-salāmu ʿalaykum yā shabāb. ʿIndanā ṭālib jadīd al-yawm. ʿArrif nafsak yā Min Jun.",
+       "korean": "안녕하세요, 여러분. 오늘 새 학생이 왔어요. 민준 씨, 자기소개 해 보세요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "وعليكم السلام. أنا من سيول، وأدرس العربية منذ سنة في جامعتي.",
+       "pron": "Wa ʿalaykum as-salām. Anā min Siyūl, wa adrus al-ʿarabiyya mundhu sana fī jāmiʿatī.",
+       "korean": "안녕하세요. 저는 서울에서 왔고, 대학에서 아랍어를 공부한 지 1년 됐어요."
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "ممتاز! هل تستطيع أن تقرأ هذه الجملة على السبورة؟",
+       "pron": "Mumtāz! Hal tastaṭīʿ an taqra' hādhihi al-jumla ʿalā as-sabbūra?",
+       "korean": "훌륭해요! 칠판에 있는 이 문장을 읽을 수 있나요?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أظن أنني أستطيع. «من جد وجد».",
+       "pron": "Aẓunnu annanī astaṭīʿ. «Man jadda wajad».",
+       "korean": "할 수 있을 것 같아요. '노력하는 자가 얻는다.'"
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "أحسنت! نطقك جيد جداً. وما معنى هذا المثل؟",
+       "pron": "Aḥsanta! Nuṭquk jayyid jiddan. Wa mā maʿnā hādhā al-mathal?",
+       "korean": "잘했어요! 발음이 아주 좋네요. 이 속담은 무슨 뜻이죠?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "معناه أن من يعمل بجد ينجح في النهاية.",
+       "pron": "Maʿnāhu anna man yaʿmal bi-jidd yanjaḥ fī an-nihāya.",
+       "korean": "열심히 노력하는 사람은 결국 성공한다는 뜻이에요."
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "صحيح. أظن أنك ستتعلم بسرعة هنا.",
+       "pron": "Ṣaḥīḥ. Aẓunnu annaka sa-tataʿallam bi-surʿa hunā.",
+       "korean": "맞아요. 여기서 빨리 배울 것 같군요."
+      },
+      {
+       "direction": "수업이 끝나고, 학생들이 가방을 챙긴다. 엘레나가 민준에게 다가온다."
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "كان ذلك رائعاً! يجب أن نحتفل بيومك الأول.",
+       "pron": "Kāna dhālik rā'iʿan! Yajibu an naḥtafil bi-yawmik al-awwal.",
+       "korean": "멋졌어! 네 첫날을 축하해야겠다."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "فكرة جميلة! هل تعرفين مطعماً قريباً؟",
+       "pron": "Fikra jamīla! Hal taʿrifīn maṭʿaman qarīban?",
+       "korean": "좋은 생각이야! 근처 식당 알아?"
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "طبعاً، أبو خليل يبيع أطيب فلافل في عمّان، أمام المعهد مباشرة.",
+       "pron": "Ṭabʿan, Abū Khalīl yabīʿ aṭyab falāfil fī ʿAmmān, amām al-maʿhad mubāsharatan.",
+       "korean": "물론이지. 어학원 바로 앞에서 아부 할릴 아저씨가 암만에서 제일 맛있는 팔라펠을 팔아."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "صباح النور",
+       "pron": "ṣabāḥ an-nūr",
+       "korean": "좋은 아침 (대답)",
+       "note": "صباح الخير(좋은 아침)에 대한 대답. 직역은 '빛의 아침'입니다."
+      },
+      {
+       "foreign": "يجب أن نتكلم بالعربية فقط",
+       "pron": "yajibu an natakallam bil-ʿarabiyya faqaṭ",
+       "korean": "아랍어로만 말해야 한다",
+       "note": "유형 2: يجب أن + 접속법은 '~해야 한다'. 주어에 따라 뒤 동사만 바뀝니다(نتكلم 우리가 말하다)."
+      },
+      {
+       "foreign": "عرّف نفسك",
+       "pron": "ʿarrif nafsak",
+       "korean": "자기소개 해 보세요",
+       "note": "عرّف(소개하다)의 명령형 + نفس(자신). 여자에게는 عرّفي نفسك라고 합니다."
+      },
+      {
+       "foreign": "هل تستطيع أن تقرأ",
+       "pron": "hal tastaṭīʿ an taqra'",
+       "korean": "읽을 수 있나요?",
+       "note": "유형 3: استطاع أن + 접속법은 '~할 수 있다'. 능력을 묻는 질문입니다."
+      },
+      {
+       "foreign": "أظن أنك ستتعلم بسرعة",
+       "pron": "aẓunnu annaka sa-tataʿallam bi-surʿa",
+       "korean": "빨리 배울 것 같다",
+       "note": "유형 8: أظن أن + 문장. أنّ 뒤에는 인칭 접미사가 붙어 أنك(네가), أنني(내가)처럼 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "엘레나는 어느 나라에서 왔나요?",
+       "options": [
+        "이탈리아",
+        "프랑스",
+        "스페인",
+        "멕시코"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "민준은 대학에서 아랍어를 얼마나 공부했나요?",
+       "options": [
+        "6개월",
+        "1년",
+        "2년",
+        "3년"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "엘레나가 말한 수업 시간의 규칙은 무엇인가요?",
+       "options": [
+        "휴대폰 끄기",
+        "늦지 않기",
+        "영어로 질문하기",
+        "아랍어로만 말하기"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🧆",
+     "title": "الحلقة الثالثة: فلافل وقهوة",
+     "titlePron": "Al-ḥalqa ath-thālitha: Falāfil wa qahwa",
+     "korean": "제3화 팔라펠과 커피",
+     "summary": "아부 할릴의 가게에서 처음 팔라펠을 맛본 민준. 엘레나의 친구 카림에게서 아랍 커피를 마시는 예절을 배운다.",
+     "lines": [
+      {
+       "direction": "어학원 앞 작은 팔라펠 가게. 기름 냄새와 손님들 목소리로 가득하다."
+      },
+      {
+       "speaker": "am_abukhalil",
+       "foreign": "أهلاً يا شباب! ماذا تريدون اليوم؟",
+       "pron": "Ahlan yā shabāb! Mādhā turīdūn al-yawm?",
+       "korean": "어서 와요, 젊은이들! 오늘은 뭘 줄까요?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أريد أن أجرب سندويشة فلافل، من فضلك.",
+       "pron": "Urīdu an ujarrib sandwīshat falāfil, min faḍlik.",
+       "korean": "팔라펠 샌드위치 하나 먹어 보고 싶어요."
+      },
+      {
+       "speaker": "am_abukhalil",
+       "foreign": "من عيوني! هل تريدها مع الحمص والمخلل؟",
+       "pron": "Min ʿuyūnī! Hal turīduhā maʿa al-ḥummuṣ wal-mukhallal?",
+       "korean": "기꺼이! 후무스랑 피클 넣어 줄까요?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "نعم، مع كل شيء. ولكن بدون فلفل حار، إذا سمحت.",
+       "pron": "Naʿam, maʿa kull shay'. Wa lākin bidūn fulful ḥārr, idhā samaḥt.",
+       "korean": "네, 다 넣어 주세요. 그런데 괜찮으시면 매운 고추는 빼 주세요."
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "مين جون، هذا صديقي كريم. هو يدرس الهندسة هنا في عمّان.",
+       "pron": "Min Jun, hādhā ṣadīqī Karīm. Huwa yadrus al-handasa hunā fī ʿAmmān.",
+       "korean": "민준, 이쪽은 내 친구 카림이야. 여기 암만에서 공학을 공부해."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "أهلاً يا مين جون! سمعت أنك تحب القهوة.",
+       "pron": "Ahlan yā Min Jun! Samiʿtu annaka tuḥibb al-qahwa.",
+       "korean": "반가워, 민준! 커피 좋아한다며?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "جداً! في كوريا أشرب ثلاثة فناجين كل يوم.",
+       "pron": "Jiddan! Fī Kūriyā ashrab thalāthat fanājīn kull yawm.",
+       "korean": "엄청! 한국에서는 매일 세 잔씩 마셔."
+      },
+      {
+       "direction": "팔라펠을 다 먹은 뒤, 세 사람은 옆 카페에 앉는다. 카림이 작은 잔에 담긴 진한 커피를 건넨다."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "هذه قهوة عربية بالهيل. إذا شربت فنجاناً، هز الفنجان عندما تكتفي.",
+       "pron": "Hādhihi qahwa ʿarabiyya bil-hāl. Idhā sharibta finjānan, huzza al-finjān ʿindamā taktafī.",
+       "korean": "이건 카다멈 넣은 아랍 커피야. 마시다가 그만 마시고 싶으면 잔을 흔들어."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "حقاً؟ وإذا لم أهزه؟",
+       "pron": "Ḥaqqan? Wa idhā lam ahuzzah?",
+       "korean": "정말? 안 흔들면?"
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "سيصب لك المضيف فنجاناً آخر، ثم آخر!",
+       "pron": "Sa-yaṣubb laka al-muḍīf finjānan ākhar, thumma ākhar!",
+       "korean": "주인이 한 잔 더, 또 한 잔 더 따라 줄 거야!"
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "كلما زرت بيتاً أردنياً، شربت قهوة كثيرة جداً.",
+       "pron": "Kullamā zurtu baytan urduniyyan, sharibtu qahwa kathīra jiddan.",
+       "korean": "나는 요르단 집에 갈 때마다 커피를 엄청 많이 마셨어."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "إذن سأتعلم هذه الحركة أولاً!",
+       "pron": "Idhan sa-ataʿallam hādhihi al-ḥaraka awwalan!",
+       "korean": "그럼 이 동작부터 배워야겠다!"
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "وكلما تعلمت عادة جديدة، أصبحت أردنياً أكثر.",
+       "pron": "Wa kullamā taʿallamta ʿāda jadīda, aṣbaḥta urduniyyan akthar.",
+       "korean": "새 풍습을 하나 배울 때마다 너는 더 요르단 사람이 되는 거야."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "أريد أن أجرب",
+       "pron": "urīdu an ujarrib",
+       "korean": "먹어 보고 싶다, 해 보고 싶다",
+       "note": "유형 1: أريد أن + 접속법. جرّب는 '시험해 보다'로, 음식·옷 등을 처음 시도할 때 씁니다."
+      },
+      {
+       "foreign": "من عيوني",
+       "pron": "min ʿuyūnī",
+       "korean": "기꺼이요, 물론이죠",
+       "note": "직역은 '내 두 눈으로부터'. 부탁을 흔쾌히 들어줄 때 쓰는 정겨운 표현입니다."
+      },
+      {
+       "foreign": "إذا سمحت",
+       "pron": "idhā samaḥt",
+       "korean": "괜찮으시면, 실례지만",
+       "note": "유형 4의 إذا를 쓴 공손한 표현. من فضلك와 비슷하게 부탁할 때 씁니다. 여자에게는 إذا سمحتِ."
+      },
+      {
+       "foreign": "هز الفنجان",
+       "pron": "huzza al-finjān",
+       "korean": "잔을 흔들어",
+       "note": "아랍 커피를 더 마시지 않겠다는 신호. هزّ(흔들다)의 명령형입니다."
+      },
+      {
+       "foreign": "كلما زرت بيتاً أردنياً",
+       "pron": "kullamā zurtu baytan urduniyyan",
+       "korean": "요르단 집을 방문할 때마다",
+       "note": "유형 11: كلما + 완료형, 완료형. '~할 때마다 …하다'라는 반복을 나타냅니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 팔라펠 샌드위치에서 무엇을 빼 달라고 했나요?",
+       "options": [
+        "후무스",
+        "피클",
+        "매운 고추",
+        "양파"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "카림은 무엇을 공부하나요?",
+       "options": [
+        "공학",
+        "의학",
+        "법학",
+        "경영학"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "아랍 커피를 그만 마시고 싶을 때는 어떻게 하나요?",
+       "options": [
+        "잔을 뒤집는다",
+        "손을 든다",
+        "잔을 내려놓는다",
+        "잔을 흔든다"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🚕",
+     "title": "الحلقة الرابعة: في التاكسي",
+     "titlePron": "Al-ḥalqa ar-rābiʿa: Fī at-tāksī",
+     "korean": "제4화 택시 안에서",
+     "summary": "혼자 성채 언덕에 가기로 한 민준. 수다스러운 택시 기사 아부 마진과 이야기하며 암만 시내를 구경한다.",
+     "lines": [
+      {
+       "direction": "토요일 아침. 민준은 혼자 성채 언덕에 가 보려고 길가에서 택시를 잡는다."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "صباح الخير. أريد الذهاب إلى جبل القلعة، من فضلك.",
+       "pron": "Ṣabāḥ al-khayr. Urīdu adh-dhahāb ilā Jabal al-Qalʿa, min faḍlik.",
+       "korean": "안녕하세요. 성채 언덕(자발 알칼아)으로 가 주세요."
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "تفضل اركب! من أين أنت يا صديقي؟ من الصين؟",
+       "pron": "Tafaḍḍal irkab! Min ayna anta yā ṣadīqī? Min aṣ-Ṣīn?",
+       "korean": "어서 타요! 어디서 왔어요, 친구? 중국?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "لا، أنا من كوريا الجنوبية. جئت إلى عمّان لكي أدرس العربية.",
+       "pron": "Lā, anā min Kūriyā al-janūbiyya. Ji'tu ilā ʿAmmān likay adrus al-ʿarabiyya.",
+       "korean": "아니요, 한국에서 왔어요. 아랍어를 공부하려고 암만에 왔어요."
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "ما شاء الله! عربيتك جميلة. ابن أخي يحب المسلسلات الكورية كثيراً.",
+       "pron": "Mā shā'a Allāh! ʿArabiyyatuk jamīla. Ibn akhī yuḥibb al-musalsalāt al-kūriyya kathīran.",
+       "korean": "대단하네요! 아랍어가 훌륭해요. 내 조카가 한국 드라마를 엄청 좋아해요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "شكراً، لكنني ما زلت أخطئ كثيراً.",
+       "pron": "Shukran, lākinnanī mā ziltu ukhṭi' kathīran.",
+       "korean": "감사해요. 그런데 아직도 실수를 많이 해요."
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "لا تقلق. على الرغم من الأخطاء، الناس يفهمونك جيداً.",
+       "pron": "Lā taqlaq. ʿAlā ar-raghm min al-akhṭā', an-nās yafhamūnak jayyidan.",
+       "korean": "걱정 마요. 실수가 있어도 사람들이 잘 알아들어요."
+      },
+      {
+       "direction": "택시가 언덕길을 오르다 차들 사이에서 멈춘다. 경적 소리가 요란하다."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "يا إلهي، الطريق مزدحم جداً! هل هو هكذا دائماً؟",
+       "pron": "Yā ilāhī, aṭ-ṭarīq muzdaḥim jiddan! Hal huwa hākadhā dā'iman?",
+       "korean": "세상에, 길이 너무 막히네요! 항상 이래요?"
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "في الصباح نعم. عمّان مدينة جبال، والشوارع ضيقة.",
+       "pron": "Fī aṣ-ṣabāḥ naʿam. ʿAmmān madīnat jibāl, wash-shawāriʿ ḍayyiqa.",
+       "korean": "아침엔 그래요. 암만은 산의 도시라서 길이 좁거든요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "هل يمكنني أن أفتح النافذة لكي أرى المدينة؟",
+       "pron": "Hal yumkinunī an aftaḥ an-nāfidha likay arā al-madīna?",
+       "korean": "도시를 보게 창문 좀 열어도 될까요?"
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "طبعاً! انظر هناك، ذلك هو المدرج الروماني.",
+       "pron": "Ṭabʿan! Unẓur hunāk, dhālika huwa al-mudarraj ar-rūmānī.",
+       "korean": "물론이죠! 저기 봐요, 저게 로마 원형극장이에요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "رائع! ما زلت لا أصدق أنني في الأردن.",
+       "pron": "Rā'iʿ! Mā ziltu lā uṣaddiq annanī fī al-Urdun.",
+       "korean": "멋져요! 제가 요르단에 있다는 게 아직도 믿기지 않아요."
+      },
+      {
+       "speaker": "am_abumazin",
+       "foreign": "وصلنا! الأجرة ثلاثة دنانير فقط.",
+       "pron": "Waṣalnā! Al-ujra thalāthat danānīr faqaṭ.",
+       "korean": "다 왔어요! 요금은 3디나르만 줘요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "تفضل. شكراً على الجولة الجميلة!",
+       "pron": "Tafaḍḍal. Shukran ʿalā al-jawla al-jamīla!",
+       "korean": "여기요. 멋진 관광 고마워요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لكي أدرس العربية",
+       "pron": "likay adrus al-ʿarabiyya",
+       "korean": "아랍어를 공부하기 위해",
+       "note": "유형 7: لكي + 접속법은 목적 '~하기 위해'. 짧게 لأدرس라고도 합니다."
+      },
+      {
+       "foreign": "ما زلت أخطئ كثيراً",
+       "pron": "mā ziltu ukhṭi' kathīran",
+       "korean": "아직도 실수를 많이 한다",
+       "note": "유형 9: ما زال + 현재형은 '아직도 ~하다'. 인칭에 따라 ما زلتُ, ما زال처럼 바뀝니다."
+      },
+      {
+       "foreign": "على الرغم من الأخطاء",
+       "pron": "ʿalā ar-raghm min al-akhṭā'",
+       "korean": "실수에도 불구하고",
+       "note": "유형 5: على الرغم من + 명사. 문장이 올 때는 على الرغم من أنّ…을 씁니다."
+      },
+      {
+       "foreign": "الطريق مزدحم جداً",
+       "pron": "aṭ-ṭarīq muzdaḥim jiddan",
+       "korean": "길이 너무 막힌다",
+       "note": "مزدحم은 '붐비는, 혼잡한'. 시장·버스 등 사람이 많은 곳에도 씁니다."
+      },
+      {
+       "foreign": "الأجرة ثلاثة دنانير",
+       "pron": "al-ujra thalāthat danānīr",
+       "korean": "요금은 3디나르",
+       "note": "الأجرة는 택시·교통 요금. 3~10의 수는 남성 명사 앞에서 여성형(ثلاثة)을 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준이 택시를 타고 가려던 곳은 어디인가요?",
+       "options": [
+        "로마 원형극장",
+        "성채 언덕",
+        "수크",
+        "어학원"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "택시 기사의 조카가 좋아하는 것은 무엇인가요?",
+       "options": [
+        "한국 음식",
+        "한국 노래",
+        "한국 드라마",
+        "태권도"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "택시 요금은 얼마였나요?",
+       "options": [
+        "3디나르",
+        "5디나르",
+        "1디나르",
+        "10디나르"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🧼",
+     "title": "الحلقة الخامسة: في السوق",
+     "titlePron": "Al-ḥalqa al-khāmisa: Fī as-sūq",
+     "korean": "제5화 수크에서",
+     "summary": "누르와 함께 시내 수크에 간 민준은 한국에 계신 어머니께 드릴 선물을 고른다. 처음으로 흥정에 도전하는데…",
+     "lines": [
+      {
+       "direction": "시내의 오래된 수크. 향신료와 비누 냄새가 골목을 가득 채운다. 민준은 누르와 함께 선물을 고르고 있다."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "هنا تستطيع أن تجد كل شيء: التوابل والصابون والحلويات.",
+       "pron": "Hunā tastaṭīʿ an tajid kull shay': at-tawābil waṣ-ṣābūn wal-ḥalawiyyāt.",
+       "korean": "여기선 뭐든지 찾을 수 있어요. 향신료, 비누, 과자까지요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أريد أن أشتري هدية لأمي في كوريا.",
+       "pron": "Urīdu an ashtarī hadiyya li-ummī fī Kūriyā.",
+       "korean": "한국에 계신 어머니께 드릴 선물을 사고 싶어요."
+      },
+      {
+       "speaker": "am_suad",
+       "foreign": "تفضلوا يا أولادي! عندي صابون زيت الزيتون، صنعته بيدي.",
+       "pron": "Tafaḍḍalū yā awlādī! ʿIndī ṣābūn zayt az-zaytūn, ṣanaʿtuh bi-yadī.",
+       "korean": "어서들 와요! 내가 직접 만든 올리브유 비누가 있어요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "رائحته جميلة جداً. بكم هذه العلبة؟",
+       "pron": "Rā'iḥatuh jamīla jiddan. Bikam hādhihi al-ʿulba?",
+       "korean": "향이 정말 좋네요. 이 상자는 얼마예요?"
+      },
+      {
+       "speaker": "am_suad",
+       "foreign": "العلبة بعشرة دنانير يا حبيبي.",
+       "pron": "Al-ʿulba bi-ʿasharat danānīr yā ḥabībī.",
+       "korean": "그 상자는 10디나르란다, 얘야."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "هذا غالٍ قليلاً. إذا اشتريت علبتين، هل تعطينني خصماً؟",
+       "pron": "Hādhā ghālin qalīlan. Idhā ishtaraytu ʿulbatayn, hal tuʿṭīnanī khaṣman?",
+       "korean": "조금 비싸네요. 두 상자 사면 깎아 주실 수 있어요?"
+      },
+      {
+       "speaker": "am_suad",
+       "foreign": "أنت تساوم مثل الأردنيين! العلبتان بخمسة عشر ديناراً.",
+       "pron": "Anta tusāwim mithl al-urduniyyīn! Al-ʿulbatān bi-khamsata ʿashara dīnāran.",
+       "korean": "요르단 사람처럼 흥정하네! 두 상자에 15디나르 줘요."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "هذا سعر ممتاز يا مين جون. لا تتردد!",
+       "pron": "Hādhā siʿr mumtāz yā Min Jun. Lā tataraddad!",
+       "korean": "아주 좋은 가격이에요, 민준 씨. 망설이지 마요!"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "اتفقنا! وهل يمكنكِ أن تلفيهما كهدية؟",
+       "pron": "Ittafaqnā! Wa hal yumkinuki an taluffīhimā ka-hadiyya?",
+       "korean": "좋아요! 선물용으로 포장해 주실 수 있나요?"
+      },
+      {
+       "direction": "수아드 할머니가 비누를 천으로 싸 주고, 작은 봉지 하나를 덤으로 넣어 준다."
+      },
+      {
+       "speaker": "am_suad",
+       "foreign": "وهذا زعتر هدية مني لأمك. آمل أن يعجبها.",
+       "pron": "Wa hādhā zaʿtar hadiyya minnī li-ummik. Āmulu an yuʿjibahā.",
+       "korean": "그리고 이건 어머니께 드리는 내 선물, 자타르란다. 마음에 드시면 좋겠구나."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "شكراً جزيلاً يا حاجة! أنتِ كريمة جداً.",
+       "pron": "Shukran jazīlan yā ḥājja! Anti karīma jiddan.",
+       "korean": "정말 감사합니다, 할머니! 정말 인심이 좋으세요."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "الآن يجب أن نعود قبل المغرب، لأن أم سامي تنتظرنا.",
+       "pron": "Al-ān yajibu an naʿūd qabla al-maghrib, li-anna Umm Sāmī tantaẓirunā.",
+       "korean": "이제 해 지기 전에 돌아가야 해요. 움 사미 님이 기다리시거든요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "أريد أن أشتري هدية",
+       "pron": "urīdu an ashtarī hadiyya",
+       "korean": "선물을 사고 싶다",
+       "note": "유형 1: أريد أن + 접속법. 가게에서 원하는 것을 말할 때 가장 기본이 되는 문형입니다."
+      },
+      {
+       "foreign": "بكم هذه العلبة",
+       "pron": "bikam hādhihi al-ʿulba",
+       "korean": "이 상자는 얼마예요?",
+       "note": "بكم(얼마에) + 물건. 물건이 남성 명사면 بكم هذا؟라고 합니다."
+      },
+      {
+       "foreign": "هل تعطينني خصماً",
+       "pron": "hal tuʿṭīnanī khaṣman",
+       "korean": "깎아 주실 수 있어요?",
+       "note": "흥정할 때 쓰는 표현. 여자에게 말하므로 تعطينني, 남자에게는 تعطيني라고 합니다."
+      },
+      {
+       "foreign": "لا تتردد",
+       "pron": "lā tataraddad",
+       "korean": "망설이지 마",
+       "note": "لا + 단축형으로 만드는 부정 명령. '주저하지 말고 하세요'라는 격려입니다."
+      },
+      {
+       "foreign": "آمل أن يعجبها",
+       "pron": "āmulu an yuʿjibahā",
+       "korean": "마음에 드시면 좋겠다",
+       "note": "유형 12: آمل أن + 접속법. أعجب는 '마음에 들게 하다'로, 좋아하는 사람이 목적어(ها 그녀)가 됩니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "민준은 어머니께 드릴 선물로 무엇을 샀나요?",
+       "options": [
+        "향신료",
+        "올리브유 비누",
+        "과자",
+        "커피"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "두 상자의 최종 가격은 얼마였나요?",
+       "options": [
+        "10디나르",
+        "12디나르",
+        "15디나르",
+        "20디나르"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "수아드 할머니가 덤으로 준 것은 무엇인가요?",
+       "options": [
+        "사탕",
+        "차",
+        "비누",
+        "자타르"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "icon": "🍲",
+     "title": "الحلقة السادسة: عشاء عند عائلة كريم",
+     "titlePron": "Al-ḥalqa as-sādisa: ʿAshā' ʿinda ʿā'ilat Karīm",
+     "korean": "제6화 카림네 가족 저녁 식사",
+     "summary": "카림의 초대로 가족 저녁 식사에 간 민준. 요르단 전통 음식 만사프를 손으로 먹는 데 도전한다.",
+     "lines": [
+      {
+       "direction": "금요일 저녁, 카림의 집. 커다란 쟁반에 만사프가 차려져 있고, 온 가족이 둘러앉아 있다."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "أمي، هذا صديقي مين جون من كوريا.",
+       "pron": "Ummī, hādhā ṣadīqī Min Jun min Kūriyā.",
+       "korean": "엄마, 이쪽이 한국에서 온 제 친구 민준이에요."
+      },
+      {
+       "speaker": "am_ummkarim",
+       "foreign": "أهلاً وسهلاً يا مين جون! نورت البيت.",
+       "pron": "Ahlan wa sahlan yā Min Jun! Nawwarta al-bayt.",
+       "korean": "어서 와요, 민준! 와 줘서 집이 환해졌네요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "البيت منور بأهله يا خالة. شكراً على الدعوة.",
+       "pron": "Al-bayt munawwar bi-ahlih yā khāla. Shukran ʿalā ad-daʿwa.",
+       "korean": "원래 가족분들 덕에 환한 집인걸요, 이모님. 초대해 주셔서 감사합니다."
+      },
+      {
+       "speaker": "am_ummkarim",
+       "foreign": "ما شاء الله، تعرف ردودنا أيضاً! منذ متى أنت في عمّان؟",
+       "pron": "Mā shā'a Allāh, taʿrif rudūdanā ayḍan! Mundhu matā anta fī ʿAmmān?",
+       "korean": "어머, 우리식 답례도 아네! 암만에 온 지 얼마나 됐어요?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "منذ ثلاثة أشهر تقريباً، وأسكن مع عائلة أردنية.",
+       "pron": "Mundhu thalāthat ashhur taqrīban, wa askun maʿa ʿā'ila urduniyya.",
+       "korean": "3개월쯤 됐어요. 요르단 가정에서 지내고 있어요."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "هذا هو المنسف، أكلتنا الوطنية. يجب أن تأكله باليد اليمنى.",
+       "pron": "Hādhā huwa al-mansaf, aklatunā al-waṭaniyya. Yajibu an ta'kulah bil-yad al-yumnā.",
+       "korean": "이게 만사프야, 우리 나라 전통 음식. 오른손으로 먹어야 해."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "باليد؟ أظن أن هذا صعب قليلاً، لكنني سأحاول.",
+       "pron": "Bil-yad? Aẓunnu anna hādhā ṣaʿb qalīlan, lākinnanī sa-uḥāwil.",
+       "korean": "손으로? 좀 어려울 것 같지만 해 볼게."
+      },
+      {
+       "direction": "민준이 서툴게 밥을 뭉치다 쟁반 위로 흘린다. 모두가 웃음을 터뜨린다."
+      },
+      {
+       "speaker": "am_ummkarim",
+       "foreign": "لا بأس يا ابني! كريم أيضاً كان يوقع الأرز عندما كان صغيراً.",
+       "pron": "Lā ba's yā ibnī! Karīm ayḍan kāna yūqiʿ al-aruzz ʿindamā kāna ṣaghīran.",
+       "korean": "괜찮아요, 얘야! 카림도 어릴 땐 밥을 흘리곤 했어요."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "أمي! لقد وعدتني ألا تحكي هذه القصص!",
+       "pron": "Ummī! Laqad waʿadtinī allā taḥkī hādhihi al-qiṣaṣ!",
+       "korean": "엄마! 이런 얘기 안 하기로 약속하셨잖아요!"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "المنسف لذيذ جداً! لقد أكلت كثيراً.",
+       "pron": "Al-mansaf ladhīdh jiddan! Laqad akaltu kathīran.",
+       "korean": "만사프 정말 맛있어요! 벌써 많이 먹었어요."
+      },
+      {
+       "speaker": "am_ummkarim",
+       "foreign": "كُل، كُل! ما زال هناك لحم كثير.",
+       "pron": "Kul, kul! Mā zāla hunāka laḥm kathīr.",
+       "korean": "먹어요, 더 먹어요! 고기가 아직 많이 남았어요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "الحمد لله، شبعت. سلمت يداك يا خالة!",
+       "pron": "Al-ḥamdu lillāh, shabiʿtu. Salimat yadāki yā khāla!",
+       "korean": "잘 먹었습니다, 배불러요. 솜씨가 정말 좋으세요, 이모님!"
+      },
+      {
+       "speaker": "am_ummkarim",
+       "foreign": "بالهناء والشفاء. بيتنا مفتوح لك دائماً.",
+       "pron": "Bil-hanā' wash-shifā'. Baytunā maftūḥ laka dā'iman.",
+       "korean": "맛있게 먹었다니 좋네요. 우리 집은 언제나 열려 있어요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "نورت البيت",
+       "pron": "nawwarta al-bayt",
+       "korean": "와 줘서 반가워요",
+       "note": "직역은 '네가 집을 밝혔다'. 손님을 맞을 때 쓰며, 대답은 البيت منور بأهله(집은 원래 가족 덕에 밝아요)."
+      },
+      {
+       "foreign": "منذ متى أنت في عمّان",
+       "pron": "mundhu matā anta fī ʿAmmān",
+       "korean": "암만에 온 지 얼마나 됐어요?",
+       "note": "유형 6: منذ متى는 '언제부터'. 대답은 منذ + 기간(منذ ثلاثة أشهر)으로 합니다."
+      },
+      {
+       "foreign": "يجب أن تأكله باليد اليمنى",
+       "pron": "yajibu an ta'kulah bil-yad al-yumnā",
+       "korean": "오른손으로 먹어야 한다",
+       "note": "유형 2: يجب أن + 접속법. 아랍 문화에서 음식은 오른손으로 먹는 것이 예의입니다."
+      },
+      {
+       "foreign": "سلمت يداك",
+       "pron": "salimat yadāki",
+       "korean": "솜씨가 좋으세요, 수고하셨어요",
+       "note": "직역은 '당신의 두 손이 무사하기를'. 음식을 만들어 준 사람에게 하는 감사 인사입니다. 남자에게는 سلمت يداك(yadāk)."
+      },
+      {
+       "foreign": "بالهناء والشفاء",
+       "pron": "bil-hanā' wash-shifā'",
+       "korean": "맛있게 드세요, 잘 먹었다니 기뻐요",
+       "note": "식사 전후에 대접하는 사람이 하는 말. 직역은 '기쁨과 건강으로'입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "만사프는 어느 손으로 먹어야 하나요?",
+       "options": [
+        "왼손",
+        "오른손",
+        "양손",
+        "숟가락으로"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준은 암만에 온 지 얼마나 되었나요?",
+       "options": [
+        "1개월",
+        "2개월",
+        "3개월쯤",
+        "6개월"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "움 카림이 이야기한 카림의 어린 시절은 어땠나요?",
+       "options": [
+        "밥을 자주 흘렸다",
+        "요리를 잘했다",
+        "만사프를 싫어했다",
+        "손으로 먹지 않았다"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "icon": "🌙",
+     "title": "الحلقة السابعة: إفطار رمضان",
+     "titlePron": "Al-ḥalqa as-sābiʿa: Ifṭār Ramaḍān",
+     "korean": "제7화 라마단 이프타르",
+     "summary": "라마단 기간, 민준은 가족의 마음을 이해하려고 하루 금식에 도전한다. 해 질 녘 아잔이 울리고, 움 사미의 식탁에서 함께 이프타르를 먹는다.",
+     "lines": [
+      {
+       "direction": "라마단 기간의 해 질 녘. 움 사미의 부엌에서 맛있는 냄새가 나고, 민준과 누르가 상 차리는 것을 돕는다."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "يا مين جون، ضع التمر والماء على الطاولة. بقي ربع ساعة على الأذان.",
+       "pron": "Yā Min Jun, ḍaʿ at-tamr wal-mā' ʿalā aṭ-ṭāwila. Baqiya rubʿ sāʿa ʿalā al-adhān.",
+       "korean": "민준아, 대추야자랑 물을 식탁에 놓으렴. 아잔까지 15분 남았구나."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "حاضر! لماذا نبدأ الإفطار بالتمر دائماً؟",
+       "pron": "Ḥāḍir! Limādhā nabda' al-ifṭār bit-tamr dā'iman?",
+       "korean": "네! 왜 항상 대추야자로 금식을 깨요?"
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "لأنه يعطي الجسم طاقة بسرعة بعد يوم طويل من الصيام.",
+       "pron": "Li-annahu yuʿṭī al-jism ṭāqa bi-surʿa baʿda yawm ṭawīl min aṣ-ṣiyām.",
+       "korean": "긴 금식 끝에 몸에 빨리 힘을 주거든요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أنا صمت اليوم أيضاً لكي أفهم شعوركم.",
+       "pron": "Anā ṣumtu al-yawm ayḍan likay afham shuʿūrakum.",
+       "korean": "저도 여러분 마음을 이해하려고 오늘 금식해 봤어요."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "حقاً؟ على الرغم من الحر؟ أنت بطل يا ابني!",
+       "pron": "Ḥaqqan? ʿAlā ar-raghm min al-ḥarr? Anta baṭal yā ibnī!",
+       "korean": "정말? 이 더위에도? 장하구나, 얘야!"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "كان صعباً، لكنني تعلمت أن أقدّر الماء والطعام.",
+       "pron": "Kāna ṣaʿban, lākinnanī taʿallamtu an uqaddir al-mā' waṭ-ṭaʿām.",
+       "korean": "힘들었지만 물과 음식의 소중함을 배웠어요."
+      },
+      {
+       "direction": "멀리 모스크에서 아잔이 울려 퍼진다. 모두 대추야자를 하나씩 집는다."
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "هذا هو الأذان! تفضلوا، تقبل الله صيامكم.",
+       "pron": "Hādhā huwa al-adhān! Tafaḍḍalū, taqabbala Allāh ṣiyāmakum.",
+       "korean": "아잔이에요! 드세요. 금식이 잘 받아들여지길 바라요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "منا ومنكم. التمر ألذ من أي وقت مضى!",
+       "pron": "Minnā wa minkum. At-tamr aladhdh min ayy waqt maḍā!",
+       "korean": "여러분도요. 대추야자가 그 어느 때보다 맛있어요!"
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "بعد الشوربة عندنا المقلوبة، ثم القطايف للحلوى.",
+       "pron": "Baʿda ash-shūrba ʿindanā al-maqlūba, thumma al-qaṭāyif lil-ḥalwā.",
+       "korean": "수프 다음엔 마클루바, 후식으로는 카타예프가 있단다."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "كلما جلست على هذه المائدة، شعرت أنني في بيتي.",
+       "pron": "Kullamā jalastu ʿalā hādhihi al-mā'ida, shaʿartu annanī fī baytī.",
+       "korean": "이 식탁에 앉을 때마다 우리 집에 있는 것 같아요."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "أنت فعلاً ابن هذا البيت. رمضان كريم يا حبيبي.",
+       "pron": "Anta fiʿlan ibn hādhā al-bayt. Ramaḍān karīm yā ḥabībī.",
+       "korean": "넌 정말 이 집 아들이란다. 라마단 카림, 얘야."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "الله أكرم. أتمنى أن أقضي رمضان معكم مرة أخرى.",
+       "pron": "Allāhu akram. Atamannā an aqḍī Ramaḍān maʿakum marratan ukhrā.",
+       "korean": "알라후 아크람. 언젠가 또 여러분과 라마단을 보내고 싶어요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لكي أفهم شعوركم",
+       "pron": "likay afham shuʿūrakum",
+       "korean": "여러분의 마음을 이해하려고",
+       "note": "유형 7: لكي + 접속법. 행동의 목적을 설명할 때 씁니다."
+      },
+      {
+       "foreign": "على الرغم من الحر",
+       "pron": "ʿalā ar-raghm min al-ḥarr",
+       "korean": "더위에도 불구하고",
+       "note": "유형 5: على الرغم من + 명사. 줄여서 رغم الحر라고도 합니다."
+      },
+      {
+       "foreign": "تقبل الله صيامكم",
+       "pron": "taqabbala Allāh ṣiyāmakum",
+       "korean": "금식이 받아들여지기를",
+       "note": "이프타르 때 나누는 인사. 대답은 منا ومنكم(우리와 여러분 모두에게)입니다."
+      },
+      {
+       "foreign": "كلما جلست على هذه المائدة",
+       "pron": "kullamā jalastu ʿalā hādhihi al-mā'ida",
+       "korean": "이 식탁에 앉을 때마다",
+       "note": "유형 11: كلما + 완료형. 뒤 절도 완료형(شعرت)을 쓰지만 뜻은 현재의 반복입니다."
+      },
+      {
+       "foreign": "رمضان كريم",
+       "pron": "ramaḍān karīm",
+       "korean": "라마단 카림 (라마단 인사)",
+       "note": "라마단 기간의 대표 인사. 대답은 الله أكرم(알라께서 더 관대하시다)입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "이프타르는 보통 무엇으로 금식을 깨나요?",
+       "options": [
+        "빵",
+        "대추야자",
+        "수프",
+        "우유"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준이 금식에 도전한 이유는 무엇인가요?",
+       "options": [
+        "살을 빼려고",
+        "선생님이 시켜서",
+        "가족들의 마음을 이해하려고",
+        "배가 아파서"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "움 사미가 준비한 후식은 무엇인가요?",
+       "options": [
+        "마클루바",
+        "만사프",
+        "팔라펠",
+        "카타예프"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "icon": "🎓",
+     "title": "الحلقة الثامنة: إلى اللقاء يا عمّان",
+     "titlePron": "Al-ḥalqa ath-thāmina: Ilā al-liqā' yā ʿAmmān",
+     "korean": "제8화 잘 있어, 암만",
+     "summary": "1년 과정을 마친 민준의 수료식 날. 선생님과 친구들, 그리고 움 사미와 작별 인사를 나누며 다시 돌아오겠다고 약속한다.",
+     "lines": [
+      {
+       "direction": "1년 뒤, 어학원 수료식 날. 민준이 수료증을 들고 교실 앞에 서 있다."
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "مبروك يا مين جون! لقد أصبحت عربيتك ممتازة.",
+       "pron": "Mabrūk yā Min Jun! Laqad aṣbaḥat ʿarabiyyatuk mumtāza.",
+       "korean": "축하해요, 민준 씨! 아랍어 실력이 정말 훌륭해졌어요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "الله يبارك فيك يا أستاذ. كل هذا بفضلك.",
+       "pron": "Allāh yubārik fīk yā ustādh. Kull hādhā bi-faḍlik.",
+       "korean": "감사합니다, 선생님. 모두 선생님 덕분이에요."
+      },
+      {
+       "speaker": "am_yusuf",
+       "foreign": "هل تتذكر يومك الأول؟ كنت متوتراً جداً!",
+       "pron": "Hal tatadhakkar yawmak al-awwal? Kunta mutawattiran jiddan!",
+       "korean": "첫날 기억나요? 무척 긴장했었죠!"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "طبعاً! الآن أستطيع أن أتكلم مع سائقي التاكسي لساعات.",
+       "pron": "Ṭabʿan! Al-ān astaṭīʿ an atakallam maʿa sā'iqī at-tāksī li-sāʿāt.",
+       "korean": "물론이죠! 이제는 택시 기사님들과 몇 시간이고 얘기할 수 있어요."
+      },
+      {
+       "speaker": "am_elena",
+       "foreign": "سأشتاق إليك يا مين جون. من سيأكل الفلافل معي؟",
+       "pron": "Sa-ashtāq ilayk yā Min Jun. Man sa-ya'kul al-falāfil maʿī?",
+       "korean": "보고 싶을 거야, 민준. 이제 누가 나랑 팔라펠 먹지?"
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "أبو خليل سيكون معك دائماً!",
+       "pron": "Abū Khalīl sa-yakūn maʿik dā'iman!",
+       "korean": "아부 할릴 아저씨가 늘 함께해 줄 거야!"
+      },
+      {
+       "direction": "그날 밤, 움 사미의 집 거실. 가방을 다 싼 민준 곁에 카림과 누르가 모여 있다."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "منذ سنة دخلت هذا البيت ضيفاً، واليوم تخرج منه ابناً.",
+       "pron": "Mundhu sana dakhalta hādhā al-bayt ḍayfan, wal-yawm takhruj minhu ibnan.",
+       "korean": "1년 전엔 손님으로 이 집에 들어왔는데, 오늘은 아들로 떠나는구나."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "يا خالة، ما زلت لا أعرف كيف أشكرك.",
+       "pron": "Yā khāla, mā ziltu lā aʿrif kayfa ashkurik.",
+       "korean": "이모님, 어떻게 감사드려야 할지 아직도 모르겠어요."
+      },
+      {
+       "speaker": "am_karim",
+       "foreign": "خذ هذا الفنجان معك، ولا تنسَ أن تهزه!",
+       "pron": "Khudh hādhā al-finjān maʿak, wa lā tansa an tahuzzah!",
+       "korean": "이 커피잔 가져가. 흔드는 것 잊지 마!"
+      },
+      {
+       "speaker": "am_nour",
+       "foreign": "نحن فخورون بك. آمل أن تعود إلى عمّان قريباً.",
+       "pron": "Naḥnu fakhūrūn bik. Āmulu an taʿūd ilā ʿAmmān qarīban.",
+       "korean": "우리 모두 민준 씨가 자랑스러워요. 곧 암만에 다시 오면 좋겠어요."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "إن شاء الله. سأعود، وسأحضر أمي معي هذه المرة.",
+       "pron": "In shā'a Allāh. Sa-aʿūd, wa sa-uḥḍir ummī maʿī hādhihi al-marra.",
+       "korean": "인샬라. 꼭 돌아올게요. 이번엔 어머니도 모시고요."
+      },
+      {
+       "speaker": "am_ummsami",
+       "foreign": "مع السلامة يا حبيبي، في أمان الله.",
+       "pron": "Maʿa as-salāma yā ḥabībī, fī amān Allāh.",
+       "korean": "잘 가거라, 얘야. 신의 가호가 있기를."
+      },
+      {
+       "speaker": "am_minjun",
+       "foreign": "مع السلامة يا عمّان. لن أنساك أبداً.",
+       "pron": "Maʿa as-salāma yā ʿAmmān. Lan ansāki abadan.",
+       "korean": "잘 있어, 암만. 절대 잊지 않을게."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد أصبحت عربيتك ممتازة",
+       "pron": "laqad aṣbaḥat ʿarabiyyatuk mumtāza",
+       "korean": "아랍어가 정말 훌륭해졌다",
+       "note": "유형 10: لقد + 완료형으로 변화가 이미 이루어졌음을 강조합니다. أصبح 뒤의 형용사는 목적격(ممتازةً)입니다."
+      },
+      {
+       "foreign": "الله يبارك فيك",
+       "pron": "allāh yubārik fīk",
+       "korean": "감사합니다 (축하에 대한 대답)",
+       "note": "مبروك(축하해요)에 대한 대표적인 대답. 직역은 '신이 당신을 축복하기를'."
+      },
+      {
+       "foreign": "سأشتاق إليك",
+       "pron": "sa-ashtāq ilayk",
+       "korean": "보고 싶을 거야",
+       "note": "اشتاق إلى는 '~를 그리워하다'. 미래 접두사 س(sa-)를 붙여 작별할 때 씁니다."
+      },
+      {
+       "foreign": "آمل أن تعود",
+       "pron": "āmulu an taʿūd",
+       "korean": "돌아오기를 바란다",
+       "note": "유형 12: آمل أن + 접속법. أتمنى أن보다 실현 가능성이 있는 바람에 자주 씁니다."
+      },
+      {
+       "foreign": "في أمان الله",
+       "pron": "fī amān Allāh",
+       "korean": "신의 가호가 있기를, 잘 가요",
+       "note": "떠나는 사람에게 하는 작별 인사. مع السلامة와 함께 자주 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "카림이 민준에게 준 선물은 무엇인가요?",
+       "options": [
+        "수료증",
+        "아랍 커피잔",
+        "올리브유 비누",
+        "아랍어 책"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "민준은 다음에 암만에 올 때 누구와 함께 오겠다고 했나요?",
+       "options": [
+        "엘레나",
+        "카림",
+        "대학 친구들",
+        "어머니"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "엘레나는 민준이 떠나면 무엇을 걱정했나요?",
+       "options": [
+        "누가 같이 팔라펠을 먹을지",
+        "누가 숙제를 도와줄지",
+        "누가 택시를 잡아 줄지",
+        "누가 커피를 사 줄지"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sharika",
+   "title": "أهلاً بك في الشركة!",
+   "pron": "Ahlan bik fī ash-sharika!",
+   "korean": "회사에 온 걸 환영해요!",
+   "genre": "직장",
+   "icon": "🏙️",
+   "description": "이집트 출신의 젊은 엔지니어 카림이 두바이의 건축 설계 회사 '다르 알우푸끄'에 입사한다. 깐깐한 부장, 든든한 에미라티 동료와 함께 한국 파트너사와의 큰 프로젝트에 도전하는 좌충우돌 직장 이야기.",
+   "characters": [
+    {
+     "id": "sh_karim",
+     "name": "كريم",
+     "pron": "Karīm",
+     "korean": "카림",
+     "desc": "카이로에서 온 신입 건축 엔지니어. 의욕은 넘치지만 늘 허둥댄다",
+     "icon": "👷",
+     "voice": {
+      "voice": "ar-SA-HamedNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "sh_maryam",
+     "name": "مريم",
+     "pron": "Maryam",
+     "korean": "마리암",
+     "desc": "두바이 토박이 에미라티 설계팀 동료. 친절하고 재치 있는 해결사",
+     "icon": "👩‍💼",
+     "voice": {
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "sh_sulayman",
+     "name": "سليمان",
+     "pron": "Sulaymān",
+     "korean": "술레이만",
+     "desc": "시간 약속에 엄격한 설계팀 부장. 무뚝뚝하지만 속정이 깊다",
+     "icon": "🧐",
+     "voice": {
+      "voice": "ar-AE-HamdanNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "sh_park",
+     "name": "بارك",
+     "pron": "Bārk",
+     "korean": "박민호",
+     "desc": "한국 건설사 '누리 건설'의 이사. 암만에서 아랍어를 공부했다",
+     "icon": "🤝",
+     "voice": {
+      "voice": "ar-KW-FahedNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "sh_yusuf",
+     "name": "يوسف",
+     "pron": "Yūsuf",
+     "korean": "유수프",
+     "desc": "회사의 야간 경비원 아저씨. 알렉산드리아에서 30년 동안 목수로 일했다",
+     "icon": "🔦",
+     "voice": {
+      "voice": "ar-EG-ShakirNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🏢",
+     "title": "الحلقة الأولى: اليوم الأول",
+     "titlePron": "Al-ḥalqa al-ūlā: al-yawm al-awwal",
+     "korean": "제1화 첫 출근",
+     "summary": "두바이의 설계 회사에 첫 출근한 카림. 친절한 동료 마리암의 안내로 술레이만 부장을 만나지만, 5분 지각에 이틀 뒤 마감이라는 숙제까지 받는다.",
+     "lines": [
+      {
+       "direction": "두바이의 건축 설계 회사 '다르 알우푸끄'의 로비. 카이로에서 막 온 카림이 명함을 손에 쥔 채 두리번거린다."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "صباح الخير! أنت المهندس الجديد من القاهرة، أليس كذلك؟",
+       "pron": "Ṣabāḥ al-khayr! Anta al-muhandis al-jadīd min al-Qāhira, alaysa kadhālik?",
+       "korean": "좋은 아침이에요! 카이로에서 온 새 엔지니어 맞죠?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "نعم، اسمي كريم. وصلت إلى دبي منذ ثلاثة أيام فقط.",
+       "pron": "Naʿam, ismī Karīm. Waṣaltu ilā Dubayy mundhu thalāthat ayyām faqaṭ.",
+       "korean": "네, 저는 카림이에요. 두바이에 온 지 겨우 사흘 됐어요."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "أهلاً وسهلاً! أنا مريم، أعمل في قسم التصميم منذ سنتين.",
+       "pron": "Ahlan wa sahlan! Anā Maryam, aʿmal fī qism at-taṣmīm mundhu sanatayn.",
+       "korean": "환영해요! 저는 마리암이에요. 설계팀에서 일한 지 2년 됐어요."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "تشرفنا! أريد أن أتعلم كل شيء بسرعة.",
+       "pron": "Tasharrafnā! Urīdu an ataʿallam kull shay' bi-surʿa.",
+       "korean": "반가워요! 모든 걸 빨리 배우고 싶어요."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "لا تقلق، سأساعدك. تعال، يجب أن تقابل المدير أولاً.",
+       "pron": "Lā taqlaq, sa-usāʿiduk. Taʿāl, yajib an tuqābil al-mudīr awwalan.",
+       "korean": "걱정 마요, 제가 도와줄게요. 이리 와요, 먼저 부장님을 만나야 해요."
+      },
+      {
+       "direction": "유리벽으로 된 부장실. 술레이만 부장이 손목시계를 보며 서류를 넘기고 있다."
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "أنت كريم؟ تأخرت خمس دقائق. في هذه الشركة نبدأ في الثامنة تماماً.",
+       "pron": "Anta Karīm? Ta'akhkharta khams daqā'iq. Fī hādhihi ash-sharika nabda' fī ath-thāmina tamāman.",
+       "korean": "자네가 카림인가? 5분 늦었군. 이 회사는 8시 정각에 시작하네."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "آسف جداً يا أستاذ سليمان. كان الطريق مزدحماً.",
+       "pron": "Āsif jiddan yā ustādh Sulaymān. Kāna aṭ-ṭarīq muzdaḥiman.",
+       "korean": "정말 죄송합니다, 술레이만 부장님. 길이 막혀서요."
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "كل المهندسين يقولون ذلك. يجب أن تخرج من بيتك مبكراً.",
+       "pron": "Kull al-muhandisīn yaqūlūn dhālik. Yajib an takhruj min baytik mubakkiran.",
+       "korean": "엔지니어들은 다 그렇게 말하지. 집에서 일찍 나와야 하네."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "حاضر! ماذا تريد أن أفعل اليوم؟",
+       "pron": "Ḥāḍir! Mādhā turīd an afʿal al-yawm?",
+       "korean": "알겠습니다! 오늘 제가 뭘 하면 될까요?"
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "عندنا مشروع مهم مع شركة كورية. أريد أن أرى رسوماتك الأولى يوم الخميس.",
+       "pron": "ʿIndanā mashrūʿ muhimm maʿa sharika kūriyya. Urīdu an arā rusūmātik al-ūlā yawm al-khamīs.",
+       "korean": "한국 회사와 중요한 프로젝트가 있네. 목요일에 자네 첫 도면을 보고 싶군."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "الخميس؟ هذا بعد يومين فقط!",
+       "pron": "Al-khamīs? Hādhā baʿd yawmayn faqaṭ!",
+       "korean": "목요일이요? 겨우 이틀 뒤잖아요!"
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "نعم. وفي دبي، كل شيء سريع. أهلاً بك في الشركة!",
+       "pron": "Naʿam. Wa fī Dubayy, kull shay' sarīʿ. Ahlan bik fī ash-sharika!",
+       "korean": "그래. 두바이에선 모든 게 빠르지. 회사에 온 걸 환영하네!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "لا تخف منه. هو صارم، لكن قلبه طيب.",
+       "pron": "Lā takhaf minh. Huwa ṣārim, lākin qalbuh ṭayyib.",
+       "korean": "부장님 너무 무서워하지 마요. 엄격하지만 마음은 좋은 분이에요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "منذ ثلاثة أيام",
+       "pron": "mundhu thalāthat ayyām",
+       "korean": "사흘 전부터 / ~한 지 사흘",
+       "note": "منذ + 기간은 '~한 지 (기간)이 되다'. 과거형과 쓰면 '~전에', 현재형과 쓰면 '~전부터 계속'이라는 뜻이 된다."
+      },
+      {
+       "foreign": "أريد أن أتعلم كل شيء",
+       "pron": "urīdu an ataʿallam kull shay'",
+       "korean": "모든 걸 배우고 싶어요",
+       "note": "أريد أن + 동사(접속법)는 '~하고 싶다'. أن 뒤에는 현재형 동사가 온다."
+      },
+      {
+       "foreign": "يجب أن تقابل المدير أولاً",
+       "pron": "yajib an tuqābil al-mudīr awwalan",
+       "korean": "먼저 부장님을 만나야 해요",
+       "note": "يجب أن + 동사는 '~해야 한다'. 주어는 뒤의 동사 인칭으로 나타낸다(تقابل = 네가 만나다)."
+      },
+      {
+       "foreign": "أليس كذلك؟",
+       "pron": "alaysa kadhālik?",
+       "korean": "그렇지요? / 맞죠?",
+       "note": "문장 끝에 붙여 상대에게 확인하는 부가 의문문. 영어의 'isn't it?'과 같다."
+      },
+      {
+       "foreign": "أهلاً بك في الشركة!",
+       "pron": "ahlan bik fī ash-sharika!",
+       "korean": "회사에 온 걸 환영해요!",
+       "note": "أهلاً بك في + 장소는 '~에 온 것을 환영한다'. 여성에게는 بكِ, 여럿에게는 بكم을 쓴다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "카림은 두바이에 온 지 얼마나 되었나요?",
+       "options": [
+        "사흘",
+        "일주일",
+        "한 달",
+        "2년"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "술레이만 부장이 카림에게 한 첫마디는 무엇에 관한 것이었나요?",
+       "options": [
+        "도면을 잃어버린 일",
+        "5분 지각한 일",
+        "명함을 안 가져온 일",
+        "한국어를 못 하는 일"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "부장은 카림의 첫 도면을 언제 보고 싶어 하나요?",
+       "options": [
+        "오늘 오후",
+        "내일 아침",
+        "목요일",
+        "다음 달"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "💡",
+     "title": "الحلقة الثانية: فكرة في الليل",
+     "titlePron": "Al-ḥalqa ath-thāniya: fikra fī al-layl",
+     "korean": "제2화 한밤의 아이디어",
+     "summary": "마감 전날 밤, 혼자 남아 고민하는 카림에게 마리암이 커피를 들고 찾아온다. 두 사람은 한국 전통 지붕과 아랍의 마슈라비야를 합친 설계를 떠올린다.",
+     "lines": [
+      {
+       "direction": "수요일 밤, 텅 빈 사무실. 카림이 컴퓨터 앞에서 머리를 감싸 쥐고 있다. 마리암이 커피 두 잔을 들고 다가온다."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "كريم، الساعة التاسعة! لماذا ما زلت هنا؟",
+       "pron": "Karīm, as-sāʿa at-tāsiʿa! Limādhā mā zilta hunā?",
+       "korean": "카림, 벌써 9시예요! 왜 아직 여기 있어요?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "الرسومات ليست جاهزة، والمدير يريدها غداً صباحاً.",
+       "pron": "Ar-rusūmāt laysat jāhiza, wal-mudīr yurīduhā ghadan ṣabāḥan.",
+       "korean": "도면이 아직 안 됐어요. 부장님은 내일 아침에 보자고 하시고요."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "خذ هذه القهوة. ما هو المشروع بالضبط؟",
+       "pron": "Khudh hādhihi al-qahwa. Mā huwa al-mashrūʿ biḍ-ḍabṭ?",
+       "korean": "이 커피 받아요. 프로젝트가 정확히 뭐예요?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "مركز ثقافي كوري عربي في دبي. الشركة الكورية تريد تصميماً يجمع بين الثقافتين.",
+       "pron": "Markaz thaqāfī kūrī ʿarabī fī Dubayy. Ash-sharika al-kūriyya turīd taṣmīman yajmaʿ bayn ath-thaqāfatayn.",
+       "korean": "두바이에 짓는 한국·아랍 문화센터예요. 한국 회사는 두 문화를 합친 설계를 원해요."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "فكرة جميلة! إذا جمعت بين البيت الكوري التقليدي والبيت العربي، ماذا يحدث؟",
+       "pron": "Fikra jamīla! Idhā jamaʿta bayn al-bayt al-kūrī at-taqlīdī wal-bayt al-ʿarabī, mādhā yaḥduth?",
+       "korean": "멋진 아이디어네요! 한국 전통 가옥이랑 아랍 전통 가옥을 합치면 어떻게 될까요?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "السقف الكوري منحني وجميل... والمشربية العربية تحمي من الشمس!",
+       "pron": "As-saqf al-kūrī munḥanī wa jamīl... wal-mashrabiyya al-ʿarabiyya taḥmī min ash-shams!",
+       "korean": "한국 지붕은 곡선이 아름답고… 아랍의 마슈라비야는 햇빛을 막아 주죠!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "بالضبط! ونحتاج إلى ظل كثير لكي يكون المبنى بارداً في الصيف.",
+       "pron": "Biḍ-ḍabṭ! Wa naḥtāj ilā ẓill kathīr likay yakūn al-mabnā bāridan fī aṣ-ṣayf.",
+       "korean": "바로 그거예요! 그리고 여름에 건물이 시원하려면 그늘이 많이 필요해요."
+      },
+      {
+       "direction": "카림이 갑자기 연필을 집어 들고 빠르게 스케치하기 시작한다."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "انظري! سقف منحني فوق جدران من المشربيات. ما رأيك؟",
+       "pron": "Unẓurī! Saqf munḥanī fawqa judrān min al-mashrabiyyāt. Mā ra'yuk?",
+       "korean": "봐요! 마슈라비야 벽 위에 곡선 지붕. 어때요?"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "أظن أن هذا التصميم سيعجب الكوريين كثيراً.",
+       "pron": "Aẓunnu anna hādhā at-taṣmīm sa-yuʿjib al-kūriyyīn kathīran.",
+       "korean": "이 설계는 한국 사람들 마음에 쏙 들 것 같아요."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "وأنا أظن أن المدير سيقول إنه مكلف جداً!",
+       "pron": "Wa anā aẓunnu anna al-mudīr sa-yaqūl innahu mukallif jiddan!",
+       "korean": "그리고 저는 부장님이 너무 비싸다고 하실 것 같아요!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "ربما! لكن يجب أن نصنع نموذجاً صغيراً لكي يفهم الجميع الفكرة.",
+       "pron": "Rubbamā! Lākin yajib an naṣnaʿ namūdhajan ṣaghīran likay yafham al-jamīʿ al-fikra.",
+       "korean": "그럴지도요! 하지만 모두가 아이디어를 이해하도록 작은 모형을 만들어야 해요."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "معك حق. إذا ساعدتني، سأنتهي قبل منتصف الليل.",
+       "pron": "Maʿaki ḥaqq. Idhā sāʿadtinī, sa-antahī qabla muntaṣaf al-layl.",
+       "korean": "맞아요. 도와주면 자정 전에 끝낼 수 있겠어요."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "اتفقنا! لكن غداً أنت تشتري القهوة.",
+       "pron": "Ittafaqnā! Lākin ghadan anta tashtarī al-qahwa.",
+       "korean": "좋아요! 대신 내일 커피는 당신이 사요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لماذا ما زلت هنا؟",
+       "pron": "limādhā mā zilta hunā?",
+       "korean": "왜 아직 여기 있어요?",
+       "note": "ما زال(ما زلت)은 '아직도 ~하다/~이다'. 상대가 여성이면 ما زلتِ, 나는 ما زلتُ."
+      },
+      {
+       "foreign": "إذا ساعدتني",
+       "pron": "idhā sāʿadtinī",
+       "korean": "나를 도와주면",
+       "note": "إذا + 과거형은 '만약 ~하면'. 형태는 과거형이지만 뜻은 앞으로의 조건이다."
+      },
+      {
+       "foreign": "لكي يفهم الجميع الفكرة",
+       "pron": "likay yafham al-jamīʿ al-fikra",
+       "korean": "모두가 아이디어를 이해하도록",
+       "note": "لكي + 동사(접속법)는 '~하기 위해, ~하도록'. 짧게 لِـ만 써도 된다."
+      },
+      {
+       "foreign": "أظن أن هذا التصميم سيعجب الكوريين",
+       "pron": "aẓunnu anna hādhā at-taṣmīm sa-yuʿjib al-kūriyyīn",
+       "korean": "이 설계가 한국 사람들 마음에 들 것 같아요",
+       "note": "أظن أن + 문장은 '~라고 생각한다, ~인 것 같다'. أن 뒤에는 명사가 먼저 온다. أعجب은 '~의 마음에 들다'."
+      },
+      {
+       "foreign": "ما رأيك؟",
+       "pron": "mā ra'yuk?",
+       "korean": "어때요? / 당신 생각은요?",
+       "note": "상대의 의견을 묻는 가장 흔한 표현. 직역하면 '당신의 의견은 무엇인가?'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "카림이 맡은 프로젝트는 무엇인가요?",
+       "options": [
+        "두바이의 호텔",
+        "한국·아랍 문화센터",
+        "쇼핑몰",
+        "대학 도서관"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "마리암은 왜 그늘이 많이 필요하다고 했나요?",
+       "options": [
+        "사진을 예쁘게 찍으려고",
+        "비를 피하려고",
+        "비용을 아끼려고",
+        "여름에 건물이 시원하도록"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "마리암이 도와주는 대신 요구한 것은 무엇인가요?",
+       "options": [
+        "저녁 식사",
+        "하루 휴가",
+        "내일 커피 사기",
+        "한국어 가르쳐 주기"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🤝",
+     "title": "الحلقة الثالثة: الشريك الكوري",
+     "titlePron": "Al-ḥalqa ath-thālitha: ash-sharīk al-kūrī",
+     "korean": "제3화 한국 파트너",
+     "summary": "한국 건설사의 박민호 이사가 회의에 온다. 카림의 설계는 호평을 받지만, 부장이 월요일까지 실제 모형을 완성하겠다고 덜컥 약속해 버린다.",
+     "lines": [
+      {
+       "direction": "목요일 오전, 회의실. 한국 건설사 '누리 건설'의 박민호 이사가 도착하자 술레이만 부장이 넥타이를 고쳐 맨다."
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "أهلاً بك يا سيد بارك! أتمنى أن تعجبك دبي.",
+       "pron": "Ahlan bik yā sayyid Bārk! Atamannā an tuʿjibak Dubayy.",
+       "korean": "어서 오십시오, 박 이사님! 두바이가 마음에 드시길 바랍니다."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "شكراً جزيلاً. دبي رائعة، على الرغم من الحر الشديد!",
+       "pron": "Shukran jazīlan. Dubayy rā'iʿa, ʿalā ar-raghm min al-ḥarr ash-shadīd!",
+       "korean": "감사합니다. 두바이는 멋지네요, 더위가 심하긴 하지만요!"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "سيد بارك، أنيونغ هاسيو!",
+       "pron": "Sayyid Bārk, annyeong haseyo!",
+       "korean": "박 이사님, (한국어로) 안녕하세요!"
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "واو! تتكلم الكورية؟",
+       "pron": "Wāw! Tatakallam al-kūriyya?",
+       "korean": "와! 한국어 하세요?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "قليلاً فقط. أشاهد المسلسلات الكورية منذ سنوات.",
+       "pron": "Qalīlan faqaṭ. Ushāhid al-musalsalāt al-kūriyya mundhu sanawāt.",
+       "korean": "조금이요. 몇 년째 한국 드라마를 보고 있거든요."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "وأنا درست العربية في عمّان، لذلك أستطيع أن أتكلم معكم بالعربية.",
+       "pron": "Wa anā darastu al-ʿarabiyya fī ʿAmmān, li-dhālik astaṭīʿ an atakallam maʿakum bil-ʿarabiyya.",
+       "korean": "저는 암만에서 아랍어를 공부했어요. 그래서 여러분과 아랍어로 이야기할 수 있죠."
+      },
+      {
+       "direction": "마리암이 프로젝터를 켜고, 카림이 도면을 화면에 띄운다."
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "هذا كريم، مهندسنا الجديد. رغم أنه جديد، قدّم فكرة ممتازة.",
+       "pron": "Hādhā Karīm, muhandisunā al-jadīd. Raghma annahu jadīd, qaddama fikra mumtāza.",
+       "korean": "이쪽은 새로 온 엔지니어 카림입니다. 신입이지만 훌륭한 아이디어를 냈죠."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "هذا سقف مثل البيت الكوري، وهذه جدران مثل المشربية العربية.",
+       "pron": "Hādhā saqf mithl al-bayt al-kūrī, wa hādhihi judrān mithl al-mashrabiyya al-ʿarabiyya.",
+       "korean": "이건 한국 전통 가옥 같은 지붕이고, 이건 아랍의 마슈라비야 같은 벽입니다."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "جميل جداً! هل يمكنني أن أرى نموذجاً حقيقياً؟",
+       "pron": "Jamīl jiddan! Hal yumkinunī an arā namūdhajan ḥaqīqiyyan?",
+       "korean": "아주 멋지네요! 실제 모형을 볼 수 있을까요?"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "طبعاً. نحن نصنع النموذج الآن.",
+       "pron": "Ṭabʿan. Naḥnu naṣnaʿ an-namūdhaj al-ān.",
+       "korean": "물론이죠. 지금 모형을 만들고 있어요."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "ممتاز. رئيس شركتنا سيأتي من سيول يوم الاثنين. أتمنى أن يكون النموذج جاهزاً.",
+       "pron": "Mumtāz. Ra'īs sharikatinā sa-ya'tī min Siyūl yawm al-ithnayn. Atamannā an yakūn an-namūdhaj jāhizan.",
+       "korean": "좋습니다. 월요일에 저희 사장님이 서울에서 오십니다. 그때까지 모형이 준비되면 좋겠네요."
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "سيكون جاهزاً، أعدك! أليس كذلك يا كريم؟",
+       "pron": "Sa-yakūn jāhizan, aʿiduk! Alaysa kadhālik yā Karīm?",
+       "korean": "준비될 겁니다, 약속드리죠! 그렇지, 카림?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "ن... نعم، طبعاً!",
+       "pron": "Na... naʿam, ṭabʿan!",
+       "korean": "네… 네, 물론이죠!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "على الرغم من الحر الشديد",
+       "pron": "ʿalā ar-raghm min al-ḥarr ash-shadīd",
+       "korean": "심한 더위에도 불구하고",
+       "note": "على الرغم من + 명사는 '~에도 불구하고'. 뒤에 문장을 잇고 싶으면 رغم أن을 쓴다."
+      },
+      {
+       "foreign": "رغم أنه جديد",
+       "pron": "raghma annahu jadīd",
+       "korean": "그는 신입이지만",
+       "note": "رغم أن + 문장은 '비록 ~지만'. أنّ 뒤에 대명사(ـه: 그)를 붙여 주어를 나타낸다."
+      },
+      {
+       "foreign": "أستطيع أن أتكلم معكم بالعربية",
+       "pron": "astaṭīʿ an atakallam maʿakum bil-ʿarabiyya",
+       "korean": "여러분과 아랍어로 이야기할 수 있어요",
+       "note": "أستطيع أن + 동사는 '~할 수 있다'(능력). بالعربية는 '아랍어로'."
+      },
+      {
+       "foreign": "هل يمكنني أن أرى",
+       "pron": "hal yumkinunī an arā",
+       "korean": "제가 볼 수 있을까요?",
+       "note": "يمكنني أن은 '나는 ~할 수 있다'. 앞에 هل을 붙이면 공손한 부탁·허락 요청이 된다."
+      },
+      {
+       "foreign": "أتمنى أن يكون النموذج جاهزاً",
+       "pron": "atamannā an yakūn an-namūdhaj jāhizan",
+       "korean": "모형이 준비되어 있으면 좋겠어요",
+       "note": "أتمنى أن + 동사는 '~하기를 바란다'. يكون 뒤의 형용사는 목적격(جاهزاً)이 된다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "박 이사는 어디에서 아랍어를 공부했나요?",
+       "options": [
+        "서울",
+        "카이로",
+        "암만",
+        "두바이"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "카림이 한국어를 조금 할 줄 아는 이유는 무엇인가요?",
+       "options": [
+        "몇 년째 한국 드라마를 봐서",
+        "한국에서 살아서",
+        "대학에서 전공해서",
+        "마리암에게 배워서"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "한국 회사의 사장님은 언제 두바이에 오나요?",
+       "options": [
+        "목요일",
+        "금요일",
+        "일요일",
+        "월요일"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🔨",
+     "title": "الحلقة الرابعة: ليلة الكارثة",
+     "titlePron": "Al-ḥalqa ar-rābiʿa: laylat al-kāritha",
+     "korean": "제4화 악몽 같은 밤",
+     "summary": "발표 전날 밤, 완성된 모형의 지붕이 부서진다. 절망한 카림과 마리암 앞에 목수 출신 경비원 유수프 아저씨가 나타나 밤샘 수리가 시작된다.",
+     "lines": [
+      {
+       "direction": "일요일 밤 11시. 완성된 모형을 회의실로 옮기던 카림이 바닥의 전선에 발이 걸린다. 쿵!"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "لا، لا، لا! لقد انكسر السقف!",
+       "pron": "Lā, lā, lā! Laqad inkasara as-saqf!",
+       "korean": "안 돼, 안 돼, 안 돼! 지붕이 부서졌어!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "يا إلهي! والعرض غداً في التاسعة صباحاً!",
+       "pron": "Yā ilāhī! Wal-ʿarḍ ghadan fī at-tāsiʿa ṣabāḥan!",
+       "korean": "세상에! 발표는 내일 아침 9시인데!"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "لقد عملنا على هذا النموذج أربعة أيام. ماذا سأقول للمدير؟",
+       "pron": "Laqad ʿamilnā ʿalā hādhā an-namūdhaj arbaʿat ayyām. Mādhā sa-aqūl lil-mudīr?",
+       "korean": "이 모형을 나흘이나 만들었는데. 부장님께 뭐라고 하죠?"
+      },
+      {
+       "speaker": "sh_yusuf",
+       "foreign": "ما هذا الصوت؟ آه، يا أولادي، ما زلتما هنا في هذه الساعة؟",
+       "pron": "Mā hādhā aṣ-ṣawt? Āh, yā awlādī, mā ziltumā hunā fī hādhihi as-sāʿa?",
+       "korean": "이게 무슨 소리야? 아이고, 얘들아, 이 시간까지 아직 여기 있었어?"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "يا عم يوسف، النموذج انكسر، وما زال أمامنا عمل كثير.",
+       "pron": "Yā ʿamm Yūsuf, an-namūdhaj inkasar, wa mā zāla amāmanā ʿamal kathīr.",
+       "korean": "유수프 아저씨, 모형이 부서졌어요. 아직 할 일이 산더미예요."
+      },
+      {
+       "speaker": "sh_yusuf",
+       "foreign": "دعاني أرى... لا تقلقا. كنت نجاراً في الإسكندرية ثلاثين سنة.",
+       "pron": "Daʿānī arā... Lā taqlaqā. Kuntu najjāran fī al-Iskandariyya thalāthīn sana.",
+       "korean": "어디 보자… 걱정 마라. 내가 알렉산드리아에서 30년 동안 목수였어."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "حقاً؟ هل تستطيع أن تصلحه قبل الصباح؟",
+       "pron": "Ḥaqqan? Hal tastaṭīʿ an tuṣliḥah qabla aṣ-ṣabāḥ?",
+       "korean": "정말요? 아침 전까지 고치실 수 있어요?"
+      },
+      {
+       "speaker": "sh_yusuf",
+       "foreign": "إذا عملنا معاً، نعم. أحضر لي الغراء والخشب.",
+       "pron": "Idhā ʿamilnā maʿan, naʿam. Aḥḍir lī al-ghirā' wal-khashab.",
+       "korean": "같이 하면 되지. 풀이랑 나무 좀 가져와라."
+      },
+      {
+       "direction": "세 사람이 밤새 작업한다. 벽시계가 새벽 4시를 가리킨다."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "كلما نظرت إلى الساعة، أشعر بالخوف أكثر.",
+       "pron": "Kullamā naẓartu ilā as-sāʿa, ashʿur bil-khawf akthar.",
+       "korean": "시계를 볼 때마다 점점 더 무서워져요."
+      },
+      {
+       "speaker": "sh_yusuf",
+       "foreign": "إذن لا تنظر إليها! انظر إلى يديك.",
+       "pron": "Idhan lā tanẓur ilayhā! Unẓur ilā yadayk.",
+       "korean": "그럼 보지 마! 네 손을 봐."
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "انظرا! لقد أصبح السقف أجمل من قبل!",
+       "pron": "Unẓurā! Laqad aṣbaḥa as-saqf ajmal min qabl!",
+       "korean": "보세요! 지붕이 전보다 더 예뻐졌어요!"
+      },
+      {
+       "speaker": "sh_yusuf",
+       "foreign": "الخشب مثل الناس: كلما تعبت عليه، أصبح أقوى.",
+       "pron": "Al-khashab mithl an-nās: kullamā taʿibta ʿalayh, aṣbaḥa aqwā.",
+       "korean": "나무는 사람이랑 똑같아. 공을 들일수록 더 단단해지지."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "شكراً يا عم يوسف! أنت بطل هذه الليلة!",
+       "pron": "Shukran yā ʿamm Yūsuf! Anta baṭal hādhihi al-layla!",
+       "korean": "고마워요, 유수프 아저씨! 오늘 밤의 영웅이세요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد انكسر السقف!",
+       "pron": "laqad inkasara as-saqf!",
+       "korean": "지붕이 부서졌어!",
+       "note": "لقد + 과거형은 '이미/정말 ~했다'라는 강조. 일이 방금 확실히 일어났음을 나타낸다."
+      },
+      {
+       "foreign": "ما زال أمامنا عمل كثير",
+       "pron": "mā zāla amāmanā ʿamal kathīr",
+       "korean": "아직 할 일이 많이 남았어요",
+       "note": "ما زال은 '아직도 ~이다'. أمامنا(우리 앞에)와 함께 '아직 남아 있다'는 뜻이 된다."
+      },
+      {
+       "foreign": "هل تستطيع أن تصلحه",
+       "pron": "hal tastaṭīʿ an tuṣliḥah",
+       "korean": "그걸 고칠 수 있으세요?",
+       "note": "هل تستطيع أن + 동사는 '~할 수 있니?'. 동사 끝의 ـه는 '그것을'."
+      },
+      {
+       "foreign": "كلما نظرت إلى الساعة",
+       "pron": "kullamā naẓartu ilā as-sāʿa",
+       "korean": "시계를 볼 때마다",
+       "note": "كلما + 과거형, (결과)는 '~할 때마다 / ~할수록'. 뒤 문장에 أكثر(더)를 자주 함께 쓴다."
+      },
+      {
+       "foreign": "كلما تعبت عليه، أصبح أقوى",
+       "pron": "kullamā taʿibta ʿalayh, aṣbaḥa aqwā",
+       "korean": "공을 들일수록 더 단단해진다",
+       "note": "كلما의 '~할수록' 용법. تعب على는 '~에 애쓰다, 공들이다'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "모형의 어느 부분이 부서졌나요?",
+       "options": [
+        "지붕",
+        "벽",
+        "계단",
+        "창문"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "유수프 아저씨는 예전에 무슨 일을 했나요?",
+       "options": [
+        "요리사",
+        "목수",
+        "택시 기사",
+        "건축가"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "카림은 시계를 볼 때마다 어떤 기분이 든다고 했나요?",
+       "options": [
+        "졸려진다",
+        "배가 고파진다",
+        "기운이 난다",
+        "점점 더 무서워진다"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🎉",
+     "title": "الحلقة الخامسة: يوم العرض",
+     "titlePron": "Al-ḥalqa al-khāmisa: yawm al-ʿarḍ",
+     "korean": "제5화 발표의 날",
+     "summary": "드디어 발표의 날. 밤새 고친 모형 앞에서 카림이 설계를 소개하고, 한국 사장은 만족한다. 무뚝뚝한 술레이만 부장도 처음으로 카림을 칭찬한다.",
+     "lines": [
+      {
+       "direction": "월요일 아침 9시. 회의실에 박 이사와 서울에서 온 사장이 앉아 있다. 카림이 떨리는 손으로 모형을 덮은 천을 걷는다."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "هذا هو المركز الثقافي الكوري العربي. السقف يحمي من المطر، والمشربية تحمي من الشمس.",
+       "pron": "Hādhā huwa al-markaz ath-thaqāfī al-kūrī al-ʿarabī. As-saqf yaḥmī min al-maṭar, wal-mashrabiyya taḥmī min ash-shams.",
+       "korean": "이것이 한국·아랍 문화센터입니다. 지붕은 비를 막고, 마슈라비야는 햇빛을 막아 줍니다."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "السقف جميل جداً! هل هو من الخشب؟",
+       "pron": "As-saqf jamīl jiddan! Hal huwa min al-khashab?",
+       "korean": "지붕이 정말 아름답네요! 나무로 만든 건가요?"
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "نعم، وله قصة طويلة... سأحكيها لكم يوماً ما!",
+       "pron": "Naʿam, wa lahu qiṣṣa ṭawīla... sa-aḥkīhā lakum yawman mā!",
+       "korean": "네, 거기엔 긴 사연이 있는데… 언젠가 들려드릴게요!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "نحن نعتقد أن هذا المبنى سيكون جسراً بين الثقافتين.",
+       "pron": "Naḥnu naʿtaqid anna hādhā al-mabnā sa-yakūn jisran bayn ath-thaqāfatayn.",
+       "korean": "저희는 이 건물이 두 문화를 잇는 다리가 될 거라고 생각합니다."
+      },
+      {
+       "direction": "사장이 박 이사에게 한국어로 뭔가 속삭인다. 모두 숨을 죽이고 기다린다."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "رئيسنا يقول: لقد أعجبه التصميم كثيراً، ويريد أن يبدأ المشروع هذا الشهر!",
+       "pron": "Ra'īsunā yaqūl: laqad aʿjabahu at-taṣmīm kathīran, wa yurīd an yabda' al-mashrūʿ hādhā ash-shahr!",
+       "korean": "저희 사장님 말씀이, 설계가 무척 마음에 드셨고 이번 달에 프로젝트를 시작하고 싶으시답니다!"
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "هذا خبر رائع! شكراً لثقتكم بنا.",
+       "pron": "Hādhā khabar rā'iʿ! Shukran li-thiqatikum binā.",
+       "korean": "정말 좋은 소식입니다! 저희를 믿어 주셔서 감사합니다."
+      },
+      {
+       "speaker": "sh_park",
+       "foreign": "كريم، أتمنى أن تكون أنت مهندس المشروع.",
+       "pron": "Karīm, atamannā an takūn anta muhandis al-mashrūʿ.",
+       "korean": "카림 씨, 당신이 이 프로젝트의 담당 엔지니어가 되면 좋겠어요."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "أنا؟ لقد بدأت العمل منذ أسبوع واحد فقط!",
+       "pron": "Anā? Laqad bada'tu al-ʿamal mundhu usbūʿ wāḥid faqaṭ!",
+       "korean": "제가요? 일을 시작한 지 겨우 일주일인데요!"
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "وفي أسبوع واحد، أصبحت مهندساً ممتازاً. أعتقد أنك تستحق ذلك.",
+       "pron": "Wa fī usbūʿ wāḥid, aṣbaḥta muhandisan mumtāzan. Aʿtaqidu annaka tastaḥiqq dhālik.",
+       "korean": "그리고 일주일 만에 훌륭한 엔지니어가 됐지. 자네는 그럴 자격이 있다고 생각하네."
+      },
+      {
+       "speaker": "sh_karim",
+       "foreign": "شكراً يا أستاذ سليمان! لم أتوقع هذا منك أبداً!",
+       "pron": "Shukran yā ustādh Sulaymān! Lam atawaqqaʿ hādhā minka abadan!",
+       "korean": "감사합니다, 부장님! 부장님께 이런 말을 들을 줄은 꿈에도 몰랐어요!"
+      },
+      {
+       "speaker": "sh_sulayman",
+       "foreign": "لا تفرح كثيراً. غداً يجب أن تكون هنا في الثامنة تماماً!",
+       "pron": "Lā tafraḥ kathīran. Ghadan yajib an takūn hunā fī ath-thāmina tamāman!",
+       "korean": "너무 들뜨지 말게. 내일은 8시 정각에 와야 하네!"
+      },
+      {
+       "speaker": "sh_maryam",
+       "foreign": "أهلاً بك في الشركة يا كريم، حقاً هذه المرة!",
+       "pron": "Ahlan bik fī ash-sharika yā Karīm, ḥaqqan hādhihi al-marra!",
+       "korean": "회사에 온 걸 환영해요, 카림. 이번엔 진짜로요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد أعجبه التصميم كثيراً",
+       "pron": "laqad aʿjabahu at-taṣmīm kathīran",
+       "korean": "설계가 무척 마음에 드셨어요",
+       "note": "أعجبه + 명사는 '(명사가) 그의 마음에 들었다'. 좋아한 사람이 목적어 자리에 온다. لقد로 강조."
+      },
+      {
+       "foreign": "أتمنى أن تكون أنت مهندس المشروع",
+       "pron": "atamannā an takūn anta muhandis al-mashrūʿ",
+       "korean": "당신이 프로젝트 엔지니어가 되면 좋겠어요",
+       "note": "أتمنى أن + 동사는 '~하기를 바란다'. 대명사 أنت를 덧붙여 '바로 당신'을 강조했다."
+      },
+      {
+       "foreign": "منذ أسبوع واحد فقط",
+       "pron": "mundhu usbūʿ wāḥid faqaṭ",
+       "korean": "겨우 일주일 전에",
+       "note": "منذ + 기간 + فقط는 '겨우 ~전에, ~밖에 안 됐다'는 뉘앙스."
+      },
+      {
+       "foreign": "أعتقد أنك تستحق ذلك",
+       "pron": "aʿtaqidu annaka tastaḥiqq dhālik",
+       "korean": "자네는 그럴 자격이 있다고 생각하네",
+       "note": "أعتقد أن + 문장은 '~라고 생각한다'. أنّ에 대명사가 붙어 أنك(네가)가 된다. استحق는 '~할 자격이 있다'."
+      },
+      {
+       "foreign": "شكراً لثقتكم بنا",
+       "pron": "shukran li-thiqatikum binā",
+       "korean": "저희를 믿어 주셔서 감사합니다",
+       "note": "شكراً لـ + 명사는 '~에 감사합니다'. ثقة بـ는 '~에 대한 믿음'. 비즈니스 자리에서 자주 쓴다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "모형을 본 한국 회사 사장님의 반응은 어땠나요?",
+       "options": [
+        "설계를 바꾸자고 했다",
+        "비싸다고 했다",
+        "이번 달에 프로젝트를 시작하고 싶어 했다",
+        "다음 해로 미루자고 했다"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "박 이사가 카림에게 바란 것은 무엇인가요?",
+       "options": [
+        "한국에 와서 일하기",
+        "프로젝트 담당 엔지니어가 되기",
+        "한국어를 더 공부하기",
+        "사연을 지금 들려주기"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "술레이만 부장이 마지막에 카림에게 한 말은 무엇인가요?",
+       "options": [
+        "내일은 쉬어도 된다",
+        "오늘 저녁을 사겠다",
+        "한국어를 배워라",
+        "내일 8시 정각에 와야 한다"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rihla",
+   "title": "رحلة في المغرب",
+   "pron": "Riḥla fī al-Maghrib",
+   "korean": "모로코 여행기",
+   "genre": "여행",
+   "icon": "🐪",
+   "description": "튀니스에서 온 사미와 아미라 남매가 페스의 미로 같은 골목에서 사하라 사막, 대서양의 항구 도시까지 모로코를 여행한다. 길 묻기, 흥정, 기차 여행, 캠핑 등 여행 필수 표현을 배운다.",
+   "characters": [
+    {
+     "id": "rh_sami",
+     "name": "سامي",
+     "pron": "Sāmī",
+     "korean": "사미",
+     "desc": "튀니스에서 온 대학생 오빠. 길눈은 어둡지만 먹는 것엔 진심",
+     "icon": "🧑",
+     "voice": {
+      "voice": "ar-SA-HamedNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rh_amira",
+     "name": "أميرة",
+     "pron": "Amīra",
+     "korean": "아미라",
+     "desc": "사미의 여동생. 호기심 많고 흥정에 강한 대학생",
+     "icon": "👩",
+     "voice": {
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rh_idris",
+     "name": "إدريس",
+     "pron": "Idrīs",
+     "korean": "이드리스",
+     "desc": "페스 옛 메디나의 친절한 젊은 관광 가이드",
+     "icon": "🧭",
+     "voice": {
+      "voice": "ar-MA-JamalNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rh_abdelkader",
+     "name": "الحاج عبد القادر",
+     "pron": "Al-Ḥājj ʿAbd al-Qādir",
+     "korean": "압델카데르 어르신",
+     "desc": "40년째 양탄자를 파는 노련한 가게 주인",
+     "icon": "🧔",
+     "voice": {
+      "voice": "ar-JO-TaimNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "rh_nadia",
+     "name": "نادية",
+     "pron": "Nādiya",
+     "korean": "나디아",
+     "desc": "기차에서 만난 라바트의 건축공학과 학생",
+     "icon": "📚",
+     "voice": {
+      "voice": "ar-LB-LaylaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "rh_mbarek",
+     "name": "امبارك",
+     "pron": "Mbārak",
+     "korean": "음바레크",
+     "desc": "메르주가 사막 캠프를 운영하는 낙타 몰이꾼",
+     "icon": "🐪",
+     "voice": {
+      "voice": "ar-KW-FahedNeural",
+      "rate": "-10%",
+      "pitch": "-4Hz"
+     }
+    },
+    {
+     "id": "rh_zahra",
+     "name": "الخالة زهرة",
+     "pron": "Al-Khāla Zahra",
+     "korean": "자흐라 아주머니",
+     "desc": "에사우이라 항구에서 생선구이 노점을 하는 아주머니",
+     "icon": "🐟",
+     "voice": {
+      "voice": "ar-EG-SalmaNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🧭",
+     "title": "الحلقة الأولى: ضائعان في المدينة القديمة",
+     "titlePron": "Al-ḥalqa al-ūlā: Ḍā'iʿān fī al-madīna al-qadīma",
+     "korean": "제1화 옛 메디나에서 길을 잃다",
+     "summary": "튀니스에서 온 사미와 아미라 남매가 페스의 옛 메디나에서 길을 잃는다. 친절한 가이드 이드리스가 나타나 두 사람을 돕는다.",
+     "lines": [
+      {
+       "direction": "페스의 옛 메디나. 좁은 골목이 끝없이 이어지고, 튀니스에서 온 사미와 아미라 남매가 지도를 들고 멈춰 서 있다."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "لقد مشينا في هذا الزقاق ثلاث مرات! أين نحن الآن؟",
+       "pron": "Laqad mashaynā fī hādhā az-zuqāq thalāth marrāt! Ayna naḥnu al-ān?",
+       "korean": "이 골목을 벌써 세 번이나 지나왔어! 우리 지금 어디야?"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "لا أعرف. الخريطة لا تفيد هنا، كل الأزقة تتشابه.",
+       "pron": "Lā aʿrif. Al-kharīṭa lā tufīd hunā, kull al-aziqqa tatashābah.",
+       "korean": "몰라. 여기선 지도가 소용없어. 골목이 다 비슷비슷해."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "يجب أن نسأل أحداً قبل أن يحل الظلام.",
+       "pron": "Yajibu an nas'ala aḥadan qabla an yaḥulla aẓ-ẓalām.",
+       "korean": "어두워지기 전에 누군가한테 물어봐야 해."
+      },
+      {
+       "direction": "그때 가죽 가방을 멘 젊은 남자가 웃으며 다가온다."
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "السلام عليكم! يبدو أنكما ضائعان. هل تحتاجان إلى مساعدة؟",
+       "pron": "As-salāmu ʿalaykum! Yabdū annakumā ḍā'iʿān. Hal taḥtājān ilā musāʿada?",
+       "korean": "안녕하세요! 두 분 길을 잃으신 것 같네요. 도움이 필요하세요?"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "وعليكم السلام! نعم، نبحث عن مدرسة قديمة قريبة من هنا.",
+       "pron": "Wa ʿalaykum as-salām! Naʿam, nabḥath ʿan madrasa qadīma qarība min hunā.",
+       "korean": "안녕하세요! 네, 이 근처에 있는 오래된 마드라사(옛 학교)를 찾고 있어요."
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "أنا إدريس، دليل سياحي من فاس. من أين أنتما؟",
+       "pron": "Anā Idrīs, dalīl siyāḥī min Fās. Min ayna antumā?",
+       "korean": "저는 이드리스예요, 페스의 관광 가이드죠. 두 분은 어디서 오셨어요?"
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "نحن من تونس. أنا سامي، وهذه أختي أميرة.",
+       "pron": "Naḥnu min Tūnis. Anā Sāmī, wa hādhihi ukhtī Amīra.",
+       "korean": "튀니스에서 왔어요. 저는 사미, 이쪽은 제 여동생 아미라예요."
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "أهلاً بكما في فاس! إذا أردتما، أستطيع أن أرافقكما إلى المدرسة.",
+       "pron": "Ahlan bikumā fī Fās! Idhā aradtumā, astaṭīʿu an urāfiqakumā ilā al-madrasa.",
+       "korean": "페스에 오신 걸 환영해요! 원하시면 학교까지 함께 가 드릴 수 있어요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "شكراً جزيلاً! لكن كم تريد مقابل ذلك؟",
+       "pron": "Shukran jazīlan! Lākin kam turīd muqābil dhālik?",
+       "korean": "정말 고마워요! 그런데 그 대가로 얼마를 원하세요?"
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "لا شيء، فالضيف عزيز عندنا. لكن إذا ضعتما مرة أخرى، فاسألا أي صاحب دكان.",
+       "pron": "Lā shay', fa-ḍ-ḍayf ʿazīz ʿindanā. Lākin idhā ḍiʿtumā marra ukhrā, fa-s'alā ayya ṣāḥib dukkān.",
+       "korean": "아무것도요, 손님은 귀하니까요. 하지만 또 길을 잃으면 아무 가게 주인한테나 물어보세요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "فكرة جيدة. أعتقد أن هذه المدينة متاهة حقيقية!",
+       "pron": "Fikra jayyida. Aʿtaqidu anna hādhihi al-madīna matāha ḥaqīqiyya!",
+       "korean": "좋은 생각이에요. 이 도시는 진짜 미로인 것 같아요!"
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "صحيح، فيها أكثر من تسعة آلاف زقاق. هيا بنا!",
+       "pron": "Ṣaḥīḥ, fīhā akthar min tisʿat ālāf zuqāq. Hayyā binā!",
+       "korean": "맞아요, 골목이 9천 개가 넘거든요. 갑시다!"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "لقد بدأت أحب هذه المغامرة!",
+       "pron": "Laqad bada'tu uḥibbu hādhihi al-mughāmara!",
+       "korean": "이 모험이 좋아지기 시작했어!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "يجب أن نسأل أحداً",
+       "pron": "Yajibu an nas'ala aḥadan",
+       "korean": "누군가에게 물어봐야 해",
+       "note": "يجب أن + 접속법은 '~해야 한다'. نسأل(우리가 묻다)은 접속법이라 끝이 -a로 바뀌어요."
+      },
+      {
+       "foreign": "هل تحتاجان إلى مساعدة؟",
+       "pron": "Hal taḥtājān ilā musāʿada?",
+       "korean": "도움이 필요하세요? (두 사람에게)",
+       "note": "احتاج إلى(~이 필요하다). 두 사람에게 말할 때는 쌍수형 تحتاجان을 써요. 한 사람이면 تحتاج."
+      },
+      {
+       "foreign": "إذا أردتما",
+       "pron": "Idhā aradtumā",
+       "korean": "원하시면 (두 분이)",
+       "note": "إذا + 완료형은 '만약 ~하면'. 형태는 과거형이지만 뜻은 가정·미래예요."
+      },
+      {
+       "foreign": "أعتقد أن هذه المدينة متاهة حقيقية",
+       "pron": "Aʿtaqidu anna hādhihi al-madīna matāha ḥaqīqiyya",
+       "korean": "이 도시는 진짜 미로인 것 같아요",
+       "note": "أعتقد أن + 명사문은 '~라고 생각한다'. أن 뒤에는 명사(또는 대명사 접미사)가 와요."
+      },
+      {
+       "foreign": "لقد بدأت أحب",
+       "pron": "Laqad bada'tu uḥibbu",
+       "korean": "~이 좋아지기 시작했어",
+       "note": "لقد + 완료형은 '이미/정말 ~했다'는 강조. بدأ 뒤에 현재형 동사를 붙이면 '~하기 시작하다'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "사미와 아미라는 어디에서 왔나요?",
+       "options": [
+        "카이로",
+        "튀니스",
+        "라바트",
+        "알제"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "아미라가 찾고 있던 곳은 어디인가요?",
+       "options": [
+        "기차역",
+        "양탄자 가게",
+        "오래된 학교(마드라사)",
+        "호텔"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "이드리스는 또 길을 잃으면 어떻게 하라고 했나요?",
+       "options": [
+        "가게 주인에게 물어보라",
+        "지도를 새로 사라",
+        "경찰을 부르라",
+        "큰길에서 기다리라"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🧶",
+     "title": "الحلقة الثانية: الدباغة ومحل الزرابي",
+     "titlePron": "Al-ḥalqa ath-thāniya: Ad-dabbāgha wa maḥall az-zarābī",
+     "korean": "제2화 가죽 염색장과 양탄자 가게",
+     "summary": "이드리스의 안내로 천 년 가까이 된 가죽 염색장을 구경한 남매. 양탄자 가게에서는 아미라가 노련한 주인과 한판 흥정을 벌인다.",
+     "lines": [
+      {
+       "direction": "다음 날 아침, 이드리스가 남매를 가죽 염색장이 내려다보이는 테라스로 안내한다. 코를 찌르는 냄새가 난다."
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "خذا هذا النعناع وضعاه تحت الأنف. الرائحة قوية هنا.",
+       "pron": "Khudhā hādhā an-naʿnāʿ wa ḍaʿāhu taḥta al-anf. Ar-rā'iḥa qawiyya hunā.",
+       "korean": "이 민트를 받아서 코 밑에 대세요. 여기 냄새가 강해요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "يا إلهي! على الرغم من الرائحة، الألوان رائعة جداً.",
+       "pron": "Yā ilāhī! ʿAlā ar-raghm min ar-rā'iḥa, al-alwān rā'iʿa jiddan.",
+       "korean": "세상에! 냄새는 고약하지만 색깔이 정말 멋져요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "منذ متى يعمل الناس في هذه الدباغة؟",
+       "pron": "Mundhu matā yaʿmal an-nās fī hādhihi ad-dabbāgha?",
+       "korean": "사람들이 언제부터 이 염색장에서 일했어요?"
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "منذ أكثر من تسعمئة سنة. وما زالوا يعملون بالطريقة القديمة نفسها.",
+       "pron": "Mundhu akthar min tisʿimi'at sana. Wa mā zālū yaʿmalūna biṭ-ṭarīqa al-qadīma nafsihā.",
+       "korean": "900년도 더 됐어요. 그리고 지금도 옛날 방식 그대로 일해요."
+      },
+      {
+       "direction": "염색장을 나온 세 사람은 양탄자가 층층이 쌓인 가게에 들어선다. 나이 지긋한 주인이 민트차를 따른다."
+      },
+      {
+       "speaker": "rh_abdelkader",
+       "foreign": "تفضلوا، تفضلوا! اشربوا الشاي أولاً، ثم نتكلم عن الزرابي.",
+       "pron": "Tafaḍḍalū, tafaḍḍalū! Ishrabū ash-shāy awwalan, thumma natakallam ʿan az-zarābī.",
+       "korean": "어서 오세요, 어서요! 차부터 드시고, 양탄자 얘기는 그다음에 하죠."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "هذه الزربية الحمراء جميلة جداً. هل صنعتموها هنا؟",
+       "pron": "Hādhihi az-zarbiyya al-ḥamrā' jamīla jiddan. Hal ṣanaʿtumūhā hunā?",
+       "korean": "이 빨간 양탄자 정말 예뻐요. 여기서 만드신 거예요?"
+      },
+      {
+       "speaker": "rh_abdelkader",
+       "foreign": "لا، صنعتها نساء في جبال الأطلس. ولكم أنتم، سعرها ثلاثة آلاف درهم فقط.",
+       "pron": "Lā, ṣanaʿathā nisā' fī jibāl al-Aṭlas. Wa lakum antum, siʿruhā thalāthat ālāf dirham faqaṭ.",
+       "korean": "아니요, 아틀라스 산맥의 여인들이 만들었어요. 손님들께는 3천 디르함만 받을게요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "أعتقد أن هذا السعر مرتفع قليلاً. ما رأيك في ألف وخمسمئة؟",
+       "pron": "Aʿtaqidu anna hādhā as-siʿr murtafiʿ qalīlan. Mā ra'yuk fī alf wa khamsimi'a?",
+       "korean": "그 가격은 좀 비싼 것 같아요. 1,500은 어떠세요?"
+      },
+      {
+       "speaker": "rh_abdelkader",
+       "foreign": "ألف وخمسمئة؟ هذا لا يكفي حتى لثمن الصوف!",
+       "pron": "Alf wa khamsimi'a? Hādhā lā yakfī ḥattā li-thaman aṣ-ṣūf!",
+       "korean": "1,500이요? 그걸로는 양털 값도 안 돼요!"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "نحن طالبان، يا حاج. ألفان، وهذا آخر كلام.",
+       "pron": "Naḥnu ṭālibān, yā ḥājj. Alfān, wa hādhā ākhir kalām.",
+       "korean": "저희는 학생이에요, 어르신. 2천, 이게 마지막이에요."
+      },
+      {
+       "speaker": "rh_abdelkader",
+       "foreign": "منذ أربعين سنة وأنا أبيع الزرابي، ولم أر مفاوضة مثلك! اتفقنا.",
+       "pron": "Mundhu arbaʿīna sana wa anā abīʿ az-zarābī, wa lam ara mufāwiḍa mithlik! Ittafaqnā.",
+       "korean": "40년째 양탄자를 팔았지만 아가씨 같은 흥정꾼은 처음 봐요! 좋아요, 그렇게 합시다."
+      },
+      {
+       "speaker": "rh_idris",
+       "foreign": "مبروك! لقد حصلتما على زربية جميلة بسعر جيد.",
+       "pron": "Mabrūk! Laqad ḥaṣaltumā ʿalā zarbiyya jamīla bi-siʿr jayyid.",
+       "korean": "축하해요! 좋은 값에 예쁜 양탄자를 사셨네요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "على الرغم من الرائحة",
+       "pron": "ʿAlā ar-raghm min ar-rā'iḥa",
+       "korean": "냄새에도 불구하고",
+       "note": "على الرغم من + 명사는 '~에도 불구하고'. 뒤에 문장이 오면 على الرغم من أن을 써요."
+      },
+      {
+       "foreign": "منذ متى",
+       "pron": "Mundhu matā",
+       "korean": "언제부터 / ~한 지 얼마나",
+       "note": "منذ(~부터) + متى(언제). 대답할 때는 منذ + 기간(منذ أكثر من تسعمئة سنة)으로 해요."
+      },
+      {
+       "foreign": "ما زالوا يعملون بالطريقة القديمة نفسها",
+       "pron": "Mā zālū yaʿmalūna biṭ-ṭarīqa al-qadīma nafsihā",
+       "korean": "지금도 옛날 방식 그대로 일해요",
+       "note": "ما زال + 현재형은 '아직도 ~하고 있다'. 주어에 따라 ما زال/ما زالت/ما زالوا로 바뀌어요."
+      },
+      {
+       "foreign": "أعتقد أن هذا السعر مرتفع قليلاً",
+       "pron": "Aʿtaqidu anna hādhā as-siʿr murtafiʿ qalīlan",
+       "korean": "그 가격은 좀 비싼 것 같아요",
+       "note": "أعتقد أن으로 의견을 부드럽게 말해요. 흥정할 때 '좀 비싼 것 같은데요'로 시작하기 좋아요."
+      },
+      {
+       "foreign": "وهذا آخر كلام",
+       "pron": "Wa hādhā ākhir kalām",
+       "korean": "이게 마지막이에요 (더는 양보 못 해요)",
+       "note": "직역하면 '이것이 마지막 말이다'. 흥정이나 협상을 끝낼 때 쓰는 표현이에요."
+      }
+     ],
+     "questions": [
+      {
+       "q": "염색장에서 이드리스는 남매에게 무엇을 주었나요?",
+       "options": [
+        "장갑",
+        "민트",
+        "물",
+        "모자"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "양탄자는 누가 만들었나요?",
+       "options": [
+        "가게 주인",
+        "이드리스의 가족",
+        "공장 기계",
+        "아틀라스 산맥의 여인들"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "양탄자는 최종적으로 얼마에 거래되었나요?",
+       "options": [
+        "1,500디르함",
+        "3,000디르함",
+        "2,000디르함",
+        "2,500디르함"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🚆",
+     "title": "الحلقة الثالثة: القطار إلى مراكش",
+     "titlePron": "Al-ḥalqa ath-thālitha: Al-qiṭār ilā Marrākush",
+     "korean": "제3화 마라케시행 기차와 제마 엘프나 광장",
+     "summary": "마라케시로 가는 기차에서 남매는 라바트의 학생 나디아를 만나 여행 팁을 듣는다. 저녁에는 북적이는 제마 엘프나 광장에 도착한다.",
+     "lines": [
+      {
+       "direction": "페스에서 마라케시로 가는 기차 안. 사미와 아미라 맞은편에 책을 읽는 젊은 여자가 앉아 있다."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "عفواً، هل هذا القطار يتوقف في الدار البيضاء؟",
+       "pron": "ʿAfwan, hal hādhā al-qiṭār yatawaqqaf fī ad-Dār al-Bayḍā'?",
+       "korean": "실례지만, 이 기차 카사블랑카에 서나요?"
+      },
+      {
+       "speaker": "rh_nadia",
+       "foreign": "نعم، ثم يكمل إلى مراكش. الرحلة طويلة، حوالي سبع ساعات.",
+       "pron": "Naʿam, thumma yukmil ilā Marrākush. Ar-riḥla ṭawīla, ḥawālī sabʿ sāʿāt.",
+       "korean": "네, 그다음 마라케시까지 가요. 꽤 길어요, 일곱 시간쯤 걸려요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "سبع ساعات؟ لحسن الحظ اشترينا خبزاً وزيتوناً!",
+       "pron": "Sabʿ sāʿāt? Li-ḥusn al-ḥaẓẓ ishtaraynā khubzan wa zaytūnan!",
+       "korean": "일곱 시간이요? 다행히 빵이랑 올리브를 사 왔어요!"
+      },
+      {
+       "speaker": "rh_nadia",
+       "foreign": "أنا نادية، طالبة هندسة من الرباط. هل تزوران مراكش لأول مرة؟",
+       "pron": "Anā Nādiya, ṭāliba handasa min ar-Ribāṭ. Hal tazūrān Marrākush li-awwal marra?",
+       "korean": "저는 나디아예요, 라바트에서 온 건축공학과 학생이에요. 마라케시는 처음이세요?"
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "نعم. أريد أن أرى ساحة جامع الفنا، سمعنا عنها كثيراً.",
+       "pron": "Naʿam. Urīdu an arā sāḥat Jāmiʿ al-Fanā, samiʿnā ʿanhā kathīran.",
+       "korean": "네. 제마 엘프나 광장을 보고 싶어요, 얘기를 많이 들었거든요."
+      },
+      {
+       "speaker": "rh_nadia",
+       "foreign": "ستحبانها! كلما زرتها، وجدت فيها شيئاً جديداً.",
+       "pron": "Satuḥibbānihā! Kullamā zurtuhā, wajadtu fīhā shay'an jadīdan.",
+       "korean": "분명 좋아하실 거예요! 저는 갈 때마다 새로운 걸 발견하거든요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "وماذا يجب أن نجرب هناك؟",
+       "pron": "Wa mādhā yajibu an nujarrib hunāk?",
+       "korean": "거기서 뭘 꼭 해 봐야 해요?"
+      },
+      {
+       "speaker": "rh_nadia",
+       "foreign": "اذهبا في المساء لكي تشاهدا الحكواتيين والموسيقيين، وجربا عصير البرتقال.",
+       "pron": "Idhhabā fī al-masā' likay tushāhidā al-ḥakawātiyyīn wa al-mūsīqiyyīn, wa jarribā ʿaṣīr al-burtuqāl.",
+       "korean": "이야기꾼과 악사들을 보려면 저녁에 가세요. 오렌지 주스도 꼭 마셔 보고요."
+      },
+      {
+       "direction": "저녁, 마라케시의 제마 엘프나 광장. 북소리와 음식 연기, 사람들로 가득하다."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "انظر يا سامي! كلما اقترب الليل، ازداد عدد الناس.",
+       "pron": "Unẓur yā Sāmī! Kullamā iqtaraba al-layl, izdāda ʿadad an-nās.",
+       "korean": "사미, 봐! 밤이 가까워질수록 사람이 점점 많아져."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "والرائحة الطيبة تأتي من هناك. أنا جائع جداً!",
+       "pron": "Wa ar-rā'iḥa aṭ-ṭayyiba ta'tī min hunāk. Anā jā'iʿ jiddan!",
+       "korean": "좋은 냄새가 저쪽에서 나. 나 너무 배고파!"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "انتبه لحقيبتك، المكان مزدحم.",
+       "pron": "Intabih li-ḥaqībatik, al-makān muzdaḥim.",
+       "korean": "가방 조심해, 사람이 정말 많아."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "لا تقلقي. هيا نجلس هنا لكي نأكل الطاجين ونسمع الموسيقى.",
+       "pron": "Lā taqlaqī. Hayyā najlis hunā likay na'kula aṭ-ṭājīn wa nasmaʿa al-mūsīqā.",
+       "korean": "걱정 마. 여기 앉아서 타진 먹으면서 음악 듣자."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "هل تزوران مراكش لأول مرة؟",
+       "pron": "Hal tazūrān Marrākush li-awwal marra?",
+       "korean": "마라케시는 처음 오세요? (두 사람에게)",
+       "note": "لأول مرة는 '처음으로'. 여행지에서 자주 듣는 질문이에요. 한 사람에게는 هل تزور."
+      },
+      {
+       "foreign": "أريد أن أرى ساحة جامع الفنا",
+       "pron": "Urīdu an arā sāḥat Jāmiʿ al-Fanā",
+       "korean": "제마 엘프나 광장을 보고 싶어요",
+       "note": "أريد أن + 접속법은 '~하고 싶다'. أرى(보다)는 접속법에서도 모양이 같아요."
+      },
+      {
+       "foreign": "كلما زرتها، وجدت فيها شيئاً جديداً",
+       "pron": "Kullamā zurtuhā, wajadtu fīhā shay'an jadīdan",
+       "korean": "갈 때마다 새로운 걸 발견해요",
+       "note": "كلما + 완료형, 완료형은 '~할 때마다 ~하다 / ~할수록 ~하다'. 두 동사 모두 완료형을 써요."
+      },
+      {
+       "foreign": "لكي تشاهدا الحكواتيين",
+       "pron": "Likay tushāhidā al-ḥakawātiyyīn",
+       "korean": "이야기꾼들을 보기 위해 (두 사람이)",
+       "note": "لكي + 접속법은 '~하기 위해'. 쌍수 접속법은 끝의 ن이 빠져요(تشاهدان → تشاهدا)."
+      },
+      {
+       "foreign": "انتبه لحقيبتك",
+       "pron": "Intabih li-ḥaqībatik",
+       "korean": "가방 조심해",
+       "note": "انتبه لـ는 '~에 주의해'. 사람이 많은 시장이나 광장에서 유용한 표현이에요. 여자에게는 انتبهي."
+      }
+     ],
+     "questions": [
+      {
+       "q": "나디아는 어디에서 온 학생인가요?",
+       "options": [
+        "라바트",
+        "페스",
+        "마라케시",
+        "카사블랑카"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "기차 여행은 얼마나 걸리나요?",
+       "options": [
+        "세 시간쯤",
+        "다섯 시간쯤",
+        "일곱 시간쯤",
+        "열 시간쯤"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "나디아가 광장에서 꼭 마셔 보라고 한 것은?",
+       "options": [
+        "민트차",
+        "오렌지 주스",
+        "커피",
+        "레모네이드"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🐪",
+     "title": "الحلقة الرابعة: ليلة في الصحراء",
+     "titlePron": "Al-ḥalqa ar-rābiʿa: Layla fī aṣ-ṣaḥrā'",
+     "korean": "제4화 사막에서의 하룻밤",
+     "summary": "메르주가 사막에서 낙타를 타고 캠프로 향하는 남매. 쏟아지는 별 아래에서 낙타 몰이꾼 음바레크에게 사막 사람들의 삶을 듣는다.",
+     "lines": [
+      {
+       "direction": "메르주가 근처의 사막. 붉은 모래언덕 앞에서 낙타 행렬이 출발을 기다린다."
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "مرحباً بكما في الصحراء! أنا امبارك، وسأكون دليلكما اليوم.",
+       "pron": "Marhaban bikumā fī aṣ-ṣaḥrā'! Anā Mbārak, wa sa-akūn dalīlakumā al-yawm.",
+       "korean": "사막에 오신 걸 환영해요! 저는 음바레크, 오늘 두 분의 안내를 맡았어요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "هل نستطيع أن نصل إلى المخيم قبل غروب الشمس؟",
+       "pron": "Hal nastaṭīʿu an naṣila ilā al-mukhayyam qabla ghurūb ash-shams?",
+       "korean": "해 지기 전에 캠프에 도착할 수 있을까요?"
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "نعم، إذا انطلقنا الآن. الرحلة تستغرق ساعتين على الجمل.",
+       "pron": "Naʿam, idhā inṭalaqnā al-ān. Ar-riḥla tastaghriq sāʿatayn ʿalā al-jamal.",
+       "korean": "네, 지금 출발하면요. 낙타로 두 시간 걸려요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "هذا الجمل لا يريد أن يتحرك! ماذا أفعل؟",
+       "pron": "Hādhā al-jamal lā yurīdu an yataḥarrak! Mādhā afʿal?",
+       "korean": "이 낙타가 움직이려 하질 않아요! 어떻게 해요?"
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "اسمه زعفران، وهو كسول قليلاً. تكلم معه بلطف.",
+       "pron": "Ismuhu Zaʿfarān, wa huwa kasūl qalīlan. Takallam maʿahu bi-luṭf.",
+       "korean": "이름은 자프란인데 좀 게을러요. 부드럽게 말을 걸어 보세요."
+      },
+      {
+       "direction": "해가 지고, 천막 캠프에 모닥불이 타오른다. 하늘에 별이 가득하다."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "لم أر في حياتي هذا العدد من النجوم! إنها تلمع كالماس.",
+       "pron": "Lam ara fī ḥayātī hādhā al-ʿadad min an-nujūm! Innahā talmaʿ kal-mās.",
+       "korean": "평생 이렇게 많은 별은 처음 봐요! 다이아몬드처럼 반짝여요."
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "هنا لا توجد أضواء المدينة، لذلك تستطيعين أن تري كل شيء.",
+       "pron": "Hunā lā tūjad aḍwā' al-madīna, li-dhālik tastaṭīʿīna an taray kull shay'.",
+       "korean": "여기엔 도시 불빛이 없어서 전부 다 볼 수 있는 거예요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "هل ما زال الناس يعيشون في الصحراء مثل الماضي؟",
+       "pron": "Hal mā zāla an-nās yaʿīshūna fī aṣ-ṣaḥrā' mithl al-māḍī?",
+       "korean": "지금도 사람들이 옛날처럼 사막에서 살아요?"
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "بعضهم، نعم. جدي ما زال يرحل مع إبله من مكان إلى مكان.",
+       "pron": "Baʿḍuhum, naʿam. Jaddī mā zāla yarḥal maʿa ibilih min makān ilā makān.",
+       "korean": "일부는요. 우리 할아버지는 지금도 낙타들과 이곳저곳 옮겨 다니세요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "الجو بارد جداً! لم أتوقع هذا البرد في الصحراء.",
+       "pron": "Al-jaww bārid jiddan! Lam atawaqqaʿ hādhā al-bard fī aṣ-ṣaḥrā'.",
+       "korean": "너무 추워요! 사막이 이렇게 추울 줄은 몰랐어요."
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "الصحراء حارة في النهار وباردة في الليل. خذي هذه البطانية.",
+       "pron": "Aṣ-ṣaḥrā' ḥārra fī an-nahār wa bārida fī al-layl. Khudhī hādhihi al-baṭṭāniyya.",
+       "korean": "사막은 낮엔 덥고 밤엔 추워요. 이 담요 받으세요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "أتمنى أن أستيقظ مبكراً لكي أرى شروق الشمس.",
+       "pron": "Atamannā an astayqiẓa mubakkiran likay arā shurūq ash-shams.",
+       "korean": "해돋이를 보게 일찍 일어났으면 좋겠어요."
+      },
+      {
+       "speaker": "rh_mbarek",
+       "foreign": "لا تقلق، سأوقظكما في الخامسة. تصبحان على خير!",
+       "pron": "Lā taqlaq, sa-ūqiẓukumā fī al-khāmisa. Tuṣbiḥān ʿalā khayr!",
+       "korean": "걱정 마세요, 다섯 시에 깨워 드릴게요. 안녕히 주무세요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "هل نستطيع أن نصل إلى المخيم قبل غروب الشمس؟",
+       "pron": "Hal nastaṭīʿu an naṣila ilā al-mukhayyam qabla ghurūb ash-shams?",
+       "korean": "해 지기 전에 캠프에 도착할 수 있을까요?",
+       "note": "نستطيع أن + 접속법은 '우리는 ~할 수 있다'. قبل(~전에) 뒤에는 명사(غروب الشمس 해넘이)가 와요."
+      },
+      {
+       "foreign": "لم أر في حياتي",
+       "pron": "Lam ara fī ḥayātī",
+       "korean": "평생 (~을) 본 적이 없어요",
+       "note": "لم + 단축법은 과거 부정 '~하지 않았다'. أرى가 단축법에서 أر로 짧아져요. 놀라움을 나타낼 때 자주 써요."
+      },
+      {
+       "foreign": "جدي ما زال يرحل",
+       "pron": "Jaddī mā zāla yarḥal",
+       "korean": "할아버지는 지금도 옮겨 다니세요",
+       "note": "ما زال + 현재형 = '아직도 ~하다'. 의문문에서는 هل ما زال ...؟(지금도 ~해요?)로 물어요."
+      },
+      {
+       "foreign": "أتمنى أن أستيقظ مبكراً",
+       "pron": "Atamannā an astayqiẓa mubakkiran",
+       "korean": "일찍 일어났으면 좋겠어요",
+       "note": "أتمنى أن + 접속법은 '~하기를 바란다'. 자기 자신에 대한 바람에도 쓸 수 있어요."
+      },
+      {
+       "foreign": "تصبحان على خير!",
+       "pron": "Tuṣbiḥān ʿalā khayr!",
+       "korean": "안녕히 주무세요! (두 사람에게)",
+       "note": "직역하면 '좋은 아침을 맞으세요'. 한 사람에게는 تصبح على خير, 대답은 وأنت من أهله."
+      }
+     ],
+     "questions": [
+      {
+       "q": "낙타를 타고 캠프까지 가는 데 얼마나 걸리나요?",
+       "options": [
+        "삼십 분",
+        "한 시간",
+        "두 시간",
+        "네 시간"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "사미가 탄 낙타의 문제는 무엇이었나요?",
+       "options": [
+        "움직이려 하지 않았다",
+        "너무 빨리 달렸다",
+        "배가 고팠다",
+        "다리를 다쳤다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "음바레크는 몇 시에 남매를 깨워 주기로 했나요?",
+       "options": [
+        "네 시",
+        "여섯 시",
+        "일곱 시",
+        "다섯 시"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🌊",
+     "title": "الحلقة الخامسة: رياح الصويرة",
+     "titlePron": "Al-ḥalqa al-khāmisa: Riyāḥ aṣ-Ṣawīra",
+     "korean": "제5화 에사우이라의 바닷바람",
+     "summary": "여행의 마지막 도시, 대서양 연안의 에사우이라. 항구의 생선구이 노점에서 자흐라 아주머니와 이야기하며 남매는 모로코 여행을 돌아본다.",
+     "lines": [
+      {
+       "direction": "대서양 연안의 항구 도시 에사우이라. 갈매기 소리 속에 파란 어선들이 항구에 줄지어 있다."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "أخيراً البحر! لقد اشتقت إلى رائحته كثيراً.",
+       "pron": "Akhīran al-baḥr! Laqad ishtaqtu ilā rā'iḥatih kathīran.",
+       "korean": "드디어 바다다! 바다 냄새가 정말 그리웠어."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "صحيح، لكن هذا المحيط أقوى من بحرنا في تونس. انظري إلى الأمواج!",
+       "pron": "Ṣaḥīḥ, lākin hādhā al-muḥīṭ aqwā min baḥrinā fī Tūnis. Unẓurī ilā al-amwāj!",
+       "korean": "맞아. 그런데 이 대양은 튀니스 바다보다 훨씬 거세. 파도 좀 봐!"
+      },
+      {
+       "direction": "항구 옆 생선구이 노점. 머리에 스카프를 두른 나이 든 여주인이 손짓한다."
+      },
+      {
+       "speaker": "rh_zahra",
+       "foreign": "تعاليا يا أولادي! السمك طازج، اصطاده ابني هذا الصباح.",
+       "pron": "Taʿālayā yā awlādī! As-samak ṭāzaj, iṣṭādahu ibnī hādhā aṣ-ṣabāḥ.",
+       "korean": "이리 와요, 얘들아! 생선이 싱싱해요. 우리 아들이 오늘 아침에 잡은 거예요."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "نريد سمك السردين من فضلك، ورغيفين من الخبز.",
+       "pron": "Nurīd samak as-sardīn min faḍlik, wa raghīfayn min al-khubz.",
+       "korean": "정어리 주세요, 그리고 빵 두 개요."
+      },
+      {
+       "speaker": "rh_zahra",
+       "foreign": "حاضر. منذ متى وأنتما في المغرب؟",
+       "pron": "Ḥāḍir. Mundhu matā wa antumā fī al-Maghrib?",
+       "korean": "알았어요. 모로코에 온 지 얼마나 됐어요?"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "منذ أسبوعين. زرنا فاس ومراكش والصحراء، وهذه آخر محطة.",
+       "pron": "Mundhu usbūʿayn. Zurnā Fās wa Marrākush wa aṣ-ṣaḥrā', wa hādhihi ākhir maḥaṭṭa.",
+       "korean": "2주 됐어요. 페스, 마라케시, 사막을 돌았고 여기가 마지막 여행지예요."
+      },
+      {
+       "speaker": "rh_zahra",
+       "foreign": "وأي مدينة أعجبتكما أكثر؟",
+       "pron": "Wa ayy madīna aʿjabatkumā akthar?",
+       "korean": "어느 도시가 제일 마음에 들었어요?"
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "صعب أن نختار. رغم أننا ضعنا في فاس، أعتقد أنها كانت الأجمل.",
+       "pron": "Ṣaʿb an nakhtār. Raghma annanā ḍiʿnā fī Fās, aʿtaqidu annahā kānat al-ajmal.",
+       "korean": "고르기 어려워요. 페스에서 길을 잃긴 했지만, 거기가 제일 아름다웠던 것 같아요."
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "أما أنا، فأحببت الصحراء والنجوم. لن أنساها أبداً.",
+       "pron": "Ammā anā, fa-aḥbabtu aṣ-ṣaḥrā' wa an-nujūm. Lan ansāhā abadan.",
+       "korean": "저는 사막이랑 별이 좋았어요. 절대 못 잊을 거예요."
+      },
+      {
+       "speaker": "rh_zahra",
+       "foreign": "هذا هو المغرب: كلما عرفتماه أكثر، أحببتماه أكثر.",
+       "pron": "Hādhā huwa al-Maghrib: kullamā ʿaraftumāhu akthar, aḥbabtumāhu akthar.",
+       "korean": "모로코가 그런 곳이에요. 알면 알수록 더 좋아지죠."
+      },
+      {
+       "speaker": "rh_sami",
+       "foreign": "صحيح. يجب أن نعود في المستقبل، يا أميرة.",
+       "pron": "Ṣaḥīḥ. Yajibu an naʿūda fī al-mustaqbal, yā Amīra.",
+       "korean": "맞아요. 아미라, 우리 나중에 꼭 다시 와야 해."
+      },
+      {
+       "speaker": "rh_zahra",
+       "foreign": "أتمنى أن تعودا قريباً. وسلما لي على أهل تونس!",
+       "pron": "Atamannā an taʿūdā qarīban. Wa sallimā lī ʿalā ahl Tūnis!",
+       "korean": "곧 다시 오길 바라요. 튀니스 사람들한테도 안부 전해 줘요!"
+      },
+      {
+       "speaker": "rh_amira",
+       "foreign": "إن شاء الله! شكراً على كل شيء، يا خالة.",
+       "pron": "In shā'a Allāh! Shukran ʿalā kull shay', yā khāla.",
+       "korean": "인샬라, 꼭 그럴게요! 여러 가지로 고마웠어요, 아주머니."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد اشتقت إلى",
+       "pron": "Laqad ishtaqtu ilā",
+       "korean": "~이 그리웠어요",
+       "note": "اشتاق إلى는 '~을 그리워하다'. لقد를 붙여 '정말 그리웠다'는 감정을 강조해요."
+      },
+      {
+       "foreign": "منذ متى وأنتما في المغرب؟",
+       "pron": "Mundhu matā wa antumā fī al-Maghrib?",
+       "korean": "모로코에 온 지 얼마나 됐어요? (두 사람에게)",
+       "note": "منذ متى + 명사문은 '언제부터 ~인가'. 대답은 منذ أسبوعين(2주 전부터)처럼 منذ + 기간."
+      },
+      {
+       "foreign": "رغم أننا ضعنا في فاس",
+       "pron": "Raghma annanā ḍiʿnā fī Fās",
+       "korean": "페스에서 길을 잃긴 했지만",
+       "note": "رغم أن + 문장은 '비록 ~지만'. أن 뒤에 대명사 접미사(نا 우리)가 붙어 أننا가 돼요."
+      },
+      {
+       "foreign": "كلما عرفتماه أكثر، أحببتماه أكثر",
+       "pron": "Kullamā ʿaraftumāhu akthar, aḥbabtumāhu akthar",
+       "korean": "알면 알수록 더 좋아져요",
+       "note": "كلما ... أكثر، ... أكثر는 '~할수록 더 ~하다'의 대표 구문이에요."
+      },
+      {
+       "foreign": "أتمنى أن تعودا قريباً",
+       "pron": "Atamannā an taʿūdā qarīban",
+       "korean": "곧 다시 오길 바라요 (두 사람에게)",
+       "note": "أتمنى أن + 접속법은 '~하기를 바란다'. 작별 인사로 자주 써요. 한 사람에게는 أن تعود."
+      }
+     ],
+     "questions": [
+      {
+       "q": "자흐라 아주머니의 생선은 누가 잡았나요?",
+       "options": [
+        "아주머니의 남편",
+        "아주머니의 아들",
+        "이웃 어부",
+        "아주머니 자신"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "남매는 모로코에 온 지 얼마나 되었나요?",
+       "options": [
+        "3일",
+        "1주",
+        "2주",
+        "한 달"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "아미라가 가장 좋았다고 한 것은 무엇인가요?",
+       "options": [
+        "사막과 별",
+        "페스의 골목",
+        "마라케시의 광장",
+        "에사우이라의 파도"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "detective",
+   "title": "مخطوطة الكورنيش",
+   "pron": "Makhṭūṭat al-Kūrnīsh",
+   "korean": "코르니쉬의 필사본",
+   "genre": "추리",
+   "icon": "🔍",
+   "description": "알렉산드리아 코르니쉬 근처 가족 서점에서 경매를 앞둔 희귀 필사본이 사라진다. 은퇴한 사서 나빌과 기자 조카 림이 커피 얼룩, 트램 승차권, 사라진 열쇠를 단서로 진실을 쫓는다.",
+   "characters": [
+    {
+     "id": "dt_nabil",
+     "name": "نبيل",
+     "pron": "Nabīl",
+     "korean": "나빌",
+     "desc": "은퇴한 도서관 사서. 관찰력이 날카로운 림의 외삼촌",
+     "icon": "👴",
+     "voice": {
+      "voice": "ar-EG-ShakirNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "dt_reem",
+     "name": "ريم",
+     "pron": "Rīm",
+     "korean": "림",
+     "desc": "신문사 기자. 호기심 많은 나빌의 조카",
+     "icon": "📰",
+     "voice": {
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_karim",
+     "name": "كريم",
+     "pron": "Karīm",
+     "korean": "카림",
+     "desc": "서점의 젊은 점원. 성실하지만 쉽게 긴장한다",
+     "icon": "📚",
+     "voice": {
+      "voice": "ar-SA-HamedNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "dt_hoda",
+     "name": "هدى",
+     "pron": "Hudā",
+     "korean": "후다",
+     "desc": "코르니쉬 근처 가족 서점의 주인. 세상을 떠난 남편의 서점을 지킨다",
+     "icon": "👵",
+     "voice": {
+      "voice": "ar-LB-LaylaNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    },
+    {
+     "id": "dt_adel",
+     "name": "عادل",
+     "pron": "ʿĀdil",
+     "korean": "아델",
+     "desc": "희귀 고서 수집가. 필사본을 탐내던 인물",
+     "icon": "🎩",
+     "voice": {
+      "voice": "ar-JO-TaimNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+     }
+    },
+    {
+     "id": "dt_sami",
+     "name": "سامي",
+     "pron": "Sāmī",
+     "korean": "사미",
+     "desc": "서점 맞은편 바닷가 카페의 웨이터",
+     "icon": "☕",
+     "voice": {
+      "voice": "ar-LB-RamiNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "📜",
+     "title": "الحلقة الأولى: المخطوطة المفقودة",
+     "titlePron": "Al-ḥalqa al-ūlā: al-makhṭūṭa al-mafqūda",
+     "korean": "제1화 사라진 필사본",
+     "summary": "경매를 사흘 앞두고 코르니쉬 근처 가족 서점에서 300년 된 필사본이 사라진다. 기자 림은 은퇴한 사서인 외삼촌 나빌과 함께 서점을 찾아가고, 진열장에서 커피 얼룩을 발견한다.",
+     "lines": [
+      {
+       "direction": "알렉산드리아 코르니쉬 근처의 오래된 가족 서점. 림이 외삼촌 나빌과 함께 급히 안으로 들어온다."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "خالي، هذه السيدة هدى صاحبة المكتبة. لقد اختفت مخطوطتها قبل المزاد!",
+       "pron": "Khālī, hādhihi as-sayyida Hudā ṣāḥibat al-maktaba. Laqad ikhtafat makhṭūṭatuhā qabl al-mazād!",
+       "korean": "외삼촌, 이분이 서점 주인 후다 여사님이에요. 경매 직전에 필사본이 사라졌대요!"
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "تشرفنا يا سيدة هدى. متى رأيتِ المخطوطة آخر مرة؟",
+       "pron": "Tasharrafnā yā sayyida Hudā. Matā ra'ayti al-makhṭūṭa ākhir marra?",
+       "korean": "반갑습니다, 후다 여사님. 필사본을 마지막으로 보신 게 언제입니까?"
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "مساء الخميس. وضعتها في الخزانة الزجاجية وأغلقتها بالمفتاح.",
+       "pron": "Masā' al-khamīs. Waḍaʿtuhā fī al-khizāna az-zujājiyya wa aghlaqtuhā bil-miftāḥ.",
+       "korean": "목요일 저녁이에요. 유리 진열장에 넣고 열쇠로 잠가 두었어요."
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "إنها مخطوطة في علم الفلك، عمرها ثلاثمئة سنة.",
+       "pron": "Innahā makhṭūṭa fī ʿilm al-falak, ʿumruhā thalāthumi'at sana.",
+       "korean": "천문학에 관한 필사본인데, 300년이나 된 거예요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "من يملك مفتاح الخزانة غيرك؟",
+       "pron": "Man yamlik miftāḥ al-khizāna ghayruk?",
+       "korean": "여사님 말고 진열장 열쇠를 가진 사람이 누구죠?"
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "أنا أيضاً عندي مفتاح. أعمل هنا منذ ثلاث سنوات.",
+       "pron": "Anā ayḍan ʿindī miftāḥ. Aʿmal hunā mundhu thalāth sanawāt.",
+       "korean": "저도 열쇠가 있어요. 여기서 일한 지 3년 됐습니다."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "هل كنت في المكتبة يوم الخميس يا كريم؟",
+       "pron": "Hal kunta fī al-maktaba yawm al-khamīs yā Karīm?",
+       "korean": "카림 씨, 목요일에 서점에 있었어요?"
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "نعم، لكنني خرجت في الساعة السابعة، وكانت الخزانة مغلقة.",
+       "pron": "Naʿam, lākinnanī kharajtu fī as-sāʿa as-sābiʿa, wa kānat al-khizāna mughlaqa.",
+       "korean": "네, 하지만 7시에 나갔어요. 그때 진열장은 잠겨 있었고요."
+      },
+      {
+       "direction": "나빌이 돋보기를 꺼내 유리 진열장 안을 천천히 살펴본다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "انظري يا ريم، هناك بقعة قهوة صغيرة على الرف.",
+       "pron": "Unẓurī yā Rīm, hunāka buqʿat qahwa ṣaghīra ʿalā ar-raff.",
+       "korean": "림, 이것 좀 봐라. 선반에 작은 커피 얼룩이 있구나."
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "غريب! لا أحد يشرب القهوة قرب الكتب القديمة.",
+       "pron": "Gharīb! Lā aḥad yashrab al-qahwa qurb al-kutub al-qadīma.",
+       "korean": "이상하네요! 오래된 책 근처에서는 아무도 커피를 마시지 않는데."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "أظن أن اللص لم يكن غريباً عن هذا المكان.",
+       "pron": "Aẓunnu anna al-liṣṣ lam yakun gharīban ʿan hādhā al-makān.",
+       "korean": "범인은 이곳을 잘 아는 사람이었던 것 같아요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "ربما. يجب أن نعرف من أين جاءت هذه القهوة.",
+       "pron": "Rubbamā. Yajibu an naʿrif min ayna jā'at hādhihi al-qahwa.",
+       "korean": "그럴지도. 이 커피가 어디서 왔는지 알아내야겠다."
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "أرجوكم، ساعدوني. المزاد بعد ثلاثة أيام فقط.",
+       "pron": "Arjūkum, sāʿidūnī. Al-mazād baʿd thalāthat ayyām faqaṭ.",
+       "korean": "부탁이에요, 도와주세요. 경매가 겨우 사흘 남았어요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد اختفت مخطوطتها",
+       "pron": "Laqad ikhtafat makhṭūṭatuhā",
+       "korean": "그녀의 필사본이 사라져 버렸다",
+       "note": "لقد + 완료형은 '이미 ~했다, 정말 ~해 버렸다'라는 강조. اختفى(사라지다)의 3인칭 여성 완료형 اختفت."
+      },
+      {
+       "foreign": "متى رأيتِ المخطوطة آخر مرة؟",
+       "pron": "Matā ra'ayti al-makhṭūṭa ākhir marra?",
+       "korean": "필사본을 마지막으로 본 게 언제예요?",
+       "note": "آخر مرة는 '마지막으로'. 여성에게 말할 때 رأيتِ(ra'ayti), 남성에게는 رأيتَ(ra'ayta)."
+      },
+      {
+       "foreign": "أعمل هنا منذ ثلاث سنوات",
+       "pron": "Aʿmal hunā mundhu thalāth sanawāt",
+       "korean": "여기서 일한 지 3년 됐어요",
+       "note": "منذ + 기간은 '~전부터, ~한 지'. 현재형 동사와 함께 써서 지금까지 계속되는 일을 나타낸다."
+      },
+      {
+       "foreign": "أظن أن اللص لم يكن غريباً عن هذا المكان",
+       "pron": "Aẓunnu anna al-liṣṣ lam yakun gharīban ʿan hādhā al-makān",
+       "korean": "범인은 이곳을 잘 아는 사람이었던 것 같다",
+       "note": "أظن أن + 명사절은 '~라고 생각한다'. لم + 단축형(يكن)은 과거의 부정. غريب عن은 '~에 낯선'."
+      },
+      {
+       "foreign": "يجب أن نعرف من أين جاءت هذه القهوة",
+       "pron": "Yajibu an naʿrif min ayna jā'at hādhihi al-qahwa",
+       "korean": "이 커피가 어디서 왔는지 알아내야 한다",
+       "note": "يجب أن + 접속법은 '~해야 한다'. من أين는 '어디에서'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "사라진 필사본은 어떤 내용인가요?",
+       "options": [
+        "이집트 역사",
+        "천문학",
+        "아랍 시",
+        "의학"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "카림은 목요일 몇 시에 서점에서 나갔나요?",
+       "options": [
+        "5시",
+        "6시",
+        "9시",
+        "7시"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "나빌이 진열장 선반에서 발견한 것은?",
+       "options": [
+        "커피 얼룩",
+        "발자국",
+        "찢어진 종이",
+        "머리카락"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "☕",
+     "title": "الحلقة الثانية: نادل المقهى",
+     "titlePron": "Al-ḥalqa ath-thāniya: nādil al-maqhā",
+     "korean": "제2화 카페 웨이터",
+     "summary": "나빌과 림은 서점 맞은편 카페의 웨이터 사미를 찾아간다. 사미는 목요일 밤 10시에 서점에 불이 켜져 있었다고 말하고, 나빌은 탁자 밑에서 트램 승차권을 줍는다.",
+     "lines": [
+      {
+       "direction": "서점 맞은편, 바다가 보이는 작은 카페. 나빌과 림이 창가 자리에 앉는다."
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "أهلاً وسهلاً! ماذا تشربان اليوم؟",
+       "pron": "Ahlan wa sahlan! Mādhā tashrabān al-yawm?",
+       "korean": "어서 오세요! 오늘은 뭘 드시겠어요?"
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "قهوة بدون سكر، من فضلك. ونريد أن نسألك سؤالاً صغيراً.",
+       "pron": "Qahwa bidūn sukkar, min faḍlik. Wa nurīdu an nas'alak su'ālan ṣaghīran.",
+       "korean": "설탕 없는 커피로 주세요. 그리고 간단히 여쭤볼 게 있어요."
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "تفضل. يمكنني أن أجيب إذا كنت أعرف.",
+       "pron": "Tafaḍḍal. Yumkinunī an ujīb idhā kuntu aʿrif.",
+       "korean": "말씀하세요. 제가 아는 거라면 대답해 드릴 수 있어요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "هل يشتري أحد من المكتبة القهوة منك عادةً؟",
+       "pron": "Hal yashtarī aḥad min al-maktaba al-qahwa minka ʿādatan?",
+       "korean": "서점 사람 중에 평소 여기서 커피를 사 가는 사람이 있나요?"
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "نعم، كريم يشرب قهوته هنا كل صباح.",
+       "pron": "Naʿam, Karīm yashrab qahwatah hunā kull ṣabāḥ.",
+       "korean": "네, 카림이 매일 아침 여기서 커피를 마셔요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "وماذا عن مساء الخميس؟ هل رأيت شيئاً غريباً؟",
+       "pron": "Wa mādhā ʿan masā' al-khamīs? Hal ra'ayta shay'an gharīban?",
+       "korean": "그럼 목요일 저녁은요? 뭔가 이상한 걸 보셨나요?"
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "في الساعة العاشرة رأيت ضوءاً في المكتبة، لكن الباب كان مغلقاً.",
+       "pron": "Fī as-sāʿa al-ʿāshira ra'aytu ḍaw'an fī al-maktaba, lākin al-bāb kāna mughlaqan.",
+       "korean": "10시쯤 서점 안에 불빛이 보였어요. 그런데 문은 닫혀 있었어요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "الساعة العاشرة؟ لكن كريم خرج في السابعة!",
+       "pron": "As-sāʿa al-ʿāshira? Lākin Karīm kharaja fī as-sābiʿa!",
+       "korean": "10시요? 하지만 카림은 7시에 나갔는데!"
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "وقبل ذلك بقليل، اشترى شخص قهوة سادة وذهب نحو المكتبة.",
+       "pron": "Wa qabl dhālik biqalīl, ishtarā shakhṣ qahwa sāda wa dhahaba naḥwa al-maktaba.",
+       "korean": "그리고 그 조금 전에 누군가 블랙커피를 사서 서점 쪽으로 갔어요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "هل تتذكر وجه هذا الشخص؟",
+       "pron": "Hal tatadhakkar wajh hādhā ash-shakhṣ?",
+       "korean": "그 사람 얼굴이 기억나세요?"
+      },
+      {
+       "speaker": "dt_sami",
+       "foreign": "للأسف لا. كانت السماء تمطر، ولم أرَ إلا مظلة سوداء.",
+       "pron": "Lil-asaf lā. Kānat as-samā' tumṭir, wa lam ara illā miẓalla sawdā'.",
+       "korean": "아쉽지만 아니요. 비가 와서 검은 우산밖에 못 봤어요."
+      },
+      {
+       "direction": "사미가 주방으로 돌아가자, 나빌이 문가 탁자 밑에서 구겨진 종이 한 장을 줍는다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "تذكرة ترام! ما زال تاريخ يوم الخميس واضحاً عليها.",
+       "pron": "Tadhkarat trām! Mā zāla tārīkh yawm al-khamīs wāḍiḥan ʿalayhā.",
+       "korean": "트램 승차권이구나! 목요일 날짜가 아직 또렷하게 남아 있어."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "إذا عرفنا من أين ركب صاحبها، سنقترب من الحل.",
+       "pron": "Idhā ʿarafnā min ayna rakiba ṣāḥibuhā, sanaqtarib min al-ḥall.",
+       "korean": "이 표 주인이 어디서 탔는지 알아내면, 해답에 가까워질 거예요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "قهوة بدون سكر، من فضلك",
+       "pron": "Qahwa bidūn sukkar, min faḍlik",
+       "korean": "설탕 없는 커피로 주세요",
+       "note": "بدون은 '~없이'. 주문할 때 من فضلك(부탁합니다)을 붙이면 공손해진다."
+      },
+      {
+       "foreign": "يمكنني أن أجيب إذا كنت أعرف",
+       "pron": "Yumkinunī an ujīb idhā kuntu aʿrif",
+       "korean": "제가 아는 거라면 대답할 수 있어요",
+       "note": "يمكنني أن + 접속법은 '~할 수 있다'. إذا 뒤에는 흔히 완료형(كنت)을 써서 '만약 ~라면'을 나타낸다."
+      },
+      {
+       "foreign": "هل تتذكر وجه هذا الشخص؟",
+       "pron": "Hal tatadhakkar wajh hādhā ash-shakhṣ?",
+       "korean": "그 사람 얼굴이 기억나세요?",
+       "note": "هل로 시작하면 예/아니요 의문문. تذكّر는 '기억하다'."
+      },
+      {
+       "foreign": "ما زال تاريخ يوم الخميس واضحاً عليها",
+       "pron": "Mā zāla tārīkh yawm al-khamīs wāḍiḥan ʿalayhā",
+       "korean": "목요일 날짜가 아직 또렷하다",
+       "note": "ما زال은 '아직도 ~하다'. 뒤에 오는 술어는 목적격(واضحاً)이 된다."
+      },
+      {
+       "foreign": "إذا عرفنا من أين ركب صاحبها، سنقترب من الحل",
+       "pron": "Idhā ʿarafnā min ayna rakiba ṣāḥibuhā, sanaqtarib min al-ḥall",
+       "korean": "표 주인이 어디서 탔는지 알면 해답에 가까워질 것이다",
+       "note": "إذا + 완료형, سَ + 미완료형은 '만약 ~하면 ~할 것이다'의 기본 조건문."
+      }
+     ],
+     "questions": [
+      {
+       "q": "사미가 목요일 밤 서점에서 불빛을 본 시각은?",
+       "options": [
+        "7시",
+        "9시 반",
+        "10시",
+        "자정"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "사미는 왜 그 사람의 얼굴을 보지 못했나요?",
+       "options": [
+        "너무 바빠서",
+        "비가 와서 우산에 가려서",
+        "불이 꺼져 있어서",
+        "안경을 안 써서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "나빌이 카페 탁자 밑에서 주운 것은?",
+       "options": [
+        "서점 열쇠",
+        "커피 영수증",
+        "필사본 한 장",
+        "트램 승차권"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "🎩",
+     "title": "الحلقة الثالثة: جامع الكتب",
+     "titlePron": "Al-ḥalqa ath-thālitha: jāmiʿ al-kutub",
+     "korean": "제3화 고서 수집가",
+     "summary": "필사본을 사려고 했던 수집가 아델을 만난 두 사람. 아델에게는 확실한 알리바이가 있었고, 그는 후다 여사가 필사본을 팔지 말지 망설이고 있었다는 뜻밖의 이야기를 들려준다.",
+     "lines": [
+      {
+       "direction": "바닷가 호텔의 조용한 라운지. 고서 수집가 아델이 나빌과 림을 맞이한다."
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "مرحباً بكما. سمعت أن المخطوطة اختفت. هذا خبر حزين.",
+       "pron": "Marhaban bikumā. Samiʿtu anna al-makhṭūṭa ikhtafat. Hādhā khabar ḥazīn.",
+       "korean": "두 분 어서 오세요. 필사본이 사라졌다고 들었습니다. 슬픈 소식이군요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "يقولون إنك عرضت مبلغاً كبيراً لكي تشتريها قبل المزاد.",
+       "pron": "Yaqūlūn innaka ʿaraḍta mablaghan kabīran likay tashtariyahā qabl al-mazād.",
+       "korean": "경매 전에 그걸 사려고 큰돈을 제시하셨다고 하던데요."
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "صحيح، لكن السيدة هدى رفضت على الرغم من أن المبلغ كان كبيراً.",
+       "pron": "Ṣaḥīḥ, lākin as-sayyida Hudā rafaḍat ʿalā ar-raghm min anna al-mablagh kāna kabīran.",
+       "korean": "맞습니다. 하지만 금액이 컸는데도 후다 여사는 거절했죠."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "وأين كنت مساء الخميس يا سيد عادل؟",
+       "pron": "Wa ayna kunta masā' al-khamīs yā sayyid ʿĀdil?",
+       "korean": "그럼 목요일 저녁에는 어디 계셨습니까, 아델 씨?"
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "كنت في حفل عشاء مع عشرين شخصاً حتى منتصف الليل.",
+       "pron": "Kuntu fī ḥafl ʿashā' maʿa ʿishrīna shakhṣan ḥattā muntaṣaf al-layl.",
+       "korean": "자정까지 스무 명과 함께 저녁 만찬에 있었습니다."
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "ولماذا أسرق شيئاً أستطيع أن أشتريه في المزاد؟",
+       "pron": "Wa limādhā asriq shay'an astaṭīʿu an ashtariyah fī al-mazād?",
+       "korean": "게다가 경매에서 살 수 있는 물건을 왜 훔치겠습니까?"
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "ربما لأن سعرها يرتفع كلما اقترب المزاد.",
+       "pron": "Rubbamā li'anna siʿrahā yartafiʿ kullamā iqtaraba al-mazād.",
+       "korean": "경매가 다가올수록 가격이 올라가니까 그랬을지도요."
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "ذكية يا آنسة! لكن جامع الكتب الحقيقي لا يسرق الكتب.",
+       "pron": "Dhakiyya yā ānisa! Lākin jāmiʿ al-kutub al-ḥaqīqī lā yasriq al-kutub.",
+       "korean": "영리하시군요, 아가씨! 하지만 진짜 수집가는 책을 훔치지 않습니다."
+      },
+      {
+       "direction": "아델이 잠시 망설이다가 목소리를 낮춘다."
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "سأقول لكما شيئاً. اتصلت بي السيدة هدى يوم الأربعاء.",
+       "pron": "Sa'aqūlu lakumā shay'an. Ittaṣalat bī as-sayyida Hudā yawm al-arbiʿā'.",
+       "korean": "한 가지 말씀드리죠. 수요일에 후다 여사가 제게 전화를 했습니다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "وماذا قالت لك في ذلك الاتصال؟",
+       "pron": "Wa mādhā qālat lak fī dhālik al-ittiṣāl?",
+       "korean": "그 통화에서 뭐라고 하던가요?"
+      },
+      {
+       "speaker": "dt_adel",
+       "foreign": "قالت إنها غير متأكدة من بيع المخطوطة، وكانت تبكي قليلاً.",
+       "pron": "Qālat innahā ghayr muta'akkida min bayʿ al-makhṭūṭa, wa kānat tabkī qalīlan.",
+       "korean": "필사본을 팔아야 할지 확신이 없다고 했어요. 조금 울고 있더군요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "هذا غريب! أمامنا كانت تبدو مستعجلة على المزاد.",
+       "pron": "Hādhā gharīb! Amāmanā kānat tabdū mustaʿjila ʿalā al-mazād.",
+       "korean": "이상하네요! 우리 앞에서는 경매를 서두르는 것처럼 보였는데."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "آمل أن تخبرنا الحقيقة كلها عندما نعود إليها.",
+       "pron": "Āmulu an tukhbiranā al-ḥaqīqa kullahā ʿindamā naʿūd ilayhā.",
+       "korean": "다시 찾아가면 그분이 사실을 전부 말해 주길 바란다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لكي تشتريها قبل المزاد",
+       "pron": "Likay tashtariyahā qabl al-mazād",
+       "korean": "경매 전에 그것을 사기 위해",
+       "note": "لكي + 접속법은 '~하기 위해'. 목적을 나타내며 لِ만 써도 된다."
+      },
+      {
+       "foreign": "على الرغم من أن المبلغ كان كبيراً",
+       "pron": "ʿAlā ar-raghm min anna al-mablagh kāna kabīran",
+       "korean": "금액이 컸는데도",
+       "note": "على الرغم من أن + 문장은 '비록 ~지만, ~인데도'. 명사를 바로 붙여 على الرغم من المطر(비에도 불구하고)처럼도 쓴다."
+      },
+      {
+       "foreign": "أستطيع أن أشتريه في المزاد",
+       "pron": "Astaṭīʿu an ashtariyah fī al-mazād",
+       "korean": "경매에서 그것을 살 수 있다",
+       "note": "أستطيع أن + 접속법은 '~할 수 있다'. يمكنني أن과 같은 뜻."
+      },
+      {
+       "foreign": "يرتفع كلما اقترب المزاد",
+       "pron": "Yartafiʿ kullamā iqtaraba al-mazād",
+       "korean": "경매가 다가올수록 오른다",
+       "note": "كلما + 완료형은 '~할수록, ~할 때마다'. 뒤 동사는 완료형이지만 뜻은 일반적인 반복을 나타낸다."
+      },
+      {
+       "foreign": "آمل أن تخبرنا الحقيقة كلها",
+       "pron": "Āmulu an tukhbiranā al-ḥaqīqa kullahā",
+       "korean": "그녀가 우리에게 사실을 전부 말해 주길 바란다",
+       "note": "آمل أن + 접속법은 '~하기를 바란다'. أتمنى أن도 같은 뜻으로 쓴다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "목요일 저녁 아델은 어디에 있었나요?",
+       "options": [
+        "저녁 만찬에",
+        "서점 앞 카페에",
+        "트램 안에",
+        "집에 혼자"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "아델이 필사본을 훔치지 않았다고 말하는 이유는?",
+       "options": [
+        "필사본이 가짜라서",
+        "경매에서 살 수 있으니까",
+        "이미 비슷한 책이 있어서",
+        "돈이 없어서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "수요일에 후다 여사는 아델에게 어떤 이야기를 했나요?",
+       "options": [
+        "가격을 올려 달라고",
+        "경매를 연기한다고",
+        "필사본을 팔지 확신이 없다고",
+        "필사본을 도둑맞았다고"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🔑",
+     "title": "الحلقة الرابعة: المفتاح الضائع",
+     "titlePron": "Al-ḥalqa ar-rābiʿa: al-miftāḥ aḍ-ḍā'iʿ",
+     "korean": "제4화 사라진 열쇠",
+     "summary": "카림의 진열장 열쇠가 수요일부터 보이지 않는다. 트램 승차권이 후다 여사의 집 근처 정류장에서 산 것임이 밝혀지고, 림은 필사본이 도둑맞은 것이 아니라 숨겨진 것이라고 추리한다.",
+     "lines": [
+      {
+       "direction": "다시 찾은 서점. 카림이 가방을 뒤지며 당황한 얼굴을 하고 있다."
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "لقد بحثت في كل مكان! مفتاحي ليس في حقيبتي.",
+       "pron": "Laqad baḥathtu fī kull makān! Miftāḥī laysa fī ḥaqībatī.",
+       "korean": "온 데를 다 찾아봤어요! 제 열쇠가 가방에 없어요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "منذ متى لم تره يا كريم؟ فكر جيداً.",
+       "pron": "Mundhu matā lam tarahu yā Karīm? Fakkir jayyidan.",
+       "korean": "카림, 언제부터 못 봤니? 잘 생각해 보렴."
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "منذ يوم الأربعاء. تركت الحقيبة في المخزن ساعة واحدة.",
+       "pron": "Mundhu yawm al-arbiʿā'. Taraktu al-ḥaqība fī al-makhzan sāʿa wāḥida.",
+       "korean": "수요일부터요. 창고에 가방을 한 시간 동안 놔뒀었어요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "ومن دخل المخزن في تلك الساعة؟",
+       "pron": "Wa man dakhala al-makhzan fī tilka as-sāʿa?",
+       "korean": "그 시간에 창고에 누가 들어갔죠?"
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "لا أحد... إلا السيدة هدى. كانت ترتب الصناديق القديمة.",
+       "pron": "Lā aḥad... illā as-sayyida Hudā. Kānat turattib aṣ-ṣanādīq al-qadīma.",
+       "korean": "아무도요… 후다 여사님 말고는요. 오래된 상자들을 정리하고 계셨어요."
+      },
+      {
+       "direction": "림이 휴대전화 지도에서 트램 승차권에 찍힌 정류장 이름을 찾아보다가 깜짝 놀란다."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "خالي، تذكرة الترام من محطة قريبة من بيت السيدة هدى!",
+       "pron": "Khālī, tadhkarat at-trām min maḥaṭṭa qarība min bayt as-sayyida Hudā!",
+       "korean": "외삼촌, 트램 승차권이 후다 여사님 댁 근처 정류장에서 산 거예요!"
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "وما الوقت المكتوب على التذكرة؟",
+       "pron": "Wa mā al-waqt al-maktūb ʿalā at-tadhkara?",
+       "korean": "표에 적힌 시간은 몇 시냐?"
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "التاسعة والنصف مساءً، قبل الضوء الذي رآه سامي بنصف ساعة.",
+       "pron": "At-tāsiʿa wan-niṣf masā'an, qabl aḍ-ḍaw' alladhī ra'āhu Sāmī biniṣf sāʿa.",
+       "korean": "밤 9시 반이요. 사미 씨가 불빛을 보기 30분 전이에요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "والسيدة هدى لا تشرب القهوة إلا سادة، أليس كذلك؟",
+       "pron": "Was-sayyida Hudā lā tashrab al-qahwa illā sāda, alaysa kadhālik?",
+       "korean": "그리고 후다 여사는 커피를 블랙으로만 마시지, 그렇지 않니?"
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "نعم... أعمل معها منذ ثلاث سنوات، ولم أرها تضع السكر أبداً.",
+       "pron": "Naʿam... Aʿmal maʿahā mundhu thalāth sanawāt, wa lam arahā taḍaʿ as-sukkar abadan.",
+       "korean": "네… 3년 동안 함께 일했는데, 설탕 넣으시는 걸 한 번도 못 봤어요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "أعتقد أن السيدة هدى لم تسرق شيئاً، بل أخفت المخطوطة.",
+       "pron": "Aʿtaqidu anna as-sayyida Hudā lam tasriq shay'an, bal akhfat al-makhṭūṭa.",
+       "korean": "제 생각엔 후다 여사님은 뭘 훔친 게 아니라, 필사본을 숨기신 것 같아요."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "ربما. يجب أن نسمع قصتها قبل أن نحكم عليها.",
+       "pron": "Rubbamā. Yajibu an nasmaʿ qiṣṣatahā qabl an naḥkum ʿalayhā.",
+       "korean": "그럴지도. 판단하기 전에 그분 이야기를 먼저 들어야 해."
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "أرجوكما، كونا لطيفين معها. إنها مثل أمي.",
+       "pron": "Arjūkumā, kūnā laṭīfayn maʿahā. Innahā mithl ummī.",
+       "korean": "부탁이에요, 그분께 너그럽게 대해 주세요. 제 어머니 같은 분이에요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد بحثت في كل مكان!",
+       "pron": "Laqad baḥathtu fī kull makān!",
+       "korean": "온 데를 다 찾아봤어요!",
+       "note": "لقد + 완료형으로 '정말 이미 다 했다'는 강조. بحث في는 '~을 뒤지다, 찾아보다'."
+      },
+      {
+       "foreign": "منذ متى لم تره",
+       "pron": "Mundhu matā lam tarahu",
+       "korean": "언제부터 그것을 못 봤니",
+       "note": "منذ متى는 '언제부터'. منذ 뒤에 기간이나 시점(منذ يوم الأربعاء)을 쓴다."
+      },
+      {
+       "foreign": "ومن دخل المخزن في تلك الساعة؟",
+       "pron": "Wa man dakhala al-makhzan fī tilka as-sāʿa?",
+       "korean": "그 시간에 창고에 누가 들어갔죠?",
+       "note": "من은 '누가'. تلك는 여성 명사를 가리키는 '그/저'(남성은 ذلك)."
+      },
+      {
+       "foreign": "أعتقد أن السيدة هدى لم تسرق شيئاً",
+       "pron": "Aʿtaqidu anna as-sayyida Hudā lam tasriq shay'an",
+       "korean": "후다 여사님은 아무것도 훔치지 않았다고 생각한다",
+       "note": "أعتقد أن + 명사절은 '~라고 믿는다/생각한다'. أظن أن보다 조금 더 확신이 있는 말투."
+      },
+      {
+       "foreign": "يجب أن نسمع قصتها قبل أن نحكم عليها",
+       "pron": "Yajibu an nasmaʿ qiṣṣatahā qabl an naḥkum ʿalayhā",
+       "korean": "판단하기 전에 그녀의 이야기를 들어야 한다",
+       "note": "يجب أن + 접속법은 '~해야 한다'. قبل أن + 접속법은 '~하기 전에'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "카림이 열쇠를 마지막으로 본 것은 언제부터인가요?",
+       "options": [
+        "월요일",
+        "목요일",
+        "수요일",
+        "금요일"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "트램 승차권은 어디에서 산 것인가요?",
+       "options": [
+        "카림의 집 근처",
+        "아델의 호텔 앞",
+        "코르니쉬 카페 앞",
+        "후다 여사의 집 근처"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "림은 사건을 어떻게 추리했나요?",
+       "options": [
+        "후다 여사가 필사본을 숨겼다",
+        "카림이 필사본을 팔았다",
+        "아델이 필사본을 훔쳤다",
+        "사미가 열쇠를 가져갔다"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🌅",
+     "title": "الحلقة الخامسة: سر المخطوطة",
+     "titlePron": "Al-ḥalqa al-khāmisa: sirr al-makhṭūṭa",
+     "korean": "제5화 필사본의 비밀",
+     "summary": "단서 앞에서 후다 여사는 세상을 떠난 남편이 아끼던 필사본을 차마 팔 수 없어 직접 숨겼다고 털어놓는다. 필사본은 무사했고, 후다 여사는 그것을 시립 도서관에 기증하기로 한다.",
+     "lines": [
+      {
+       "direction": "해 질 녘의 서점. 나빌, 림, 카림이 후다 여사 앞에 앉아 있다. 창밖으로 코르니쉬의 바다가 붉게 물든다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "سيدة هدى، وجدنا بقعة القهوة وتذكرة الترام، ومفتاح كريم اختفى.",
+       "pron": "Sayyida Hudā, wajadnā buqʿat al-qahwa wa tadhkarat at-trām, wa miftāḥ Karīm ikhtafā.",
+       "korean": "후다 여사님, 커피 얼룩과 트램 승차권을 찾았습니다. 그리고 카림의 열쇠도 사라졌지요."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "نحن لا نريد أن نتهمك. نريد أن نفهم فقط.",
+       "pron": "Naḥnu lā nurīdu an nattahimak. Nurīdu an nafham faqaṭ.",
+       "korean": "저희는 여사님을 탓하려는 게 아니에요. 그저 이해하고 싶을 뿐이에요."
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "أنتم على حق. أنا أخذت المخطوطة ليلة الخميس.",
+       "pron": "Antum ʿalā ḥaqq. Anā akhadhtu al-makhṭūṭa laylat al-khamīs.",
+       "korean": "여러분 말이 맞아요. 목요일 밤에 필사본을 가져간 건 저예요."
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "لكن لماذا يا سيدتي؟ إنها مخطوطتك!",
+       "pron": "Lākin limādhā yā sayyidatī? Innahā makhṭūṭatuk!",
+       "korean": "하지만 왜요, 여사님? 여사님 필사본이잖아요!"
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "كان زوجي رحمه الله يحبها كثيراً. لم أستطع أن أبيعها.",
+       "pron": "Kāna zawjī raḥimahu Allāh yuḥibbuhā kathīran. Lam astaṭiʿ an abīʿahā.",
+       "korean": "돌아가신 남편이 그걸 정말 아꼈어요. 도저히 팔 수가 없었어요."
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "وعدت الجميع بالمزاد، فخجلت أن أقول إنني غيرت رأيي.",
+       "pron": "Waʿadtu al-jamīʿ bil-mazād, fakhajiltu an aqūl innanī ghayyartu ra'yī.",
+       "korean": "모두에게 경매를 약속해 놓고서, 마음이 바뀌었다고 말하기가 부끄러웠어요."
+      },
+      {
+       "direction": "후다 여사가 창고의 낡은 신문 더미 속에 감춰 둔 나무 상자를 가져와 조심스럽게 연다."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "ما زالت المخطوطة سليمة! الحمد لله.",
+       "pron": "Mā zālat al-makhṭūṭa salīma! Al-ḥamdu lillāh.",
+       "korean": "필사본이 아직 멀쩡해요! 다행이다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "كنت أمين مكتبة أربعين سنة، وهذه من أجمل المخطوطات التي رأيتها.",
+       "pron": "Kuntu amīn maktaba arbaʿīna sana, wa hādhihi min ajmal al-makhṭūṭāt allatī ra'aytuhā.",
+       "korean": "나는 40년 동안 사서로 일했는데, 이건 내가 본 가장 아름다운 필사본 중 하나입니다."
+      },
+      {
+       "speaker": "dt_nabil",
+       "foreign": "لماذا لا تعطينها للمكتبة العامة لكي يراها الناس؟",
+       "pron": "Limādhā lā tuʿṭīnahā lil-maktaba al-ʿāmma likay yarāhā an-nās?",
+       "korean": "사람들이 볼 수 있도록 시립 도서관에 기증하시는 건 어떻습니까?"
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "فكرة رائعة! هكذا ستبقى باسم زوجي إلى الأبد.",
+       "pron": "Fikra rā'iʿa! Hākadhā satabqā bism zawjī ilā al-abad.",
+       "korean": "좋은 생각이에요! 그러면 남편의 이름으로 영원히 남겠네요."
+      },
+      {
+       "speaker": "dt_karim",
+       "foreign": "ومفتاحي؟ هل هو معك أيضاً يا سيدتي؟",
+       "pron": "Wa miftāḥī? Hal huwa maʿak ayḍan yā sayyidatī?",
+       "korean": "그럼 제 열쇠는요? 그것도 여사님이 갖고 계세요?"
+      },
+      {
+       "speaker": "dt_hoda",
+       "foreign": "نعم، تفضل يا كريم. سامحني على كل هذا القلق.",
+       "pron": "Naʿam, tafaḍḍal yā Karīm. Sāmiḥnī ʿalā kull hādhā al-qalaq.",
+       "korean": "그래, 여기 있단다, 카림. 걱정 끼쳐서 미안하구나."
+      },
+      {
+       "speaker": "dt_reem",
+       "foreign": "سأكتب قصة جميلة عن هذا في الجريدة. آمل أن يقرأها كل أهل الإسكندرية!",
+       "pron": "Sa'aktubu qiṣṣa jamīla ʿan hādhā fī al-jarīda. Āmulu an yaqra'ahā kull ahl al-Iskandariyya!",
+       "korean": "이 일을 신문에 멋진 기사로 쓸게요. 알렉산드리아 사람 모두가 읽으면 좋겠어요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "نحن لا نريد أن نتهمك",
+       "pron": "Naḥnu lā nurīdu an nattahimak",
+       "korean": "우리는 당신을 탓하려는 게 아니에요",
+       "note": "أريد أن + 접속법(~하고 싶다)의 부정은 لا أريد أن. 주어가 '우리'이면 نريد."
+      },
+      {
+       "foreign": "أنتم على حق",
+       "pron": "Antum ʿalā ḥaqq",
+       "korean": "여러분 말이 맞아요",
+       "note": "على حق는 '옳다, 맞다'. 한 사람에게는 أنت على حق."
+      },
+      {
+       "foreign": "ما زالت المخطوطة سليمة!",
+       "pron": "Mā zālat al-makhṭūṭa salīma!",
+       "korean": "필사본이 아직 멀쩡해요!",
+       "note": "ما زال은 주어에 따라 변한다: 여성 주어면 ما زالت. '아직도 ~하다'."
+      },
+      {
+       "foreign": "لكي يراها الناس",
+       "pron": "Likay yarāhā an-nās",
+       "korean": "사람들이 그것을 볼 수 있도록",
+       "note": "لكي + 접속법은 '~하기 위해, ~하도록'. 주어가 달라도 쓸 수 있다."
+      },
+      {
+       "foreign": "آمل أن يقرأها كل أهل الإسكندرية!",
+       "pron": "Āmulu an yaqra'ahā kull ahl al-Iskandariyya!",
+       "korean": "알렉산드리아 사람 모두가 읽기를 바라요!",
+       "note": "آمل أن + 접속법은 '~하기를 바란다'. أهل + 지명은 '~ 사람들, 주민'."
+      }
+     ],
+     "questions": [
+      {
+       "q": "후다 여사가 필사본을 숨긴 이유는?",
+       "options": [
+        "더 비싸게 팔려고",
+        "돌아가신 남편이 아끼던 것이라 팔 수 없어서",
+        "아델에게 주려고",
+        "도둑이 들까 봐"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "필사본은 어디에 있었나요?",
+       "options": [
+        "카페 주방",
+        "트램 정류장",
+        "아델의 호텔",
+        "창고의 신문 더미 속 나무 상자"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "필사본은 결국 어떻게 되나요?",
+       "options": [
+        "시립 도서관에 기증된다",
+        "예정대로 경매에 나온다",
+        "아델이 산다",
+        "카림이 물려받는다"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sahra",
+   "title": "قافلة النجوم",
+   "pron": "Qāfilat an-nujūm",
+   "korean": "별의 카라반",
+   "genre": "사막 활극",
+   "icon": "🐪",
+   "description": "먼 옛날 사막의 카라반에 들어간 젊은 호위병 살림이 상인의 딸 누르, 무뚝뚝한 검객 자비르, 수다쟁이 요리사 마르주크와 함께 전설의 '달의 오아시스'를 찾아 떠난다. 모래 폭풍, 도둑맞은 별 지도, 수수께끼 복면객과의 결투를 거쳐 사막에 평화를 가져오는 모험 활극.",
+   "characters": [
+    {
+     "id": "sa_salim",
+     "name": "سالم",
+     "pron": "Sālim",
+     "korean": "살림",
+     "desc": "카라반에 갓 들어온 젊은 호위병",
+     "icon": "🗡️",
+     "voice": {
+      "voice": "ar-SA-HamedNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "sa_nour",
+     "name": "نور",
+     "pron": "Nūr",
+     "korean": "누르",
+     "desc": "대상 주인의 영리한 딸, 별을 읽을 줄 안다",
+     "icon": "⭐",
+     "voice": {
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "-10%",
+      "pitch": "+0Hz"
+     }
+    },
+    {
+     "id": "sa_jabir",
+     "name": "جابر",
+     "pron": "Jābir",
+     "korean": "자비르",
+     "desc": "무뚝뚝하지만 정 많은 노련한 검객, 호위대장",
+     "icon": "⚔️",
+     "voice": {
+      "voice": "ar-SY-LaithNeural",
+      "rate": "-15%",
+      "pitch": "-8Hz"
+     }
+    },
+    {
+     "id": "sa_marzouq",
+     "name": "مرزوق",
+     "pron": "Marzūq",
+     "korean": "마르주크",
+     "desc": "수다스럽고 겁 많은 카라반의 요리사",
+     "icon": "🍲",
+     "voice": {
+      "voice": "ar-EG-ShakirNeural",
+      "rate": "+5%",
+      "pitch": "+3Hz"
+     }
+    },
+    {
+     "id": "sa_mulatham",
+     "name": "الملثم",
+     "pron": "Al-mulaththam",
+     "korean": "복면객",
+     "desc": "별 지도를 훔쳐 간 정체불명의 복면 기사",
+     "icon": "🎭",
+     "voice": {
+      "voice": "ar-JO-TaimNeural",
+      "rate": "-5%",
+      "pitch": "-3Hz"
+     }
+    },
+    {
+     "id": "sa_mansour",
+     "name": "منصور",
+     "pron": "Manṣūr",
+     "korean": "만수르",
+     "desc": "카라반의 주인이자 누르의 아버지, 신중한 상인",
+     "icon": "🐪",
+     "voice": {
+      "voice": "ar-KW-FahedNeural",
+      "rate": "-15%",
+      "pitch": "-6Hz"
+     }
+    }
+   ],
+   "episodes": [
+    {
+     "id": 1,
+     "icon": "🐫",
+     "title": "الحلقة الأولى: القافلة تنطلق",
+     "titlePron": "Al-ḥalqa al-ūlā: Al-qāfila tanṭaliq",
+     "korean": "제1화 카라반, 길을 떠나다",
+     "summary": "먼 옛날 사막 도시, 젊은 호위병 살림이 상인 만수르의 카라반에 들어간다. 무뚝뚝한 호위대장 자비르, 수다쟁이 요리사 마르주크, 그리고 '달의 오아시스'로 가는 별 지도를 지닌 누르를 만난다.",
+     "lines": [
+      {
+       "direction": "먼 옛날, 사막 도시의 성문 앞. 짐을 실은 낙타 수십 마리가 출발을 기다리고 있다. 칼을 찬 젊은 살림이 달려온다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "السلام عليكم! أنا سالم، الحارس الجديد. أريد أن أعمل في قافلتكم.",
+       "pron": "As-salāmu ʿalaykum! Anā Sālim, al-ḥāris al-jadīd. Urīdu an aʿmala fī qāfilatikum.",
+       "korean": "안녕하십니까! 저는 새 호위병 살림입니다. 이 카라반에서 일하고 싶습니다."
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "وعليكم السلام يا بني. القافلة طويلة والطريق خطير، فهل أنت مستعد؟",
+       "pron": "Wa ʿalaykum as-salām yā bunayya. Al-qāfila ṭawīla wa aṭ-ṭarīq khaṭīr, fa-hal anta mustaʿidd?",
+       "korean": "그래, 젊은이. 카라반은 길고 길은 위험하네. 준비는 되었는가?"
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "نعم يا سيدي. أتدرب على السيف منذ خمس سنوات.",
+       "pron": "Naʿam yā sayyidī. Atadarrabu ʿalā as-sayf mundhu khams sanawāt.",
+       "korean": "네, 어르신. 5년 전부터 검술을 수련해 왔습니다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "خمس سنوات فقط؟ أنا أحمل السيف منذ ثلاثين سنة يا صغير.",
+       "pron": "Khams sanawāt faqaṭ? Anā aḥmilu as-sayf mundhu thalāthīn sana yā ṣaghīr.",
+       "korean": "고작 5년? 나는 30년째 칼을 차고 다녔다, 꼬마야."
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "هذا جابر، قائد الحراس. يجب أن تطيع أوامره في الطريق.",
+       "pron": "Hādhā Jābir, qā'id al-ḥurrās. Yajibu an tuṭīʿa awāmirahu fī aṭ-ṭarīq.",
+       "korean": "이쪽은 호위대장 자비르일세. 길에서는 그의 명령을 따라야 하네."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "أبي، لا تخف عليه، يبدو شجاعاً. أنا نور، ابنة التاجر منصور.",
+       "pron": "Abī, lā takhaf ʿalayhi, yabdū shujāʿan. Anā Nūr, ibnat at-tājir Manṣūr.",
+       "korean": "아버지, 너무 걱정 마세요. 용감해 보이는걸요. 저는 누르, 상인 만수르의 딸이에요."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "تشرفت بمعرفتك يا آنسة نور. ماذا تحملين في هذا الصندوق الصغير؟",
+       "pron": "Tasharraftu bimaʿrifatik yā ānisa Nūr. Mādhā taḥmilīn fī hādhā aṣ-ṣundūq aṣ-ṣaghīr?",
+       "korean": "만나서 영광입니다, 누르 아가씨. 그 작은 상자에는 무엇이 들어 있습니까?"
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "هذه خريطة النجوم. رسمتها جدتي، وهي تدل على واحة القمر الضائعة.",
+       "pron": "Hādhihi kharīṭat an-nujūm. Rasamathā jaddatī, wa hiya tadullu ʿalā wāḥat al-qamar aḍ-ḍā'iʿa.",
+       "korean": "이건 별 지도예요. 할머니께서 그리셨는데, 잃어버린 '달의 오아시스'로 가는 길을 알려 줘요."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "واحة ضائعة؟ يا إلهي! أنا طباخ، لا أريد أن أضيع في الصحراء!",
+       "pron": "Wāḥa ḍā'iʿa? Yā ilāhī! Anā ṭabbākh, lā urīdu an aḍīʿa fī aṣ-ṣaḥrā'!",
+       "korean": "잃어버린 오아시스라고요? 맙소사! 난 요리사예요, 사막에서 길을 잃고 싶지 않다고요!"
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "اهدأ يا مرزوق. إذا ضعنا، فلن نأكل طعامك السيئ على الأقل.",
+       "pron": "Ihda' yā Marzūq. Idhā ḍiʿnā, fa-lan na'kula ṭaʿāmaka as-sayyi' ʿalā al-aqall.",
+       "korean": "진정해, 마르주크. 길을 잃으면 적어도 네 맛없는 음식은 안 먹어도 되겠지."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "طعامي سيئ؟ كل الجمال تحب طعامي يا سيد جابر!",
+       "pron": "Ṭaʿāmī sayyi'? Kull al-jimāl tuḥibbu ṭaʿāmī yā sayyid Jābir!",
+       "korean": "제 음식이 맛없다고요? 낙타들은 다 제 음식을 좋아한다고요, 자비르 나리!"
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "كفى! يجب أن نصل إلى البئر الأولى قبل غروب الشمس. هيا بنا!",
+       "pron": "Kafā! Yajibu an naṣila ilā al-bi'r al-ūlā qabla ghurūb ash-shams. Hayyā binā!",
+       "korean": "그만! 해 지기 전에 첫 번째 우물에 도착해야 하네. 자, 출발하세!"
+      },
+      {
+       "direction": "낙타 방울 소리와 함께 카라반이 모래 언덕 너머로 출발한다. 살림은 누르의 작은 상자를 힐끗 바라본다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "سأحرس هذه القافلة بحياتي، وسأحرس خريطتك أيضاً.",
+       "pron": "Sa-aḥrusu hādhihi al-qāfila bi-ḥayātī, wa sa-aḥrusu kharīṭatik ayḍan.",
+       "korean": "목숨을 걸고 이 카라반을 지키겠습니다. 아가씨의 지도도요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "أريد أن أعمل",
+       "pron": "urīdu an aʿmala",
+       "korean": "일하고 싶다",
+       "note": "유형 'أريد أن + 접속법'. أن 뒤의 동사는 접속법이라 끝모음이 -a가 됩니다(أعملُ → أعملَ)."
+      },
+      {
+       "foreign": "منذ خمس سنوات",
+       "pron": "mundhu khams sanawāt",
+       "korean": "5년 전부터",
+       "note": "유형 'منذ + 기간'. 현재형 동사와 함께 쓰면 '~전부터 계속 ~하고 있다'는 뜻이 됩니다."
+      },
+      {
+       "foreign": "يجب أن تطيع أوامره",
+       "pron": "yajibu an tuṭīʿa awāmirahu",
+       "korean": "그의 명령을 따라야 한다",
+       "note": "유형 'يجب أن + 접속법'. 의무를 나타내며, 주어는 뒤 동사의 인칭(تـ = 너)으로 드러납니다."
+      },
+      {
+       "foreign": "تشرفت بمعرفتك",
+       "pron": "tasharraftu bimaʿrifatik",
+       "korean": "만나서 영광입니다",
+       "note": "처음 만난 사람에게 하는 정중한 인사. 짧게 تشرفنا(tasharrafnā)라고도 합니다."
+      },
+      {
+       "foreign": "على الأقل",
+       "pron": "ʿalā al-aqall",
+       "korean": "적어도",
+       "note": "'최소한'이라는 뜻의 관용구. 문장 끝이나 앞에 자유롭게 붙입니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "살림은 몇 년 동안 검술을 수련했나요?",
+       "options": [
+        "3년",
+        "5년",
+        "10년",
+        "30년"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "누르의 작은 상자 안에는 무엇이 들어 있나요?",
+       "options": [
+        "금화",
+        "향신료",
+        "별 지도",
+        "할머니의 편지"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "카라반은 해 지기 전에 어디에 도착해야 하나요?",
+       "options": [
+        "달의 오아시스",
+        "사막 도시",
+        "산속 동굴",
+        "첫 번째 우물"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "icon": "🌪️",
+     "title": "الحلقة الثانية: العاصفة الرملية",
+     "titlePron": "Al-ḥalqa ath-thāniya: Al-ʿāṣifa ar-ramliyya",
+     "korean": "제2화 모래 폭풍",
+     "summary": "여행 사흘째, 거대한 모래 폭풍이 카라반을 덮친다. 폭풍이 지나간 새벽, 살림이 지키던 상자에서 별 지도가 사라지고 산 쪽으로 난 발자국만 남아 있다.",
+     "lines": [
+      {
+       "direction": "여행 사흘째 오후. 하늘이 갑자기 누렇게 변하고 거센 바람이 불기 시작한다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "انظروا إلى السماء! لقد أصبحت صفراء. عاصفة رملية قادمة!",
+       "pron": "Unẓurū ilā as-samā'! Laqad aṣbaḥat ṣafrā'. ʿĀṣifa ramliyya qādima!",
+       "korean": "하늘을 봐라! 벌써 누렇게 변했다. 모래 폭풍이 온다!"
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "أنزلوا الأحمال واجمعوا الجمال حول الصخرة الكبيرة!",
+       "pron": "Anzilū al-aḥmāl wa-jmaʿū al-jimāl ḥawla aṣ-ṣakhra al-kabīra!",
+       "korean": "짐을 내리고 낙타들을 큰 바위 주위로 모아라!"
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "قدوري! ملاعقي! يا سالم، ساعدني لكي أحمل هذه الأواني!",
+       "pron": "Qudūrī! Malāʿiqī! Yā Sālim, sāʿidnī likay aḥmila hādhihi al-awānī!",
+       "korean": "내 솥! 내 숟가락! 살림, 이 그릇들 옮기게 좀 도와줘!"
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "الأواني ليست مهمة الآن! غط وجهك بالقماش يا مرزوق.",
+       "pron": "Al-awānī laysat muhimma al-ān! Ghaṭṭi wajhak bil-qumāsh yā Marzūq.",
+       "korean": "그릇이 지금 중요한 게 아니에요! 천으로 얼굴을 가려요, 마르주크."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "سالم! الصندوق! إذا طار في الريح، ضاعت خريطة جدتي إلى الأبد.",
+       "pron": "Sālim! Aṣ-ṣundūq! Idhā ṭāra fī ar-rīḥ, ḍāʿat kharīṭat jaddatī ilā al-abad.",
+       "korean": "살림! 상자요! 바람에 날아가면 할머니의 지도를 영영 잃어버려요."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "لا تقلقي، الصندوق معي. ابقي خلفي ولا تتحركي.",
+       "pron": "Lā taqlaqī, aṣ-ṣundūq maʿī. Ibqay khalfī wa lā tataḥarrakī.",
+       "korean": "걱정 마세요, 상자는 제가 갖고 있어요. 제 뒤에 있고 움직이지 마세요."
+      },
+      {
+       "direction": "밤새 폭풍이 몰아친 뒤 새벽. 바람이 잦아들자 모두 모래를 털며 일어난다. 그런데 살림 옆의 상자가 열려 있다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "لا! الصندوق فارغ! لقد سرق أحدهم الخريطة في الليل!",
+       "pron": "Lā! Aṣ-ṣundūq fārigh! Laqad saraqa aḥaduhum al-kharīṭa fī al-layl!",
+       "korean": "안 돼! 상자가 비었어! 누군가 밤사이에 지도를 훔쳐 갔어!"
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "كيف؟ لقد كان بين يديك طوال العاصفة!",
+       "pron": "Kayfa? Laqad kāna bayna yadayk ṭiwāla al-ʿāṣifa!",
+       "korean": "어떻게요? 폭풍 내내 당신 손에 있었잖아요!"
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "انظروا هنا. آثار أقدام تذهب نحو الجبال، وما زالت واضحة.",
+       "pron": "Unẓurū hunā. Āthār aqdām tadhhabu naḥwa al-jibāl, wa mā zālat wāḍiḥa.",
+       "korean": "여길 봐라. 발자국이 산 쪽으로 나 있고, 아직도 선명하다."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "آثار أقدام؟ ربما هو الملثم! يقولون إنه يظهر مع العواصف مثل الشبح.",
+       "pron": "Āthār aqdām? Rubbamā huwa al-mulaththam! Yaqūlūna innahu yaẓharu maʿa al-ʿawāṣif mithla ash-shabaḥ.",
+       "korean": "발자국이라고요? 어쩌면 그 복면객일지도 몰라요! 폭풍과 함께 유령처럼 나타난대요."
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "إذا لم نسترجع الخريطة، فلن نجد الواحة أبداً.",
+       "pron": "Idhā lam nastarjiʿ al-kharīṭa, fa-lan najida al-wāḥa abadan.",
+       "korean": "지도를 되찾지 못하면 우리는 절대 오아시스를 찾지 못할 걸세."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "هذا خطئي يا سيدي. سأذهب وراءه وأعيد الخريطة.",
+       "pron": "Hādhā khaṭa'ī yā sayyidī. Sa-adhhabu warā'ahu wa uʿīdu al-kharīṭa.",
+       "korean": "제 잘못입니다, 어르신. 그를 쫓아가 지도를 되찾아 오겠습니다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "لن تذهب وحدك يا صغير. سيفي ما زال حاداً، هيا!",
+       "pron": "Lan tadhhaba waḥdak yā ṣaghīr. Sayfī mā zāla ḥāddan, hayyā!",
+       "korean": "혼자는 못 간다, 꼬마야. 내 칼은 아직 날카롭다. 가자!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "لقد أصبحت صفراء",
+       "pron": "laqad aṣbaḥat ṣafrā'",
+       "korean": "벌써 누렇게 변했다",
+       "note": "유형 'لقد + 완료형'. 이미 일어난 일을 강조합니다. السماء는 여성 명사라 동사도 여성형 أصبحت."
+      },
+      {
+       "foreign": "لكي أحمل",
+       "pron": "likay aḥmila",
+       "korean": "옮기기 위해",
+       "note": "유형 'لكي + 접속법'. 목적을 나타내며 뒤 동사의 끝모음이 -a가 됩니다."
+      },
+      {
+       "foreign": "إذا طار في الريح",
+       "pron": "idhā ṭāra fī ar-rīḥ",
+       "korean": "바람에 날아가면",
+       "note": "유형 'إذا'. 조건절에는 보통 완료형 동사를 쓰지만 뜻은 '앞으로 ~하면'입니다."
+      },
+      {
+       "foreign": "ما زالت واضحة",
+       "pron": "mā zālat wāḍiḥa",
+       "korean": "아직도 선명하다",
+       "note": "유형 'ما زال'. 주어(발자국, 복수 사물)에 맞춰 여성형 زالت을 씁니다."
+      },
+      {
+       "foreign": "إلى الأبد",
+       "pron": "ilā al-abad",
+       "korean": "영원히",
+       "note": "'영영, 영원히'라는 관용 표현. 좋은 일·나쁜 일 모두에 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "폭풍이 오기 전 하늘은 어떻게 변했나요?",
+       "options": [
+        "누렇게 변했다",
+        "붉게 변했다",
+        "까맣게 변했다",
+        "맑아졌다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "새벽에 살림이 발견한 것은 무엇인가요?",
+       "options": [
+        "마르주크가 사라졌다",
+        "낙타가 도망갔다",
+        "우물이 말라 있었다",
+        "상자가 비어 있었다"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "발자국은 어느 쪽으로 나 있었나요?",
+       "options": [
+        "바다 쪽",
+        "도시 쪽",
+        "산 쪽",
+        "오아시스 쪽"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "icon": "⚔️",
+     "title": "الحلقة الثالثة: المبارزة في الوادي",
+     "titlePron": "Al-ḥalqa ath-thālitha: Al-mubāraza fī al-wādī",
+     "korean": "제3화 골짜기의 결투",
+     "summary": "발자국을 따라간 살림과 자비르는 골짜기에서 복면객과 마주친다. 결투 끝에 복면을 벗은 그는 지도를 도적단에게서 지키려던 오아시스의 수호자 디르감이었다.",
+     "lines": [
+      {
+       "direction": "바위산 사이의 좁은 골짜기. 발자국을 따라온 살림과 자비르 앞에 검은 복면을 쓴 사람이 바위 위에 서 있다."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "توقفا! لقد مشيتما خلفي منذ الفجر. ماذا تريدان؟",
+       "pron": "Tawaqqafā! Laqad mashaytumā khalfī mundhu al-fajr. Mādhā turīdān?",
+       "korean": "멈춰라! 너희 둘, 새벽부터 나를 따라왔지. 원하는 게 뭐냐?"
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "أعد الخريطة التي سرقتها! إنها ليست لك.",
+       "pron": "Aʿid al-kharīṭa allatī saraqtahā! Innahā laysat lak.",
+       "korean": "훔친 지도를 돌려줘라! 그건 네 것이 아니야."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "إذا أردتها، يجب أن تأخذها بسيفك أيها الحارس.",
+       "pron": "Idhā aradtahā, yajibu an ta'khudhahā bi-sayfik ayyuhā al-ḥāris.",
+       "korean": "원한다면 네 칼로 빼앗아야 할 거다, 호위병."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "اسمع يا سالم: لا تنظر إلى سيفه، بل انظر إلى قدميه.",
+       "pron": "Ismaʿ yā Sālim: lā tanẓur ilā sayfih, bal unẓur ilā qadamayh.",
+       "korean": "잘 들어라, 살림. 그의 칼을 보지 말고 발을 봐라."
+      },
+      {
+       "direction": "두 사람의 칼이 부딪친다. 복면객은 빠르지만, 살림은 자비르의 말대로 상대의 발을 보며 공격을 막아 내고 마침내 상대의 칼을 떨어뜨린다."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "أنت أسرع مما ظننت! من علمك هذه الحركة؟",
+       "pron": "Anta asraʿ mimmā ẓanantu! Man ʿallamaka hādhihi al-ḥaraka?",
+       "korean": "생각보다 빠르구나! 누가 이 동작을 가르쳤지?"
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "كلما تعلمت من جابر، صرت أقوى. والآن، استسلم!",
+       "pron": "Kullamā taʿallamtu min Jābir, ṣirtu aqwā. Wa al-ān, istaslim!",
+       "korean": "자비르 대장님께 배울수록 강해졌지. 자, 이제 항복해!"
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "حسناً، حسناً! لقد غلبتني بشرف. سأخلع اللثام.",
+       "pron": "Ḥasanan, ḥasanan! Laqad ghalabtanī bi-sharaf. Sa-akhlaʿu al-lithām.",
+       "korean": "좋아, 좋아! 정정당당하게 나를 이겼군. 복면을 벗겠다."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "اسمي ضرغام، وأنا من حراس واحة القمر منذ طفولتي.",
+       "pron": "Ismī Ḍirghām, wa anā min ḥurrās wāḥat al-qamar mundhu ṭufūlatī.",
+       "korean": "내 이름은 디르감. 어릴 때부터 달의 오아시스를 지켜 온 수호자다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "حارس الواحة؟ ولماذا سرقت الخريطة إذن؟",
+       "pron": "Ḥāris al-wāḥa? Wa limādhā saraqta al-kharīṭa idhan?",
+       "korean": "오아시스의 수호자? 그럼 왜 지도를 훔쳤나?"
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "لأن عصابة ذي الندبة تلاحق قافلتكم لكي تسرق الخريطة. أخذتها لأحميها منهم.",
+       "pron": "Li-anna ʿiṣābat Dhī an-Nadba tulāḥiqu qāfilatakum likay tasriqa al-kharīṭa. Akhadhtuhā li-aḥmiyahā minhum.",
+       "korean": "흉터 두목의 도적단이 지도를 훔치려고 너희 카라반을 쫓고 있다. 그들에게서 지키려고 내가 가져간 거다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "عصابة؟ أظن أنك تقول الحقيقة، فعيناك صادقتان.",
+       "pron": "ʿIṣāba? Aẓunnu annaka taqūlu al-ḥaqīqa, fa-ʿaynāka ṣādiqatān.",
+       "korean": "도적단? 네 말이 진실인 것 같군. 눈빛이 정직하니까."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "همم. أنت تقاتل جيداً يا ضرغام. أعد الخريطة وتعال معنا.",
+       "pron": "Hmm. Anta tuqātilu jayyidan yā Ḍirghām. Aʿid al-kharīṭa wa taʿāla maʿanā.",
+       "korean": "흠. 싸움 솜씨가 좋군, 디르감. 지도를 돌려주고 우리와 함께 가자."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "اتفقنا. سأرشدكم إلى الواحة، بشرط أن تحفظوا سرها.",
+       "pron": "Ittafaqnā. Sa-urshidukum ilā al-wāḥa, bi-sharṭ an taḥfaẓū sirrahā.",
+       "korean": "좋다. 오아시스로 안내하지. 단, 그 비밀을 지킨다는 조건이다."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "منذ الفجر",
+       "pron": "mundhu al-fajr",
+       "korean": "새벽부터",
+       "note": "유형 'منذ'. 기간(5년)뿐 아니라 시점(새벽, 어린 시절)과도 함께 써서 '~부터'를 나타냅니다."
+      },
+      {
+       "foreign": "يجب أن تأخذها بسيفك",
+       "pron": "yajibu an ta'khudhahā bi-sayfik",
+       "korean": "네 칼로 빼앗아야 한다",
+       "note": "유형 'يجب أن + 접속법'. 목적어 대명사 ـها(그것=지도)가 동사 끝에 붙었습니다."
+      },
+      {
+       "foreign": "كلما تعلمت",
+       "pron": "kullamā taʿallamtu",
+       "korean": "배울 때마다 / 배울수록",
+       "note": "유형 'كلما'. 'كلما A، B' 형태로 'A할수록 B하다'를 나타내며, 두 절 모두 완료형을 씁니다."
+      },
+      {
+       "foreign": "أظن أنك تقول الحقيقة",
+       "pron": "aẓunnu annaka taqūlu al-ḥaqīqa",
+       "korean": "네가 진실을 말한다고 생각한다",
+       "note": "유형 'أظن أن'. أنّ 뒤에는 대명사 접미사(ـك)나 명사가 오고 이어서 동사가 옵니다."
+      },
+      {
+       "foreign": "بشرط أن",
+       "pron": "bi-sharṭ an",
+       "korean": "~라는 조건으로",
+       "note": "조건을 붙일 때 쓰는 표현. 뒤에 접속법 동사가 옵니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "자비르는 결투 중인 살림에게 무엇을 보라고 했나요?",
+       "options": [
+        "상대의 칼",
+        "상대의 눈",
+        "하늘의 해",
+        "상대의 발"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "복면객의 정체는 무엇이었나요?",
+       "options": [
+        "달의 오아시스의 수호자",
+        "흉터 두목의 부하",
+        "만수르의 동생",
+        "길 잃은 상인"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "복면객이 지도를 가져간 이유는 무엇인가요?",
+       "options": [
+        "팔아서 돈을 벌려고",
+        "할머니의 유품이라서",
+        "도적단에게서 지키려고",
+        "살림을 시험하려고"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "icon": "🌴",
+     "title": "الحلقة الرابعة: واحة القمر",
+     "titlePron": "Al-ḥalqa ar-rābiʿa: Wāḥat al-qamar",
+     "korean": "제4화 달의 오아시스",
+     "summary": "누르는 별 지도와 밤하늘을 맞춰 보며 길을 찾고, 카라반은 마침내 전설의 오아시스에 도착한다. 그러나 곧 흉터 두목의 도적단이 지평선에 나타난다.",
+     "lines": [
+      {
+       "direction": "밤의 사막. 디르감이 합류한 카라반이 야영 중이다. 누르가 되찾은 별 지도를 펼치고 하늘을 올려다본다."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "انظروا! هذه النجوم السبع في الخريطة هي نفسها التي في السماء.",
+       "pron": "Unẓurū! Hādhihi an-nujūm as-sabʿ fī al-kharīṭa hiya nafsuhā allatī fī as-samā'.",
+       "korean": "보세요! 지도의 이 일곱 별이 하늘에 있는 별과 똑같아요."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "أنت ذكية يا نور. قليل من الناس يستطيعون أن يقرؤوا هذه الخريطة.",
+       "pron": "Anti dhakiyya yā Nūr. Qalīl min an-nās yastaṭīʿūna an yaqra'ū hādhihi al-kharīṭa.",
+       "korean": "똑똑하군요, 누르. 이 지도를 읽을 수 있는 사람은 얼마 없소."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "كلما اقتربنا من النجمة الحمراء، اقتربنا من الواحة. أظن أنها خلف تلك التلال.",
+       "pron": "Kullamā iqtarabnā min an-najma al-ḥamrā', iqtarabnā min al-wāḥa. Aẓunnu annahā khalfa tilka at-tilāl.",
+       "korean": "붉은 별에 가까워질수록 오아시스에 가까워져요. 저 언덕 너머에 있는 것 같아요."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "تلال أخرى؟ رجلاي تؤلمانني! هل في الواحة مطبخ على الأقل؟",
+       "pron": "Tilāl ukhrā? Rijlāya tu'limānnī! Hal fī al-wāḥa maṭbakh ʿalā al-aqall?",
+       "korean": "또 언덕이에요? 다리가 아파 죽겠어요! 오아시스에 부엌은 있겠죠?"
+      },
+      {
+       "direction": "새벽, 언덕을 넘자 야자나무 숲과 맑은 샘이 나타난다. 모두 놀라서 말을 잃는다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "يا لجمال هذا المكان! الماء نقي مثل المرآة.",
+       "pron": "Yā la-jamāl hādhā al-makān! Al-mā' naqiyy mithla al-mir'ā.",
+       "korean": "정말 아름다운 곳이다! 물이 거울처럼 맑아."
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "لقد سمعت عن هذه الواحة منذ كنت صغيراً، لكنني ظننتها حكاية فقط.",
+       "pron": "Laqad samiʿtu ʿan hādhihi al-wāḥa mundhu kuntu ṣaghīran, lākinnanī ẓanantuhā ḥikāya faqaṭ.",
+       "korean": "어릴 때부터 이 오아시스 이야기를 들었지만, 그저 옛날이야기인 줄 알았네."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "هذه الواحة تسقي كل قبائل الصحراء في الصيف، ولهذا نحميها من اللصوص.",
+       "pron": "Hādhihi al-wāḥa tasqī kull qabā'il aṣ-ṣaḥrā' fī aṣ-ṣayf, wa li-hādhā naḥmīhā min al-luṣūṣ.",
+       "korean": "이 오아시스는 여름이면 사막의 모든 부족에게 물을 주오. 그래서 도둑들로부터 지키는 거요."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "اسكتوا جميعاً! أرى غباراً في الأفق. خيول كثيرة تقترب.",
+       "pron": "Uskutū jamīʿan! Arā ghubāran fī al-ufuq. Khuyūl kathīra taqtarib.",
+       "korean": "모두 조용! 지평선에 먼지가 보인다. 말이 여러 마리 다가오고 있어."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "إنها عصابة ذي الندبة. لقد تبعونا رغم العاصفة.",
+       "pron": "Innahā ʿiṣābat Dhī an-Nadba. Laqad tabiʿūnā raghma al-ʿāṣifa.",
+       "korean": "흉터 두목의 도적단이오. 폭풍에도 불구하고 우리를 따라왔군."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "هم أكثر منا بكثير. لا يمكننا أن نقاتلهم جميعاً.",
+       "pron": "Hum akthar minnā bi-kathīr. Lā yumkinunā an nuqātilahum jamīʿan.",
+       "korean": "저들이 우리보다 훨씬 많아요. 전부와 싸울 수는 없어요."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "لا نحتاج إلى القتال. عندي فكرة، لكن يجب أن نعمل بسرعة.",
+       "pron": "Lā naḥtāju ilā al-qitāl. ʿIndī fikra, lākin yajibu an naʿmala bi-surʿa.",
+       "korean": "싸울 필요 없어요. 생각이 있는데, 서둘러야 해요."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "فكرة؟ أتمنى أن تكون فكرة لا تحتاج إلى طباخ!",
+       "pron": "Fikra? Atamannā an takūna fikra lā taḥtāju ilā ṭabbākh!",
+       "korean": "생각이요? 요리사가 필요 없는 생각이었으면 좋겠네요!"
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "يستطيعون أن يقرؤوا",
+       "pron": "yastaṭīʿūna an yaqra'ū",
+       "korean": "읽을 수 있다",
+       "note": "유형 'أستطيع أن'. 복수(그들) 주어라 يستطيعون, 접속법 يقرؤوا는 끝의 ن이 빠집니다."
+      },
+      {
+       "foreign": "كلما اقتربنا",
+       "pron": "kullamā iqtarabnā",
+       "korean": "가까워질수록",
+       "note": "유형 'كلما'. 같은 동사를 두 절에 반복해 '~할수록 ~하다'를 리듬감 있게 표현했습니다."
+      },
+      {
+       "foreign": "أظن أنها خلف تلك التلال",
+       "pron": "aẓunnu annahā khalfa tilka at-tilāl",
+       "korean": "저 언덕 너머에 있는 것 같다",
+       "note": "유형 'أظن أن'. أنّ 뒤에 대명사 ـها(그것=오아시스)가 붙었습니다."
+      },
+      {
+       "foreign": "لا يمكننا أن نقاتلهم",
+       "pron": "lā yumkinunā an nuqātilahum",
+       "korean": "우리는 그들과 싸울 수 없다",
+       "note": "유형 'يمكنني أن'. يمكن에 인칭 접미사(ـنا=우리)를 붙이고 앞에 لا를 놓아 부정합니다."
+      },
+      {
+       "foreign": "أتمنى أن تكون",
+       "pron": "atamannā an takūna",
+       "korean": "~이기를 바란다",
+       "note": "유형 'أتمنى أن'. 소망을 나타내며, 여기서는 '생각(فكرة, 여성)'이 주어라 تكون을 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "누르는 어떻게 오아시스 방향을 알아냈나요?",
+       "options": [
+        "낙타의 발자국을 보고",
+        "지도와 하늘의 별을 비교해서",
+        "바람 냄새를 맡고",
+        "디르감에게 물어서"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "디르감에 따르면 오아시스는 사막 부족들에게 어떤 곳인가요?",
+       "options": [
+        "보물을 숨겨 둔 곳",
+        "왕이 사는 곳",
+        "여름에 물을 주는 곳",
+        "시장이 열리는 곳"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "자비르가 지평선에서 본 것은 무엇인가요?",
+       "options": [
+        "말들이 일으킨 먼지",
+        "모래 폭풍",
+        "다른 카라반",
+        "붉은 별"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "icon": "🔥",
+     "title": "الحلقة الخامسة: سلام الصحراء",
+     "titlePron": "Al-ḥalqa al-khāmisa: Salām aṣ-ṣaḥrā'",
+     "korean": "제5화 사막의 평화",
+     "summary": "누르의 꾀로 언덕마다 횃불을 밝히고 마르주크의 솥을 북처럼 두드리자, 도적단은 싸움 한 번 없이 달아난다. 카라반은 오아시스의 비밀을 지키기로 약속하고 승리의 저녁을 함께한다.",
+     "lines": [
+      {
+       "direction": "밤. 누르의 계획대로 모두 언덕 곳곳에 횃불을 꽂고 있다. 마르주크는 솥과 냄비를 한 아름 안고 있다."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "إذا رأوا مئة نار على التلال، سيظنون أن جيشاً كبيراً ينتظرهم.",
+       "pron": "Idhā ra'aw mi'at nār ʿalā at-tilāl, sa-yaẓunnūna anna jayshan kabīran yantaẓiruhum.",
+       "korean": "언덕 위에 불이 백 개나 보이면, 큰 군대가 기다리고 있다고 생각할 거예요."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "وأنا؟ لماذا أحمل كل هذه القدور؟",
+       "pron": "Wa anā? Limādhā aḥmilu kull hādhihi al-qudūr?",
+       "korean": "그럼 저는요? 왜 제가 이 솥들을 다 들고 있는 거죠?"
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "لكي تضرب عليها بقوة! صوتها سيكون مثل طبول الحرب.",
+       "pron": "Likay taḍriba ʿalayhā bi-quwwa! Ṣawtuhā sa-yakūnu mithla ṭubūl al-ḥarb.",
+       "korean": "세게 두드리라고요! 그 소리가 전쟁 북소리처럼 들릴 거예요."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "أخيراً! قدوري ستنقذ القافلة. اضربوا يا أصدقائي!",
+       "pron": "Akhīran! Qudūrī sa-tunqidhu al-qāfila. Iḍribū yā aṣdiqā'ī!",
+       "korean": "드디어! 내 솥이 카라반을 구하는구나. 두드려라, 친구들!"
+      },
+      {
+       "direction": "수많은 불빛과 요란한 북소리가 골짜기에 울려 퍼진다. 겁에 질린 도적들이 말머리를 돌려 달아난다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "لقد هربوا دون قتال! ما زلت لا أصدق ذلك.",
+       "pron": "Laqad harabū dūna qitāl! Mā ziltu lā uṣaddiqu dhālik.",
+       "korean": "싸움도 없이 도망쳤어! 아직도 믿기지가 않는군."
+      },
+      {
+       "speaker": "sa_mulatham",
+       "foreign": "شكراً لكم. رغم أنكم غرباء، حميتم واحتنا مثل أهلها.",
+       "pron": "Shukran lakum. Raghma annakum ghurabā', ḥamaytum wāḥatanā mithla ahlihā.",
+       "korean": "고맙소. 당신들은 이방인인데도 우리 오아시스를 주민처럼 지켜 주었소."
+      },
+      {
+       "speaker": "sa_mansour",
+       "foreign": "يا ضرغام، أعدك بأن القافلة لن تبيع سر الواحة أبداً.",
+       "pron": "Yā Ḍirghām, aʿiduka bi-anna al-qāfila lan tabīʿa sirr al-wāḥa abadan.",
+       "korean": "디르감, 우리 카라반은 절대 오아시스의 비밀을 팔지 않겠다고 약속하네."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "وسأرسم خريطة جديدة لا يفهمها إلا أصدقاء الواحة.",
+       "pron": "Wa sa-arsumu kharīṭa jadīda lā yafhamuhā illā aṣdiqā' al-wāḥa.",
+       "korean": "그리고 저는 오아시스의 친구들만 알아볼 수 있는 새 지도를 그릴게요."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "سالم، تعال. لقد كنت شجاعاً وصبوراً. أنت لم تعد صغيراً.",
+       "pron": "Sālim, taʿāla. Laqad kunta shujāʿan wa ṣabūran. Anta lam taʿud ṣaghīran.",
+       "korean": "살림, 이리 와라. 용감하고 끈기 있었다. 너는 이제 꼬마가 아니다."
+      },
+      {
+       "speaker": "sa_salim",
+       "foreign": "شكراً يا سيد جابر. أتمنى أن أصبح مثلك يوماً ما.",
+       "pron": "Shukran yā sayyid Jābir. Atamannā an uṣbiḥa mithlak yawman mā.",
+       "korean": "감사합니다, 자비르 대장님. 언젠가 대장님처럼 되고 싶습니다."
+      },
+      {
+       "speaker": "sa_jabir",
+       "foreign": "مثلي؟ لا، كن أفضل مني... لكن لا تخبر أحداً أنني قلت هذا.",
+       "pron": "Mithlī? Lā, kun afḍal minnī... lākin lā tukhbir aḥadan annanī qultu hādhā.",
+       "korean": "나처럼? 아니, 나보다 나은 사람이 되거라... 하지만 내가 이런 말 했다고 아무한테도 말하지 마라."
+      },
+      {
+       "speaker": "sa_marzouq",
+       "foreign": "والآن، وقت العشاء! طبخت لكم أرزاً بالتمر على نار النصر.",
+       "pron": "Wa al-ān, waqt al-ʿashā'! Ṭabakhtu lakum aruzzan bit-tamr ʿalā nār an-naṣr.",
+       "korean": "자, 이제 저녁 시간! 승리의 불로 대추야자 쌀밥을 지었어요."
+      },
+      {
+       "speaker": "sa_nour",
+       "foreign": "آمل أن يبقى السلام في هذه الصحراء إلى الأبد.",
+       "pron": "Āmulu an yabqā as-salām fī hādhihi aṣ-ṣaḥrā' ilā al-abad.",
+       "korean": "이 사막에 평화가 영원히 머물기를 바라요."
+      }
+     ],
+     "expressions": [
+      {
+       "foreign": "ما زلت لا أصدق",
+       "pron": "mā ziltu lā uṣaddiq",
+       "korean": "아직도 믿기지 않는다",
+       "note": "유형 'ما زال'. 1인칭은 ما زلت, 뒤에 부정 현재형을 이어 '아직도 ~하지 못하다'를 나타냅니다."
+      },
+      {
+       "foreign": "رغم أنكم غرباء",
+       "pron": "raghma annakum ghurabā'",
+       "korean": "여러분은 이방인이지만",
+       "note": "유형 'رغم أن'. أنّ 뒤에 인칭 접미사(ـكم=너희)와 술어가 와서 '비록 ~지만'을 나타냅니다."
+      },
+      {
+       "foreign": "أعدك بأن",
+       "pron": "aʿiduka bi-anna",
+       "korean": "~라고 약속한다",
+       "note": "약속할 때 쓰는 표현. أعد(약속하다)+ك(너에게)+بأن(~라는 것을)."
+      },
+      {
+       "foreign": "أتمنى أن أصبح مثلك",
+       "pron": "atamannā an uṣbiḥa mithlak",
+       "korean": "당신처럼 되고 싶다",
+       "note": "유형 'أتمنى أن'. 본인의 소망에도 쓰며, أصبح(~이 되다)는 접속법으로 끝모음이 -a."
+      },
+      {
+       "foreign": "آمل أن يبقى السلام",
+       "pron": "āmulu an yabqā as-salām",
+       "korean": "평화가 계속되기를 바란다",
+       "note": "유형 'آمل أن'. أتمنى보다 실현 가능성이 있는 희망에 주로 씁니다."
+      }
+     ],
+     "questions": [
+      {
+       "q": "누르의 계획에서 마르주크가 맡은 일은 무엇인가요?",
+       "options": [
+        "횃불을 켰다",
+        "말을 몰았다",
+        "솥을 두드려 북소리를 냈다",
+        "지도를 그렸다"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "도적단은 어떻게 되었나요?",
+       "options": [
+        "싸우지 않고 달아났다",
+        "모두 붙잡혔다",
+        "오아시스를 차지했다",
+        "카라반과 손을 잡았다"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "누르는 앞으로 무엇을 하겠다고 했나요?",
+       "options": [
+        "오아시스에 남겠다",
+        "지도를 불태우겠다",
+        "비밀을 시장에 팔겠다",
+        "오아시스의 친구들만 알아볼 새 지도를 그리겠다"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

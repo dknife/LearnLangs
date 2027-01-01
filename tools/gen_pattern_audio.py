@@ -33,6 +33,8 @@ LANG_CONFIG = {
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-10%'},
     'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-10%'},
+    'vi': {'voice': 'vi-VN-HoaiMyNeural', 'rate': '-10%'},
+    'ar': {'voice': 'ar-SA-ZariyahNeural', 'rate': '-10%'},
     # 라틴어 음성이 없어 이탈리아어 음성으로 읽음 (spoken_text.py가 고전 발음에 맞게 철자 변환)
     'la': {'voice': 'it-IT-IsabellaNeural', 'rate': '-10%'},
 }

@@ -1,0 +1,618 @@
+{
+ "title": "유형별 연습",
+ "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+ "patterns": [
+  {
+   "id": 1,
+   "icon": "🙋",
+   "pattern": "أريد أن + 접속법",
+   "pron": "urīdu an",
+   "korean": "~하고 싶다",
+   "structure": "أريد أن + 동사 현재형(접속법) (+ 목적어)",
+   "explanation": "أريد(원하다)는 주어에 따라 أريد(나)·تريد(너/그녀)·يريد(그)·نريد(우리)처럼 바뀌고, 뒤에 أن이 오면 동사는 접속법(현재형)이 됩니다. 예를 들어 '가다' ذهب는 أن أذهب(내가 가다), أن تذهب(네가 가다)가 됩니다. 부정은 앞에 لا를 붙여 لا أريد أن…(~하고 싶지 않다)라고 합니다.",
+   "examples": [
+    {
+     "foreign": "أريد أن أشرب قهوة.",
+     "pron": "Urīdu an ashrab qahwa.",
+     "korean": "커피를 마시고 싶어요."
+    },
+    {
+     "foreign": "أريد أن أحجز غرفة لليلتين.",
+     "pron": "Urīdu an aḥjiz ghurfa li-laylatayn.",
+     "korean": "이틀 밤 묵을 방을 예약하고 싶어요."
+    },
+    {
+     "foreign": "هل تريد أن تأكل معنا؟",
+     "pron": "Hal turīdu an ta'kul maʿanā?",
+     "korean": "우리랑 같이 먹을래요?"
+    },
+    {
+     "foreign": "نريد أن نزور المتحف غداً.",
+     "pron": "Nurīdu an nazūr al-matḥaf ghadan.",
+     "korean": "우리는 내일 박물관에 가 보고 싶어요."
+    },
+    {
+     "foreign": "أريد أن أتعلم اللغة العربية.",
+     "pron": "Urīdu an ataʿallam al-lugha al-ʿarabiyya.",
+     "korean": "아랍어를 배우고 싶어요."
+    },
+    {
+     "foreign": "تريد أختي أن تصبح طبيبة.",
+     "pron": "Turīdu ukhtī an tuṣbiḥ ṭabība.",
+     "korean": "제 여동생은 의사가 되고 싶어 해요."
+    },
+    {
+     "foreign": "لا أريد أن أتأخر عن العمل.",
+     "pron": "Lā urīdu an ata'akhkhar ʿan al-ʿamal.",
+     "korean": "회사에 늦고 싶지 않아요."
+    },
+    {
+     "foreign": "أريد أن أغير هذا القميص، من فضلك.",
+     "pron": "Urīdu an ughayyir hādhā al-qamīṣ, min faḍlik.",
+     "korean": "이 셔츠를 교환하고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "☝️",
+   "pattern": "يجب أن + 접속법",
+   "pron": "yajibu an",
+   "korean": "~해야 한다",
+   "structure": "يجب (على + 사람) أن + 동사 현재형(접속법)",
+   "explanation": "يجب는 인칭에 따라 바뀌지 않는 표현이고, 누가 해야 하는지는 뒤의 동사가 알려 줍니다: يجب أن أذهب(나는 가야 한다), يجب أن تذهب(너는 가야 한다). 대상을 분명히 하려면 يجب عليك أن…(당신은 ~해야 한다)처럼 على + 인칭 접미사를 넣습니다. '~하면 안 된다'는 أن + لا를 합친 ألا를 써서 يجب ألا…라고 합니다.",
+   "examples": [
+    {
+     "foreign": "يجب أن أذهب الآن.",
+     "pron": "Yajibu an adhhab al-ān.",
+     "korean": "이제 가야 해요."
+    },
+    {
+     "foreign": "يجب أن تشرب الكثير من الماء.",
+     "pron": "Yajibu an tashrab al-kathīr min al-mā'.",
+     "korean": "물을 많이 마셔야 해요."
+    },
+    {
+     "foreign": "يجب أن نصل قبل الساعة الثامنة.",
+     "pron": "Yajibu an naṣil qabla as-sāʿa ath-thāmina.",
+     "korean": "우리는 8시 전에 도착해야 해요."
+    },
+    {
+     "foreign": "يجب عليك أن تحجز مسبقاً.",
+     "pron": "Yajibu ʿalayka an taḥjiz musbaqan.",
+     "korean": "미리 예약하셔야 해요."
+    },
+    {
+     "foreign": "يجب ألا تقلق كثيراً.",
+     "pron": "Yajibu allā taqlaq kathīran.",
+     "korean": "너무 걱정하면 안 돼요."
+    },
+    {
+     "foreign": "يجب أن يدرس الطلاب للامتحان.",
+     "pron": "Yajibu an yadrus aṭ-ṭullāb lil-imtiḥān.",
+     "korean": "학생들은 시험 공부를 해야 해요."
+    },
+    {
+     "foreign": "يجب أن أتصل بأمي الليلة.",
+     "pron": "Yajibu an attaṣil bi-ummī al-layla.",
+     "korean": "오늘 밤 엄마에게 전화해야 해요."
+    },
+    {
+     "foreign": "يجب أن تأخذ الدواء بعد الأكل.",
+     "pron": "Yajibu an ta'khudh ad-dawā' baʿda al-akl.",
+     "korean": "식후에 약을 드셔야 해요."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "💪",
+   "pattern": "أستطيع أن / يمكنني أن",
+   "pron": "astaṭīʿu an / yumkinunī an",
+   "korean": "~할 수 있다",
+   "structure": "أستطيع أن + 동사 / يمكن + 인칭 접미사 + أن + 동사",
+   "explanation": "أستطيع(나는 할 수 있다)는 تستطيع(너)·يستطيع(그)·نستطيع(우리)처럼 주어에 따라 변합니다. يمكن은 '가능하다'라는 뜻으로 يمكنني(나에게)·يمكنك(너에게)·يمكننا(우리에게)처럼 인칭 접미사를 붙입니다. 두 표현 모두 뒤에 أن + 접속법이 오며, هل يمكنني أن…؟는 '~해도 될까요?'라는 정중한 허락 요청으로 자주 쓰입니다.",
+   "examples": [
+    {
+     "foreign": "أستطيع أن أتكلم العربية قليلاً.",
+     "pron": "Astaṭīʿu an atakallam al-ʿarabiyya qalīlan.",
+     "korean": "아랍어를 조금 할 수 있어요."
+    },
+    {
+     "foreign": "هل يمكنني أن أجلس هنا؟",
+     "pron": "Hal yumkinunī an ajlis hunā?",
+     "korean": "여기 앉아도 될까요?"
+    },
+    {
+     "foreign": "هل تستطيع أن تساعدني؟",
+     "pron": "Hal tastaṭīʿu an tusāʿidanī?",
+     "korean": "저를 도와줄 수 있어요?"
+    },
+    {
+     "foreign": "لا أستطيع أن أنام بسبب الضوضاء.",
+     "pron": "Lā astaṭīʿu an anām bi-sabab aḍ-ḍawḍā'.",
+     "korean": "시끄러워서 잠을 못 자겠어요."
+    },
+    {
+     "foreign": "يمكنك أن تدفع بالبطاقة.",
+     "pron": "Yumkinuka an tadfaʿ bil-biṭāqa.",
+     "korean": "카드로 결제하셔도 돼요."
+    },
+    {
+     "foreign": "هل يمكنني أن أجرب هذا الحذاء؟",
+     "pron": "Hal yumkinunī an ujarrib hādhā al-ḥidhā'?",
+     "korean": "이 신발 신어 봐도 될까요?"
+    },
+    {
+     "foreign": "نستطيع أن نلتقي يوم الجمعة.",
+     "pron": "Nastaṭīʿu an naltaqī yawm al-jumuʿa.",
+     "korean": "우리 금요일에 만날 수 있어요."
+    },
+    {
+     "foreign": "لا يمكنني أن آكل اللحم.",
+     "pron": "Lā yumkinunī an ākul al-laḥm.",
+     "korean": "저는 고기를 못 먹어요."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🔀",
+   "pattern": "إذا …، …",
+   "pron": "idhā",
+   "korean": "만약 ~하면",
+   "structure": "إذا + 동사 과거형, (سـ + 현재형 / 명령형)",
+   "explanation": "إذا 뒤에는 미래의 일이라도 보통 동사 과거형을 씁니다: إذا وصلتَ(네가 도착하면). 뒷부분은 미래를 나타내는 سـ + 현재형(سنذهب, 우리는 갈 것이다)이나 명령형(اتصل بي, 나에게 전화해)으로 이어집니다. '~하지 않으면'은 إذا لم + 현재형(단축형)으로, إذا لم تفهم(이해하지 못하면)처럼 말합니다.",
+   "examples": [
+    {
+     "foreign": "إذا كان الجو جميلاً، سنذهب إلى البحر.",
+     "pron": "Idhā kāna al-jaww jamīlan, sanadhhab ilā al-baḥr.",
+     "korean": "날씨가 좋으면 바다에 갈 거예요."
+    },
+    {
+     "foreign": "إذا تعبت، خذ استراحة.",
+     "pron": "Idhā taʿibta, khudh istirāḥa.",
+     "korean": "피곤하면 좀 쉬어요."
+    },
+    {
+     "foreign": "إذا وصلت مبكراً، اتصل بي.",
+     "pron": "Idhā waṣalta mubakkiran, ittaṣil bī.",
+     "korean": "일찍 도착하면 저한테 전화해요."
+    },
+    {
+     "foreign": "إذا أردت، يمكننا أن نطبخ معاً.",
+     "pron": "Idhā aradta, yumkinunā an naṭbukh maʿan.",
+     "korean": "원하면 우리 같이 요리할 수 있어요."
+    },
+    {
+     "foreign": "إذا لم تفهم، اسألني.",
+     "pron": "Idhā lam tafham, is'alnī.",
+     "korean": "이해가 안 되면 저에게 물어보세요."
+    },
+    {
+     "foreign": "إذا أمطرت غداً، سنبقى في البيت.",
+     "pron": "Idhā amṭarat ghadan, sanabqā fil-bayt.",
+     "korean": "내일 비가 오면 집에 있을 거예요."
+    },
+    {
+     "foreign": "إذا كنت جائعاً، هناك طعام في المطبخ.",
+     "pron": "Idhā kunta jā'iʿan, hunāka ṭaʿām fil-maṭbakh.",
+     "korean": "배고프면 부엌에 음식이 있어요."
+    },
+    {
+     "foreign": "إذا نجحت في الامتحان، سأسافر إلى مصر.",
+     "pron": "Idhā najaḥtu fil-imtiḥān, sa-usāfir ilā miṣr.",
+     "korean": "시험에 합격하면 이집트로 여행 갈 거예요."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🌧️",
+   "pattern": "على الرغم من … / رغم أن …",
+   "pron": "ʿalā ar-raghm min / raghma anna",
+   "korean": "비록 ~지만, ~에도 불구하고",
+   "structure": "على الرغم من + 명사 / رغم أن + 명사·인칭 접미사 + 서술",
+   "explanation": "على الرغم من 뒤에는 명사가 바로 옵니다: على الرغم من المطر(비에도 불구하고). 문장을 이어 말하려면 رغم أن 또는 على الرغم من أن을 쓰고, أن 뒤에는 명사나 인칭 접미사(أنه 그가, أنها 그녀가, أنني 내가)가 옵니다. 쉼표 뒤에 '그래도' 일어난 일을 말하면 됩니다.",
+   "examples": [
+    {
+     "foreign": "على الرغم من المطر، خرجنا للتنزه.",
+     "pron": "ʿAlā ar-raghm min al-maṭar, kharajnā lit-tanazzuh.",
+     "korean": "비가 왔는데도 우리는 산책하러 나갔어요."
+    },
+    {
+     "foreign": "رغم أنه متعب، ذهب إلى العمل.",
+     "pron": "Raghma annahu mutʿab, dhahaba ilā al-ʿamal.",
+     "korean": "그는 피곤했지만 일하러 갔어요."
+    },
+    {
+     "foreign": "على الرغم من أن المطعم صغير، الطعام لذيذ جداً.",
+     "pron": "ʿAlā ar-raghm min anna al-maṭʿam ṣaghīr, aṭ-ṭaʿām ladhīdh jiddan.",
+     "korean": "식당은 작지만 음식이 정말 맛있어요."
+    },
+    {
+     "foreign": "رغم أنني درست كثيراً، كان الامتحان صعباً.",
+     "pron": "Raghma annanī darastu kathīran, kāna al-imtiḥān ṣaʿban.",
+     "korean": "공부를 많이 했는데도 시험이 어려웠어요."
+    },
+    {
+     "foreign": "على الرغم من البرد، الشارع مزدحم.",
+     "pron": "ʿAlā ar-raghm min al-bard, ash-shāriʿ muzdaḥim.",
+     "korean": "추운데도 거리가 붐벼요."
+    },
+    {
+     "foreign": "رغم أن الشقة غالية، قررنا أن نستأجرها.",
+     "pron": "Raghma anna ash-shaqqa ghāliya, qarrarnā an nasta'jirahā.",
+     "korean": "아파트가 비싸지만 우리는 그곳을 빌리기로 했어요."
+    },
+    {
+     "foreign": "على الرغم من انشغاله، ساعدني في الانتقال.",
+     "pron": "ʿAlā ar-raghm min inshighālih, sāʿadanī fil-intiqāl.",
+     "korean": "그는 바쁜데도 제 이사를 도와줬어요."
+    },
+    {
+     "foreign": "رغم أنها لا تحب القهوة، شربت فنجاناً معي.",
+     "pron": "Raghma annahā lā tuḥibb al-qahwa, sharibat finjānan maʿī.",
+     "korean": "그녀는 커피를 안 좋아하는데도 저와 한 잔 마셨어요."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "⏳",
+   "pattern": "منذ + 기간",
+   "pron": "mundhu",
+   "korean": "~전부터, ~한 지 (얼마)",
+   "structure": "현재형 + منذ + 기간 (계속) / 과거형 + منذ + 기간 (~전에)",
+   "explanation": "منذ 뒤에 기간을 쓰고 동사를 현재형으로 하면 '그때부터 지금까지 계속 ~하고 있다'는 뜻입니다: أسكن هنا منذ سنتين(2년째 여기 살고 있다). 과거형과 함께 쓰면 '~전에'라는 뜻이 됩니다: وصلنا منذ يومين(이틀 전에 도착했다). '언제부터?'는 منذ متى؟라고 묻습니다.",
+   "examples": [
+    {
+     "foreign": "أسكن في القاهرة منذ ثلاث سنوات.",
+     "pron": "Askun fil-qāhira mundhu thalāth sanawāt.",
+     "korean": "카이로에 산 지 3년 됐어요."
+    },
+    {
+     "foreign": "أدرس العربية منذ ستة أشهر.",
+     "pron": "Adrus al-ʿarabiyya mundhu sittat ashhur.",
+     "korean": "6개월째 아랍어를 공부하고 있어요."
+    },
+    {
+     "foreign": "لم أره منذ مدة طويلة.",
+     "pron": "Lam arahu mundhu mudda ṭawīla.",
+     "korean": "그를 못 본 지 오래됐어요."
+    },
+    {
+     "foreign": "أنتظرك منذ نصف ساعة.",
+     "pron": "Antaẓiruk mundhu niṣf sāʿa.",
+     "korean": "30분째 당신을 기다리고 있어요."
+    },
+    {
+     "foreign": "وصلنا منذ يومين.",
+     "pron": "Waṣalnā mundhu yawmayn.",
+     "korean": "우리는 이틀 전에 도착했어요."
+    },
+    {
+     "foreign": "تعمل في هذه الشركة منذ خمس سنوات.",
+     "pron": "Taʿmal fī hādhihi ash-sharika mundhu khams sanawāt.",
+     "korean": "그녀는 5년째 이 회사에서 일하고 있어요."
+    },
+    {
+     "foreign": "منذ متى تعرفه؟",
+     "pron": "Mundhu matā taʿrifuh?",
+     "korean": "그를 언제부터 알았어요?"
+    },
+    {
+     "foreign": "أعرفه منذ الطفولة.",
+     "pron": "Aʿrifuh mundhu aṭ-ṭufūla.",
+     "korean": "어릴 때부터 그를 알아요."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🎯",
+   "pattern": "لكي / لِـ + 접속법",
+   "pron": "li-kay / li-",
+   "korean": "~하기 위해, ~하려고",
+   "structure": "(행동) + لكي / لـ + 동사 현재형(접속법)",
+   "explanation": "لكي와 لـ는 같은 뜻으로, 뒤의 동사는 أن 뒤처럼 접속법이 됩니다: لأشتري(내가 사려고), لنلحق(우리가 잡으려고). لـ는 짧아서 동사 앞에 바로 붙여 씁니다. '~하지 않도록'은 لكي لا를 써서 لكي لا يدخل البرد(추위가 들어오지 않도록)처럼 말합니다.",
+   "examples": [
+    {
+     "foreign": "جئت إلى هنا لكي أتعلم.",
+     "pron": "Ji'tu ilā hunā li-kay ataʿallam.",
+     "korean": "배우려고 여기 왔어요."
+    },
+    {
+     "foreign": "أستيقظ مبكراً لكي أمارس الرياضة.",
+     "pron": "Astayqiẓ mubakkiran li-kay umāris ar-riyāḍa.",
+     "korean": "운동하려고 일찍 일어나요."
+    },
+    {
+     "foreign": "ذهبت إلى السوق لأشتري خضاراً.",
+     "pron": "Dhahabtu ilā as-sūq li-ashtarī khuḍāran.",
+     "korean": "채소를 사러 시장에 갔어요."
+    },
+    {
+     "foreign": "نوفر المال لكي نسافر في الصيف.",
+     "pron": "Nuwaffir al-māl li-kay nusāfir fiṣ-ṣayf.",
+     "korean": "여름에 여행하려고 돈을 모으고 있어요."
+    },
+    {
+     "foreign": "اتصلت بك لأسألك عن الموعد.",
+     "pron": "Ittaṣaltu bika li-as'alak ʿan al-mawʿid.",
+     "korean": "약속에 대해 물어보려고 전화했어요."
+    },
+    {
+     "foreign": "أغلق النافذة لكي لا يدخل البرد.",
+     "pron": "Aghliq an-nāfidha li-kay lā yadkhul al-bard.",
+     "korean": "찬 바람이 들어오지 않게 창문을 닫아요."
+    },
+    {
+     "foreign": "تدرس بجد لكي تنجح.",
+     "pron": "Tadrus bi-jidd li-kay tanjaḥ.",
+     "korean": "그녀는 합격하려고 열심히 공부해요."
+    },
+    {
+     "foreign": "خرجنا مبكراً لنلحق بالقطار.",
+     "pron": "Kharajnā mubakkiran li-nalḥaq bil-qiṭār.",
+     "korean": "기차를 타려고 일찍 나섰어요."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "💭",
+   "pattern": "أظن أن / أعتقد أن",
+   "pron": "aẓunnu anna / aʿtaqidu anna",
+   "korean": "~라고 생각한다",
+   "structure": "أظن / أعتقد + أن + 명사·인칭 접미사 + 서술",
+   "explanation": "أظن(생각하다, 짐작하다)과 أعتقد(생각하다, 믿다)는 تظن·تعتقد(너), نظن·نعتقد(우리)처럼 주어에 따라 변합니다. 여기서 أنّ 뒤에는 동사가 아니라 명사나 인칭 접미사가 옵니다: أنك(네가), أنه(그가), أنها(그녀가), أننا(우리가). '~라고 생각하지 않는다'는 لا أعتقد أن…라고 합니다.",
+   "examples": [
+    {
+     "foreign": "أظن أن المتجر مغلق الآن.",
+     "pron": "Aẓunnu anna al-matjar mughlaq al-ān.",
+     "korean": "가게가 지금 닫혀 있을 것 같아요."
+    },
+    {
+     "foreign": "أعتقد أنك على حق.",
+     "pron": "Aʿtaqidu annaka ʿalā ḥaqq.",
+     "korean": "당신 말이 맞는 것 같아요."
+    },
+    {
+     "foreign": "أظن أنه سيمطر اليوم.",
+     "pron": "Aẓunnu annahu sa-yumṭir al-yawm.",
+     "korean": "오늘 비가 올 것 같아요."
+    },
+    {
+     "foreign": "لا أعتقد أن هذه فكرة جيدة.",
+     "pron": "Lā aʿtaqidu anna hādhihi fikra jayyida.",
+     "korean": "이건 좋은 생각이 아닌 것 같아요."
+    },
+    {
+     "foreign": "هل تظن أننا سنصل في الوقت؟",
+     "pron": "Hal taẓunnu annanā sanaṣil fil-waqt?",
+     "korean": "우리가 제시간에 도착할 것 같아요?"
+    },
+    {
+     "foreign": "أعتقد أن الفيلم يبدأ في السابعة.",
+     "pron": "Aʿtaqidu anna al-film yabda' fis-sābiʿa.",
+     "korean": "영화는 7시에 시작하는 것 같아요."
+    },
+    {
+     "foreign": "أظن أنها نسيت هاتفها هنا.",
+     "pron": "Aẓunnu annahā nasiyat hātifahā hunā.",
+     "korean": "그녀가 여기 휴대폰을 두고 간 것 같아요."
+    },
+    {
+     "foreign": "نعتقد أن السعر مرتفع قليلاً.",
+     "pron": "Naʿtaqidu anna as-siʿr murtafiʿ qalīlan.",
+     "korean": "저희는 가격이 좀 비싸다고 생각해요."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "🔁",
+   "pattern": "ما زال / لا يزال",
+   "pron": "mā zāla / lā yazālu",
+   "korean": "아직도 ~하다, 여전히 ~이다",
+   "structure": "ما زال / لا يزال + (주어) + 현재형 동사 또는 형용사(목적격)",
+   "explanation": "ما زال은 과거형처럼 ما زلتُ(나)·ما زلتَ(너)·ما زالت(그녀)·ما زلنا(우리)로 변하고, لا يزال은 현재형처럼 لا أزال·لا تزال·لا يزال로 변합니다. 뒤에 동사가 오면 현재형을 쓰고(ما زلت أتذكر, 아직도 기억한다), 형용사가 오면 목적격 어미 ـاً가 붙습니다(لا يزال مزدحماً, 여전히 붐빈다). 두 표현은 뜻이 같아 바꿔 써도 됩니다.",
+   "examples": [
+    {
+     "foreign": "ما زلت أتذكر ذلك اليوم.",
+     "pron": "Mā ziltu atadhakkar dhālika al-yawm.",
+     "korean": "그날을 아직도 기억해요."
+    },
+    {
+     "foreign": "هل ما زلت تعمل في البنك؟",
+     "pron": "Hal mā zilta taʿmal fil-bank?",
+     "korean": "아직도 은행에서 일해요?"
+    },
+    {
+     "foreign": "لا يزال الطريق مزدحماً.",
+     "pron": "Lā yazālu aṭ-ṭarīq muzdaḥiman.",
+     "korean": "길이 여전히 막혀요."
+    },
+    {
+     "foreign": "ما زال أخي نائماً.",
+     "pron": "Mā zāla akhī nā'iman.",
+     "korean": "형은 아직 자고 있어요."
+    },
+    {
+     "foreign": "لا تزال جدتي تسكن في القرية.",
+     "pron": "Lā tazālu jaddatī taskun fil-qarya.",
+     "korean": "할머니는 아직도 시골에 사세요."
+    },
+    {
+     "foreign": "ما زلنا ننتظر الحافلة.",
+     "pron": "Mā zilnā nantaẓir al-ḥāfila.",
+     "korean": "우리는 아직 버스를 기다리고 있어요."
+    },
+    {
+     "foreign": "الطعام ما زال ساخناً.",
+     "pron": "Aṭ-ṭaʿām mā zāla sākhinan.",
+     "korean": "음식이 아직 따뜻해요."
+    },
+    {
+     "foreign": "لا يزال عندي الكثير من العمل.",
+     "pron": "Lā yazālu ʿindī al-kathīr min al-ʿamal.",
+     "korean": "아직 할 일이 많이 남았어요."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "✅",
+   "pattern": "لقد / قد + 완료형",
+   "pron": "laqad / qad",
+   "korean": "이미 ~했다, 정말 ~했다 (강조)",
+   "structure": "لقد / قد + 동사 과거형(완료형)",
+   "explanation": "과거형 동사 앞에 قد나 لقد를 붙이면 '벌써, 확실히 ~했다'는 완료·강조의 뜻이 더해집니다. 동사는 주어에 따라 أكلتُ(나)·أكلتَ(너)·وصلت(그녀)·وصل(그)처럼 변합니다. 주의할 점은 قد 뒤에 현재형이 오면 '~할지도 모른다'는 전혀 다른 뜻이 된다는 것입니다(قد يتأخر, 늦을지도 몰라요).",
+   "examples": [
+    {
+     "foreign": "لقد وصلت الحافلة.",
+     "pron": "Laqad waṣalat al-ḥāfila.",
+     "korean": "버스가 왔어요."
+    },
+    {
+     "foreign": "لقد أكلت بالفعل، شكراً.",
+     "pron": "Laqad akaltu bil-fiʿl, shukran.",
+     "korean": "벌써 먹었어요, 고마워요."
+    },
+    {
+     "foreign": "قد انتهيت من الواجب.",
+     "pron": "Qad intahaytu min al-wājib.",
+     "korean": "숙제를 이미 끝냈어요."
+    },
+    {
+     "foreign": "لقد نسيت مفتاحي في البيت.",
+     "pron": "Laqad nasītu miftāḥī fil-bayt.",
+     "korean": "열쇠를 집에 두고 왔어요."
+    },
+    {
+     "foreign": "لقد تغيرت المدينة كثيراً.",
+     "pron": "Laqad taghayyarat al-madīna kathīran.",
+     "korean": "도시가 정말 많이 변했네요."
+    },
+    {
+     "foreign": "قد وصل الضيوف قبل قليل.",
+     "pron": "Qad waṣala aḍ-ḍuyūf qabla qalīl.",
+     "korean": "손님들이 조금 전에 도착했어요."
+    },
+    {
+     "foreign": "لقد اشتريت التذاكر أمس.",
+     "pron": "Laqad ishtaraytu at-tadhākir ams.",
+     "korean": "표는 어제 이미 샀어요."
+    },
+    {
+     "foreign": "لقد فهمت الآن!",
+     "pron": "Laqad fahimtu al-ān!",
+     "korean": "이제야 알겠어요!"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "📈",
+   "pattern": "كلما …، …",
+   "pron": "kullamā",
+   "korean": "~할수록 / ~할 때마다",
+   "structure": "كلما + 동사 과거형، + 동사 과거형",
+   "explanation": "كلما는 '~할 때마다' 또는 '~할수록'이라는 뜻으로, 앞뒤 절 모두 보통 과거형 동사를 쓰지만 뜻은 늘 반복되는 일이나 일반적인 사실입니다. '~할수록 더 ~하다'는 أكثر(더)를 함께 써서 كلما قرأتَ أكثر، تعلمتَ أكثر(많이 읽을수록 많이 배운다)처럼 말합니다. 동사는 주어에 맞게 قرأتُ(나)·قرأتَ(너)·قرأنا(우리)로 바뀝니다.",
+   "examples": [
+    {
+     "foreign": "كلما قرأت أكثر، تعلمت أكثر.",
+     "pron": "Kullamā qara'ta akthar, taʿallamta akthar.",
+     "korean": "많이 읽을수록 더 많이 배워요."
+    },
+    {
+     "foreign": "كلما زرت جدتي، طبخت لي طعاماً لذيذاً.",
+     "pron": "Kullamā zurtu jaddatī, ṭabakhat lī ṭaʿāman ladhīdhan.",
+     "korean": "할머니 댁에 갈 때마다 맛있는 음식을 해 주세요."
+    },
+    {
+     "foreign": "كلما تكلمت العربية، أصبحت أسهل.",
+     "pron": "Kullamā takallamtu al-ʿarabiyya, aṣbaḥat ashal.",
+     "korean": "아랍어는 말할수록 쉬워져요."
+    },
+    {
+     "foreign": "كلما رأيته، ابتسم.",
+     "pron": "Kullamā ra'aytuh, ibtasam.",
+     "korean": "그는 볼 때마다 웃어요."
+    },
+    {
+     "foreign": "كلما اقترب الامتحان، زاد قلقي.",
+     "pron": "Kullamā iqtaraba al-imtiḥān, zāda qalaqī.",
+     "korean": "시험이 다가올수록 걱정이 커져요."
+    },
+    {
+     "foreign": "كلما سمعت هذه الأغنية، تذكرت أيام الجامعة.",
+     "pron": "Kullamā samiʿtu hādhihi al-ughniya, tadhakkartu ayyām al-jāmiʿa.",
+     "korean": "이 노래를 들을 때마다 대학 시절이 생각나요."
+    },
+    {
+     "foreign": "كلما نمت مبكراً، استيقظت نشيطاً.",
+     "pron": "Kullamā nimtu mubakkiran, istayqaẓtu nashīṭan.",
+     "korean": "일찍 잘수록 개운하게 일어나요."
+    },
+    {
+     "foreign": "كلما كان الطقس حاراً، شربنا الكثير من الماء.",
+     "pron": "Kullamā kāna aṭ-ṭaqs ḥārran, sharibnā al-kathīr min al-mā'.",
+     "korean": "날씨가 더울 때마다 우리는 물을 많이 마셔요."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🌟",
+   "pattern": "أتمنى أن / آمل أن",
+   "pron": "atamannā an / āmulu an",
+   "korean": "~하기를 바란다",
+   "structure": "أتمنى / آمل + أن + 동사 현재형(접속법) / أتمنى لك + 명사",
+   "explanation": "أتمنى(바라다)와 آمل(희망하다)는 تتمنى·نتمنى, تأمل·نأمل처럼 주어에 따라 변하고, 뒤에 أن + 접속법이 옵니다: أتمنى أن تنجح(네가 성공하길 바라). '~하지 않기를'은 ألا를 써서 آمل ألا يتأخر(늦지 않기를 바라)라고 합니다. 상대에게 무언가를 빌어 줄 때는 أتمنى لك + 명사(أتمنى لك يوماً سعيداً, 좋은 하루 보내세요)도 자주 씁니다.",
+   "examples": [
+    {
+     "foreign": "أتمنى أن تستمتع برحلتك.",
+     "pron": "Atamannā an tastamtiʿ bi-riḥlatik.",
+     "korean": "즐거운 여행 되길 바라요."
+    },
+    {
+     "foreign": "آمل أن أراك قريباً.",
+     "pron": "Āmulu an arāka qarīban.",
+     "korean": "곧 다시 뵙기를 바라요."
+    },
+    {
+     "foreign": "أتمنى لك الشفاء العاجل.",
+     "pron": "Atamannā laka ash-shifā' al-ʿājil.",
+     "korean": "빨리 나으시길 바라요."
+    },
+    {
+     "foreign": "نأمل أن يكون الجو معتدلاً غداً.",
+     "pron": "Na'malu an yakūn al-jaww muʿtadilan ghadan.",
+     "korean": "내일 날씨가 온화하길 바라요."
+    },
+    {
+     "foreign": "أتمنى أن تنجح في المقابلة.",
+     "pron": "Atamannā an tanjaḥ fil-muqābala.",
+     "korean": "면접에 합격하길 바라요."
+    },
+    {
+     "foreign": "آمل أن يعجبك الطعام.",
+     "pron": "Āmulu an yuʿjibak aṭ-ṭaʿām.",
+     "korean": "음식이 입에 맞으면 좋겠어요."
+    },
+    {
+     "foreign": "أتمنى أن أزور المغرب يوماً ما.",
+     "pron": "Atamannā an azūr al-maghrib yawman mā.",
+     "korean": "언젠가 모로코에 가 보고 싶어요."
+    },
+    {
+     "foreign": "آمل ألا يتأخر القطار.",
+     "pron": "Āmulu allā yata'akhkhar al-qiṭār.",
+     "korean": "기차가 늦지 않으면 좋겠어요."
+    }
+   ]
+  }
+ ]
+}

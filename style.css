@@ -3660,3 +3660,12 @@ mark.news-word:hover { background: #fef3c7; }
 .nv-options { text-align: left; }
 .nv-feedback { min-height: 1.4em; margin: 0.7rem 0 0; font-size: 0.9rem; }
 .nv-card [hidden] { display: none !important; }
+
+/* 아랍어 등 오른쪽→왼쪽 문장: 문단 방향을 첫 글자에서 추론 (중급·고급 코스의 외국어 텍스트).
+   외국어와 한국어가 한 줄에 섞이는 요소(작품명 · 한국어 제목 등)는 넣지 않음 */
+.pattern-drill-foreign, .pattern-review-foreign, .pattern-card-pattern, .pattern-drill-pattern,
+.drama-foreign, .dw-sub-foreign, .dw-prev, .dw-series, .dw-ep,
+.news-foreign, .news-title, .news-card-title, .nv-word, .nv-front,
+.drama-speaker-name {
+  unicode-bidi: plaintext;
+}

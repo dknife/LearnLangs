@@ -1,0 +1,2586 @@
+{
+ "title": "뉴스 보도 읽기",
+ "description": "방송·신문 뉴스 형식의 보도문을 읽고 해석해요. 앵커 목소리로 듣고, 기사마다 주요 단어 10개를 카드와 퀴즈로 익힙니다.",
+ "anchors": {
+  "news_m": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "news_f": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  }
+ },
+ "articles": [
+  {
+   "id": 1,
+   "icon": "📚",
+   "category": "사회",
+   "anchor": "news_m",
+   "title": "Hà Nội: Lớp học buổi tối miễn phí cho con em công nhân",
+   "titlePron": "하 노이: 럽 혹 부오이 또이 미엔 피 쪼 꼰 엠 꽁 년",
+   "korean": "하노이, 공단 노동자 자녀 위한 무료 야간 교실 문 열어",
+   "summary": "하노이 외곽 공단에서 청년 동아리가 노동자 자녀를 위한 무료 야간 교실을 열어 약 60명의 아이들이 공부하고 있다. 지원자가 빠르게 늘고 있어 동아리는 내년 초 교실 두 곳을 더 열 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Tại một khu công nghiệp ở ngoại thành Hà Nội, một lớp học buổi tối miễn phí dành cho con em công nhân vừa chính thức khai giảng vào tuần trước.",
+      "pron": "따이 못 쿠 꽁 응이엡 어 응오아이 탄 하 노이, 못 럽 혹 부오이 또이 미엔 피 잔 쪼 꼰 엠 꽁 년 브어 찡 특 카이 장 바오 뚜언 쯔억.",
+      "korean": "하노이 외곽의 한 공단에서 노동자 자녀를 위한 무료 야간 교실이 지난주 정식으로 문을 열었다."
+     },
+     {
+      "foreign": "Lớp học do câu lạc bộ thanh niên Ánh Sáng Nhỏ tổ chức, hiện có khoảng sáu mươi học sinh từ sáu đến mười hai tuổi.",
+      "pron": "럽 혹 조 꺼우 락 보 탄 니엔 안 상 뇨 또 쯕, 히엔 꼬 코앙 사우 므어이 혹 싱 뜨 사우 덴 므어이 하이 뚜오이.",
+      "korean": "이 교실은 청년 동아리 '작은 빛'이 운영하며, 현재 6세에서 12세 사이의 학생 약 60명이 다니고 있다."
+     },
+     {
+      "foreign": "Theo ban tổ chức, lớp học được mở trong một nhà văn hóa cũ nằm ngay cạnh khu nhà trọ của công nhân.",
+      "pron": "테오 반 또 쯕, 럽 혹 드억 머 쫑 못 냐 반 호아 꾸 남 응아이 깐 쿠 냐 쪼 꾸아 꽁 년.",
+      "korean": "주최 측에 따르면 교실은 노동자 숙소 바로 옆에 있는 옛 마을 문화회관에 마련되었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Phần lớn phụ huynh ở đây làm việc theo ca đến tám, chín giờ tối nên không có thời gian kèm con học bài.",
+      "pron": "펀 런 푸 후잉 어 더이 람 비엑 테오 까 덴 땀, 찐 저 또이 넨 콩 꼬 터이 잔 껨 꼰 혹 바이.",
+      "korean": "이곳 학부모 대부분은 밤 8~9시까지 교대 근무를 해서 자녀의 공부를 봐 줄 시간이 없다."
+     },
+     {
+      "foreign": "Chị Lê Thị Thu, một công nhân may, cho biết trước đây con gái chị thường phải ở nhà một mình đến khuya.",
+      "pron": "찌 레 티 투, 못 꽁 년 마이, 쪼 비엣 쯔억 더이 꼰 가이 찌 트엉 파이 어 냐 못 밍 덴 쿠이아.",
+      "korean": "봉제 노동자 레 티 투 씨는 예전에는 딸이 밤늦게까지 혼자 집에 있어야 할 때가 많았다고 말했다."
+     },
+     {
+      "foreign": "“Bây giờ tôi yên tâm hơn vì con được học bài, đọc sách và ăn tối cùng các bạn,” chị Thu nói.",
+      "pron": "“버이 저 또이 옌 떰 헌 비 꼰 드억 혹 바이, 독 삭 바 안 또이 꿍 깍 반,” 찌 투 노이.",
+      "korean": "\"이제는 아이가 친구들과 함께 공부하고 책을 읽고 저녁도 먹을 수 있어서 마음이 놓여요.\"라고 투 씨는 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Hiện lớp học có hơn hai mươi tình nguyện viên, chủ yếu là sinh viên sư phạm và giáo viên đã nghỉ hưu.",
+      "pron": "히엔 럽 혹 꼬 헌 하이 므어이 띵 응우옌 비엔, 쭈 예우 라 싱 비엔 스 팜 바 자오 비엔 다 응이 흐우.",
+      "korean": "현재 교실에는 20명이 넘는 자원봉사자가 있으며, 주로 사범대 학생과 은퇴한 교사들이다."
+     },
+     {
+      "foreign": "Ngoài các môn Toán và Tiếng Việt, các em còn được học vẽ, học hát và rèn luyện kỹ năng sống.",
+      "pron": "응오아이 깍 몬 또안 바 띠엥 비엣, 깍 엠 꼰 드억 혹 베, 혹 핫 바 렌 루옌 끼 낭 송.",
+      "korean": "아이들은 수학과 베트남어 외에도 그림과 노래를 배우고 생활 기술을 익힌다."
+     },
+     {
+      "foreign": "Anh Trần Văn Khôi, trưởng câu lạc bộ, cho biết kinh phí hoạt động chủ yếu đến từ sự đóng góp của người dân trong khu vực.",
+      "pron": "안 쩐 반 코이, 쯔엉 꺼우 락 보, 쪼 비엣 낑 피 호앗 동 쭈 예우 덴 뜨 스 동 곱 꾸아 응으어이 전 쫑 쿠 븍.",
+      "korean": "동아리 대표 쩐 반 코이 씨는 운영비가 주로 지역 주민들의 기부로 마련된다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Được biết, chính quyền địa phương đã hỗ trợ điện, nước và một phần bàn ghế cho lớp học.",
+      "pron": "드억 비엣, 찡 꾸옌 디아 프엉 다 호 쩌 디엔, 느억 바 못 펀 반 게 쪼 럽 혹.",
+      "korean": "알려진 바에 따르면 지방 당국이 교실에 전기와 수도, 그리고 책걸상 일부를 지원했다."
+     },
+     {
+      "foreign": "Tuy nhiên, theo anh Khôi, nhu cầu đang tăng nhanh và nhiều gia đình vẫn phải chờ đến lượt đăng ký.",
+      "pron": "뚜이 니엔, 테오 안 코이, 뉴 꺼우 당 땅 냔 바 니에우 자 딩 번 파이 쩌 덴 르엇 당 끼.",
+      "korean": "그러나 코이 씨에 따르면 수요가 빠르게 늘고 있어 많은 가정이 여전히 등록 차례를 기다려야 한다."
+     },
+     {
+      "foreign": "Câu lạc bộ dự kiến mở thêm hai lớp học mới vào đầu năm sau nếu tìm được địa điểm phù hợp.",
+      "pron": "꺼우 락 보 즈 끼엔 머 템 하이 럽 혹 머이 바오 더우 남 사우 네우 띰 드억 디아 디엠 푸 헙.",
+      "korean": "동아리는 적당한 장소를 찾으면 내년 초에 새 교실 두 곳을 더 열 예정이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "khu công nghiệp",
+     "pron": "쿠 꽁 응이엡",
+     "korean": "공업 단지, 공단",
+     "example": {
+      "foreign": "Nhiều thanh niên từ nông thôn lên thành phố làm việc trong khu công nghiệp.",
+      "pron": "니에우 탄 니엔 뜨 농 톤 렌 탄 포 람 비엑 쫑 쿠 꽁 응이엡.",
+      "korean": "많은 시골 청년들이 도시로 올라와 공단에서 일한다."
+     }
+    },
+    {
+     "word": "miễn phí",
+     "pron": "미엔 피",
+     "korean": "무료",
+     "example": {
+      "foreign": "Bảo tàng thành phố mở cửa miễn phí vào ngày chủ nhật đầu tiên của tháng.",
+      "pron": "바오 땅 탄 포 머 끄어 미엔 피 바오 응아이 쭈 녓 더우 띠엔 꾸아 탕.",
+      "korean": "시립 박물관은 매달 첫째 일요일에 무료로 개방한다."
+     }
+    },
+    {
+     "word": "công nhân",
+     "pron": "꽁 년",
+     "korean": "노동자, 근로자",
+     "example": {
+      "foreign": "Nhà máy mới dự kiến tuyển thêm ba trăm công nhân trong năm nay.",
+      "pron": "냐 마이 머이 즈 끼엔 뚜옌 템 바 짬 꽁 년 쫑 남 나이.",
+      "korean": "새 공장은 올해 노동자 300명을 추가로 채용할 예정이다."
+     }
+    },
+    {
+     "word": "học sinh",
+     "pron": "혹 싱",
+     "korean": "학생(초·중·고)",
+     "example": {
+      "foreign": "Các trường đã cho học sinh nghỉ học vì mưa bão.",
+      "pron": "깍 쯔엉 다 쪼 혹 싱 응이 혹 비 므어 바오.",
+      "korean": "폭우로 학교들이 학생들을 휴교시켰다."
+     }
+    },
+    {
+     "word": "phụ huynh",
+     "pron": "푸 후잉",
+     "korean": "학부모",
+     "example": {
+      "foreign": "Nhà trường đã tổ chức buổi họp phụ huynh vào sáng thứ bảy.",
+      "pron": "냐 쯔엉 다 또 쯕 부오이 홉 푸 후잉 바오 상 트 바이.",
+      "korean": "학교는 토요일 오전에 학부모 회의를 열었다."
+     }
+    },
+    {
+     "word": "tình nguyện viên",
+     "pron": "띵 응우옌 비엔",
+     "korean": "자원봉사자",
+     "example": {
+      "foreign": "Hàng trăm tình nguyện viên đã tham gia dọn rác trên bãi biển.",
+      "pron": "항 짬 띵 응우옌 비엔 다 탐 자 존 락 쩬 바이 비엔.",
+      "korean": "수백 명의 자원봉사자가 해변 쓰레기 줍기에 참여했다."
+     }
+    },
+    {
+     "word": "kinh phí",
+     "pron": "낑 피",
+     "korean": "경비, 예산",
+     "example": {
+      "foreign": "Dự án đang gặp khó khăn vì thiếu kinh phí.",
+      "pron": "즈 안 당 갑 코 칸 비 티에우 낑 피.",
+      "korean": "프로젝트는 예산 부족으로 어려움을 겪고 있다."
+     }
+    },
+    {
+     "word": "chính quyền",
+     "pron": "찡 꾸옌",
+     "korean": "당국, 정부 기관",
+     "example": {
+      "foreign": "Người dân đã gửi kiến nghị lên chính quyền thành phố.",
+      "pron": "응으어이 전 다 그이 끼엔 응이 렌 찡 꾸옌 탄 포.",
+      "korean": "주민들은 시 당국에 건의서를 제출했다."
+     }
+    },
+    {
+     "word": "hỗ trợ",
+     "pron": "호 쩌",
+     "korean": "지원하다, 지원",
+     "example": {
+      "foreign": "Thành phố sẽ hỗ trợ tiền thuê nhà cho các gia đình khó khăn.",
+      "pron": "탄 포 세 호 쩌 띠엔 투에 냐 쪼 깍 자 딩 코 칸.",
+      "korean": "시는 어려운 가정에 월세를 지원할 것이다."
+     }
+    },
+    {
+     "word": "nhu cầu",
+     "pron": "뉴 꺼우",
+     "korean": "수요, 필요",
+     "example": {
+      "foreign": "Năm nay, nhu cầu đi du lịch trong dịp Tết tăng mạnh.",
+      "pron": "남 나이, 뉴 꺼우 디 주 릭 쫑 집 뗏 땅 만.",
+      "korean": "올해 설 연휴 여행 수요가 크게 늘었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 야간 교실은 누구를 위한 것인가?",
+     "options": [
+      "대학생",
+      "공단 노동자의 자녀",
+      "은퇴한 교사",
+      "외국인 관광객"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "자원봉사자는 주로 어떤 사람들인가?",
+     "options": [
+      "사범대 학생과 은퇴 교사",
+      "지방 공무원",
+      "공장 관리자",
+      "학부모"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "동아리의 앞으로의 계획은 무엇인가?",
+     "options": [
+      "수업을 유료로 바꾼다",
+      "교실을 닫는다",
+      "내년 초 교실 두 곳을 더 연다",
+      "다른 도시로 옮긴다"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "🍊",
+   "category": "경제",
+   "anchor": "news_f",
+   "title": "Cần Thơ: Hợp tác xã trái cây tăng gấp đôi doanh thu nhờ bán hàng trực tuyến",
+   "titlePron": "껀 터: 헙 딱 싸 짜이 꺼이 땅 겁 도이 조안 투 녀 반 항 쯕 뚜옌",
+   "korean": "껀터 과일 협동조합, 온라인 판매로 매출 두 배 늘려",
+   "summary": "껀터의 과일 협동조합이 전자상거래와 라이브 방송 판매로 올해 매출을 거의 두 배로 늘렸다. 조합은 냉장 창고에 투자하고 내년에는 포멜로를 아시아 일부 국가로 수출하는 것을 목표로 하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Theo báo cáo mới công bố, doanh thu của hợp tác xã Vườn Xanh ở Cần Thơ trong năm nay đã tăng gần gấp đôi so với năm ngoái.",
+      "pron": "테오 바오 까오 머이 꽁 보, 조안 투 꾸아 헙 딱 싸 브언 싼 어 껀 터 쫑 남 나이 다 땅 건 겁 도이 소 버이 남 응오아이.",
+      "korean": "새로 발표된 보고서에 따르면 껀터에 있는 '초록 정원' 협동조합의 올해 매출이 지난해보다 거의 두 배로 늘었다."
+     },
+     {
+      "foreign": "Hợp tác xã hiện có hơn một trăm hộ nông dân, chuyên trồng bưởi, xoài và các loại trái cây đặc sản của miền Tây.",
+      "pron": "헙 딱 싸 히엔 꼬 헌 못 짬 호 농 전, 쭈옌 쫑 브어이, 쏘아이 바 깍 로아이 짜이 꺼이 닥 산 꾸아 미엔 떠이.",
+      "korean": "이 조합에는 현재 100가구가 넘는 농가가 소속되어 포멜로, 망고 등 메콩 델타 지역 특산 과일을 재배한다."
+     },
+     {
+      "foreign": "Nguyên nhân chính là hợp tác xã đã chuyển mạnh sang bán hàng qua các sàn thương mại điện tử và phát trực tiếp.",
+      "pron": "응우옌 년 찡 라 헙 딱 싸 다 쭈옌 만 상 반 항 꾸아 깍 산 트엉 마이 디엔 뜨 바 팟 쯕 띠엡.",
+      "korean": "주된 이유는 조합이 전자상거래 플랫폼과 라이브 방송 판매로 적극 전환했기 때문이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Mỗi buổi tối, các thành viên trẻ của hợp tác xã giới thiệu sản phẩm ngay tại vườn cho hàng nghìn người xem trên mạng.",
+      "pron": "모이 부오이 또이, 깍 탄 비엔 쩨 꾸아 헙 딱 싸 저이 티에우 산 펌 응아이 따이 브언 쪼 항 응인 응으어이 쎔 쩬 망.",
+      "korean": "매일 저녁 조합의 젊은 조합원들이 과수원 현장에서 수천 명의 온라인 시청자에게 상품을 소개한다."
+     },
+     {
+      "foreign": "Ông Nguyễn Văn Tài, giám đốc hợp tác xã, cho biết có ngày lượng đơn hàng trực tuyến lên tới hơn ba tấn trái cây.",
+      "pron": "옹 응우옌 반 따이, 잠 독 헙 딱 싸, 쪼 비엣 꼬 응아이 르엉 던 항 쯕 뚜옌 렌 떠이 헌 바 떤 짜이 꺼이.",
+      "korean": "조합장 응우옌 반 따이 씨는 온라인 주문량이 하루에 과일 3톤을 넘는 날도 있다고 밝혔다."
+     },
+     {
+      "foreign": "Nhờ tiêu thụ trực tiếp, nông dân không còn phụ thuộc vào thương lái và có thể bán với giá cao hơn.",
+      "pron": "녀 띠에우 투 쯕 띠엡, 농 전 콩 꼰 푸 투옥 바오 트엉 라이 바 꼬 테 반 버이 자 까오 헌.",
+      "korean": "직접 판매 덕분에 농민들은 더 이상 중간 상인에게 의존하지 않고 더 높은 가격에 팔 수 있게 되었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Dù vậy, việc giữ chất lượng đồng đều trong quá trình vận chuyển đường dài vẫn là một thách thức lớn.",
+      "pron": "주 버이, 비엑 즈 쩟 르엉 동 데우 쫑 꾸아 찡 번 쭈옌 드엉 자이 번 라 못 탁 특 런.",
+      "korean": "그럼에도 장거리 운송 과정에서 품질을 고르게 유지하는 것은 여전히 큰 과제다."
+     },
+     {
+      "foreign": "Hợp tác xã đã đầu tư một kho lạnh mới và áp dụng quy trình đóng gói theo tiêu chuẩn chung.",
+      "pron": "헙 딱 싸 다 더우 뜨 못 코 란 머이 바 압 중 꾸이 찡 동 고이 테오 띠에우 쭈언 쭝.",
+      "korean": "조합은 새 냉장 창고에 투자하고 공통 기준에 따른 포장 공정을 도입했다."
+     },
+     {
+      "foreign": "Theo các chuyên gia, mô hình này giúp sản lượng bán ra ổn định hơn ngay cả vào mùa thu hoạch rộ.",
+      "pron": "테오 깍 쭈옌 자, 모 힝 나이 줍 산 르엉 반 라 온 딩 헌 응아이 까 바오 무아 투 호악 로.",
+      "korean": "전문가들에 따르면 이 모델은 수확이 몰리는 시기에도 판매량을 더 안정적으로 유지하는 데 도움이 된다."
+     }
+    ],
+    [
+     {
+      "foreign": "Trong năm tới, hợp tác xã đặt mục tiêu đưa bưởi sang thị trường một số nước châu Á.",
+      "pron": "쫑 남 떠이, 헙 딱 싸 닷 묵 띠에우 드어 브어이 상 티 쯔엉 못 소 느억 쩌우 아.",
+      "korean": "내년에 조합은 포멜로를 아시아 일부 국가 시장에 내놓는 것을 목표로 하고 있다."
+     },
+     {
+      "foreign": "Để làm được điều đó, các hộ thành viên phải đáp ứng những yêu cầu khắt khe về truy xuất nguồn gốc.",
+      "pron": "데 람 드억 디에우 도, 깍 호 탄 비엔 파이 답 응 능 예우 꺼우 캇 케 베 쭈이 쑤엇 응우온 곡.",
+      "korean": "이를 위해 조합원 농가들은 원산지 추적에 관한 까다로운 요건을 충족해야 한다."
+     },
+     {
+      "foreign": "Ông Tài hy vọng xuất khẩu thành công sẽ giúp người trồng trái cây trong vùng có thu nhập bền vững hơn.",
+      "pron": "옹 따이 히 봉 쑤엇 커우 탄 꽁 세 줍 응으어이 쫑 짜이 꺼이 쫑 붕 꼬 투 녑 벤 븡 헌.",
+      "korean": "따이 씨는 수출이 성공하면 지역 과일 재배 농민들의 소득이 더 안정될 것이라고 기대했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "doanh thu",
+     "pron": "조안 투",
+     "korean": "매출, 수입",
+     "example": {
+      "foreign": "Trong quý vừa qua, doanh thu của ngành du lịch tăng mạnh.",
+      "pron": "쫑 꾸이 브어 꾸아, 조안 투 꾸아 응안 주 릭 땅 만.",
+      "korean": "지난 분기 관광업 매출이 크게 늘었다."
+     }
+    },
+    {
+     "word": "hợp tác xã",
+     "pron": "헙 딱 싸",
+     "korean": "협동조합",
+     "example": {
+      "foreign": "Nhiều hợp tác xã nông nghiệp đã bắt đầu bán hàng trên mạng.",
+      "pron": "니에우 헙 딱 싸 농 응이엡 다 밧 더우 반 항 쩬 망.",
+      "korean": "많은 농업 협동조합이 온라인 판매를 시작했다."
+     }
+    },
+    {
+     "word": "nông dân",
+     "pron": "농 전",
+     "korean": "농민",
+     "example": {
+      "foreign": "Giá lúa tăng giúp nông dân có thêm thu nhập.",
+      "pron": "자 루아 땅 줍 농 전 꼬 템 투 녑.",
+      "korean": "쌀값이 오르면서 농민들의 소득이 늘었다."
+     }
+    },
+    {
+     "word": "thương mại điện tử",
+     "pron": "트엉 마이 디엔 뜨",
+     "korean": "전자상거래",
+     "example": {
+      "foreign": "Sự phát triển của thương mại điện tử đang thay đổi thói quen mua sắm của người tiêu dùng.",
+      "pron": "스 팟 찌엔 꾸아 트엉 마이 디엔 뜨 당 타이 도이 토이 꾸엔 무아 삼 꾸아 응으어이 띠에우 중.",
+      "korean": "전자상거래의 발전이 소비자의 쇼핑 습관을 바꾸고 있다."
+     }
+    },
+    {
+     "word": "tiêu thụ",
+     "pron": "띠에우 투",
+     "korean": "소비하다, 판매되다",
+     "example": {
+      "foreign": "Sản phẩm của công ty được tiêu thụ chủ yếu ở các thành phố lớn.",
+      "pron": "산 펌 꾸아 꽁 띠 드억 띠에우 투 쭈 예우 어 깍 탄 포 런.",
+      "korean": "회사의 제품은 주로 대도시에서 소비된다."
+     }
+    },
+    {
+     "word": "chất lượng",
+     "pron": "쩟 르엉",
+     "korean": "품질",
+     "example": {
+      "foreign": "Người mua ngày càng quan tâm đến chất lượng hơn giá cả.",
+      "pron": "응으어이 무아 응아이 깡 꾸안 떰 덴 쩟 르엉 헌 자 까.",
+      "korean": "구매자들은 점점 가격보다 품질을 더 중시한다."
+     }
+    },
+    {
+     "word": "đầu tư",
+     "pron": "더우 뜨",
+     "korean": "투자하다, 투자",
+     "example": {
+      "foreign": "Tỉnh đang kêu gọi doanh nghiệp đầu tư vào năng lượng sạch.",
+      "pron": "띵 당 께우 고이 조안 응이엡 더우 뜨 바오 낭 르엉 삭.",
+      "korean": "성은 기업들에게 청정에너지 투자를 요청하고 있다."
+     }
+    },
+    {
+     "word": "sản lượng",
+     "pron": "산 르엉",
+     "korean": "생산량, 산출량",
+     "example": {
+      "foreign": "Năm nay sản lượng cà phê giảm do thời tiết khô hạn.",
+      "pron": "남 나이 산 르엉 까 페 잠 조 터이 띠엣 코 한.",
+      "korean": "올해는 가뭄으로 커피 생산량이 줄었다."
+     }
+    },
+    {
+     "word": "thị trường",
+     "pron": "티 쯔엉",
+     "korean": "시장",
+     "example": {
+      "foreign": "Doanh nghiệp đang tìm kiếm thị trường mới cho sản phẩm gạo.",
+      "pron": "조안 응이엡 당 띰 끼엠 티 쯔엉 머이 쪼 산 펌 가오.",
+      "korean": "기업들은 쌀 제품의 새 시장을 찾고 있다."
+     }
+    },
+    {
+     "word": "xuất khẩu",
+     "pron": "쑤엇 커우",
+     "korean": "수출하다, 수출",
+     "example": {
+      "foreign": "Kim ngạch xuất khẩu thủy sản tăng mười phần trăm so với năm ngoái.",
+      "pron": "낌 응악 쑤엇 커우 투이 산 땅 므어이 펀 짬 소 버이 남 응오아이.",
+      "korean": "수산물 수출액이 지난해보다 10퍼센트 늘었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "올해 협동조합의 매출은 어떻게 변했는가?",
+     "options": [
+      "절반으로 줄었다",
+      "거의 두 배로 늘었다",
+      "변화가 없었다",
+      "세 배 이상 늘었다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "기사에서 말한 가장 큰 과제는 무엇인가?",
+     "options": [
+      "젊은 조합원 부족",
+      "과일 가격 하락",
+      "날씨 변화",
+      "장거리 운송 중 품질 유지"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "조합의 내년 목표는 무엇인가?",
+     "options": [
+      "새 과수원 구입",
+      "라이브 방송 중단",
+      "아시아 일부 국가로 포멜로 수출",
+      "중간 상인과 계약"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "🎨",
+   "category": "문화",
+   "anchor": "news_m",
+   "title": "Huế: Tranh dân gian “chuyển động” thu hút giới trẻ",
+   "titlePron": "후에: 짠 전 잔 “쭈옌 동” 투 훗 저이 쩨",
+   "korean": "후에, '움직이는' 민화 전시에 젊은 층 관심 집중",
+   "summary": "후에에서 젊은 화가 모임이 전통 민화에 디지털 기술을 결합한 전시회를 열어 많은 관람객을 모으고 있다. 입장권 수익 일부는 옛 목판 보존에 쓰이며, 전시는 다낭과 호찌민시로 이어질 예정이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Một cuộc triển lãm tranh dân gian kết hợp nghệ thuật số vừa khai mạc tại thành phố Huế và thu hút đông đảo khán giả.",
+      "pron": "못 꾸옥 찌엔 람 짠 전 잔 껫 헙 응에 투엇 소 브어 카이 막 따이 탄 포 후에 바 투 훗 동 다오 칸 자.",
+      "korean": "민화와 디지털 아트를 결합한 전시회가 후에시에서 막 개막해 많은 관람객을 끌어모으고 있다."
+     },
+     {
+      "foreign": "Triển lãm do nhóm họa sĩ trẻ Mực Tím thực hiện, giới thiệu hơn năm mươi tác phẩm được sáng tác trong hai năm qua.",
+      "pron": "찌엔 람 조 뇸 호아 시 쩨 믁 띰 특 히엔, 저이 티에우 헌 남 므어이 딱 펌 드억 상 딱 쫑 하이 남 꾸아.",
+      "korean": "전시는 젊은 화가 모임 '보라 잉크'가 준비했으며, 지난 2년간 창작한 작품 50여 점을 선보인다."
+     },
+     {
+      "foreign": "Điểm đặc biệt là nhiều bức tranh có thể chuyển động khi người xem dùng điện thoại quét mã bên cạnh.",
+      "pron": "디엠 닥 비엣 라 니에우 븍 짠 꼬 테 쭈옌 동 키 응으어이 쎔 중 디엔 토아이 꾸엣 마 벤 깐.",
+      "korean": "특별한 점은 관람객이 휴대전화로 옆에 있는 코드를 스캔하면 많은 그림이 움직인다는 것이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Các họa sĩ đã làm việc cùng những nghệ nhân lớn tuổi trong làng để học kỹ thuật in tranh truyền thống.",
+      "pron": "깍 호아 시 다 람 비엑 꿍 능 응에 년 런 뚜오이 쫑 랑 데 혹 끼 투엇 인 짠 쭈옌 통.",
+      "korean": "화가들은 전통 판화 기법을 배우기 위해 마을의 나이 든 장인들과 함께 작업했다."
+     },
+     {
+      "foreign": "Theo trưởng nhóm Phạm Ngọc Lan, mục tiêu của dự án là đưa tranh dân gian đến gần hơn với thế hệ trẻ.",
+      "pron": "테오 쯔엉 뇸 팜 응옥 란, 묵 띠에우 꾸아 즈 안 라 드어 짠 전 잔 덴 건 헌 버이 테 헤 쩨.",
+      "korean": "모임 대표 팜 응옥 란 씨에 따르면 이 프로젝트의 목표는 민화를 젊은 세대에게 더 가깝게 전하는 것이다."
+     },
+     {
+      "foreign": "“Chúng tôi không muốn di sản chỉ nằm trong bảo tàng, mà phải sống trong đời sống hằng ngày,” chị Lan chia sẻ.",
+      "pron": "“쭝 또이 콩 무온 지 산 찌 남 쫑 바오 땅, 마 파이 송 쫑 더이 송 항 응아이,” 찌 란 찌아 세.",
+      "korean": "\"우리는 유산이 박물관 안에만 머물지 않고 일상 속에서 살아 있기를 바랍니다.\"라고 란 씨는 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Nhiều du khách nước ngoài cũng tỏ ra thích thú khi được tự tay in một bức tranh nhỏ làm kỷ niệm.",
+      "pron": "니에우 주 칵 느억 응오아이 꿍 또 라 틱 투 키 드억 뜨 따이 인 못 븍 짠 뇨 람 끼 니엠.",
+      "korean": "많은 외국인 관광객도 기념으로 작은 그림을 직접 찍어 볼 수 있어 즐거워했다."
+     },
+     {
+      "foreign": "Một nghệ nhân bảy mươi tuổi cho biết ông rất xúc động khi thấy người trẻ quan tâm đến nghề của cha ông.",
+      "pron": "못 응에 년 바이 므어이 뚜오이 쪼 비엣 옹 럿 쑥 동 키 터이 응으어이 쩨 꾸안 떰 덴 응에 꾸아 짜 옹.",
+      "korean": "70세의 한 장인은 젊은이들이 조상의 기술에 관심을 갖는 것을 보고 매우 감동했다고 말했다."
+     },
+     {
+      "foreign": "Tuy nhiên, ông cũng lo ngại rằng số người theo học nghề in tranh thủ công đang ngày càng ít đi.",
+      "pron": "뚜이 니엔, 옹 꿍 로 응아이 랑 소 응으어이 테오 혹 응에 인 짠 투 꽁 당 응아이 깡 잇 디.",
+      "korean": "그러나 그는 수작업 판화 기술을 배우려는 사람이 점점 줄고 있다는 우려도 나타냈다."
+     }
+    ],
+    [
+     {
+      "foreign": "Nhóm Mực Tím cho biết một phần tiền bán vé sẽ được dùng để bảo tồn các bản khắc gỗ cổ.",
+      "pron": "뇸 믁 띰 쪼 비엣 못 펀 띠엔 반 베 세 드억 중 데 바오 똔 깍 반 칵 고 꼬.",
+      "korean": "'보라 잉크'는 입장권 판매 수익의 일부를 옛 목판 보존에 쓰겠다고 밝혔다."
+     },
+     {
+      "foreign": "Triển lãm sẽ kéo dài đến cuối tháng này, sau đó dự kiến được đưa đến Đà Nẵng và Thành phố Hồ Chí Minh.",
+      "pron": "찌엔 람 세 께오 자이 덴 꾸오이 탕 나이, 사우 도 즈 끼엔 드억 드어 덴 다 낭 바 탄 포 호 찌 밍.",
+      "korean": "전시는 이달 말까지 이어지며, 이후 다낭과 호찌민시에서도 열릴 예정이다."
+     },
+     {
+      "foreign": "Ban tổ chức hy vọng hoạt động này sẽ mở ra hướng đi mới cho việc giới thiệu văn hóa truyền thống.",
+      "pron": "반 또 쯕 히 봉 호앗 동 나이 세 머 라 흐엉 디 머이 쪼 비엑 저이 티에우 반 호아 쭈옌 통.",
+      "korean": "주최 측은 이번 행사가 전통문화를 알리는 새로운 길을 열어 주기를 기대하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "triển lãm",
+     "pron": "찌엔 람",
+     "korean": "전시회, 전시하다",
+     "example": {
+      "foreign": "Bảo tàng đang tổ chức triển lãm ảnh về Hà Nội xưa.",
+      "pron": "바오 땅 당 또 쯕 찌엔 람 안 베 하 노이 쓰어.",
+      "korean": "박물관에서 옛 하노이에 관한 사진전이 열리고 있다."
+     }
+    },
+    {
+     "word": "nghệ thuật",
+     "pron": "응에 투엇",
+     "korean": "예술",
+     "example": {
+      "foreign": "Cô ấy đã theo đuổi nghệ thuật từ khi còn rất nhỏ.",
+      "pron": "꼬 어이 다 테오 두오이 응에 투엇 뜨 키 꼰 럿 뇨.",
+      "korean": "그녀는 아주 어릴 때부터 예술의 길을 걸어왔다."
+     }
+    },
+    {
+     "word": "khán giả",
+     "pron": "칸 자",
+     "korean": "관객, 관람객",
+     "example": {
+      "foreign": "Buổi hòa nhạc đã thu hút hàng nghìn khán giả.",
+      "pron": "부오이 호아 냑 다 투 훗 항 응인 칸 자.",
+      "korean": "음악회에 수천 명의 관객이 몰렸다."
+     }
+    },
+    {
+     "word": "tác phẩm",
+     "pron": "딱 펌",
+     "korean": "작품",
+     "example": {
+      "foreign": "Cuốn tiểu thuyết là tác phẩm mới nhất của nhà văn và được độc giả đón nhận nhiệt tình.",
+      "pron": "꾸온 띠에우 투옛 라 딱 펌 머이 녓 꾸아 냐 반 바 드억 독 자 돈 년 니엣 띵.",
+      "korean": "이 소설은 작가의 최신작으로 독자들의 뜨거운 호응을 얻었다."
+     }
+    },
+    {
+     "word": "nghệ nhân",
+     "pron": "응에 년",
+     "korean": "장인, 명인",
+     "example": {
+      "foreign": "Người nghệ nhân làm gốm ấy đã giữ nghề của gia đình suốt bốn mươi năm.",
+      "pron": "응으어이 응에 년 람 곰 어이 다 즈 응에 꾸아 자 딩 수옷 본 므어이 남.",
+      "korean": "그 도자기 장인은 40년 동안 집안의 기술을 지켜 왔다."
+     }
+    },
+    {
+     "word": "truyền thống",
+     "pron": "쭈옌 통",
+     "korean": "전통, 전통적인",
+     "example": {
+      "foreign": "Áo dài là trang phục truyền thống của phụ nữ Việt Nam.",
+      "pron": "아오 자이 라 짱 푹 쭈옌 통 꾸아 푸 느 비엣 남.",
+      "korean": "아오자이는 베트남 여성의 전통 의상이다."
+     }
+    },
+    {
+     "word": "thế hệ",
+     "pron": "테 헤",
+     "korean": "세대",
+     "example": {
+      "foreign": "Ngôi nhà cổ này đã có bốn thế hệ trong gia đình sinh sống.",
+      "pron": "응오이 냐 꼬 나이 다 꼬 본 테 헤 쫑 자 딩 싱 송.",
+      "korean": "이 고택에는 한 집안의 네 세대가 살아왔다."
+     }
+    },
+    {
+     "word": "di sản",
+     "pron": "지 산",
+     "korean": "유산",
+     "example": {
+      "foreign": "Thành phố đang lập kế hoạch để bảo vệ các di sản kiến trúc.",
+      "pron": "탄 포 당 럽 께 호악 데 바오 베 깍 지 산 끼엔 쭉.",
+      "korean": "시는 건축 유산을 보호하기 위한 계획을 세우고 있다."
+     }
+    },
+    {
+     "word": "du khách",
+     "pron": "주 칵",
+     "korean": "관광객",
+     "example": {
+      "foreign": "Mùa hè năm nay, lượng du khách đến Hội An tăng mạnh.",
+      "pron": "무아 헤 남 나이, 르엉 주 칵 덴 호이 안 땅 만.",
+      "korean": "올여름 호이안을 찾은 관광객 수가 크게 늘었다."
+     }
+    },
+    {
+     "word": "bảo tồn",
+     "pron": "바오 똔",
+     "korean": "보존하다, 보존",
+     "example": {
+      "foreign": "Các nhà khoa học đang nỗ lực bảo tồn những loài chim quý hiếm.",
+      "pron": "깍 냐 코아 혹 당 노 륵 바오 똔 능 로아이 찜 꾸이 히엠.",
+      "korean": "과학자들은 희귀 조류를 보존하기 위해 노력하고 있다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 전시의 특별한 점은 무엇인가?",
+     "options": [
+      "입장료가 무료다",
+      "모든 작품이 외국 작품이다",
+      "밤에만 문을 연다",
+      "코드를 스캔하면 그림이 움직인다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "입장권 수익의 일부는 어디에 쓰이는가?",
+     "options": [
+      "화가들의 해외 연수",
+      "옛 목판 보존",
+      "새 박물관 건립",
+      "관광객 기념품 제작"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "나이 든 장인이 걱정하는 것은 무엇인가?",
+     "options": [
+      "수작업 판화를 배우는 사람이 줄고 있다",
+      "전시장이 너무 좁다",
+      "관광객이 너무 많다",
+      "그림 가격이 너무 싸다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🚌",
+   "category": "교통",
+   "anchor": "news_f",
+   "title": "Đà Lạt thí điểm hạn chế ô tô cá nhân vào trung tâm dịp cuối tuần",
+   "titlePron": "다 랏 티 디엠 한 쩨 오 또 까 년 바오 쭝 떰 집 꾸오이 뚜언",
+   "korean": "달랏, 주말 도심 자가용 진입 제한 시범 실시",
+   "summary": "달랏시가 주말마다 도심 자가용 진입을 제한하고 외곽 주차장과 전기 버스를 연결하는 시범 사업을 시작했다. 첫 주 도심 교통량은 약 3분의 1 줄었지만, 일부 상인은 손님 감소를 우려하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Từ đầu tháng này, thành phố Đà Lạt bắt đầu thí điểm hạn chế ô tô cá nhân đi vào khu trung tâm vào các ngày cuối tuần.",
+      "pron": "뜨 더우 탕 나이, 탄 포 다 랏 밧 더우 티 디엠 한 쩨 오 또 까 년 디 바오 쿠 쭝 떰 바오 깍 응아이 꾸오이 뚜언.",
+      "korean": "이달 초부터 달랏시는 주말마다 자가용의 도심 진입을 제한하는 시범 사업을 시작했다."
+     },
+     {
+      "foreign": "Theo kế hoạch, người dân và du khách sẽ gửi xe tại các bãi đỗ xe ở ngoại vi rồi đi xe buýt điện vào trung tâm.",
+      "pron": "테오 께 호악, 응으어이 전 바 주 칵 세 그이 쎄 따이 깍 바이 도 쎄 어 응오아이 비 로이 디 쎄 부잇 디엔 바오 쭝 떰.",
+      "korean": "계획에 따르면 주민과 관광객은 외곽 주차장에 차를 맡긴 뒤 전기 버스를 타고 도심으로 들어간다."
+     },
+     {
+      "foreign": "Cơ quan quản lý giao thông của thành phố cho biết biện pháp này nhằm giảm tình trạng ùn tắc và ô nhiễm không khí.",
+      "pron": "꺼 꾸안 꾸안 리 자오 통 꾸아 탄 포 쪼 비엣 비엔 팝 나이 냠 잠 띵 짱 운 딱 바 오 니엠 콩 키.",
+      "korean": "시 교통 당국은 이번 조치가 교통 체증과 대기 오염을 줄이기 위한 것이라고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Hiện có mười hai chiếc xe buýt điện chạy liên tục trên ba tuyến, cứ mười phút lại có một chuyến.",
+      "pron": "히엔 꼬 므어이 하이 찌엑 쎄 부잇 디엔 짜이 리엔 뚝 쩬 바 뚜옌, 끄 므어이 풋 라이 꼬 못 쭈옌.",
+      "korean": "현재 전기 버스 12대가 세 개 노선을 쉬지 않고 운행하며, 10분마다 한 대씩 다닌다."
+     },
+     {
+      "foreign": "Vào giờ cao điểm buổi sáng, mỗi chiếc xe có thể chở tới hơn bốn mươi hành khách.",
+      "pron": "바오 저 까오 디엠 부오이 상, 모이 찌엑 쎄 꼬 테 쩌 떠이 헌 본 므어이 한 칵.",
+      "korean": "아침 출근 시간대에는 버스 한 대가 40명이 넘는 승객을 태울 수 있다."
+     },
+     {
+      "foreign": "Trong tuần đầu tiên, lượng phương tiện vào khu trung tâm đã giảm khoảng một phần ba so với trước.",
+      "pron": "쫑 뚜언 더우 띠엔, 르엉 프엉 띠엔 바오 쿠 쭝 떰 다 잠 코앙 못 펀 바 소 버이 쯔억.",
+      "korean": "첫 주 동안 도심으로 들어온 차량은 이전보다 약 3분의 1 줄었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Nhiều du khách cho rằng việc đi bộ quanh hồ trở nên dễ chịu và an toàn hơn hẳn.",
+      "pron": "니에우 주 칵 쪼 랑 비엑 디 보 꾸안 호 쩌 넨 제 찌우 바 안 또안 헌 한.",
+      "korean": "많은 관광객은 호수 주변을 걷는 것이 훨씬 쾌적하고 안전해졌다고 말했다."
+     },
+     {
+      "foreign": "Tuy nhiên, một số chủ cửa hàng lo ngại lượng khách mua sắm sẽ giảm vì việc đi lại không còn thuận tiện.",
+      "pron": "뚜이 니엔, 못 소 쭈 끄어 항 로 응아이 르엉 칵 무아 삼 세 잠 비 비엑 디 라이 콩 꼰 투언 띠엔.",
+      "korean": "그러나 일부 상점 주인들은 이동이 불편해져 쇼핑객이 줄어들까 우려하고 있다."
+     },
+     {
+      "foreign": "Anh Đỗ Minh Quang, chủ một quán cà phê nhỏ, cho biết doanh thu cuối tuần của quán đã giảm nhẹ.",
+      "pron": "안 도 밍 꾸앙, 쭈 못 꾸안 까 페 뇨, 쪼 비엣 조안 투 꾸오이 뚜언 꾸아 꾸안 다 잠 녜.",
+      "korean": "작은 카페를 운영하는 도 민 꽝 씨는 가게의 주말 매출이 조금 줄었다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Cơ quan chức năng cho biết sẽ tiến hành khảo sát ý kiến người dân sau ba tháng thí điểm.",
+      "pron": "꺼 꾸안 쯕 낭 쪼 비엣 세 띠엔 한 카오 삿 이 끼엔 응으어이 전 사우 바 탕 티 디엠.",
+      "korean": "관계 당국은 3개월의 시범 기간 후 주민 의견 조사를 실시하겠다고 밝혔다."
+     },
+     {
+      "foreign": "Nếu kết quả tích cực, chương trình có thể được mở rộng sang các ngày trong tuần và các khu vực khác.",
+      "pron": "네우 껫 꾸아 띡 끅, 쯔엉 찡 꼬 테 드억 머 롱 상 깍 응아이 쫑 뚜언 바 깍 쿠 븍 칵.",
+      "korean": "결과가 긍정적이면 이 제도는 평일과 다른 지역으로 확대될 수 있다."
+     },
+     {
+      "foreign": "Các chuyên gia cũng đề nghị bố trí thêm bãi đỗ xe và kéo dài giờ chạy xe buýt vào buổi tối.",
+      "pron": "깍 쭈옌 자 꿍 데 응이 보 찌 템 바이 도 쎄 바 께오 자이 저 짜이 쎄 부잇 바오 부오이 또이.",
+      "korean": "전문가들은 주차장을 더 마련하고 저녁 버스 운행 시간을 늘릴 것도 제안했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "thí điểm",
+     "pron": "티 디엠",
+     "korean": "시범 실시하다, 시범",
+     "example": {
+      "foreign": "Một số trường học đang thí điểm chương trình học tiếng Anh mới.",
+      "pron": "못 소 쯔엉 혹 당 티 디엠 쯔엉 찡 혹 띠엥 안 머이.",
+      "korean": "일부 학교에서 새 영어 교육 과정을 시범 운영하고 있다."
+     }
+    },
+    {
+     "word": "ô tô cá nhân",
+     "pron": "오 또 까 년",
+     "korean": "자가용 승용차",
+     "example": {
+      "foreign": "Số lượng ô tô cá nhân ở các thành phố lớn tăng nhanh mỗi năm.",
+      "pron": "소 르엉 오 또 까 년 어 깍 탄 포 런 땅 냔 모이 남.",
+      "korean": "대도시의 자가용 수가 해마다 빠르게 늘고 있다."
+     }
+    },
+    {
+     "word": "bãi đỗ xe",
+     "pron": "바이 도 쎄",
+     "korean": "주차장",
+     "example": {
+      "foreign": "Trung tâm thương mại mới có một bãi đỗ xe rộng dưới tầng hầm.",
+      "pron": "쭝 떰 트엉 마이 머이 꼬 못 바이 도 쎄 롱 즈어이 떵 험.",
+      "korean": "새 쇼핑센터에는 지하에 넓은 주차장이 있다."
+     }
+    },
+    {
+     "word": "xe buýt điện",
+     "pron": "쎄 부잇 디엔",
+     "korean": "전기 버스",
+     "example": {
+      "foreign": "Thành phố sẽ đưa thêm hai mươi xe buýt điện vào hoạt động vào năm sau.",
+      "pron": "탄 포 세 드어 템 하이 므어이 쎄 부잇 디엔 바오 호앗 동 바오 남 사우.",
+      "korean": "시는 내년에 전기 버스 20대를 추가로 운행할 예정이다."
+     }
+    },
+    {
+     "word": "ùn tắc",
+     "pron": "운 딱",
+     "korean": "교통 체증, 정체",
+     "example": {
+      "foreign": "Mưa lớn khiến nhiều tuyến đường bị ùn tắc kéo dài.",
+      "pron": "므어 런 키엔 니에우 뚜옌 드엉 비 운 딱 께오 자이.",
+      "korean": "폭우로 많은 도로에 정체가 길게 이어졌다."
+     }
+    },
+    {
+     "word": "ô nhiễm",
+     "pron": "오 니엠",
+     "korean": "오염",
+     "example": {
+      "foreign": "Mức độ ô nhiễm không khí ở thủ đô tăng cao vào mùa đông.",
+      "pron": "믁 도 오 니엠 콩 키 어 투 도 땅 까오 바오 무아 동.",
+      "korean": "겨울철 수도의 대기 오염도가 높아진다."
+     }
+    },
+    {
+     "word": "giờ cao điểm",
+     "pron": "저 까오 디엠",
+     "korean": "러시아워, 혼잡 시간대",
+     "example": {
+      "foreign": "Vào giờ cao điểm, đi từ sân bay về trung tâm mất hơn một tiếng.",
+      "pron": "바오 저 까오 디엠, 디 뜨 선 바이 베 쭝 떰 멋 헌 못 띠엥.",
+      "korean": "혼잡 시간대에는 공항에서 도심까지 한 시간 넘게 걸린다."
+     }
+    },
+    {
+     "word": "hành khách",
+     "pron": "한 칵",
+     "korean": "승객",
+     "example": {
+      "foreign": "Hãng tàu thông báo sẽ hoàn tiền vé cho hành khách bị ảnh hưởng.",
+      "pron": "항 따우 통 바오 세 호안 띠엔 베 쪼 한 칵 비 안 흐엉.",
+      "korean": "철도 회사는 피해를 입은 승객에게 운임을 환불하겠다고 발표했다."
+     }
+    },
+    {
+     "word": "phương tiện",
+     "pron": "프엉 띠엔",
+     "korean": "교통수단, 차량",
+     "example": {
+      "foreign": "Người dân được khuyến khích sử dụng phương tiện công cộng.",
+      "pron": "응으어이 전 드억 쿠옌 킥 스 중 프엉 띠엔 꽁 꽁.",
+      "korean": "주민들에게 대중교통 이용이 권장되고 있다."
+     }
+    },
+    {
+     "word": "khảo sát",
+     "pron": "카오 삿",
+     "korean": "조사하다, 설문 조사",
+     "example": {
+      "foreign": "Kết quả khảo sát cho thấy phần lớn người dân ủng hộ kế hoạch này.",
+      "pron": "껫 꾸아 카오 삿 쪼 터이 펀 런 응으어이 전 웅 호 께 호악 나이.",
+      "korean": "조사 결과 대부분의 주민이 이 계획을 지지하는 것으로 나타났다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 시범 사업의 내용은 무엇인가?",
+     "options": [
+      "평일 도심 버스 운행 중단",
+      "관광객 입장료 징수",
+      "주말 도심 자가용 진입 제한",
+      "오토바이 전면 금지"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "첫 주 도심 차량은 얼마나 줄었는가?",
+     "options": [
+      "약 3분의 1",
+      "절반",
+      "10퍼센트",
+      "거의 변화 없음"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "관계 당국은 언제 주민 의견 조사를 할 예정인가?",
+     "options": [
+      "다음 주",
+      "1년 뒤",
+      "시범 첫 달",
+      "3개월 시범 기간 후"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🚌",
+   "category": "과학기술",
+   "anchor": "news_m",
+   "title": "Đà Nẵng thử nghiệm xe buýt tự lái trên tuyến đường ven biển",
+   "titlePron": "다 낭 트 응이엠 쎄 부잇 뜨 라이 쩬 뚜이엔 드엉 벤 비엔",
+   "korean": "다낭, 해안 도로 노선서 자율주행 버스 시범 운행",
+   "summary": "다낭시가 8킬로미터 길이의 해안 도로 노선에서 자율주행 버스 두 대의 시범 운행을 시작했다. 시는 6개월간 운행 결과를 평가한 뒤 다른 노선으로 확대할지 결정할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Sáng thứ Hai, thành phố Đà Nẵng đã chính thức đưa vào thử nghiệm hai chiếc xe buýt tự lái trên tuyến đường ven biển dài 8 ki-lô-mét.",
+      "pron": "상 트 하이, 탄 포 다 낭 다 찡 특 드어 바오 트 응이엠 하이 찌엑 쎄 부잇 뜨 라이 쩬 뚜이엔 드엉 벤 비엔 자이 땀 끼-로-멧.",
+      "korean": "월요일 아침 다낭시가 길이 8킬로미터의 해안 도로 노선에서 자율주행 버스 두 대의 시범 운행을 공식적으로 시작했다."
+     },
+     {
+      "foreign": "Mỗi xe có mười hai chỗ ngồi và chạy với tốc độ tối đa 30 ki-lô-mét một giờ.",
+      "pron": "모이 쎄 꼬 므어이 하이 쪼 응오이 바 짜이 버이 똑 도 또이 다 바 므어이 끼-로-멧 못 저.",
+      "korean": "각 차량은 좌석 12개를 갖추고 최고 시속 30킬로미터로 달린다."
+     },
+     {
+      "foreign": "Trong giai đoạn đầu, hành khách được đi miễn phí từ bảy giờ sáng đến bảy giờ tối.",
+      "pron": "쫑 자이 도안 더우, 한 칵 드억 디 미엔 피 뜨 바이 저 상 덴 바이 저 또이.",
+      "korean": "첫 단계에서는 승객들이 오전 7시부터 오후 7시까지 무료로 탑승할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Dự án do Viện Công nghệ Giao thông Miền Trung, một đơn vị nghiên cứu mới thành lập, phối hợp với thành phố thực hiện.",
+      "pron": "즈 안 조 비엔 꽁 응에 자오 통 미엔 쭝, 못 던 비 응이엔 끄우 머이 탄 럽, 포이 헙 버이 탄 포 특 히엔.",
+      "korean": "이 사업은 새로 설립된 연구 기관인 중부교통기술연구원이 시와 협력해 추진한다."
+     },
+     {
+      "foreign": "Theo ông Lê Quang Vinh, giám đốc dự án, mỗi xe được lắp hơn hai mươi cảm biến và camera để nhận diện người đi bộ, xe máy và chướng ngại vật.",
+      "pron": "테오 옹 레 꽝 빙, 잠 독 즈 안, 모이 쎄 드억 랍 헌 하이 므어이 깜 비엔 바 까메라 데 년 지엔 응으어이 디 보, 쎄 마이 바 쯔엉 응아이 벗.",
+      "korean": "사업 책임자 레꽝빈 씨에 따르면 각 차량에는 보행자, 오토바이, 장애물을 인식하기 위해 20개가 넘는 센서와 카메라가 설치되어 있다."
+     },
+     {
+      "foreign": "Ông cho biết hệ thống có thể tự dừng lại trong vòng chưa đến một giây nếu phát hiện nguy hiểm.",
+      "pron": "옹 쪼 비엣 헤 통 꼬 테 뜨 증 라이 쫑 봉 쯔어 덴 못 저이 네우 팟 히엔 응우이 히엠.",
+      "korean": "그는 위험을 감지하면 시스템이 1초도 안 되어 스스로 멈출 수 있다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Để bảo đảm an toàn, trên mỗi xe vẫn có một nhân viên kỹ thuật ngồi ở ghế lái và có thể can thiệp bất cứ lúc nào.",
+      "pron": "데 바오 담 안 또안, 쩬 모이 쎄 번 꼬 못 년 비엔 끼 투엇 응오이 어 게 라이 바 꼬 테 깐 티엡 벗 끄 룩 나오.",
+      "korean": "안전을 보장하기 위해 각 차량에는 여전히 기술 직원 한 명이 운전석에 앉아 있으며 언제든 개입할 수 있다."
+     },
+     {
+      "foreign": "Trong tuần đầu tiên, gần ba nghìn lượt hành khách đã trải nghiệm dịch vụ mới này.",
+      "pron": "쫑 뚜언 더우 띠엔, 건 바 응인 르엇 한 칵 다 짜이 응이엠 직 부 머이 나이.",
+      "korean": "첫 주 동안 연인원 3천 명 가까운 승객이 이 새로운 서비스를 체험했다."
+     },
+     {
+      "foreign": "Chị Trần Thị Mai, một nhân viên văn phòng, cho biết chuyến đi êm hơn chị nghĩ, mặc dù xe phanh hơi gấp ở các ngã tư.",
+      "pron": "찌 쩐 티 마이, 못 년 비엔 반 퐁, 쪼 비엣 쭈이엔 디 엠 헌 찌 응이, 막 주 쎄 판 허이 겁 어 깍 응아 뜨.",
+      "korean": "회사원 쩐티마이 씨는 교차로에서 브레이크를 다소 급하게 밟기는 했지만 승차감이 생각보다 부드러웠다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Tuy nhiên, một số chuyên gia lo ngại rằng đường phố đông xe máy sẽ là thách thức lớn đối với công nghệ tự lái.",
+      "pron": "뚜이 니엔, 못 소 쭈이엔 자 로 응아이 랑 드엉 포 동 쎄 마이 세 라 탁 특 런 도이 버이 꽁 응에 뜨 라이.",
+      "korean": "그러나 일부 전문가들은 오토바이가 많은 도로 환경이 자율주행 기술에 큰 도전이 될 것이라고 우려한다."
+     },
+     {
+      "foreign": "Thành phố sẽ đánh giá kết quả vận hành trong sáu tháng trước khi quyết định có mở rộng sang các tuyến khác hay không.",
+      "pron": "탄 포 세 단 자 껫 꽈 번 한 쫑 사우 탕 쯔억 키 뀌엣 딩 꼬 머 롱 상 깍 뚜이엔 칵 하이 콩.",
+      "korean": "시는 다른 노선으로 확대할지 결정하기 전에 6개월간 운행 결과를 평가할 예정이다."
+     },
+     {
+      "foreign": "Nếu thành công, xe buýt tự lái có thể được đưa vào phục vụ khách du lịch tại các khu nghỉ dưỡng ven biển từ năm sau.",
+      "pron": "네우 탄 꽁, 쎄 부잇 뜨 라이 꼬 테 드억 드어 바오 푹 부 칵 주 릭 따이 깍 쿠 응이 즈엉 벤 비엔 뜨 남 사우.",
+      "korean": "성공할 경우 자율주행 버스는 내년부터 해안 리조트 지역에서 관광객 수송에도 투입될 수 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "thử nghiệm",
+     "pron": "트 응이엠",
+     "korean": "시험하다, 시범 운행하다",
+     "example": {
+      "foreign": "Công ty đang thử nghiệm một ứng dụng mới.",
+      "pron": "꽁 띠 당 트 응이엠 못 응 중 머이.",
+      "korean": "회사가 새 앱을 시험하고 있다."
+     }
+    },
+    {
+     "word": "tự lái",
+     "pron": "뜨 라이",
+     "korean": "자율주행",
+     "example": {
+      "foreign": "Xe tự lái vẫn chưa phổ biến ở Việt Nam.",
+      "pron": "쎄 뜨 라이 번 쯔어 포 비엔 어 비엣 남.",
+      "korean": "자율주행차는 베트남에서 아직 보편적이지 않다."
+     }
+    },
+    {
+     "word": "giai đoạn",
+     "pron": "자이 도안",
+     "korean": "단계, 시기",
+     "example": {
+      "foreign": "Dự án đã bước sang giai đoạn hai.",
+      "pron": "즈 안 다 브억 상 자이 도안 하이.",
+      "korean": "사업이 2단계에 접어들었다."
+     }
+    },
+    {
+     "word": "hành khách",
+     "pron": "한 칵",
+     "korean": "승객",
+     "example": {
+      "foreign": "Hành khách vui lòng thắt dây an toàn.",
+      "pron": "한 칵 부이 롱 탓 저이 안 또안.",
+      "korean": "승객 여러분은 안전벨트를 매 주시기 바랍니다."
+     }
+    },
+    {
+     "word": "cảm biến",
+     "pron": "깜 비엔",
+     "korean": "센서",
+     "example": {
+      "foreign": "Chiếc điện thoại này có cảm biến vân tay.",
+      "pron": "찌엑 디엔 토아이 나이 꼬 깜 비엔 번 따이.",
+      "korean": "이 휴대폰에는 지문 센서가 있다."
+     }
+    },
+    {
+     "word": "nhận diện",
+     "pron": "년 지엔",
+     "korean": "인식하다, 식별하다",
+     "example": {
+      "foreign": "Máy có thể nhận diện khuôn mặt trong một giây.",
+      "pron": "마이 꼬 테 년 지엔 쿠온 맛 쫑 못 저이.",
+      "korean": "이 기계는 1초 만에 얼굴을 인식할 수 있다."
+     }
+    },
+    {
+     "word": "phát hiện",
+     "pron": "팟 히엔",
+     "korean": "발견하다, 감지하다",
+     "example": {
+      "foreign": "Bác sĩ phát hiện bệnh ở giai đoạn sớm.",
+      "pron": "박 시 팟 히엔 벤 어 자이 도안 섬.",
+      "korean": "의사가 병을 초기 단계에서 발견했다."
+     }
+    },
+    {
+     "word": "can thiệp",
+     "pron": "깐 티엡",
+     "korean": "개입하다",
+     "example": {
+      "foreign": "Chính phủ không nên can thiệp quá sâu vào thị trường.",
+      "pron": "찡 푸 콩 넨 깐 티엡 꽈 서우 바오 티 쯔엉.",
+      "korean": "정부는 시장에 너무 깊이 개입해서는 안 된다."
+     }
+    },
+    {
+     "word": "chuyên gia",
+     "pron": "쭈이엔 자",
+     "korean": "전문가",
+     "example": {
+      "foreign": "Các chuyên gia dự báo giá xăng sẽ tăng.",
+      "pron": "깍 쭈이엔 자 즈 바오 자 쌍 세 땅.",
+      "korean": "전문가들은 휘발유 가격이 오를 것으로 예측한다."
+     }
+    },
+    {
+     "word": "mở rộng",
+     "pron": "머 롱",
+     "korean": "확대하다, 넓히다",
+     "example": {
+      "foreign": "Nhà hàng muốn mở rộng sang thành phố khác.",
+      "pron": "냐 항 무온 머 롱 상 탄 포 칵.",
+      "korean": "그 식당은 다른 도시로 사업을 넓히고 싶어 한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "버스 한 대의 좌석 수는 몇 개인가?",
+     "options": [
+      "8개",
+      "12개",
+      "20개",
+      "30개"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "시범 운행 기간에 각 차량의 운전석에는 누가 앉아 있는가?",
+     "options": [
+      "경찰관",
+      "사업 책임자",
+      "아무도 앉지 않는다",
+      "기술 직원"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "전문가들이 우려하는 점은 무엇인가?",
+     "options": [
+      "오토바이가 많은 도로 환경",
+      "너무 비싼 요금",
+      "관광객 감소",
+      "버스의 지나치게 빠른 속도"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "🩺",
+   "category": "건강",
+   "anchor": "news_f",
+   "title": "Huế: người cao tuổi ở vùng nông thôn được khám bệnh từ xa qua điện thoại",
+   "titlePron": "훼: 응으어이 까오 뚜오이 어 붕 농 톤 드억 캄 벤 뜨 싸 꽈 디엔 토아이",
+   "korean": "후에, 농촌 지역 노인들 휴대폰으로 원격 진료 받는다",
+   "summary": "후에시의 한 건강관리센터가 농촌 노인을 위한 영상통화 원격 진료 프로그램을 시작해 석 달 만에 약 1,500명이 등록했다. 재진을 거르는 환자는 크게 줄었지만 산간 지역의 약한 통신 신호와 노인들의 스마트폰 사용이 과제로 남았다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Từ đầu tháng Chín, Trung tâm Chăm sóc Sức khỏe An Bình ở thành phố Huế đã triển khai chương trình khám bệnh từ xa dành cho người cao tuổi.",
+      "pron": "뜨 더우 탕 찐, 쭝 떰 짬 속 슥 쾌 안 빙 어 탄 포 훼 다 찌엔 카이 쯔엉 찡 캄 벤 뜨 싸 잔 쪼 응으어이 까오 뚜오이.",
+      "korean": "9월 초부터 후에시의 안빈 건강관리센터가 노인을 위한 원격 진료 프로그램을 시행하고 있다."
+     },
+     {
+      "foreign": "Người bệnh chỉ cần gọi video bằng điện thoại để được bác sĩ tư vấn, theo dõi huyết áp và kê đơn thuốc.",
+      "pron": "응으어이 벤 찌 껀 고이 비데오 방 디엔 토아이 데 드억 박 시 뜨 번, 테오 조이 후이엣 압 바 께 던 투옥.",
+      "korean": "환자는 휴대폰으로 영상통화만 하면 의사에게 상담을 받고 혈압 관리와 약 처방을 받을 수 있다."
+     },
+     {
+      "foreign": "Sau ba tháng, đã có khoảng 1.500 người đăng ký, phần lớn sống ở các xã cách trung tâm thành phố hơn ba mươi ki-lô-mét.",
+      "pron": "사우 바 탕, 다 꼬 쾅 못 응인 남 짬 응으어이 당 끼, 펀 런 송 어 깍 싸 깍 쭝 떰 탄 포 헌 바 므어이 끼-로-멧.",
+      "korean": "석 달 만에 약 1,500명이 등록했으며, 대부분 도심에서 30킬로미터 넘게 떨어진 마을에 산다."
+     }
+    ],
+    [
+     {
+      "foreign": "Theo bác sĩ Nguyễn Thị Thu Hà, phụ trách chương trình, nhiều người già mắc bệnh mạn tính như tiểu đường và cao huyết áp nhưng ngại đi xa để tái khám.",
+      "pron": "테오 박 시 응우옌 티 투 하, 푸 짝 쯔엉 찡, 니에우 응으어이 자 막 벤 만 띵 니으 띠에우 드엉 바 까오 후이엣 압 니응 응아이 디 싸 데 따이 캄.",
+      "korean": "프로그램 책임자인 응우옌티투하 의사에 따르면 많은 노인이 당뇨병, 고혈압 같은 만성 질환을 앓고 있지만 재진을 받으러 먼 길을 가는 것을 꺼린다."
+     },
+     {
+      "foreign": "Trước đây, có người phải đi xe máy gần hai tiếng đồng hồ chỉ để lấy thuốc.",
+      "pron": "쯔억 더이, 꼬 응으어이 파이 디 쎄 마이 건 하이 띠엥 동 호 찌 데 러이 투옥.",
+      "korean": "예전에는 약을 받으려고 오토바이로 두 시간 가까이 가야 하는 사람도 있었다."
+     },
+     {
+      "foreign": "Giờ đây, thuốc được nhân viên y tế xã mang đến tận nhà mỗi tháng một lần.",
+      "pron": "저 더이, 투옥 드억 년 비엔 이 떼 싸 망 덴 떤 냐 모이 탕 못 런.",
+      "korean": "이제는 마을 보건 직원이 한 달에 한 번 집까지 약을 가져다준다."
+     }
+    ],
+    [
+     {
+      "foreign": "Bà Lê Thị Sen, bảy mươi tám tuổi, cho biết bà rất yên tâm vì có thể hỏi bác sĩ bất cứ khi nào thấy trong người không khỏe.",
+      "pron": "바 레 티 센, 바이 므어이 땀 뚜오이, 쪼 비엣 바 럿 이엔 떰 비 꼬 테 호이 박 시 벗 끄 키 나오 터이 쫑 응으어이 콩 쾌.",
+      "korean": "78세의 레티센 할머니는 몸이 좋지 않을 때 언제든 의사에게 물어볼 수 있어 무척 안심이 된다고 말했다."
+     },
+     {
+      "foreign": "Con cháu của bà đã hướng dẫn bà cách bấm nút gọi video và bật loa ngoài.",
+      "pron": "꼰 짜우 꾸어 바 다 흐엉 전 바 깍 범 눗 고이 비데오 바 벗 로아 응오아이.",
+      "korean": "자녀와 손주들이 할머니에게 영상통화 버튼 누르는 법과 스피커폰 켜는 법을 알려 주었다."
+     },
+     {
+      "foreign": "Theo số liệu của trung tâm, tỷ lệ bệnh nhân bỏ tái khám đã giảm gần một nửa so với năm ngoái.",
+      "pron": "테오 소 리에우 꾸어 쭝 떰, 띠 레 벤 년 보 따이 캄 다 잠 건 못 느어 소 버이 남 응오아이.",
+      "korean": "센터 자료에 따르면 재진을 거르는 환자 비율이 지난해보다 거의 절반으로 줄었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Tuy vậy, chương trình vẫn gặp khó khăn vì sóng điện thoại ở một số vùng núi còn yếu.",
+      "pron": "뚜이 버이, 쯔엉 찡 번 갑 코 칸 비 송 디엔 토아이 어 못 소 붕 누이 꼰 이에우.",
+      "korean": "그러나 일부 산간 지역은 휴대폰 신호가 아직 약해 프로그램이 어려움을 겪고 있다."
+     },
+     {
+      "foreign": "Ngoài ra, không ít người cao tuổi chưa quen sử dụng điện thoại thông minh và cần người thân hỗ trợ.",
+      "pron": "응오아이 라, 콩 잇 응으어이 까오 뚜오이 쯔어 꿴 스 중 디엔 토아이 통 밍 바 껀 응으어이 턴 호 쩌.",
+      "korean": "또한 적지 않은 노인이 스마트폰 사용에 익숙하지 않아 가족의 도움이 필요하다."
+     },
+     {
+      "foreign": "Trung tâm hy vọng sẽ mở rộng mô hình này ra toàn thành phố vào năm tới, đồng thời mở thêm các lớp dạy dùng điện thoại cho người già.",
+      "pron": "쭝 떰 히 봉 세 머 롱 모 힝 나이 라 또안 탄 포 바오 남 떠이, 동 터이 머 템 깍 럽 자이 중 디엔 토아이 쪼 응으어이 자.",
+      "korean": "센터는 내년에 이 모델을 시 전체로 확대하는 한편 노인을 위한 휴대폰 사용 교실도 추가로 열기를 희망하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "khám bệnh",
+     "pron": "캄 벤",
+     "korean": "진찰하다, 진료받다",
+     "example": {
+      "foreign": "Chiều nay tôi phải đi khám bệnh.",
+      "pron": "찌에우 나이 또이 파이 디 캄 벤.",
+      "korean": "나는 오늘 오후에 진료를 받으러 가야 한다."
+     }
+    },
+    {
+     "word": "từ xa",
+     "pron": "뜨 싸",
+     "korean": "원격으로, 멀리서",
+     "example": {
+      "foreign": "Nhân viên có thể làm việc từ xa hai ngày một tuần.",
+      "pron": "년 비엔 꼬 테 람 비엑 뜨 싸 하이 응아이 못 뚜언.",
+      "korean": "직원들은 일주일에 이틀 원격 근무를 할 수 있다."
+     }
+    },
+    {
+     "word": "người cao tuổi",
+     "pron": "응으어이 까오 뚜오이",
+     "korean": "노인, 고령자",
+     "example": {
+      "foreign": "Số người cao tuổi ở Việt Nam đang tăng nhanh.",
+      "pron": "소 응으어이 까오 뚜오이 어 비엣 남 당 땅 냔.",
+      "korean": "베트남의 노인 수가 빠르게 늘고 있다."
+     }
+    },
+    {
+     "word": "tư vấn",
+     "pron": "뜨 번",
+     "korean": "상담하다, 조언하다",
+     "example": {
+      "foreign": "Dược sĩ tư vấn cho tôi cách uống thuốc.",
+      "pron": "즈억 시 뜨 번 쪼 또이 깍 우옹 투옥.",
+      "korean": "약사가 나에게 약 먹는 법을 알려 주었다."
+     }
+    },
+    {
+     "word": "huyết áp",
+     "pron": "후이엣 압",
+     "korean": "혈압",
+     "example": {
+      "foreign": "Ông tôi đo huyết áp mỗi sáng.",
+      "pron": "옹 또이 도 후이엣 압 모이 상.",
+      "korean": "할아버지는 매일 아침 혈압을 잰다."
+     }
+    },
+    {
+     "word": "kê đơn",
+     "pron": "께 던",
+     "korean": "처방하다",
+     "example": {
+      "foreign": "Bác sĩ kê đơn thuốc cho ba ngày.",
+      "pron": "박 시 께 던 투옥 쪼 바 응아이.",
+      "korean": "의사가 사흘 치 약을 처방했다."
+     }
+    },
+    {
+     "word": "bệnh mạn tính",
+     "pron": "벤 만 띵",
+     "korean": "만성 질환",
+     "example": {
+      "foreign": "Tiểu đường là một bệnh mạn tính phổ biến.",
+      "pron": "띠에우 드엉 라 못 벤 만 띵 포 비엔.",
+      "korean": "당뇨병은 흔한 만성 질환이다."
+     }
+    },
+    {
+     "word": "tái khám",
+     "pron": "따이 캄",
+     "korean": "재진(다시 진찰받음)",
+     "example": {
+      "foreign": "Một tuần sau anh nhớ quay lại tái khám nhé.",
+      "pron": "못 뚜언 사우 안 녀 꽈이 라이 따이 캄 녜.",
+      "korean": "일주일 뒤에 잊지 말고 재진받으러 오세요."
+     }
+    },
+    {
+     "word": "yên tâm",
+     "pron": "이엔 떰",
+     "korean": "안심하다",
+     "example": {
+      "foreign": "Có con ở bên cạnh, mẹ rất yên tâm.",
+      "pron": "꼬 꼰 어 벤 깐, 메 럿 이엔 떰.",
+      "korean": "자식이 곁에 있어서 어머니는 무척 안심한다."
+     }
+    },
+    {
+     "word": "hỗ trợ",
+     "pron": "호 쩌",
+     "korean": "지원하다, 돕다",
+     "example": {
+      "foreign": "Nhà trường hỗ trợ học phí cho sinh viên nghèo.",
+      "pron": "냐 쯔엉 호 쩌 혹 피 쪼 싱 비엔 응에오.",
+      "korean": "학교는 가난한 학생들에게 학비를 지원한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 프로그램에서 환자는 어떻게 진료를 받는가?",
+     "options": [
+      "의사가 매주 집을 방문한다",
+      "이동식 병원 버스를 이용한다",
+      "휴대폰 영상통화로 상담한다",
+      "인터넷 게시판에 질문을 올린다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "약은 환자에게 어떻게 전달되는가?",
+     "options": [
+      "환자가 직접 센터에 가서 받는다",
+      "우편으로 보낸다",
+      "가까운 약국에서 받는다",
+      "마을 보건 직원이 한 달에 한 번 집으로 가져다준다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "재진을 거르는 환자 비율은 어떻게 변했는가?",
+     "options": [
+      "거의 절반으로 줄었다",
+      "두 배로 늘었다",
+      "변화가 없었다",
+      "조금 늘었다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🎣",
+   "category": "관광",
+   "anchor": "news_m",
+   "title": "Phú Quốc: làng chài Hàm Ninh thu hút du khách bằng mô hình du lịch cộng đồng",
+   "titlePron": "푸 꾸옥: 랑 짜이 함 닝 투 훗 주 칵 방 모 힝 주 릭 꽁 동",
+   "korean": "푸꾸옥 함닌 어촌, 공동체 관광 모델로 관광객 끌어모아",
+   "summary": "푸꾸옥섬 함닌 어촌 주민들이 협동조합을 만들어 어업 체험과 민박을 결합한 공동체 관광을 운영하면서 소득이 크게 늘었다. 관광객 증가로 쓰레기와 소음 문제가 생기자 협동조합은 하루 방문객 수를 제한하기로 했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Những ngày gần đây, làng chài Hàm Ninh ở phía đông đảo Phú Quốc đón lượng du khách tăng mạnh nhờ mô hình du lịch cộng đồng do người dân tự tổ chức.",
+      "pron": "니응 응아이 건 더이, 랑 짜이 함 닝 어 피어 동 다오 푸 꾸옥 돈 르엉 주 칵 땅 만 녀 모 힝 주 릭 꽁 동 조 응으어이 전 뜨 또 쯕.",
+      "korean": "최근 푸꾸옥섬 동쪽의 함닌 어촌이 주민들이 직접 운영하는 공동체 관광 모델 덕분에 급증한 관광객을 맞고 있다."
+     },
+     {
+      "foreign": "Du khách có thể theo ngư dân ra biển kéo lưới, học cách làm nước mắm và ngủ lại trong các ngôi nhà gỗ của người dân.",
+      "pron": "주 칵 꼬 테 테오 응으 전 라 비엔 께오 르어이, 혹 깍 람 느억 맘 바 응우 라이 쫑 깍 응오이 냐 고 꾸어 응으어이 전.",
+      "korean": "관광객은 어민을 따라 바다에 나가 그물을 끌어 올리고, 느억맘(생선 소스) 만드는 법을 배우고, 주민들의 목조 가옥에서 묵을 수 있다."
+     },
+     {
+      "foreign": "Mỗi tour kéo dài một ngày, giá khoảng 600.000 đồng một người, đã bao gồm bữa trưa hải sản.",
+      "pron": "모이 뚜어 께오 자이 못 응아이, 자 쾅 사우 짬 응인 동 못 응으어이, 다 바오 곰 브어 쯔어 하이 산.",
+      "korean": "투어는 하루 일정이며 가격은 해산물 점심을 포함해 1인당 약 60만 동이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Ông Phạm Văn Lộc, chủ nhiệm Hợp tác xã Du lịch Biển Xanh, cho biết hiện có ba mươi hai hộ gia đình tham gia.",
+      "pron": "옹 팜 반 록, 쭈 니엠 헙 딱 싸 주 릭 비엔 싼, 쪼 비엣 히엔 꼬 바 므어이 하이 호 자 딩 탐 자.",
+      "korean": "비엔싼 관광협동조합의 팜반록 조합장은 현재 32가구가 참여하고 있다고 밝혔다."
+     },
+     {
+      "foreign": "Trước đây, thu nhập của ngư dân phụ thuộc hoàn toàn vào đánh bắt, nên những tháng biển động, nhiều gia đình gần như không có tiền.",
+      "pron": "쯔억 더이, 투 녑 꾸어 응으 전 푸 투옥 호안 또안 바오 단 밧, 넨 니응 탕 비엔 동, 니에우 자 딩 건 니으 콩 꼬 띠엔.",
+      "korean": "예전에는 어민들의 소득이 전적으로 어획에 의존했기 때문에 바다가 거친 달에는 많은 가정이 수입이 거의 없었다."
+     },
+     {
+      "foreign": "Nhờ làm du lịch, thu nhập bình quân của các hộ tham gia đã tăng khoảng 40% so với hai năm trước.",
+      "pron": "녀 람 주 릭, 투 녑 빙 꾸언 꾸어 깍 호 탐 자 다 땅 쾅 본 므어이 펀 짬 소 버이 하이 남 쯔억.",
+      "korean": "관광업 덕분에 참여 가구의 평균 소득이 2년 전보다 약 40% 늘었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Chị Võ Ngọc Lan, một du khách đến từ Thành phố Hồ Chí Minh, nói rằng chị muốn con mình hiểu cuộc sống thật của người làm biển.",
+      "pron": "찌 보 응옥 란, 못 주 칵 덴 뜨 탄 포 호 찌 밍, 노이 랑 찌 무온 꼰 밍 히에우 꾸옥 송 텃 꾸어 응으어이 람 비엔.",
+      "korean": "호찌민시에서 온 관광객 보응옥란 씨는 아이가 바다에서 일하는 사람들의 진짜 삶을 알기를 바랐다고 말했다."
+     },
+     {
+      "foreign": "Theo chị, trải nghiệm này không những thú vị mà còn giúp trẻ em biết quý trọng thức ăn hơn.",
+      "pron": "테오 찌, 짜이 응이엠 나이 콩 니응 투 비 마 꼰 줍 쩨 엠 비엣 뀌 쫑 특 안 헌.",
+      "korean": "그녀는 이 체험이 재미있을 뿐만 아니라 아이들이 음식을 더 소중히 여기게 해 준다고 말했다."
+     },
+     {
+      "foreign": "Nhiều du khách nước ngoài cũng tìm đến làng sau khi xem các đoạn video giới thiệu trên mạng xã hội.",
+      "pron": "니에우 주 칵 느억 응오아이 꿍 띰 덴 랑 사우 키 쎔 깍 도안 비데오 저이 티에우 쩬 망 싸 호이.",
+      "korean": "많은 외국인 관광객도 소셜미디어에서 소개 영상을 본 뒤 마을을 찾아오고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Tuy nhiên, lượng khách tăng nhanh cũng kéo theo rác thải nhựa và tiếng ồn, gây áp lực lên môi trường của làng.",
+      "pron": "뚜이 니엔, 르엉 칵 땅 냔 꿍 께오 테오 락 타이 니으어 바 띠엥 온, 거이 압 륵 렌 모이 쯔엉 꾸어 랑.",
+      "korean": "그러나 관광객이 빠르게 늘면서 플라스틱 쓰레기와 소음도 함께 늘어 마을 환경에 부담을 주고 있다."
+     },
+     {
+      "foreign": "Vì vậy, hợp tác xã quyết định giới hạn mỗi ngày không quá hai trăm khách và yêu cầu du khách mang theo bình nước cá nhân.",
+      "pron": "비 버이, 헙 딱 싸 뀌엣 딩 저이 한 모이 응아이 콩 꽈 하이 짬 칵 바 이에우 꺼우 주 칵 망 테오 빙 느억 까 년.",
+      "korean": "이에 따라 협동조합은 하루 방문객을 200명 이하로 제한하고 관광객에게 개인 물병을 지참하도록 요구하기로 했다."
+     },
+     {
+      "foreign": "Người dân hy vọng mô hình này sẽ giúp làng phát triển bền vững mà vẫn giữ được nét đẹp truyền thống.",
+      "pron": "응으어이 전 히 봉 모 힝 나이 세 줍 랑 팟 찌엔 벤 븡 마 번 즈 드억 넷 뎁 쭈이엔 통.",
+      "korean": "주민들은 이 모델이 전통의 아름다움을 지키면서 마을이 지속 가능하게 발전하는 데 도움이 되기를 바라고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "du lịch cộng đồng",
+     "pron": "주 릭 꽁 동",
+     "korean": "공동체 관광(주민 참여형 관광)",
+     "example": {
+      "foreign": "Du lịch cộng đồng đang phát triển ở nhiều vùng núi.",
+      "pron": "주 릭 꽁 동 당 팟 찌엔 어 니에우 붕 누이.",
+      "korean": "공동체 관광이 많은 산간 지역에서 발전하고 있다."
+     }
+    },
+    {
+     "word": "ngư dân",
+     "pron": "응으 전",
+     "korean": "어민",
+     "example": {
+      "foreign": "Ngư dân ra khơi từ lúc bốn giờ sáng.",
+      "pron": "응으 전 라 커이 뜨 룩 본 저 상.",
+      "korean": "어민들은 새벽 4시부터 먼바다로 나간다."
+     }
+    },
+    {
+     "word": "bao gồm",
+     "pron": "바오 곰",
+     "korean": "포함하다",
+     "example": {
+      "foreign": "Giá phòng đã bao gồm bữa sáng.",
+      "pron": "자 퐁 다 바오 곰 브어 상.",
+      "korean": "객실 요금에 조식이 포함되어 있다."
+     }
+    },
+    {
+     "word": "hợp tác xã",
+     "pron": "헙 딱 싸",
+     "korean": "협동조합",
+     "example": {
+      "foreign": "Bố tôi là thành viên của một hợp tác xã nông nghiệp.",
+      "pron": "보 또이 라 탄 비엔 꾸어 못 헙 딱 싸 농 응이엡.",
+      "korean": "아버지는 농업 협동조합의 조합원이다."
+     }
+    },
+    {
+     "word": "thu nhập",
+     "pron": "투 녑",
+     "korean": "소득, 수입",
+     "example": {
+      "foreign": "Thu nhập của anh ấy tăng lên sau khi chuyển việc.",
+      "pron": "투 녑 꾸어 안 어이 땅 렌 사우 키 쭈이엔 비엑.",
+      "korean": "이직한 뒤 그의 소득이 늘었다."
+     }
+    },
+    {
+     "word": "phụ thuộc",
+     "pron": "푸 투옥",
+     "korean": "의존하다, ~에 달려 있다",
+     "example": {
+      "foreign": "Nền kinh tế của tỉnh phụ thuộc nhiều vào du lịch.",
+      "pron": "넨 낑 떼 꾸어 띵 푸 투옥 니에우 바오 주 릭.",
+      "korean": "그 성의 경제는 관광에 크게 의존한다."
+     }
+    },
+    {
+     "word": "trải nghiệm",
+     "pron": "짜이 응이엠",
+     "korean": "체험(하다)",
+     "example": {
+      "foreign": "Chuyến đi là một trải nghiệm khó quên.",
+      "pron": "쭈이엔 디 라 못 짜이 응이엠 코 꿴.",
+      "korean": "그 여행은 잊지 못할 체험이었다."
+     }
+    },
+    {
+     "word": "mạng xã hội",
+     "pron": "망 싸 호이",
+     "korean": "소셜미디어, SNS",
+     "example": {
+      "foreign": "Cô ấy chia sẻ ảnh du lịch lên mạng xã hội.",
+      "pron": "꼬 어이 찌어 세 안 주 릭 렌 망 싸 호이.",
+      "korean": "그녀는 여행 사진을 소셜미디어에 올린다."
+     }
+    },
+    {
+     "word": "rác thải",
+     "pron": "락 타이",
+     "korean": "쓰레기, 폐기물",
+     "example": {
+      "foreign": "Thành phố đang tìm cách giảm rác thải nhựa.",
+      "pron": "탄 포 당 띰 깍 잠 락 타이 니으어.",
+      "korean": "시는 플라스틱 쓰레기를 줄일 방법을 찾고 있다."
+     }
+    },
+    {
+     "word": "bền vững",
+     "pron": "벤 븡",
+     "korean": "지속 가능한",
+     "example": {
+      "foreign": "Chúng ta cần một nền nông nghiệp bền vững.",
+      "pron": "쭝 따 껀 못 넨 농 응이엡 벤 븡.",
+      "korean": "우리에게는 지속 가능한 농업이 필요하다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "투어 가격에 포함된 것은 무엇인가?",
+     "options": [
+      "해산물 점심",
+      "왕복 항공권",
+      "호텔 숙박",
+      "낚시 도구"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "관광업에 참여한 가구의 평균 소득은 얼마나 늘었는가?",
+     "options": [
+      "약 20%",
+      "약 32%",
+      "약 40%",
+      "약 60%"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "협동조합이 마을 환경을 지키기 위해 정한 조치는?",
+     "options": [
+      "입장료를 두 배로 올렸다",
+      "외국인 관광객을 받지 않기로 했다",
+      "마을에 대형 호텔을 짓기로 했다",
+      "하루 방문객을 200명 이하로 제한했다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🌿",
+   "category": "환경",
+   "anchor": "news_f",
+   "title": "Quảng Ninh: hơn 50 héc-ta rừng ngập mặn được phục hồi sau ba năm",
+   "titlePron": "꽝 닝: 헌 남 므어이 헥-따 릉 응업 만 드억 푹 호이 사우 바 남",
+   "korean": "꽝닌성, 3년 만에 맹그로브 숲 50헥타르 이상 복원",
+   "summary": "꽝닌성 해안의 한 마을 주민들이 학생·자원봉사자와 함께 3년간 맹그로브 숲 50여 헥타르를 복원했다. 숲이 되살아나면서 수산 자원이 돌아오고 태풍 피해도 줄었지만, 양식장 확장으로 숲을 다시 잃을 위험은 여전하다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Sau ba năm nỗ lực, người dân một xã ven biển của tỉnh Quảng Ninh đã phục hồi thành công hơn 50 héc-ta rừng ngập mặn bị tàn phá.",
+      "pron": "사우 바 남 노 륵, 응으어이 전 못 싸 벤 비엔 꾸어 띵 꽝 닝 다 푹 호이 탄 꽁 헌 남 므어이 헥-따 릉 응업 만 비 딴 파.",
+      "korean": "3년간의 노력 끝에 꽝닌성 해안의 한 마을 주민들이 훼손된 맹그로브 숲 50헥타르 이상을 성공적으로 복원했다."
+     },
+     {
+      "foreign": "Khu vực này từng bị chặt phá nặng nề để làm đầm nuôi tôm vào những năm 2000.",
+      "pron": "쿠 븍 나이 뜽 비 짯 파 낭 네 데 람 덤 누오이 똠 바오 니응 남 하이 응인.",
+      "korean": "이 지역은 2000년대에 새우 양식장을 만들기 위해 심하게 벌채된 적이 있다."
+     },
+     {
+      "foreign": "Dự án trồng lại rừng do Quỹ Bảo vệ Rừng ngập mặn Vịnh Xanh tài trợ, với sự tham gia của hàng nghìn học sinh và tình nguyện viên.",
+      "pron": "즈 안 쫑 라이 릉 조 뀌 바오 베 릉 응업 만 빙 싼 따이 쩌, 버이 스 탐 자 꾸어 항 응인 혹 싱 바 띵 응우이엔 비엔.",
+      "korean": "숲 재조성 사업은 빙싼 맹그로브보호기금이 후원했으며 수천 명의 학생과 자원봉사자가 참여했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Kỹ sư Đỗ Minh Tuấn, người phụ trách kỹ thuật của dự án, cho biết tỷ lệ cây sống đạt khoảng 80%, cao hơn nhiều so với dự kiến.",
+      "pron": "끼 스 도 밍 뚜언, 응으어이 푸 짝 끼 투엇 꾸어 즈 안, 쪼 비엣 띠 레 꺼이 송 닷 쾅 땀 므어이 펀 짬, 까오 헌 니에우 소 버이 즈 끼엔.",
+      "korean": "사업의 기술 책임자인 도민뚜언 엔지니어는 나무 생존율이 약 80%로 예상보다 훨씬 높다고 밝혔다."
+     },
+     {
+      "foreign": "Để cây non không bị sóng cuốn trôi, nhóm đã dựng hàng rào tre dọc bờ biển và chọn trồng vào mùa nước lặng.",
+      "pron": "데 꺼이 논 콩 비 송 꾸온 쪼이, 뇸 다 증 항 라오 쩨 족 버 비엔 바 쫀 쫑 바오 무어 느억 랑.",
+      "korean": "어린나무가 파도에 휩쓸려 가지 않도록 팀은 해안을 따라 대나무 울타리를 세우고 물결이 잔잔한 철을 골라 심었다."
+     },
+     {
+      "foreign": "Theo ông, rừng ngập mặn có khả năng hấp thụ lượng khí các-bon lớn gấp nhiều lần so với rừng trên cạn.",
+      "pron": "테오 옹, 릉 응업 만 꼬 카 낭 헙 투 르엉 키 깍-본 런 겁 니에우 런 소 버이 릉 쩬 깐.",
+      "korean": "그에 따르면 맹그로브 숲은 육지의 숲보다 몇 배나 많은 탄소를 흡수할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Khi rừng hồi sinh, cua, cá và sò huyết cũng quay trở lại, giúp nhiều gia đình có thêm nguồn thu nhập ổn định.",
+      "pron": "키 릉 호이 싱, 꾸어, 까 바 소 후이엣 꿍 꽈이 쩌 라이, 줍 니에우 자 딩 꼬 템 응우온 투 녑 온 딩.",
+      "korean": "숲이 되살아나자 게, 물고기, 피조개도 돌아와 많은 가정이 안정적인 수입원을 더 얻게 되었다."
+     },
+     {
+      "foreign": "Ông Hoàng Văn Thắng, một ngư dân trong xã, kể rằng mỗi buổi sáng ông có thể bắt được vài cân cua ngay sát bờ.",
+      "pron": "옹 호앙 반 탕, 못 응으 전 쫑 싸, 께 랑 모이 부오이 상 옹 꼬 테 밧 드억 바이 껀 꾸어 응아이 삿 버.",
+      "korean": "마을 어민 호앙반탕 씨는 매일 아침 해안 바로 가까이에서 게를 몇 킬로그램씩 잡을 수 있다고 말했다."
+     },
+     {
+      "foreign": "Người dân cũng nhận thấy thiệt hại do bão năm nay ít hơn hẳn, vì rừng đã làm giảm sức mạnh của sóng.",
+      "pron": "응으어이 전 꿍 년 터이 티엣 하이 조 바오 남 나이 잇 헌 한, 비 릉 다 람 잠 슥 만 꾸어 송.",
+      "korean": "주민들은 숲이 파도의 힘을 약하게 해 준 덕분에 올해 태풍 피해가 확연히 적었다고 느끼고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Mặc dù vậy, các nhà khoa học cảnh báo rằng nguy cơ mất rừng vẫn còn nếu việc mở rộng đầm nuôi không được kiểm soát chặt chẽ.",
+      "pron": "막 주 버이, 깍 냐 콰 혹 깐 바오 랑 응우이 꺼 멋 릉 번 꼰 네우 비엑 머 롱 덤 누오이 콩 드억 끼엠 소앗 짯 쩨.",
+      "korean": "그럼에도 과학자들은 양식장 확장이 엄격히 관리되지 않으면 숲을 잃을 위험이 여전히 남아 있다고 경고한다."
+     },
+     {
+      "foreign": "Chính quyền xã đã ban hành quy định cấm chặt cây ngập mặn và xử phạt nặng các trường hợp vi phạm.",
+      "pron": "찡 뀌엔 싸 다 반 한 뀌 딩 껌 짯 꺼이 응업 만 바 쓰 팟 낭 깍 쯔엉 헙 비 팜.",
+      "korean": "마을 당국은 맹그로브 나무 벌채를 금지하고 위반 사례를 무겁게 처벌하는 규정을 발표했다."
+     },
+     {
+      "foreign": "Dự án đặt mục tiêu trồng thêm 30 héc-ta nữa trước năm 2030 để tạo thành một vành đai xanh dọc bờ biển.",
+      "pron": "즈 안 닷 묵 띠에우 쫑 템 바 므어이 헥-따 느어 쯔억 남 하이 응인 콩 짬 바 므어이 데 따오 탄 못 반 다이 싼 족 버 비엔.",
+      "korean": "사업은 해안을 따라 녹색 띠를 만들기 위해 2030년까지 30헥타르를 더 심는 것을 목표로 하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "rừng ngập mặn",
+     "pron": "릉 응업 만",
+     "korean": "맹그로브 숲",
+     "example": {
+      "foreign": "Rừng ngập mặn giúp bảo vệ bờ biển khỏi sóng lớn.",
+      "pron": "릉 응업 만 줍 바오 베 버 비엔 코이 송 런.",
+      "korean": "맹그로브 숲은 큰 파도로부터 해안을 보호해 준다."
+     }
+    },
+    {
+     "word": "phục hồi",
+     "pron": "푹 호이",
+     "korean": "복원하다, 회복하다",
+     "example": {
+      "foreign": "Sau trận ốm, sức khỏe của bà đã phục hồi dần.",
+      "pron": "사우 쩐 옴, 슥 쾌 꾸어 바 다 푹 호이 전.",
+      "korean": "병을 앓은 뒤 할머니의 건강이 점차 회복되었다."
+     }
+    },
+    {
+     "word": "tàn phá",
+     "pron": "딴 파",
+     "korean": "파괴하다, 황폐하게 하다",
+     "example": {
+      "foreign": "Chiến tranh đã tàn phá nhiều thành phố.",
+      "pron": "찌엔 짠 다 딴 파 니에우 탄 포.",
+      "korean": "전쟁이 많은 도시를 파괴했다."
+     }
+    },
+    {
+     "word": "tài trợ",
+     "pron": "따이 쩌",
+     "korean": "후원하다, 자금을 대다",
+     "example": {
+      "foreign": "Một công ty đã tài trợ cho giải bóng đá học sinh.",
+      "pron": "못 꽁 띠 다 따이 쩌 쪼 자이 봉 다 혹 싱.",
+      "korean": "한 회사가 학생 축구 대회를 후원했다."
+     }
+    },
+    {
+     "word": "tình nguyện viên",
+     "pron": "띵 응우이엔 비엔",
+     "korean": "자원봉사자",
+     "example": {
+      "foreign": "Cô ấy làm tình nguyện viên ở bệnh viện vào cuối tuần.",
+      "pron": "꼬 어이 람 띵 응우이엔 비엔 어 벤 비엔 바오 꾸오이 뚜언.",
+      "korean": "그녀는 주말마다 병원에서 자원봉사자로 일한다."
+     }
+    },
+    {
+     "word": "hấp thụ",
+     "pron": "헙 투",
+     "korean": "흡수하다",
+     "example": {
+      "foreign": "Cây xanh hấp thụ khí các-bon và thải ra ô-xy.",
+      "pron": "꺼이 싼 헙 투 키 깍-본 바 타이 라 오-씨.",
+      "korean": "나무는 탄소를 흡수하고 산소를 내보낸다."
+     }
+    },
+    {
+     "word": "thiệt hại",
+     "pron": "티엣 하이",
+     "korean": "피해, 손해",
+     "example": {
+      "foreign": "Trận lũ gây thiệt hại lớn cho nông dân.",
+      "pron": "쩐 루 거이 티엣 하이 런 쪼 농 전.",
+      "korean": "홍수가 농민들에게 큰 피해를 입혔다."
+     }
+    },
+    {
+     "word": "cảnh báo",
+     "pron": "깐 바오",
+     "korean": "경고하다",
+     "example": {
+      "foreign": "Cơ quan khí tượng cảnh báo mưa lớn trong đêm nay.",
+      "pron": "꺼 꽌 키 뜨엉 깐 바오 므어 런 쫑 뎀 나이.",
+      "korean": "기상 당국이 오늘 밤 폭우를 경고했다."
+     }
+    },
+    {
+     "word": "vi phạm",
+     "pron": "비 팜",
+     "korean": "위반하다",
+     "example": {
+      "foreign": "Người vi phạm luật giao thông sẽ bị phạt tiền.",
+      "pron": "응으어이 비 팜 루엇 자오 통 세 비 팟 띠엔.",
+      "korean": "교통법을 위반한 사람은 벌금을 물게 된다."
+     }
+    },
+    {
+     "word": "mục tiêu",
+     "pron": "묵 띠에우",
+     "korean": "목표",
+     "example": {
+      "foreign": "Mục tiêu của tôi năm nay là học xong tiếng Việt sơ cấp.",
+      "pron": "묵 띠에우 꾸어 또이 남 나이 라 혹 쏭 띠엥 비엣 서 껍.",
+      "korean": "올해 내 목표는 베트남어 초급 과정을 마치는 것이다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 지역의 숲이 과거에 훼손된 이유는 무엇인가?",
+     "options": [
+      "관광 리조트 건설",
+      "새우 양식장 조성",
+      "도로 건설",
+      "산불"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "어린나무를 파도로부터 지키기 위해 한 일은?",
+     "options": [
+      "콘크리트 방파제를 쌓았다",
+      "나무를 실내에서 키웠다",
+      "해안을 따라 대나무 울타리를 세웠다",
+      "그물로 나무를 덮었다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "이 사업의 다음 목표는 무엇인가?",
+     "options": [
+      "2030년까지 30헥타르를 더 심는 것",
+      "양식장을 두 배로 늘리는 것",
+      "관광객 센터를 짓는 것",
+      "학생 참여를 중단하는 것"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "📚",
+   "category": "교육",
+   "anchor": "news_m",
+   "title": "Nghệ An: thư viện lưu động mang sách đến học sinh vùng cao",
+   "titlePron": "응에 안: 트 비엔 르우 동 망 사익 덴 혹 싱 붕 까오",
+   "korean": "응에안, 이동 도서관이 산간 지역 학생들에게 책을 전하다",
+   "summary": "응에안성 산간 지역에서 젊은 교사들이 오토바이 이동 도서관을 운영하며 매주 외딴 분교 학생들에게 책을 전하고 있다. 지역 교육 당국은 독서 습관이 학업 성적 향상에도 도움이 되고 있다며 내년에 마을 책장을 늘릴 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Tại các huyện miền núi phía tây tỉnh Nghệ An, một nhóm giáo viên trẻ đã duy trì mô hình thư viện lưu động bằng xe máy suốt ba năm qua.",
+      "pron": "따이 깍 후옌 미엔 누이 피아 떠이 띵 응에 안, 못 뇸 자오 비엔 쩨 다 주이 찌 모 힝 트 비엔 르우 동 방 세 마이 수옷 바 남 꾸아.",
+      "korean": "응에안성 서부 산간 지역의 여러 현에서 한 젊은 교사 모임이 지난 3년 동안 오토바이 이동 도서관을 운영해 왔다."
+     },
+     {
+      "foreign": "Mỗi sáng thứ bảy, những chiếc xe chở đầy sách lại vượt qua những con đèo quanh co để đến các điểm trường xa xôi.",
+      "pron": "모이 상 트 바이, 느응 찌엑 세 쩌 더이 사익 라이 브엇 꾸아 느응 꼰 데오 꾸아잉 꼬 데 덴 깍 디엠 쯔엉 사 소이.",
+      "korean": "매주 토요일 아침, 책을 가득 실은 오토바이들이 구불구불한 고갯길을 넘어 외딴 분교들을 찾아간다."
+     },
+     {
+      "foreign": "Đến nay, thư viện đã phục vụ hơn 2.000 học sinh, phần lớn là con em đồng bào dân tộc thiểu số.",
+      "pron": "덴 나이, 트 비엔 다 푹 부 헌 하이 응인 혹 싱, 펀 런 라 꼰 엠 동 바오 전 똑 티에우 소.",
+      "korean": "지금까지 이 도서관은 2천 명이 넘는 학생에게 책을 빌려주었으며, 대부분은 소수 민족 가정의 자녀들이다."
+     }
+    ],
+    [
+     {
+      "foreign": "Người khởi xướng mô hình là cô Lê Thị Hạnh, giáo viên ngữ văn của một trường trung học cơ sở ở huyện Kỳ Sơn.",
+      "pron": "응으어이 커이 스엉 모 힝 라 꼬 레 티 하잉, 자오 비엔 응으 반 꾸아 못 쯔엉 쭝 혹 꺼 서 어 후옌 끼 선.",
+      "korean": "이 사업을 처음 시작한 사람은 끼선현의 한 중학교 국어 교사인 레 티 하인 씨다."
+     },
+     {
+      "foreign": "Cô cho biết nhiều em học sinh trước đây chưa từng được cầm trên tay một cuốn truyện tranh hay một cuốn sách khoa học.",
+      "pron": "꼬 쪼 비엣 니에우 엠 혹 싱 쯔억 더이 쯔어 뜽 드억 껌 쩬 따이 못 꾸온 쭈옌 짜잉 하이 못 꾸온 사익 코아 혹.",
+      "korean": "그는 예전에는 많은 학생이 만화책이나 과학책을 손에 들어 본 적조차 없었다고 말했다."
+     },
+     {
+      "foreign": "Từ vài chục cuốn sách ban đầu, nhóm đã kêu gọi được hơn 15.000 cuốn sách từ các nhà hảo tâm trên cả nước.",
+      "pron": "뜨 바이 쭉 꾸온 사익 반 더우, 뇸 다 께우 고이 드억 헌 므어이 람 응인 꾸온 사익 뜨 깍 냐 하오 떰 쩬 까 느억.",
+      "korean": "처음 수십 권으로 시작한 모임은 전국의 후원자들로부터 1만 5천 권이 넘는 책을 모았다."
+     }
+    ],
+    [
+     {
+      "foreign": "Theo đánh giá của ngành giáo dục địa phương, thói quen đọc sách đã giúp kết quả học tập của học sinh cải thiện rõ rệt.",
+      "pron": "테오 다잉 자 꾸아 응아잉 자오 죽 디아 프엉, 토이 꾸엔 독 사익 다 줍 껫 꾸아 혹 떱 꾸아 혹 싱 까이 티엔 로 렛.",
+      "korean": "지역 교육 당국의 평가에 따르면, 독서 습관 덕분에 학생들의 학업 성적이 눈에 띄게 향상되었다."
+     },
+     {
+      "foreign": "Tỷ lệ học sinh đọc thông viết thạo ở các điểm trường có thư viện đã tăng khoảng 20% so với hai năm trước.",
+      "pron": "띠 레 혹 싱 독 통 비엣 타오 어 깍 디엠 쯔엉 꼬 트 비엔 다 땅 코앙 하이 므어이 펀 짬 소 버이 하이 남 쯔억.",
+      "korean": "도서관이 운영되는 분교에서는 읽기와 쓰기에 능숙한 학생의 비율이 2년 전보다 약 20% 늘었다."
+     },
+     {
+      "foreign": "Nhiều phụ huynh cũng bắt đầu mượn sách về nhà để đọc cùng con vào mỗi buổi tối.",
+      "pron": "니에우 푸 후잉 꿍 밧 더우 므언 사익 베 냐 데 독 꿍 꼰 바오 모이 부오이 또이.",
+      "korean": "많은 학부모도 저녁마다 아이와 함께 읽으려고 책을 집으로 빌려 가기 시작했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Tuy nhiên, việc vận chuyển sách vẫn gặp nhiều khó khăn, nhất là vào mùa mưa khi đường đèo thường xuyên bị sạt lở.",
+      "pron": "뚜이 니엔, 비엑 번 쭈옌 사익 번 갑 니에우 코 칸, 녓 라 바오 무아 므어 키 드엉 데오 트엉 수옌 비 삿 러.",
+      "korean": "그러나 책을 운반하는 일은 여전히 어려운데, 특히 고갯길에 산사태가 잦은 우기에는 더욱 그렇다."
+     },
+     {
+      "foreign": "Tỉnh dự kiến sẽ hỗ trợ kinh phí để xây dựng thêm mười tủ sách cố định tại các bản làng trong năm tới.",
+      "pron": "띵 즈 끼엔 세 호 쩌 낑 피 데 서이 증 템 므어이 뚜 사익 꼬 딩 따이 깍 반 랑 쫑 남 떠이.",
+      "korean": "성은 내년에 산간 마을들에 고정 책장 10개를 추가로 설치할 수 있도록 예산을 지원할 예정이다."
+     },
+     {
+      "foreign": "Cô Hạnh hy vọng mỗi đứa trẻ vùng cao đều có thể tìm thấy niềm vui và ước mơ qua từng trang sách.",
+      "pron": "꼬 하잉 히 봉 모이 드어 쩨 붕 까오 데우 꼬 테 띰 터이 니엠 부이 바 으억 머 꾸아 뜽 짱 사익.",
+      "korean": "하인 씨는 산간 지역의 모든 아이가 책장 한 장 한 장을 통해 기쁨과 꿈을 찾을 수 있기를 바란다고 말했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "thư viện lưu động",
+     "pron": "트 비엔 르우 동",
+     "korean": "이동 도서관",
+     "example": {
+      "foreign": "Mỗi tháng một lần, thư viện lưu động lại ghé thăm làng chúng tôi.",
+      "pron": "모이 탕 못 런, 트 비엔 르우 동 라이 게 탐 랑 쭝 또이.",
+      "korean": "한 달에 한 번 이동 도서관이 우리 마을을 찾아온다."
+     }
+    },
+    {
+     "word": "miền núi",
+     "pron": "미엔 누이",
+     "korean": "산간 지역, 산악 지방",
+     "example": {
+      "foreign": "Giao thông ở các tỉnh miền núi vẫn còn nhiều khó khăn.",
+      "pron": "자오 통 어 깍 띵 미엔 누이 번 꼰 니에우 코 칸.",
+      "korean": "산간 지방 성(省)들의 교통은 여전히 어려움이 많다."
+     }
+    },
+    {
+     "word": "giáo viên",
+     "pron": "자오 비엔",
+     "korean": "교사",
+     "example": {
+      "foreign": "Cô ấy đã làm giáo viên tiểu học được mười năm rồi.",
+      "pron": "꼬 어이 다 람 자오 비엔 띠에우 혹 드억 므어이 남 로이.",
+      "korean": "그녀는 초등학교 교사로 일한 지 10년이 되었다."
+     }
+    },
+    {
+     "word": "điểm trường",
+     "pron": "디엠 쯔엉",
+     "korean": "분교(외딴 지역의 학교 분원)",
+     "example": {
+      "foreign": "Ở điểm trường này chỉ có một lớp học với mười lăm em.",
+      "pron": "어 디엠 쯔엉 나이 찌 꼬 못 럽 혹 버이 므어이 람 엠.",
+      "korean": "이 분교에는 학생 열다섯 명이 공부하는 교실 하나뿐이다."
+     }
+    },
+    {
+     "word": "dân tộc thiểu số",
+     "pron": "전 똑 티에우 소",
+     "korean": "소수 민족",
+     "example": {
+      "foreign": "Tỉnh có nhiều chính sách hỗ trợ học sinh dân tộc thiểu số.",
+      "pron": "띵 꼬 니에우 찡 사익 호 쩌 혹 싱 전 똑 티에우 소.",
+      "korean": "성은 소수 민족 학생을 지원하는 정책을 많이 시행하고 있다."
+     }
+    },
+    {
+     "word": "khởi xướng",
+     "pron": "커이 스엉",
+     "korean": "(운동·사업을) 처음 시작하다, 발의하다",
+     "example": {
+      "foreign": "Anh ấy là người khởi xướng phong trào trồng cây ở khu phố.",
+      "pron": "아잉 어이 라 응으어이 커이 스엉 퐁 짜오 쫑 꺼이 어 쿠 포.",
+      "korean": "그는 동네 나무 심기 운동을 처음 시작한 사람이다."
+     }
+    },
+    {
+     "word": "nhà hảo tâm",
+     "pron": "냐 하오 떰",
+     "korean": "후원자, 독지가",
+     "example": {
+      "foreign": "Ngôi trường mới được xây bằng tiền quyên góp của các nhà hảo tâm.",
+      "pron": "응오이 쯔엉 머이 드억 서이 방 띠엔 꾸옌 곱 꾸아 깍 냐 하오 떰.",
+      "korean": "새 학교는 후원자들의 기부금으로 지어졌다."
+     }
+    },
+    {
+     "word": "thói quen",
+     "pron": "토이 꾸엔",
+     "korean": "습관",
+     "example": {
+      "foreign": "Đọc sách trước khi ngủ là một thói quen tốt.",
+      "pron": "독 사익 쯔억 키 응우 라 못 토이 꾸엔 똣.",
+      "korean": "잠들기 전에 책을 읽는 것은 좋은 습관이다."
+     }
+    },
+    {
+     "word": "cải thiện",
+     "pron": "까이 티엔",
+     "korean": "개선하다, 나아지다",
+     "example": {
+      "foreign": "Chất lượng không khí đã được cải thiện sau khi thành phố trồng thêm cây.",
+      "pron": "쩟 르엉 콩 키 다 드억 까이 티엔 사우 키 타잉 포 쫑 템 꺼이.",
+      "korean": "도시가 나무를 더 심은 뒤 공기 질이 개선되었다."
+     }
+    },
+    {
+     "word": "kinh phí",
+     "pron": "낑 피",
+     "korean": "경비, 예산",
+     "example": {
+      "foreign": "Dự án bị tạm dừng vì thiếu kinh phí.",
+      "pron": "즈 안 비 땀 증 비 티에우 낑 피.",
+      "korean": "그 사업은 예산 부족으로 잠시 중단되었다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이동 도서관은 어떤 방식으로 책을 전하는가?",
+     "options": [
+      "배에 싣고 강을 따라 운반한다",
+      "매주 토요일 오토바이로 분교를 찾아간다",
+      "학생들이 시내 도서관에 직접 간다",
+      "우편으로 책을 보낸다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "도서관이 있는 분교에서 읽기·쓰기에 능숙한 학생 비율은 어떻게 변했는가?",
+     "options": [
+      "약 20% 늘었다",
+      "약 50% 늘었다",
+      "변화가 없었다",
+      "약 10% 줄었다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "성이 내년에 계획하고 있는 것은?",
+     "options": [
+      "오토바이 100대 구입",
+      "새 중학교 건설",
+      "마을에 고정 책장 10개 추가 설치",
+      "교사 급여 인상"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "🏃",
+   "category": "스포츠",
+   "anchor": "news_f",
+   "title": "Quy Nhơn: hơn 6.000 vận động viên tham gia giải chạy ven biển",
+   "titlePron": "꾸이 년: 헌 사우 응인 번 동 비엔 탐 자 자이 짜이 벤 비엔",
+   "korean": "꾸이년 해변 달리기 대회에 6천여 명 참가",
+   "summary": "바닷가 도시 꾸이년에서 해안 도로를 따라 달리는 대회가 열려 6천여 명의 선수가 참가했다. 남자 마라톤에서는 어촌에서 자란 22세 청년이 대회 기록을 깨고 우승해 주목을 받았다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Sáng chủ nhật, thành phố biển Quy Nhơn đã tổ chức giải chạy ven biển với sự tham gia của hơn 6.000 vận động viên.",
+      "pron": "상 쭈 녓, 타잉 포 비엔 꾸이 년 다 또 쯕 자이 짜이 벤 비엔 버이 스 탐 자 꾸아 헌 사우 응인 번 동 비엔.",
+      "korean": "일요일 아침, 바닷가 도시 꾸이년에서 6천 명이 넘는 선수가 참가한 해안 달리기 대회가 열렸다."
+     },
+     {
+      "foreign": "Các vận động viên xuất phát từ quảng trường trung tâm lúc bốn giờ rưỡi sáng để tránh cái nắng gay gắt.",
+      "pron": "깍 번 동 비엔 수엇 팟 뜨 꾸앙 쯔엉 쭝 떰 룩 본 저 르어이 상 데 짜잉 까이 낭 가이 갓.",
+      "korean": "선수들은 뜨거운 햇볕을 피하기 위해 새벽 4시 반에 중앙 광장에서 출발했다."
+     },
+     {
+      "foreign": "Đường chạy men theo bờ biển, đi qua nhiều làng chài và những bãi cát trắng trải dài.",
+      "pron": "드엉 짜이 멘 테오 버 비엔, 디 꾸아 니에우 랑 짜이 바 느응 바이 깟 짱 짜이 자이.",
+      "korean": "코스는 해안선을 따라 여러 어촌 마을과 길게 펼쳐진 흰 모래사장을 지났다."
+     }
+    ],
+    [
+     {
+      "foreign": "Giải năm nay có bốn cự ly, từ 5 cây số dành cho gia đình đến cự ly marathon 42 cây số.",
+      "pron": "자이 남 나이 꼬 본 끄 리, 뜨 남 꺼이 소 자잉 쪼 자 딩 덴 끄 리 마라톤 본 므어이 하이 꺼이 소.",
+      "korean": "올해 대회는 가족을 위한 5km부터 42km 마라톤까지 네 종목으로 치러졌다."
+     },
+     {
+      "foreign": "Ở cự ly marathon nam, chức vô địch thuộc về Phạm Quốc Bảo, một chàng trai 22 tuổi lớn lên tại làng chài Nhơn Lý.",
+      "pron": "어 끄 리 마라톤 남, 쯕 보 딕 투옥 베 팜 꾸옥 바오, 못 짱 짜이 하이 므어이 하이 뚜오이 런 렌 따이 랑 짜이 년 리.",
+      "korean": "남자 마라톤에서는 년리 어촌에서 자란 22세 청년 팜 꾸옥 바오가 우승을 차지했다."
+     },
+     {
+      "foreign": "Anh về đích sau hai giờ mười tám phút, phá kỷ lục của giải được thiết lập cách đây ba năm.",
+      "pron": "아잉 베 딕 사우 하이 저 므어이 땀 풋, 파 끼 룩 꾸아 자이 드억 티엣 럽 까익 더이 바 남.",
+      "korean": "그는 2시간 18분 만에 결승선을 통과해 3년 전에 세워진 대회 기록을 깼다."
+     }
+    ],
+    [
+     {
+      "foreign": "Bảo cho biết anh thường tập chạy trên bãi biển vào sáng sớm trước khi ra khơi đánh cá cùng cha.",
+      "pron": "바오 쪼 비엣 아잉 트엉 떱 짜이 쩬 바이 비엔 바오 상 섬 쯔억 키 라 커이 다잉 까 꿍 짜.",
+      "korean": "바오는 아버지와 함께 고기잡이를 나가기 전, 이른 아침마다 해변에서 달리기 연습을 한다고 말했다."
+     },
+     {
+      "foreign": "Chiến thắng này không những mang lại niềm tự hào cho quê hương mà còn mở ra cho anh cơ hội tập huấn chuyên nghiệp.",
+      "pron": "찌엔 탕 나이 콩 느응 망 라이 니엠 뜨 하오 쪼 꾸에 흐엉 마 꼰 머 라 쪼 아잉 꺼 호이 떱 후언 쭈옌 응이엡.",
+      "korean": "이번 우승은 고향에 자부심을 안겨 주었을 뿐 아니라 그에게 전문 훈련을 받을 기회도 열어 주었다."
+     },
+     {
+      "foreign": "Ở nội dung nữ, một vận động viên đến từ Thành phố Hồ Chí Minh đã giành ngôi vô địch với thành tích hai giờ bốn mươi phút.",
+      "pron": "어 노이 중 느, 못 번 동 비엔 덴 뜨 타잉 포 호 찌 밍 다 자잉 응오이 보 딕 버이 타잉 띡 하이 저 본 므어이 풋.",
+      "korean": "여자 부문에서는 호찌민시에서 온 선수가 2시간 40분의 기록으로 우승했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Để bảo đảm an toàn, ban tổ chức đã bố trí hơn 30 trạm tiếp nước và đội ngũ y tế dọc đường chạy.",
+      "pron": "데 바오 담 안 또안, 반 또 쯕 다 보 찌 헌 바 므어이 짬 띠엡 느억 바 도이 응우 이 떼 족 드엉 짜이.",
+      "korean": "대회 조직위원회는 안전을 위해 코스를 따라 급수대 30여 곳과 의료진을 배치했다."
+     },
+     {
+      "foreign": "Đáng chú ý, giải chạy không sử dụng chai nhựa dùng một lần mà thay bằng cốc giấy và bình nước cá nhân.",
+      "pron": "당 쭈 이, 자이 짜이 콩 스 중 짜이 느으어 중 못 런 마 타이 방 꼭 저이 바 빙 느억 까 년.",
+      "korean": "특히 이번 대회는 일회용 플라스틱 병을 쓰지 않고 종이컵과 개인 물병으로 대신했다."
+     },
+     {
+      "foreign": "Theo chính quyền thành phố, sự kiện đã thu hút hàng chục nghìn du khách và góp phần quảng bá du lịch biển Quy Nhơn.",
+      "pron": "테오 찡 꾸옌 타잉 포, 스 끼엔 다 투 훗 항 쭉 응인 주 카익 바 곱 펀 꾸앙 바 주 릭 비엔 꾸이 년.",
+      "korean": "시 당국에 따르면 이번 행사는 수만 명의 관광객을 끌어모으며 꾸이년 해양 관광 홍보에 기여했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "vận động viên",
+     "pron": "번 동 비엔",
+     "korean": "운동선수",
+     "example": {
+      "foreign": "Hàng trăm vận động viên nhí đã tham gia giải bơi của tỉnh.",
+      "pron": "항 짬 번 동 비엔 니 다 탐 자 자이 버이 꾸아 띵.",
+      "korean": "수백 명의 어린 선수들이 성(省) 수영 대회에 참가했다."
+     }
+    },
+    {
+     "word": "xuất phát",
+     "pron": "수엇 팟",
+     "korean": "출발하다",
+     "example": {
+      "foreign": "Đoàn xe sẽ xuất phát từ bến xe lúc sáu giờ sáng.",
+      "pron": "도안 세 세 수엇 팟 뜨 벤 세 룩 사우 저 상.",
+      "korean": "차량 행렬은 오전 6시에 버스 터미널에서 출발한다."
+     }
+    },
+    {
+     "word": "cự ly",
+     "pron": "끄 리",
+     "korean": "(경기) 거리, 종목",
+     "example": {
+      "foreign": "Cô ấy sẽ thi đấu ở cự ly mười nghìn mét.",
+      "pron": "꼬 어이 세 티 더우 어 끄 리 므어이 응인 멧.",
+      "korean": "그녀는 1만 m 종목에 출전한다."
+     }
+    },
+    {
+     "word": "vô địch",
+     "pron": "보 딕",
+     "korean": "우승, 챔피언",
+     "example": {
+      "foreign": "Đội bóng của trường đã giành chức vô địch năm thứ hai liên tiếp.",
+      "pron": "도이 봉 꾸아 쯔엉 다 자잉 쯕 보 딕 남 트 하이 리엔 띠엡.",
+      "korean": "학교 축구팀이 2년 연속 우승을 차지했다."
+     }
+    },
+    {
+     "word": "về đích",
+     "pron": "베 딕",
+     "korean": "결승선에 들어오다, 완주하다",
+     "example": {
+      "foreign": "Dù bị chấn thương, anh ấy vẫn cố gắng về đích.",
+      "pron": "주 비 쩐 트엉, 아잉 어이 번 꼬 강 베 딕.",
+      "korean": "그는 부상을 입었지만 끝까지 결승선을 통과했다."
+     }
+    },
+    {
+     "word": "kỷ lục",
+     "pron": "끼 룩",
+     "korean": "기록(최고 기록)",
+     "example": {
+      "foreign": "Nhiệt độ hôm qua đã lập kỷ lục mới của mùa hè.",
+      "pron": "니엣 도 홈 꾸아 다 럽 끼 룩 머이 꾸아 무아 헤.",
+      "korean": "어제 기온은 여름철 최고 기록을 새로 세웠다."
+     }
+    },
+    {
+     "word": "tập huấn",
+     "pron": "떱 후언",
+     "korean": "훈련하다, 연수받다",
+     "example": {
+      "foreign": "Đội tuyển sẽ ra nước ngoài tập huấn trong một tháng.",
+      "pron": "도이 뚜옌 세 라 느억 응오아이 떱 후언 쫑 못 탕.",
+      "korean": "대표팀은 한 달 동안 해외 전지훈련을 떠난다."
+     }
+    },
+    {
+     "word": "ban tổ chức",
+     "pron": "반 또 쯕",
+     "korean": "조직위원회, 주최 측",
+     "example": {
+      "foreign": "Theo ban tổ chức, vé đã được bán hết từ tuần trước.",
+      "pron": "테오 반 또 쯕, 베 다 드억 반 헷 뜨 뚜언 쯔억.",
+      "korean": "주최 측에 따르면 표는 지난주에 이미 매진되었다."
+     }
+    },
+    {
+     "word": "nhựa dùng một lần",
+     "pron": "느으어 중 못 런",
+     "korean": "일회용 플라스틱",
+     "example": {
+      "foreign": "Nhiều quán cà phê đã ngừng sử dụng ống hút nhựa dùng một lần.",
+      "pron": "니에우 꾸안 까 페 다 응응 스 중 옹 훗 느으어 중 못 런.",
+      "korean": "많은 카페가 일회용 플라스틱 빨대 사용을 중단했다."
+     }
+    },
+    {
+     "word": "quảng bá",
+     "pron": "꾸앙 바",
+     "korean": "홍보하다",
+     "example": {
+      "foreign": "Lễ hội được tổ chức nhằm quảng bá văn hóa địa phương.",
+      "pron": "레 호이 드억 또 쯕 냠 꾸앙 바 반 호아 디아 프엉.",
+      "korean": "이 축제는 지역 문화를 홍보하기 위해 열린다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "선수들이 새벽 4시 반에 출발한 이유는?",
+     "options": [
+      "교통 통제 때문에",
+      "뜨거운 햇볕을 피하려고",
+      "해돋이를 보려고",
+      "밀물 시간 때문에"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "남자 마라톤 우승자에 대한 설명으로 맞는 것은?",
+     "options": [
+      "호찌민시에서 온 선수다",
+      "이번이 첫 마라톤 출전이었다",
+      "직업 군인이다",
+      "어촌에서 자랐고 대회 기록을 깼다"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "이번 대회에서 일회용 플라스틱 병 대신 쓴 것은?",
+     "options": [
+      "종이컵과 개인 물병",
+      "유리병",
+      "캔 음료",
+      "물을 제공하지 않았다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "❄️",
+   "category": "날씨",
+   "anchor": "news_m",
+   "title": "Lào Cai: không khí lạnh tràn về, Sa Pa xuất hiện băng giá",
+   "titlePron": "라오 까이: 콩 키 라잉 짠 베, 사 빠 수엇 히엔 방 자",
+   "korean": "라오까이에 한파… 사파에 얼음·서리 나타나",
+   "summary": "강한 찬 공기가 북부 산간 지역으로 내려오면서 라오까이성 사파의 기온이 영하 1도까지 떨어지고 얼음과 서리가 나타났다. 당국은 가축 피해를 막기 위한 대책을 당부했고, 얼음을 구경하려는 관광객도 몰리고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Do ảnh hưởng của đợt không khí lạnh tăng cường, nhiệt độ tại Sa Pa, tỉnh Lào Cai đêm qua đã xuống tới âm 1 độ C.",
+      "pron": "조 아잉 흐엉 꾸아 덧 콩 키 라잉 땅 끄엉, 니엣 도 따이 사 빠, 띵 라오 까이 뎀 꾸아 다 수옹 떠이 엄 못 도 쎄.",
+      "korean": "강화된 찬 공기의 영향으로 어젯밤 라오까이성 사파의 기온이 영하 1도까지 떨어졌다."
+     },
+     {
+      "foreign": "Sáng nay, băng giá đã bao phủ nhiều mái nhà, cánh đồng và con đường ở các xã vùng cao.",
+      "pron": "상 나이, 방 자 다 바오 푸 니에우 마이 냐, 까잉 동 바 꼰 드엉 어 깍 사 붕 까오.",
+      "korean": "오늘 아침 고지대 마을 곳곳의 지붕과 들판, 길이 얼음으로 뒤덮였다."
+     },
+     {
+      "foreign": "Trên đỉnh Phan Xi Păng, nhiệt độ thấp nhất được ghi nhận là âm 4 độ C, kèm theo mưa tuyết rải rác.",
+      "pron": "쩬 딩 판 시 빵, 니엣 도 텁 녓 드억 기 년 라 엄 본 도 쎄, 껨 테오 므어 뚜옛 라이 락.",
+      "korean": "판시판 정상에서는 최저 기온이 영하 4도로 관측되었고, 곳곳에 진눈깨비가 내렸다."
+     }
+    ],
+    [
+     {
+      "foreign": "Trung tâm khí tượng thủy văn khu vực dự báo đợt rét đậm, rét hại này sẽ kéo dài ít nhất đến cuối tuần.",
+      "pron": "쭝 떰 키 뜨엉 투이 반 쿠 븍 즈 바오 덧 렛 덤, 렛 하이 나이 세 께오 자이 잇 녓 덴 꾸오이 뚜언.",
+      "korean": "지역 기상수문센터는 이번 혹한이 적어도 주말까지 이어질 것으로 예보했다."
+     },
+     {
+      "foreign": "Nhiệt độ ban ngày ở vùng núi phía bắc phổ biến chỉ từ 5 đến 8 độ C, trời nhiều mây và có sương mù.",
+      "pron": "니엣 도 반 응아이 어 붕 누이 피아 박 포 비엔 찌 뜨 남 덴 땀 도 쎄, 쩌이 니에우 머이 바 꼬 스엉 무.",
+      "korean": "북부 산간 지역의 낮 기온은 대체로 5~8도에 그치고, 흐린 가운데 안개가 끼겠다."
+     },
+     {
+      "foreign": "Cơ quan khí tượng cũng cảnh báo nguy cơ xảy ra băng giá và sương muối tại những nơi có độ cao trên 1.500 mét.",
+      "pron": "꺼 꾸안 키 뜨엉 꿍 까잉 바오 응우이 꺼 사이 라 방 자 바 스엉 무오이 따이 느응 너이 꼬 도 까오 쩬 못 응인 남 짬 멧.",
+      "korean": "기상 당국은 해발 1,500m 이상 지역에서 얼음과 된서리가 생길 위험도 경고했다."
+     }
+    ],
+    [
+     {
+      "foreign": "Chính quyền địa phương đã yêu cầu người dân che chắn chuồng trại và dự trữ đủ thức ăn cho gia súc.",
+      "pron": "찡 꾸옌 디아 프엉 다 이에우 꺼우 응으어이 전 쩨 짠 쭈옹 짜이 바 즈 쯔 두 특 안 쪼 자 숙.",
+      "korean": "지방 당국은 주민들에게 축사를 바람막이로 가리고 가축 먹이를 넉넉히 비축하라고 요청했다."
+     },
+     {
+      "foreign": "Nông dân không được thả trâu bò lên núi trong những ngày rét đậm để tránh vật nuôi bị chết rét.",
+      "pron": "농 전 콩 드억 타 쩌우 보 렌 누이 쫑 느응 응아이 렛 덤 데 짜잉 벗 누오이 비 쩻 렛.",
+      "korean": "농민들은 가축이 얼어 죽지 않도록 혹한기에는 물소와 소를 산에 풀어놓아서는 안 된다."
+     },
+     {
+      "foreign": "Các trường học cũng được phép cho học sinh nghỉ học nếu nhiệt độ ngoài trời xuống dưới 7 độ C.",
+      "pron": "깍 쯔엉 혹 꿍 드억 펩 쪼 혹 싱 응이 혹 네우 니엣 도 응오아이 쩌이 수옹 즈어이 바이 도 쎄.",
+      "korean": "학교들도 바깥 기온이 7도 아래로 내려가면 학생들을 쉬게 할 수 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "Trái ngược với nỗi lo của người nông dân, nhiều du khách lại háo hức lên Sa Pa để ngắm băng tuyết.",
+      "pron": "짜이 응으억 버이 노이 로 꾸아 응으어이 농 전, 니에우 주 카익 라이 하오 흑 렌 사 빠 데 응암 방 뚜옛.",
+      "korean": "농민들의 걱정과는 반대로, 많은 관광객은 얼음과 눈을 구경하려고 들뜬 마음으로 사파를 찾고 있다."
+     },
+     {
+      "foreign": "Các khách sạn trong thị trấn cho biết tỷ lệ đặt phòng cuối tuần này đã tăng gần gấp đôi.",
+      "pron": "깍 카익 산 쫑 티 쩐 쪼 비엣 띠 레 닷 퐁 꾸오이 뚜언 나이 다 땅 건 겁 도이.",
+      "korean": "시내 호텔들은 이번 주말 객실 예약률이 거의 두 배로 늘었다고 밝혔다."
+     },
+     {
+      "foreign": "Lực lượng chức năng khuyến cáo du khách mặc đủ ấm và hạn chế lái xe trên đèo vào ban đêm vì mặt đường trơn trượt.",
+      "pron": "륵 르엉 쯕 낭 쿠옌 까오 주 카익 막 두 엄 바 한 쩨 라이 세 쩬 데오 바오 반 뎀 비 맛 드엉 쩐 쯔엇.",
+      "korean": "관계 당국은 관광객들에게 옷을 충분히 따뜻하게 입고, 노면이 미끄러우니 밤에는 고갯길 운전을 자제하라고 권고했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "không khí lạnh",
+     "pron": "콩 키 라잉",
+     "korean": "찬 공기, 한기",
+     "example": {
+      "foreign": "Một đợt không khí lạnh mới sẽ tràn xuống miền Bắc vào thứ năm.",
+      "pron": "못 덧 콩 키 라잉 머이 세 짠 수옹 미엔 박 바오 트 남.",
+      "korean": "목요일에 새로운 찬 공기가 북부로 내려오겠다."
+     }
+    },
+    {
+     "word": "nhiệt độ",
+     "pron": "니엣 도",
+     "korean": "기온, 온도",
+     "example": {
+      "foreign": "Buổi trưa, nhiệt độ có thể lên tới ba mươi lăm độ.",
+      "pron": "부오이 쯔어, 니엣 도 꼬 테 렌 떠이 바 므어이 람 도.",
+      "korean": "한낮에는 기온이 35도까지 오를 수 있다."
+     }
+    },
+    {
+     "word": "băng giá",
+     "pron": "방 자",
+     "korean": "얼음, 결빙",
+     "example": {
+      "foreign": "Sáng sớm, băng giá phủ trắng cả vườn rau.",
+      "pron": "상 섬, 방 자 푸 짱 까 브언 라우.",
+      "korean": "이른 아침, 얼음이 채소밭을 하얗게 덮었다."
+     }
+    },
+    {
+     "word": "dự báo",
+     "pron": "즈 바오",
+     "korean": "예보하다, 예보",
+     "example": {
+      "foreign": "Theo dự báo, ngày mai trời sẽ mưa to.",
+      "pron": "테오 즈 바오, 응아이 마이 쩌이 세 므어 또.",
+      "korean": "예보에 따르면 내일은 비가 많이 오겠다."
+     }
+    },
+    {
+     "word": "rét đậm",
+     "pron": "렛 덤",
+     "korean": "혹한(심한 추위)",
+     "example": {
+      "foreign": "Những ngày rét đậm, người già nên hạn chế ra ngoài.",
+      "pron": "느응 응아이 렛 덤, 응으어이 자 넨 한 쩨 라 응오아이.",
+      "korean": "혹한이 이어지는 날에는 노인들이 외출을 삼가는 것이 좋다."
+     }
+    },
+    {
+     "word": "sương muối",
+     "pron": "스엉 무오이",
+     "korean": "된서리",
+     "example": {
+      "foreign": "Đợt sương muối đêm qua đã làm hỏng nhiều ruộng rau.",
+      "pron": "덧 스엉 무오이 뎀 꾸아 다 람 홍 니에우 루옹 라우.",
+      "korean": "어젯밤 내린 된서리로 많은 채소밭이 피해를 입었다."
+     }
+    },
+    {
+     "word": "cảnh báo",
+     "pron": "까잉 바오",
+     "korean": "경고하다, 경보",
+     "example": {
+      "foreign": "Nhà chức trách đã cảnh báo về nguy cơ lũ quét.",
+      "pron": "냐 쯕 짜익 다 까잉 바오 베 응우이 꺼 루 꾸엣.",
+      "korean": "당국은 돌발 홍수 위험을 경고했다."
+     }
+    },
+    {
+     "word": "gia súc",
+     "pron": "자 숙",
+     "korean": "가축(소·물소 등)",
+     "example": {
+      "foreign": "Người dân đưa gia súc về chuồng trước khi bão đến.",
+      "pron": "응으어이 전 드어 자 숙 베 쭈옹 쯔억 키 바오 덴.",
+      "korean": "주민들은 태풍이 오기 전에 가축을 우리로 들여보냈다."
+     }
+    },
+    {
+     "word": "khuyến cáo",
+     "pron": "쿠옌 까오",
+     "korean": "권고하다",
+     "example": {
+      "foreign": "Bác sĩ khuyến cáo nên uống đủ nước mỗi ngày.",
+      "pron": "박 시 쿠옌 까오 넨 우옹 두 느억 모이 응아이.",
+      "korean": "의사들은 매일 물을 충분히 마시라고 권고한다."
+     }
+    },
+    {
+     "word": "trơn trượt",
+     "pron": "쩐 쯔엇",
+     "korean": "미끄럽다",
+     "example": {
+      "foreign": "Sau cơn mưa, mặt đường trở nên trơn trượt.",
+      "pron": "사우 껀 므어, 맛 드엉 쩌 넨 쩐 쯔엇.",
+      "korean": "비가 온 뒤 노면이 미끄러워졌다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "어젯밤 사파의 기온은 몇 도까지 떨어졌는가?",
+     "options": [
+      "영상 1도",
+      "영하 4도",
+      "영하 1도",
+      "영상 7도"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "당국이 농민들에게 당부한 내용이 아닌 것은?",
+     "options": [
+      "축사를 바람막이로 가릴 것",
+      "가축 먹이를 비축할 것",
+      "혹한기에 소를 산에 풀어놓지 말 것",
+      "농작물을 일찍 수확할 것"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "관광객에게 권고한 내용은?",
+     "options": [
+      "밤에 고갯길 운전을 자제할 것",
+      "판시판 정상에 오르지 말 것",
+      "호텔 예약을 취소할 것",
+      "사파 방문을 미룰 것"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🤝",
+   "category": "국제 교류",
+   "anchor": "news_f",
+   "title": "Vũng Tàu và Yeosu mở rộng hợp tác du lịch biển và giao lưu thanh niên",
+   "titlePron": "붕 따우 바 여수 머 롱 헙 딱 주 릭 비엔 바 자오 르우 타잉 니엔",
+   "korean": "붕따우·여수, 해양 관광 협력과 청소년 교류 확대",
+   "summary": "베트남 붕따우시와 한국 여수시가 해양 관광 협력에 관한 양해각서를 맺고 청소년 교류를 넓히기로 했다. 양측은 매년 고등학생 홈스테이 교류와 해산물 음식 축제를 번갈아 열 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "Chiều qua, đại diện thành phố Vũng Tàu và thành phố Yeosu của Hàn Quốc đã ký biên bản ghi nhớ về hợp tác du lịch biển.",
+      "pron": "찌에우 꾸아, 다이 지엔 타잉 포 붕 따우 바 타잉 포 여수 꾸아 한 꾸옥 다 끼 비엔 반 기 녀 베 헙 딱 주 릭 비엔.",
+      "korean": "어제 오후, 붕따우시와 한국 여수시 대표단이 해양 관광 협력에 관한 양해각서에 서명했다."
+     },
+     {
+      "foreign": "Hai thành phố có nhiều điểm tương đồng, từ bờ biển đẹp, nghề cá truyền thống đến các lễ hội gắn với biển.",
+      "pron": "하이 타잉 포 꼬 니에우 디엠 뜨엉 동, 뜨 버 비엔 뎁, 응에 까 쭈옌 통 덴 깍 레 호이 간 버이 비엔.",
+      "korean": "두 도시는 아름다운 해안, 전통 어업, 바다와 관련된 축제 등 닮은 점이 많다."
+     },
+     {
+      "foreign": "Lễ ký kết diễn ra trong khuôn khổ tuần lễ văn hóa Hàn Quốc được tổ chức tại bãi Sau.",
+      "pron": "레 끼 껫 지엔 라 쫑 쿠온 코 뚜언 레 반 호아 한 꾸옥 드억 또 쯕 따이 바이 사우.",
+      "korean": "서명식은 바이사우 해변에서 열린 한국 문화 주간 행사의 일환으로 진행되었다."
+     }
+    ],
+    [
+     {
+      "foreign": "Theo thỏa thuận, mỗi năm hai bên sẽ trao đổi khoảng năm mươi học sinh trung học phổ thông để tham gia chương trình ở nhà dân.",
+      "pron": "테오 토아 투언, 모이 남 하이 벤 세 짜오 도이 코앙 남 므어이 혹 싱 쭝 혹 포 통 데 탐 자 쯔엉 찡 어 냐 전.",
+      "korean": "협약에 따라 양측은 매년 고등학생 50명 정도를 서로 보내 현지 가정에 머무는 프로그램에 참여하게 한다."
+     },
+     {
+      "foreign": "Các em sẽ học tiếng, tìm hiểu đời sống của ngư dân và cùng nhau thực hiện dự án làm sạch bờ biển.",
+      "pron": "깍 엠 세 혹 띠엥, 띰 히에우 더이 송 꾸아 응으 전 바 꿍 냐우 특 히엔 즈 안 람 사익 버 비엔.",
+      "korean": "학생들은 언어를 배우고 어민들의 생활을 알아보며, 함께 해변 정화 프로젝트를 진행한다."
+     },
+     {
+      "foreign": "Ngoài ra, hai thành phố sẽ luân phiên tổ chức lễ hội ẩm thực hải sản vào mùa hè hằng năm.",
+      "pron": "응오아이 라, 하이 타잉 포 세 루언 피엔 또 쯕 레 호이 엄 특 하이 산 바오 무아 헤 항 남.",
+      "korean": "또한 두 도시는 매년 여름 해산물 음식 축제를 번갈아 개최한다."
+     }
+    ],
+    [
+     {
+      "foreign": "Phát biểu tại buổi lễ, ông Kim Tae-ho, phó thị trưởng thành phố Yeosu, cho biết du khách Hàn Quốc ngày càng yêu thích các thành phố biển của Việt Nam.",
+      "pron": "팟 비에우 따이 부오이 레, 옹 김 태-호, 포 티 쯔엉 타잉 포 여수, 쪼 비엣 주 카익 한 꾸옥 응아이 깡 이에우 틱 깍 타잉 포 비엔 꾸아 비엣 남.",
+      "korean": "서명식에서 여수시 김태호 부시장은 한국 관광객들이 베트남의 바닷가 도시들을 점점 더 좋아하고 있다고 말했다."
+     },
+     {
+      "foreign": "Năm ngoái, số lượt khách Hàn Quốc đến Vũng Tàu đã tăng 35% so với năm trước đó.",
+      "pron": "남 응오아이, 소 르엇 카익 한 꾸옥 덴 붕 따우 다 땅 바 므어이 람 펀 짬 소 버이 남 쯔억 도.",
+      "korean": "지난해 붕따우를 찾은 한국인 관광객 수는 전년보다 35% 늘었다."
+     },
+     {
+      "foreign": "Ông hy vọng chương trình giao lưu thanh niên sẽ trở thành cầu nối lâu dài giữa người dân hai nước.",
+      "pron": "옹 히 봉 쯔엉 찡 자오 르우 타잉 니엔 세 쩌 타잉 꺼우 노이 러우 자이 즈어 응으어이 전 하이 느억.",
+      "korean": "그는 청소년 교류 프로그램이 두 나라 국민을 오래도록 잇는 가교가 되기를 바란다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "Phía Vũng Tàu cũng đề xuất hợp tác đào tạo hướng dẫn viên du lịch thông thạo tiếng Hàn.",
+      "pron": "피아 붕 따우 꿍 데 수엇 헙 딱 다오 따오 흐엉 전 비엔 주 릭 통 타오 띠엥 한.",
+      "korean": "붕따우 측은 한국어에 능통한 관광 가이드를 함께 양성하자고 제안하기도 했다."
+     },
+     {
+      "foreign": "Hiện nay, nhiều doanh nghiệp lữ hành ở địa phương đang thiếu nhân lực có thể phục vụ khách Hàn Quốc.",
+      "pron": "히엔 나이, 니에우 조아잉 응이엡 르 하잉 어 디아 프엉 당 티에우 년 륵 꼬 테 푹 부 카익 한 꾸옥.",
+      "korean": "현재 지역의 많은 여행사가 한국인 관광객을 응대할 수 있는 인력이 부족한 상황이다."
+     },
+     {
+      "foreign": "Đoàn học sinh đầu tiên của Vũng Tàu dự kiến sẽ lên đường sang Yeosu vào tháng bảy tới.",
+      "pron": "도안 혹 싱 더우 띠엔 꾸아 붕 따우 즈 끼엔 세 렌 드엉 상 여수 바오 탕 바이 떠이.",
+      "korean": "붕따우의 첫 학생 교류단은 오는 7월 여수로 떠날 예정이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "biên bản ghi nhớ",
+     "pron": "비엔 반 기 녀",
+     "korean": "양해각서(MOU)",
+     "example": {
+      "foreign": "Hai trường đại học vừa ký biên bản ghi nhớ về trao đổi sinh viên.",
+      "pron": "하이 쯔엉 다이 혹 브어 끼 비엔 반 기 녀 베 짜오 도이 싱 비엔.",
+      "korean": "두 대학이 학생 교류에 관한 양해각서를 막 체결했다."
+     }
+    },
+    {
+     "word": "hợp tác",
+     "pron": "헙 딱",
+     "korean": "협력하다, 협력",
+     "example": {
+      "foreign": "Công ty mong muốn hợp tác lâu dài với các đối tác nước ngoài.",
+      "pron": "꽁 띠 몽 무온 헙 딱 러우 자이 버이 깍 도이 딱 느억 응오아이.",
+      "korean": "회사는 해외 파트너들과 장기적으로 협력하기를 원한다."
+     }
+    },
+    {
+     "word": "tương đồng",
+     "pron": "뜨엉 동",
+     "korean": "비슷하다, 유사점",
+     "example": {
+      "foreign": "Hai ngôn ngữ này có nhiều điểm tương đồng về từ vựng.",
+      "pron": "하이 응온 응으 나이 꼬 니에우 디엠 뜨엉 동 베 뜨 븡.",
+      "korean": "이 두 언어는 어휘 면에서 비슷한 점이 많다."
+     }
+    },
+    {
+     "word": "khuôn khổ",
+     "pron": "쿠온 코",
+     "korean": "틀, 범위(～의 일환으로)",
+     "example": {
+      "foreign": "Hội thảo diễn ra trong khuôn khổ năm giao lưu văn hóa.",
+      "pron": "호이 타오 지엔 라 쫑 쿠온 코 남 자오 르우 반 호아.",
+      "korean": "세미나는 문화 교류의 해 행사의 일환으로 열렸다."
+     }
+    },
+    {
+     "word": "thỏa thuận",
+     "pron": "토아 투언",
+     "korean": "합의, 협약",
+     "example": {
+      "foreign": "Hai bên đã đạt được thỏa thuận sau nhiều vòng đàm phán.",
+      "pron": "하이 벤 다 닷 드억 토아 투언 사우 니에우 봉 담 판.",
+      "korean": "양측은 여러 차례 협상 끝에 합의에 이르렀다."
+     }
+    },
+    {
+     "word": "ngư dân",
+     "pron": "응으 전",
+     "korean": "어민",
+     "example": {
+      "foreign": "Khi bão đến gần, ngư dân được yêu cầu đưa tàu vào bờ.",
+      "pron": "키 바오 덴 건, 응으 전 드억 이에우 꺼우 드어 따우 바오 버.",
+      "korean": "태풍이 다가오자 어민들은 배를 육지로 들이라는 요청을 받았다."
+     }
+    },
+    {
+     "word": "luân phiên",
+     "pron": "루언 피엔",
+     "korean": "번갈아, 교대로",
+     "example": {
+      "foreign": "Các bác sĩ luân phiên trực đêm tại bệnh viện.",
+      "pron": "깍 박 시 루언 피엔 쯕 뎀 따이 벤 비엔.",
+      "korean": "의사들이 번갈아 병원에서 야간 당직을 선다."
+     }
+    },
+    {
+     "word": "ẩm thực",
+     "pron": "엄 특",
+     "korean": "음식 문화, 요리",
+     "example": {
+      "foreign": "Phở là một món ăn nổi tiếng của ẩm thực Việt Nam.",
+      "pron": "퍼 라 못 몬 안 노이 띠엥 꾸아 엄 특 비엣 남.",
+      "korean": "쌀국수는 베트남 음식 문화를 대표하는 유명한 요리다."
+     }
+    },
+    {
+     "word": "cầu nối",
+     "pron": "꺼우 노이",
+     "korean": "가교, 연결 고리",
+     "example": {
+      "foreign": "Âm nhạc là cầu nối giữa các nền văn hóa.",
+      "pron": "엄 냑 라 꺼우 노이 즈어 깍 넨 반 호아.",
+      "korean": "음악은 여러 문화를 잇는 가교다."
+     }
+    },
+    {
+     "word": "lữ hành",
+     "pron": "르 하잉",
+     "korean": "여행(업)",
+     "example": {
+      "foreign": "Anh ấy làm việc cho một công ty lữ hành ở trung tâm thành phố.",
+      "pron": "아잉 어이 람 비엑 쪼 못 꽁 띠 르 하잉 어 쭝 떰 타잉 포.",
+      "korean": "그는 시내의 한 여행사에서 일한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "두 도시가 서명한 양해각서의 주제는?",
+     "options": [
+      "항만 물류",
+      "해양 관광 협력",
+      "반도체 투자",
+      "스포츠 교류"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "학생 교류 프로그램에서 학생들이 하는 활동이 아닌 것은?",
+     "options": [
+      "언어 배우기",
+      "해변 정화 프로젝트",
+      "요리 대회 출전",
+      "어민 생활 알아보기"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "지난해 붕따우를 찾은 한국인 관광객 수는 어떻게 변했는가?",
+     "options": [
+      "두 배가 되었다",
+      "35% 줄었다",
+      "변화가 없었다",
+      "35% 늘었다"
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ]
+}

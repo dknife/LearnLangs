@@ -1,0 +1,2586 @@
+{
+ "title": "뉴스 보도 읽기",
+ "description": "방송·신문 뉴스 형식의 보도문을 읽고 해석해요. 앵커 목소리로 듣고, 기사마다 주요 단어 10개를 카드와 퀴즈로 익힙니다.",
+ "anchors": {
+  "news_m": {
+   "voice": "ar-SA-HamedNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "news_f": {
+   "voice": "ar-SA-ZariyahNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  }
+ },
+ "articles": [
+  {
+   "id": 1,
+   "icon": "📱",
+   "category": "사회",
+   "anchor": "news_m",
+   "title": "عمّان: متطوعون شباب يعلّمون كبار السن استخدام الهواتف الذكية",
+   "titlePron": "ʿAmmān: mutaṭawwiʿūn shabāb yuʿallimūn kibār as-sinn istikhdām al-hawātif adh-dhakiyya",
+   "korean": "암만, 청년 자원봉사자들이 노인들에게 스마트폰 사용법 가르쳐",
+   "summary": "요르단 암만의 한 주민센터에서 청년 자원봉사자들이 노인들에게 스마트폰 사용법을 무료로 가르치는 강좌를 시작했다. 참가 신청이 몰리자 센터는 내년에 다른 구역으로 강좌를 확대할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "أطلق مركز \"جسور\" المجتمعي في العاصمة الأردنية عمّان مبادرة تطوعية جديدة لتعليم كبار السن استخدام الهواتف الذكية.",
+      "pron": "Aṭlaqa markaz \"Jusūr\" al-mujtamaʿī fī al-ʿāṣima al-urduniyya ʿAmmān mubādara taṭawwuʿiyya jadīda li-taʿlīm kibār as-sinn istikhdām al-hawātif adh-dhakiyya.",
+      "korean": "요르단의 수도 암만에 있는 '주수르' 주민센터가 노인들에게 스마트폰 사용법을 가르치는 새로운 자원봉사 사업을 시작했다."
+     },
+     {
+      "foreign": "وأفاد القائمون على المبادرة بأن الدروس تقدم مجاناً مرتين في الأسبوع، ويشرف عليها طلاب جامعيون من أبناء الحي.",
+      "pron": "Wa-afāda al-qā'imūn ʿalā al-mubādara bi-anna ad-durūs tuqaddam majjānan marratayn fī al-usbūʿ, wa-yushrifu ʿalayhā ṭullāb jāmiʿiyyūn min abnā' al-ḥayy.",
+      "korean": "사업 관계자들은 수업이 일주일에 두 번 무료로 진행되며, 동네 출신 대학생들이 지도를 맡고 있다고 전했다."
+     },
+     {
+      "foreign": "ويتعلم المشاركون في الدروس كيفية إجراء مكالمات الفيديو ودفع الفواتير وحجز المواعيد الطبية عبر الإنترنت.",
+      "pron": "Wa-yataʿallamu al-mushārikūn fī ad-durūs kayfiyyat ijrā' mukālamāt al-fīdiyū wa-dafʿ al-fawātīr wa-ḥajz al-mawāʿīd aṭ-ṭibbiyya ʿabra al-intirnit.",
+      "korean": "참가자들은 수업에서 영상 통화 걸기, 공과금 납부, 병원 예약을 온라인으로 하는 방법을 배운다."
+     }
+    ],
+    [
+     {
+      "foreign": "قالت أم سامر، وهي متقاعدة في السبعين من عمرها، إنها لم تكن تستطيع من قبل أن تتصل بأحفادها المقيمين في الخارج.",
+      "pron": "Qālat Umm Sāmir, wa-hiya mutaqāʿida fī as-sabʿīn min ʿumrihā, innahā lam takun tastaṭīʿu min qabl an tattaṣila bi-aḥfādihā al-muqīmīn fī al-khārij.",
+      "korean": "일흔 살의 은퇴자 움 사미르 씨는 예전에는 외국에 사는 손주들에게 연락할 수 없었다고 말했다."
+     },
+     {
+      "foreign": "وأضافت: \"الآن أرى أحفادي كل مساء على الشاشة، وأشعر أنني لم أعد وحيدة\".",
+      "pron": "Wa-aḍāfat: \"Al-āna arā aḥfādī kull masā' ʿalā ash-shāsha, wa-ashʿuru annanī lam aʿud waḥīda.\"",
+      "korean": "그녀는 \"이제는 매일 저녁 화면으로 손주들을 보고, 더는 외롭지 않다고 느낀다\"고 덧붙였다."
+     },
+     {
+      "foreign": "ومن جهته، أوضح أحد المتطوعين أن الصبر هو أهم ما يحتاجه المعلم، لأن بعض المشاركين يخافون من ارتكاب الأخطاء.",
+      "pron": "Wa-min jihatihi, awḍaḥa aḥad al-mutaṭawwiʿīn anna aṣ-ṣabr huwa ahamm mā yaḥtājuhu al-muʿallim, li-anna baʿḍ al-mushārikīn yakhāfūn min irtikāb al-akhṭā'.",
+      "korean": "한 자원봉사자는 일부 참가자들이 실수를 두려워하기 때문에 가르치는 사람에게 가장 필요한 것은 인내심이라고 설명했다."
+     }
+    ],
+    [
+     {
+      "foreign": "وتشير دراسة أعدها المركز إلى أن أكثر من نصف المسنين في الحي لا يستخدمون الخدمات الحكومية الإلكترونية بسبب صعوبتها.",
+      "pron": "Wa-tushīru dirāsa aʿaddahā al-markaz ilā anna akthar min niṣf al-musinnīn fī al-ḥayy lā yastakhdimūn al-khadamāt al-ḥukūmiyya al-iliktrūniyya bi-sabab ṣuʿūbatihā.",
+      "korean": "센터가 실시한 조사에 따르면 동네 노인의 절반 이상이 어렵다는 이유로 정부 전자 서비스를 이용하지 않는다."
+     },
+     {
+      "foreign": "وترى مديرة المركز، السيدة ريم حداد، أن \"الفجوة الرقمية\" بين الأجيال أصبحت مشكلة اجتماعية حقيقية تحتاج إلى حلول عملية.",
+      "pron": "Wa-tarā mudīrat al-markaz, as-sayyida Rīm Ḥaddād, anna \"al-fajwa ar-raqmiyya\" bayna al-ajyāl aṣbaḥat mushkila ijtimāʿiyya ḥaqīqiyya taḥtāju ilā ḥulūl ʿamaliyya.",
+      "korean": "센터장 림 하다드 씨는 세대 간 '디지털 격차'가 실질적인 해법이 필요한 진짜 사회 문제가 됐다고 본다."
+     },
+     {
+      "foreign": "وأكدت أن تعلم هذه المهارات يساعد كبار السن على الاعتماد على أنفسهم بدلاً من انتظار مساعدة الآخرين.",
+      "pron": "Wa-akkadat anna taʿallum hādhihi al-mahārāt yusāʿidu kibār as-sinn ʿalā al-iʿtimād ʿalā anfusihim badalan min intiẓār musāʿadat al-ākharīn.",
+      "korean": "그녀는 이런 기술을 배우면 노인들이 다른 사람의 도움을 기다리는 대신 스스로 해결할 수 있게 된다고 강조했다."
+     }
+    ],
+    [
+     {
+      "foreign": "وبسبب الإقبال الكبير، سجل أكثر من مئتي شخص أسماءهم في قائمة الانتظار خلال الأسبوعين الأولين فقط.",
+      "pron": "Wa-bi-sabab al-iqbāl al-kabīr, sajjala akthar min mi'atay shakhṣ asmā'ahum fī qā'imat al-intiẓār khilāla al-usbūʿayn al-awwalayn faqaṭ.",
+      "korean": "참여 열기가 뜨거워 첫 2주 만에 200명이 넘는 사람이 대기자 명단에 이름을 올렸다."
+     },
+     {
+      "foreign": "ومن المقرر أن يوسع المركز المبادرة العام المقبل لتشمل ثلاثة أحياء أخرى في شرق المدينة.",
+      "pron": "Wa-min al-muqarrar an yuwassiʿa al-markaz al-mubādara al-ʿām al-muqbil li-tashmala thalāthat aḥyā' ukhrā fī sharq al-madīna.",
+      "korean": "센터는 내년에 사업을 확대해 시 동부의 다른 세 구역까지 포함할 예정이다."
+     },
+     {
+      "foreign": "كما يبحث القائمون على المشروع عن متطوعين جدد، ولا سيما من طلاب كليات التربية والحاسوب.",
+      "pron": "Ka-mā yabḥathu al-qā'imūn ʿalā al-mashrūʿ ʿan mutaṭawwiʿīn judud, wa-lā siyyamā min ṭullāb kulliyyāt at-tarbiya wa-al-ḥāsūb.",
+      "korean": "사업 관계자들은 또 새 자원봉사자, 특히 사범대와 컴퓨터공학과 학생들을 찾고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "مبادرة",
+     "pron": "mubādara",
+     "korean": "(자발적) 사업, 이니셔티브",
+     "example": {
+      "foreign": "أطلقت البلدية مبادرة لزراعة الأشجار في الشوارع.",
+      "pron": "Aṭlaqat al-baladiyya mubādara li-zirāʿat al-ashjār fī ash-shawāriʿ.",
+      "korean": "시청이 거리에 나무를 심는 사업을 시작했다."
+     }
+    },
+    {
+     "word": "كبار السن",
+     "pron": "kibār as-sinn",
+     "korean": "노인, 어르신들",
+     "example": {
+      "foreign": "يحصل كبار السن على خصم في تذاكر القطار.",
+      "pron": "Yaḥṣulu kibār as-sinn ʿalā khaṣm fī tadhākir al-qiṭār.",
+      "korean": "노인들은 기차표 할인을 받는다."
+     }
+    },
+    {
+     "word": "مجاناً",
+     "pron": "majjānan",
+     "korean": "무료로",
+     "example": {
+      "foreign": "يمكن زيارة المتحف مجاناً يوم الجمعة.",
+      "pron": "Yumkinu ziyārat al-matḥaf majjānan yawm al-jumuʿa.",
+      "korean": "금요일에는 박물관을 무료로 관람할 수 있다."
+     }
+    },
+    {
+     "word": "الفواتير",
+     "pron": "al-fawātīr",
+     "korean": "청구서, 공과금 (단수 فاتورة)",
+     "example": {
+      "foreign": "أصبح دفع الفواتير عبر الهاتف أسهل من قبل.",
+      "pron": "Aṣbaḥa dafʿ al-fawātīr ʿabra al-hātif ashal min qabl.",
+      "korean": "휴대폰으로 공과금을 내는 것이 예전보다 쉬워졌다."
+     }
+    },
+    {
+     "word": "متقاعدة",
+     "pron": "mutaqāʿida",
+     "korean": "은퇴한 (여성형, 남성형 متقاعد)",
+     "example": {
+      "foreign": "جارتي معلمة متقاعدة تحب القراءة.",
+      "pron": "Jāratī muʿallima mutaqāʿida tuḥibbu al-qirā'a.",
+      "korean": "제 이웃은 독서를 좋아하는 은퇴한 교사다."
+     }
+    },
+    {
+     "word": "الصبر",
+     "pron": "aṣ-ṣabr",
+     "korean": "인내, 참을성",
+     "example": {
+      "foreign": "تعلم لغة جديدة يحتاج إلى الصبر.",
+      "pron": "Taʿallum lugha jadīda yaḥtāju ilā aṣ-ṣabr.",
+      "korean": "새 언어를 배우는 데는 인내가 필요하다."
+     }
+    },
+    {
+     "word": "الفجوة الرقمية",
+     "pron": "al-fajwa ar-raqmiyya",
+     "korean": "디지털 격차",
+     "example": {
+      "foreign": "تسعى المدارس إلى تقليص الفجوة الرقمية بين الطلاب.",
+      "pron": "Tasʿā al-madāris ilā taqlīṣ al-fajwa ar-raqmiyya bayna aṭ-ṭullāb.",
+      "korean": "학교들은 학생들 사이의 디지털 격차를 줄이려 한다."
+     }
+    },
+    {
+     "word": "الإقبال",
+     "pron": "al-iqbāl",
+     "korean": "호응, (사람들이) 몰림",
+     "example": {
+      "foreign": "كان الإقبال على المعرض كبيراً هذا العام.",
+      "pron": "Kāna al-iqbāl ʿalā al-maʿriḍ kabīran hādhā al-ʿām.",
+      "korean": "올해 전시회는 관람객 호응이 컸다."
+     }
+    },
+    {
+     "word": "قائمة الانتظار",
+     "pron": "qā'imat al-intiẓār",
+     "korean": "대기자 명단",
+     "example": {
+      "foreign": "وضعت اسمي في قائمة الانتظار لدورة السباحة.",
+      "pron": "Waḍaʿtu ismī fī qā'imat al-intiẓār li-dawrat as-sibāḥa.",
+      "korean": "수영 강좌 대기자 명단에 이름을 올렸다."
+     }
+    },
+    {
+     "word": "ولا سيما",
+     "pron": "wa-lā siyyamā",
+     "korean": "특히, 그중에서도",
+     "example": {
+      "foreign": "يحب الناس هذا المقهى، ولا سيما الطلاب.",
+      "pron": "Yuḥibbu an-nās hādhā al-maqhā, wa-lā siyyamā aṭ-ṭullāb.",
+      "korean": "사람들은, 특히 학생들은 이 카페를 좋아한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "스마트폰 강좌는 어떻게 진행되는가?",
+     "options": [
+      "매일 유료로 진행된다",
+      "일주일에 두 번 무료로 진행된다",
+      "한 달에 한 번 온라인으로 진행된다",
+      "주말에만 진행된다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "움 사미르 씨가 스마트폰을 배운 뒤 달라진 점은?",
+     "options": [
+      "외국에 사는 손주들을 매일 저녁 화면으로 본다",
+      "직접 강좌를 가르치게 됐다",
+      "다시 직장에 나가게 됐다",
+      "외국으로 이사했다"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "센터의 내년 계획은?",
+     "options": [
+      "강좌를 중단한다",
+      "수업료를 받기 시작한다",
+      "시 동부의 다른 세 구역으로 확대한다",
+      "대학교 안으로 옮긴다"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "🐟",
+   "category": "경제",
+   "anchor": "news_f",
+   "title": "مسقط: منصة رقمية جديدة لبيع الأسماك بالمزاد تجذب الصيادين",
+   "titlePron": "Masqaṭ: minaṣṣa raqmiyya jadīda li-bayʿ al-asmāk bi-al-mazād tajdhibu aṣ-ṣayyādīn",
+   "korean": "무스카트, 생선 온라인 경매 플랫폼 출범…어민들 호응",
+   "summary": "오만 무스카트의 한 어민 협회가 그날 잡은 생선을 온라인 경매로 파는 플랫폼을 출범시켜 어민 소득이 늘었다. 다만 외딴 해안 마을의 인터넷 연결 문제와 나이 든 어민들의 적응이 과제로 남아 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "أعلنت جمعية \"الموج الأزرق\" لصيادي الأسماك في مسقط عن إطلاق منصة إلكترونية تتيح بيع الصيد اليومي عبر مزاد مباشر.",
+      "pron": "Aʿlanat jamʿiyyat \"al-Mawj al-Azraq\" li-ṣayyādī al-asmāk fī Masqaṭ ʿan iṭlāq minaṣṣa iliktrūniyya tutīḥu bayʿ aṣ-ṣayd al-yawmī ʿabra mazād mubāshir.",
+      "korean": "무스카트의 어민 단체 '푸른 파도' 협회가 그날 잡은 생선을 실시간 경매로 판매할 수 있는 온라인 플랫폼을 출범했다고 발표했다."
+     },
+     {
+      "foreign": "وبموجب النظام الجديد، يعرض الصياد صور أسماكه وكمياتها فور وصوله إلى الميناء، ثم يتنافس التجار والمطاعم على شرائها.",
+      "pron": "Wa-bi-mūjib an-niẓām al-jadīd, yaʿriḍu aṣ-ṣayyād ṣuwar asmākihi wa-kammiyyātihā fawra wuṣūlihi ilā al-mīnā', thumma yatanāfasu at-tujjār wa-al-maṭāʿim ʿalā shirā'ihā.",
+      "korean": "새 시스템에서는 어민이 항구에 도착하자마자 생선 사진과 수량을 올리고, 상인과 식당들이 경쟁적으로 구매에 나선다."
+     },
+     {
+      "foreign": "وأفادت الجمعية بأن أكثر من ثلاثمئة صياد انضموا إلى المنصة خلال الشهر الأول من تشغيلها.",
+      "pron": "Wa-afādat al-jamʿiyya bi-anna akthar min thalāthimi'at ṣayyād inḍammū ilā al-minaṣṣa khilāla ash-shahr al-awwal min tashghīlihā.",
+      "korean": "협회는 운영 첫 달에 300명이 넘는 어민이 플랫폼에 가입했다고 전했다."
+     }
+    ],
+    [
+     {
+      "foreign": "ويقول الصياد سالم المعمري إن دخله ارتفع بنحو عشرين في المئة، لأنه لم يعد مضطراً لبيع صيده إلى وسيط واحد بسعر منخفض.",
+      "pron": "Wa-yaqūlu aṣ-ṣayyād Sālim al-Maʿmarī inna dakhlahu irtafaʿa bi-naḥwi ʿishrīn fī al-mi'a, li-annahu lam yaʿud muḍṭarran li-bayʿ ṣaydihi ilā wasīṭ wāḥid bi-siʿr munkhafiḍ.",
+      "korean": "어민 살림 알마아마리 씨는 더는 중간상 한 명에게 싼값에 팔 필요가 없어져 수입이 20%가량 늘었다고 말한다."
+     },
+     {
+      "foreign": "وأضاف أن المشترين أصبحوا يدفعون ثمن الأسماك الطازجة بشكل أسرع عبر التحويل المصرفي.",
+      "pron": "Wa-aḍāfa anna al-mushtarīn aṣbaḥū yadfaʿūn thaman al-asmāk aṭ-ṭāzaja bi-shakl asraʿ ʿabra at-taḥwīl al-maṣrifī.",
+      "korean": "그는 구매자들이 이제 신선한 생선값을 계좌 이체로 더 빨리 지불한다고 덧붙였다."
+     },
+     {
+      "foreign": "أما أصحاب المطاعم، فيرون أن المنصة تمنحهم فرصة لمعرفة أنواع الأسماك المتوفرة قبل الذهاب إلى السوق.",
+      "pron": "Ammā aṣḥāb al-maṭāʿim, fa-yarawna anna al-minaṣṣa tamnaḥuhum furṣa li-maʿrifat anwāʿ al-asmāk al-mutawaffira qabla adh-dhahāb ilā as-sūq.",
+      "korean": "식당 주인들은 시장에 가기 전에 어떤 생선이 나와 있는지 알 수 있게 됐다고 평가한다."
+     }
+    ],
+    [
+     {
+      "foreign": "على الرغم من هذا النجاح، يواجه بعض الصيادين في القرى الساحلية البعيدة صعوبات في الاتصال بشبكة الإنترنت.",
+      "pron": "ʿAlā ar-raghm min hādhā an-najāḥ, yuwājihu baʿḍ aṣ-ṣayyādīn fī al-qurā as-sāḥiliyya al-baʿīda ṣuʿūbāt fī al-ittiṣāl bi-shabakat al-intirnit.",
+      "korean": "이런 성공에도 불구하고 멀리 떨어진 해안 마을의 일부 어민들은 인터넷 연결에 어려움을 겪고 있다."
+     },
+     {
+      "foreign": "كما يجد الصيادون الأكبر سناً صعوبة في التعامل مع التطبيق، ويفضلون الطريقة التقليدية في البيع داخل سوق السمك.",
+      "pron": "Ka-mā yajidu aṣ-ṣayyādūn al-akbar sinnan ṣuʿūba fī at-taʿāmul maʿa at-taṭbīq, wa-yufaḍḍilūn aṭ-ṭarīqa at-taqlīdiyya fī al-bayʿ dākhil sūq as-samak.",
+      "korean": "또 나이가 많은 어민들은 앱 사용을 어려워하며 수산시장 안에서 파는 전통 방식을 선호한다."
+     },
+     {
+      "foreign": "ولمعالجة ذلك، خصصت الجمعية فريقاً من الشباب لمساعدة كبار الصيادين على تسجيل صيدهم كل صباح.",
+      "pron": "Wa-li-muʿālajat dhālik, khaṣṣaṣat al-jamʿiyya farīqan min ash-shabāb li-musāʿadat kibār aṣ-ṣayyādīn ʿalā tasjīl ṣaydihim kull ṣabāḥ.",
+      "korean": "이를 해결하기 위해 협회는 나이 든 어민들이 매일 아침 어획량을 등록하도록 돕는 청년 팀을 배치했다."
+     }
+    ],
+    [
+     {
+      "foreign": "ويرى الخبير الاقتصادي الدكتور حمد الراشدي أن التجربة قد تساعد على تنظيم أسعار الأسماك وتقليل الهدر في الموانئ.",
+      "pron": "Wa-yarā al-khabīr al-iqtiṣādī ad-duktūr Ḥamad ar-Rāshidī anna at-tajriba qad tusāʿidu ʿalā tanẓīm asʿār al-asmāk wa-taqlīl al-hadr fī al-mawāni'.",
+      "korean": "경제 전문가 하마드 알라시디 박사는 이번 시도가 생선 가격을 안정시키고 항구에서 버려지는 양을 줄이는 데 도움이 될 수 있다고 본다."
+     },
+     {
+      "foreign": "وأشار إلى أن الشفافية في الأسعار تحمي الصياد والمستهلك معاً من التقلبات المفاجئة في السوق.",
+      "pron": "Wa-ashāra ilā anna ash-shafāfiyya fī al-asʿār taḥmī aṣ-ṣayyād wa-al-mustahlik maʿan min at-taqallubāt al-mufāji'a fī as-sūq.",
+      "korean": "그는 가격 투명성이 시장의 갑작스러운 변동으로부터 어민과 소비자를 함께 보호한다고 지적했다."
+     },
+     {
+      "foreign": "ومن المقرر أن تتوسع المنصة قبل نهاية العام لتشمل موانئ الصيد في محافظتي ظفار والوسطى.",
+      "pron": "Wa-min al-muqarrar an tatawassaʿa al-minaṣṣa qabla nihāyat al-ʿām li-tashmala mawāni' aṣ-ṣayd fī muḥāfaẓatay Ẓufār wa-al-Wusṭā.",
+      "korean": "플랫폼은 연말 전에 도파르주와 알우스타주의 어항까지 확대될 예정이다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "منصة إلكترونية",
+     "pron": "minaṣṣa iliktrūniyya",
+     "korean": "온라인 플랫폼",
+     "example": {
+      "foreign": "أطلقت الجامعة منصة إلكترونية لتسجيل الطلاب الجدد.",
+      "pron": "Aṭlaqat al-jāmiʿa minaṣṣa iliktrūniyya li-tasjīl aṭ-ṭullāb al-judud.",
+      "korean": "대학이 신입생 등록용 온라인 플랫폼을 출범했다."
+     }
+    },
+    {
+     "word": "مزاد",
+     "pron": "mazād",
+     "korean": "경매",
+     "example": {
+      "foreign": "بيعت اللوحة القديمة في مزاد بسعر مرتفع.",
+      "pron": "Bīʿat al-lawḥa al-qadīma fī mazād bi-siʿr murtafiʿ.",
+      "korean": "그 오래된 그림은 경매에서 높은 가격에 팔렸다."
+     }
+    },
+    {
+     "word": "فور",
+     "pron": "fawra",
+     "korean": "~하자마자, ~ 즉시",
+     "example": {
+      "foreign": "اتصل بي فور وصولك إلى المطار.",
+      "pron": "Ittaṣil bī fawra wuṣūlika ilā al-maṭār.",
+      "korean": "공항에 도착하자마자 전화해."
+     }
+    },
+    {
+     "word": "انضموا",
+     "pron": "inḍammū",
+     "korean": "(그들이) 가입했다, 합류했다",
+     "example": {
+      "foreign": "انضموا إلى الفريق قبل بداية الموسم.",
+      "pron": "Inḍammū ilā al-farīq qabla bidāyat al-mawsim.",
+      "korean": "그들은 시즌 시작 전에 팀에 합류했다."
+     }
+    },
+    {
+     "word": "وسيط",
+     "pron": "wasīṭ",
+     "korean": "중개인, 중간상",
+     "example": {
+      "foreign": "اشترينا الشقة من دون وسيط.",
+      "pron": "Ishtaraynā ash-shaqqa min dūni wasīṭ.",
+      "korean": "우리는 중개인 없이 아파트를 샀다."
+     }
+    },
+    {
+     "word": "التحويل المصرفي",
+     "pron": "at-taḥwīl al-maṣrifī",
+     "korean": "계좌 이체",
+     "example": {
+      "foreign": "يمكنك دفع الرسوم عن طريق التحويل المصرفي.",
+      "pron": "Yumkinuka dafʿ ar-rusūm ʿan ṭarīq at-taḥwīl al-maṣrifī.",
+      "korean": "수수료는 계좌 이체로 낼 수 있다."
+     }
+    },
+    {
+     "word": "على الرغم من",
+     "pron": "ʿalā ar-raghm min",
+     "korean": "~에도 불구하고",
+     "example": {
+      "foreign": "خرجنا للتنزه على الرغم من المطر.",
+      "pron": "Kharajnā li-t-tanazzuh ʿalā ar-raghm min al-maṭar.",
+      "korean": "비가 왔는데도 우리는 산책하러 나갔다."
+     }
+    },
+    {
+     "word": "التقليدية",
+     "pron": "at-taqlīdiyya",
+     "korean": "전통적인 (여성형 한정)",
+     "example": {
+      "foreign": "ما زالت جدتي تطبخ بالطريقة التقليدية.",
+      "pron": "Mā zālat jaddatī taṭbukhu bi-aṭ-ṭarīqa at-taqlīdiyya.",
+      "korean": "할머니는 아직도 전통 방식으로 요리하신다."
+     }
+    },
+    {
+     "word": "الهدر",
+     "pron": "al-hadr",
+     "korean": "낭비, 버려지는 양",
+     "example": {
+      "foreign": "تحاول المطاعم تقليل الهدر في الطعام.",
+      "pron": "Tuḥāwilu al-maṭāʿim taqlīl al-hadr fī aṭ-ṭaʿām.",
+      "korean": "식당들은 음식 낭비를 줄이려 한다."
+     }
+    },
+    {
+     "word": "الشفافية",
+     "pron": "ash-shafāfiyya",
+     "korean": "투명성",
+     "example": {
+      "foreign": "يطالب المواطنون بمزيد من الشفافية في الأسعار.",
+      "pron": "Yuṭālibu al-muwāṭinūn bi-mazīd min ash-shafāfiyya fī al-asʿār.",
+      "korean": "시민들은 가격에 대한 투명성을 더 높여 달라고 요구한다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "새 플랫폼에서 생선은 어떻게 팔리는가?",
+     "options": [
+      "협회가 정해진 가격으로 사들인다",
+      "실시간 경매로 상인과 식당이 경쟁해 산다",
+      "해외로만 수출된다",
+      "중간상 한 명에게 일괄 판매된다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "어민 살림 알마아마리 씨의 수입은 어떻게 됐는가?",
+     "options": [
+      "절반으로 줄었다",
+      "변함이 없다",
+      "약 20% 늘었다",
+      "두 배가 됐다"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "나이 든 어민들을 위해 협회가 한 일은?",
+     "options": [
+      "무료 스마트폰을 나눠 주었다",
+      "새 수산시장을 지었다",
+      "인터넷 요금을 지원했다",
+      "매일 아침 어획 등록을 돕는 청년 팀을 배치했다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "🎬",
+   "category": "문화",
+   "anchor": "news_m",
+   "title": "الدار البيضاء: سينما قديمة تعود إلى الحياة مركزاً ثقافياً للشباب",
+   "titlePron": "Ad-Dār al-Bayḍā': sīnimā qadīma taʿūdu ilā al-ḥayāt markazan thaqāfiyyan li-sh-shabāb",
+   "korean": "카사블랑카, 옛 영화관이 청년 문화센터로 되살아나",
+   "summary": "카사블랑카에서 20년 넘게 문을 닫았던 옛 영화관이 3년간의 복원을 거쳐 청년 문화센터로 다시 문을 열었다. 센터는 영화 상영과 연극·음악 강좌를 운영하며, 옛 건물을 허물지 않고 되살린 방식이 호평을 받고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "افتتح مساء السبت في حي المعاريف بالدار البيضاء مركز ثقافي جديد داخل مبنى سينما قديمة أغلقت أبوابها قبل أكثر من عشرين عاماً.",
+      "pron": "Uftutiḥa masā' as-sabt fī ḥayy al-Maʿārīf bi-ad-Dār al-Bayḍā' markaz thaqāfī jadīd dākhil mabnā sīnimā qadīma ughliqat abwābuhā qabla akthar min ʿishrīn ʿāman.",
+      "korean": "토요일 저녁 카사블랑카 마아리프 지구에서, 20여 년 전 문을 닫은 옛 영화관 건물 안에 새 문화센터가 문을 열었다."
+     },
+     {
+      "foreign": "وقد استغرقت أعمال الترميم ثلاث سنوات، وحرص المهندسون خلالها على الحفاظ على الواجهة الأصلية والزخارف الجبسية.",
+      "pron": "Wa-qad istaghraqat aʿmāl at-tarmīm thalāth sanawāt, wa-ḥaraṣa al-muhandisūn khilālahā ʿalā al-ḥifāẓ ʿalā al-wājiha al-aṣliyya wa-az-zakhārif al-jibsiyya.",
+      "korean": "복원 공사는 3년이 걸렸으며, 기술자들은 그동안 원래의 건물 정면과 석고 장식을 보존하는 데 힘썼다."
+     },
+     {
+      "foreign": "ويضم المركز قاعة عرض تتسع لأربعمئة متفرج، إلى جانب مكتبة صغيرة ومقهى وورشات للفنون.",
+      "pron": "Wa-yaḍummu al-markaz qāʿat ʿarḍ tattasiʿu li-arbaʿimi'at mutafarrij, ilā jānib maktaba ṣaghīra wa-maqhā wa-warashāt li-l-funūn.",
+      "korean": "센터에는 400명을 수용하는 상영관과 함께 작은 도서관, 카페, 예술 공방이 들어섰다."
+     }
+    ],
+    [
+     {
+      "foreign": "وأفادت إدارة المركز بأن البرنامج الشهري يشمل عروضاً سينمائية ومسرحيات ودروساً في الموسيقى والخط العربي.",
+      "pron": "Wa-afādat idārat al-markaz bi-anna al-barnāmaj ash-shahrī yashmalu ʿurūḍan sīnimā'iyya wa-masraḥiyyāt wa-durūsan fī al-mūsīqā wa-al-khaṭṭ al-ʿarabī.",
+      "korean": "센터 측은 월간 프로그램에 영화 상영, 연극, 음악·아랍 서예 강좌가 포함된다고 밝혔다."
+     },
+     {
+      "foreign": "وتقول مديرة المركز، نادية بنعلي، إن الهدف هو توفير مساحة آمنة يلتقي فيها الشباب ويعبرون عن مواهبهم.",
+      "pron": "Wa-taqūlu mudīrat al-markaz, Nādiya Bin ʿAlī, inna al-hadaf huwa tawfīr masāḥa āmina yaltaqī fīhā ash-shabāb wa-yuʿabbirūn ʿan mawāhibihim.",
+      "korean": "센터장 나디아 벤알리 씨는 청년들이 모여 재능을 표현할 수 있는 안전한 공간을 마련하는 것이 목표라고 말한다."
+     },
+     {
+      "foreign": "وأضافت أن أسعار الدخول رمزية، وأن الطلاب يستفيدون من تخفيضات خاصة طوال أيام الأسبوع.",
+      "pron": "Wa-aḍāfat anna asʿār ad-dukhūl ramziyya, wa-anna aṭ-ṭullāb yastafīdūn min takhfīḍāt khāṣṣa ṭiwāla ayyām al-usbūʿ.",
+      "korean": "그녀는 입장료가 상징적인 수준이며 학생들은 일주일 내내 특별 할인을 받는다고 덧붙였다."
+     }
+    ],
+    [
+     {
+      "foreign": "وتحمل السينما القديمة ذكريات كثيرة لسكان الحي، إذ كانت في الستينيات من أشهر قاعات العرض في المدينة.",
+      "pron": "Wa-taḥmilu as-sīnimā al-qadīma dhikrayāt kathīra li-sukkān al-ḥayy, idh kānat fī as-sittīniyyāt min ashhar qāʿāt al-ʿarḍ fī al-madīna.",
+      "korean": "옛 영화관은 동네 주민들에게 많은 추억이 담긴 곳으로, 1960년대에는 도시에서 가장 유명한 상영관 중 하나였다."
+     },
+     {
+      "foreign": "وقال الحاج عبد الرحيم، الذي كان يعمل في بيع التذاكر بالسينما، إنه بكى عندما رأى القاعة مضاءة من جديد.",
+      "pron": "Wa-qāla al-Ḥājj ʿAbd ar-Raḥīm, alladhī kāna yaʿmalu fī bayʿ at-tadhākir bi-as-sīnimā, innahu bakā ʿindamā ra'ā al-qāʿa muḍā'a min jadīd.",
+      "korean": "과거 이 영화관에서 표를 팔던 압두라힘 씨는 상영관에 다시 불이 켜진 것을 보고 눈물을 흘렸다고 말했다."
+     },
+     {
+      "foreign": "ويرى مهتمون بالتراث أن المشروع نموذج ناجح لإعادة استخدام المباني التاريخية بدلاً من هدمها.",
+      "pron": "Wa-yarā muhtammūn bi-at-turāth anna al-mashrūʿ namūdhaj nājiḥ li-iʿādat istikhdām al-mabānī at-tārīkhiyya badalan min hadmihā.",
+      "korean": "문화유산에 관심 있는 이들은 이번 사업이 역사적 건물을 허무는 대신 다시 활용한 성공적인 본보기라고 본다."
+     }
+    ],
+    [
+     {
+      "foreign": "ومن المقرر أن يستضيف المركز في الربيع المقبل مهرجاناً للأفلام القصيرة التي يخرجها طلاب معاهد السينما.",
+      "pron": "Wa-min al-muqarrar an yastaḍīfa al-markaz fī ar-rabīʿ al-muqbil mahrajānan li-l-aflām al-qaṣīra allatī yukhrijuhā ṭullāb maʿāhid as-sīnimā.",
+      "korean": "센터는 내년 봄 영화학교 학생들이 연출한 단편영화 페스티벌을 열 예정이다."
+     },
+     {
+      "foreign": "كما تعمل الإدارة على إنشاء أرشيف رقمي يضم ملصقات الأفلام والصور القديمة التي جمعها سكان الحي.",
+      "pron": "Ka-mā taʿmalu al-idāra ʿalā inshā' arshīf raqmī yaḍummu mulṣaqāt al-aflām wa-aṣ-ṣuwar al-qadīma allatī jamaʿahā sukkān al-ḥayy.",
+      "korean": "센터 측은 또 주민들이 모은 영화 포스터와 옛 사진을 담은 디지털 아카이브를 만들고 있다."
+     },
+     {
+      "foreign": "وتأمل المديرة أن يصبح المركز جسراً يربط بين ذاكرة المدينة وأحلام جيلها الجديد.",
+      "pron": "Wa-ta'mulu al-mudīra an yuṣbiḥa al-markaz jisran yarbiṭu bayna dhākirat al-madīna wa-aḥlām jīlihā al-jadīd.",
+      "korean": "센터장은 센터가 도시의 기억과 새 세대의 꿈을 잇는 다리가 되기를 바란다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "مركز ثقافي",
+     "pron": "markaz thaqāfī",
+     "korean": "문화센터",
+     "example": {
+      "foreign": "افتتح مركز ثقافي جديد في وسط المدينة.",
+      "pron": "Uftutiḥa markaz thaqāfī jadīd fī wasaṭ al-madīna.",
+      "korean": "도심에 새 문화센터가 문을 열었다."
+     }
+    },
+    {
+     "word": "الترميم",
+     "pron": "at-tarmīm",
+     "korean": "복원, 보수",
+     "example": {
+      "foreign": "أغلق المتحف بسبب أعمال الترميم.",
+      "pron": "Ughliqa al-matḥaf bi-sabab aʿmāl at-tarmīm.",
+      "korean": "박물관은 복원 공사로 문을 닫았다."
+     }
+    },
+    {
+     "word": "الواجهة",
+     "pron": "al-wājiha",
+     "korean": "(건물의) 정면, 파사드",
+     "example": {
+      "foreign": "تم تنظيف الواجهة الحجرية للمبنى.",
+      "pron": "Tamma tanẓīf al-wājiha al-ḥajariyya li-l-mabnā.",
+      "korean": "건물의 석조 정면을 청소했다."
+     }
+    },
+    {
+     "word": "تتسع",
+     "pron": "tattasiʿu",
+     "korean": "(~명을) 수용하다",
+     "example": {
+      "foreign": "هذه الحافلة تتسع لخمسين راكباً.",
+      "pron": "Hādhihi al-ḥāfila tattasiʿu li-khamsīn rākiban.",
+      "korean": "이 버스는 50명이 탈 수 있다."
+     }
+    },
+    {
+     "word": "رمزية",
+     "pron": "ramziyya",
+     "korean": "상징적인 (아주 적은 금액)",
+     "example": {
+      "foreign": "دفعنا رسوماً رمزية لدخول الحديقة.",
+      "pron": "Dafaʿnā rusūman ramziyya li-dukhūl al-ḥadīqa.",
+      "korean": "우리는 공원 입장에 상징적인 금액만 냈다."
+     }
+    },
+    {
+     "word": "ذكريات",
+     "pron": "dhikrayāt",
+     "korean": "추억, 기억들",
+     "example": {
+      "foreign": "لدي ذكريات جميلة عن هذه المدينة.",
+      "pron": "Ladayya dhikrayāt jamīla ʿan hādhihi al-madīna.",
+      "korean": "나는 이 도시에 대한 아름다운 추억이 있다."
+     }
+    },
+    {
+     "word": "من جديد",
+     "pron": "min jadīd",
+     "korean": "다시, 새로이",
+     "example": {
+      "foreign": "عاد المطعم إلى العمل من جديد بعد الإصلاحات.",
+      "pron": "ʿĀda al-maṭʿam ilā al-ʿamal min jadīd baʿda al-iṣlāḥāt.",
+      "korean": "식당은 보수 후 다시 영업을 시작했다."
+     }
+    },
+    {
+     "word": "نموذج",
+     "pron": "namūdhaj",
+     "korean": "본보기, 모델",
+     "example": {
+      "foreign": "هذه المدرسة نموذج للتعليم الحديث.",
+      "pron": "Hādhihi al-madrasa namūdhaj li-t-taʿlīm al-ḥadīth.",
+      "korean": "이 학교는 현대 교육의 본보기다."
+     }
+    },
+    {
+     "word": "بدلاً من",
+     "pron": "badalan min",
+     "korean": "~ 대신에",
+     "example": {
+      "foreign": "أذهب إلى العمل بالدراجة بدلاً من السيارة.",
+      "pron": "Adhhabu ilā al-ʿamal bi-ad-darrāja badalan min as-sayyāra.",
+      "korean": "나는 차 대신 자전거로 출근한다."
+     }
+    },
+    {
+     "word": "يستضيف",
+     "pron": "yastaḍīfu",
+     "korean": "(행사를) 개최하다, 맞이하다",
+     "example": {
+      "foreign": "يستضيف الملعب المباراة النهائية هذا العام.",
+      "pron": "Yastaḍīfu al-malʿab al-mubārāt an-nihā'iyya hādhā al-ʿām.",
+      "korean": "올해 그 경기장에서 결승전이 열린다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "복원 공사에서 기술자들이 특히 신경 쓴 것은?",
+     "options": [
+      "상영관 좌석 수를 늘리는 것",
+      "원래의 건물 정면과 석고 장식을 보존하는 것",
+      "건물을 현대식 유리 건물로 바꾸는 것",
+      "주차장을 새로 만드는 것"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "압두라힘 씨는 과거 영화관에서 어떤 일을 했는가?",
+     "options": [
+      "영사 기사",
+      "청소원",
+      "매표원",
+      "영화감독"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "센터가 내년 봄에 열 행사는?",
+     "options": [
+      "학생 단편영화 페스티벌",
+      "고전 영화 경매",
+      "국제 음악 경연대회",
+      "서예 전시회"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "🚌",
+   "category": "교통",
+   "anchor": "news_f",
+   "title": "بيروت: خط حافلات كهربائية تجريبي يربط وسط المدينة بالجامعات",
+   "titlePron": "Bayrūt: khaṭṭ ḥāfilāt kahrabā'iyya tajrībī yarbiṭu wasaṭ al-madīna bi-al-jāmiʿāt",
+   "korean": "베이루트, 도심과 대학가 잇는 전기버스 시범 노선 운행",
+   "summary": "베이루트에서 도심과 대학가를 잇는 전기버스 시범 노선이 운행을 시작해 학생과 직장인들의 호응을 얻고 있다. 시 당국은 6개월 시범 운행 결과를 바탕으로 노선을 교외까지 넓힐지 결정할 예정이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "بدأت شركة \"المدينة الخضراء\" للنقل صباح الاثنين تشغيل خط تجريبي للحافلات الكهربائية في العاصمة اللبنانية بيروت.",
+      "pron": "Bada'at sharikat \"al-Madīna al-Khaḍrā'\" li-n-naql ṣabāḥ al-ithnayn tashghīl khaṭṭ tajrībī li-l-ḥāfilāt al-kahrabā'iyya fī al-ʿāṣima al-lubnāniyya Bayrūt.",
+      "korean": "운송업체 '그린 시티'가 월요일 아침 레바논의 수도 베이루트에서 전기버스 시범 노선 운행을 시작했다."
+     },
+     {
+      "foreign": "ويربط الخط الجديد ساحة وسط المدينة بمنطقة الجامعات، مروراً بعدد من الأحياء السكنية والمستشفيات.",
+      "pron": "Wa-yarbiṭu al-khaṭṭ al-jadīd sāḥat wasaṭ al-madīna bi-minṭaqat al-jāmiʿāt, murūran bi-ʿadad min al-aḥyā' as-sakaniyya wa-al-mustashfayāt.",
+      "korean": "새 노선은 도심 광장과 대학가를 연결하며 여러 주거 지역과 병원을 거친다."
+     },
+     {
+      "foreign": "وتعمل الحافلات العشر من السادسة صباحاً حتى العاشرة ليلاً، بمعدل رحلة كل خمس عشرة دقيقة.",
+      "pron": "Wa-taʿmalu al-ḥāfilāt al-ʿashr min as-sādisa ṣabāḥan ḥattā al-ʿāshira laylan, bi-muʿaddal riḥla kull khams ʿashrata daqīqa.",
+      "korean": "버스 10대가 오전 6시부터 밤 10시까지 15분에 한 대꼴로 운행한다."
+     }
+    ],
+    [
+     {
+      "foreign": "وأوضح المدير التنفيذي للشركة، المهندس كريم نصار، أن الهدف من التجربة هو تخفيف الازدحام المروري وتقليل تلوث الهواء.",
+      "pron": "Wa-awḍaḥa al-mudīr at-tanfīdhī li-sh-sharika, al-muhandis Karīm Naṣṣār, anna al-hadaf min at-tajriba huwa takhfīf al-izdiḥām al-murūrī wa-taqlīl talawwuth al-hawā'.",
+      "korean": "업체의 최고경영자 카림 낫사르 씨는 이번 시범 운행의 목적이 교통 체증을 줄이고 대기 오염을 낮추는 것이라고 설명했다."
+     },
+     {
+      "foreign": "وأشار إلى أن الحافلات مزودة بمكيفات وشبكة إنترنت مجانية، ويمكن للركاب الدفع ببطاقة مصرفية أو عبر تطبيق على الهاتف.",
+      "pron": "Wa-ashāra ilā anna al-ḥāfilāt muzawwada bi-mukayyifāt wa-shabakat intirnit majjāniyya, wa-yumkinu li-r-rukkāb ad-dafʿ bi-biṭāqa maṣrifiyya aw ʿabra taṭbīq ʿalā al-hātif.",
+      "korean": "그는 버스에 에어컨과 무료 인터넷이 갖춰져 있고, 승객은 은행 카드나 휴대폰 앱으로 요금을 낼 수 있다고 밝혔다."
+     },
+     {
+      "foreign": "ويبلغ سعر التذكرة الواحدة نصف سعر سيارة الأجرة المشتركة تقريباً، مع اشتراك شهري مخفض للطلاب.",
+      "pron": "Wa-yablughu siʿr at-tadhkira al-wāḥida niṣf siʿr sayyārat al-ujra al-mushtaraka taqrīban, maʿa ishtirāk shahrī mukhaffaḍ li-ṭ-ṭullāb.",
+      "korean": "1회 승차권 가격은 합승 택시 요금의 절반 정도이며, 학생에게는 할인된 월 정기권이 제공된다."
+     }
+    ],
+    [
+     {
+      "foreign": "وقالت لينا، وهي طالبة في كلية الهندسة، إنها كانت تقضي أكثر من ساعة يومياً في الطريق إلى الجامعة.",
+      "pron": "Wa-qālat Līnā, wa-hiya ṭāliba fī kulliyyat al-handasa, innahā kānat taqḍī akthar min sāʿa yawmiyyan fī aṭ-ṭarīq ilā al-jāmiʿa.",
+      "korean": "공대생 리나 씨는 예전에는 학교에 가는 데 매일 한 시간 넘게 걸렸다고 말했다."
+     },
+     {
+      "foreign": "وأضافت أن الرحلة أصبحت أقصر وأكثر راحة، لأن الحافلات تسير في مسار مخصص لها في بعض الشوارع الرئيسية.",
+      "pron": "Wa-aḍāfat anna ar-riḥla aṣbaḥat aqṣar wa-akthar rāḥa, li-anna al-ḥāfilāt tasīru fī masār mukhaṣṣaṣ lahā fī baʿḍ ash-shawāriʿ ar-ra'īsiyya.",
+      "korean": "그녀는 일부 주요 도로에 버스 전용 차로가 있어 이동 시간이 짧아지고 더 편해졌다고 덧붙였다."
+     },
+     {
+      "foreign": "في المقابل، اشتكى بعض سائقي سيارات الأجرة من تراجع عدد الركاب منذ بدء تشغيل الخط.",
+      "pron": "Fī al-muqābil, ishtakā baʿḍ sā'iqī sayyārāt al-ujra min tarājuʿ ʿadad ar-rukkāb mundhu bad' tashghīl al-khaṭṭ.",
+      "korean": "반면 일부 택시 기사들은 노선 운행이 시작된 뒤 승객 수가 줄었다고 불만을 제기했다."
+     }
+    ],
+    [
+     {
+      "foreign": "وتستمر المرحلة التجريبية ستة أشهر، تجمع خلالها الشركة آراء الركاب وبيانات عن أوقات الذروة.",
+      "pron": "Wa-tastamirru al-marḥala at-tajrībiyya sittat ashhur, tajmaʿu khilālahā ash-sharika ārā' ar-rukkāb wa-bayānāt ʿan awqāt adh-dhurwa.",
+      "korean": "시범 단계는 6개월간 이어지며, 업체는 그동안 승객 의견과 출퇴근 시간대 자료를 모은다."
+     },
+     {
+      "foreign": "ومن المقرر أن تقرر البلدية بعد ذلك ما إذا كانت ستوسع الشبكة لتشمل الضواحي الشمالية والجنوبية.",
+      "pron": "Wa-min al-muqarrar an tuqarrira al-baladiyya baʿda dhālik mā idhā kānat sa-tuwassiʿu ash-shabaka li-tashmala aḍ-ḍawāḥī ash-shamāliyya wa-al-janūbiyya.",
+      "korean": "시 당국은 그 후 노선망을 남북 교외 지역까지 넓힐지 결정할 예정이다."
+     },
+     {
+      "foreign": "ويرى خبراء النقل أن نجاح التجربة يعتمد على انتظام المواعيد وعلى استعداد السكان لترك سياراتهم الخاصة.",
+      "pron": "Wa-yarā khubarā' an-naql anna najāḥ at-tajriba yaʿtamidu ʿalā intiẓām al-mawāʿīd wa-ʿalā istiʿdād as-sukkān li-tark sayyārātihim al-khāṣṣa.",
+      "korean": "교통 전문가들은 시범 운행의 성공이 정시 운행과 주민들이 자가용을 내려놓을 의지에 달려 있다고 본다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "خط تجريبي",
+     "pron": "khaṭṭ tajrībī",
+     "korean": "시범 노선",
+     "example": {
+      "foreign": "يعمل خط تجريبي جديد بين المطار والميناء.",
+      "pron": "Yaʿmalu khaṭṭ tajrībī jadīd bayna al-maṭār wa-al-mīnā'.",
+      "korean": "공항과 항구 사이에 새 시범 노선이 운행된다."
+     }
+    },
+    {
+     "word": "مروراً",
+     "pron": "murūran",
+     "korean": "(~을) 거쳐, 경유하여",
+     "example": {
+      "foreign": "سافرنا من عمّان إلى العقبة مروراً بالبتراء.",
+      "pron": "Sāfarnā min ʿAmmān ilā al-ʿAqaba murūran bi-al-Batrā'.",
+      "korean": "우리는 페트라를 거쳐 암만에서 아카바까지 여행했다."
+     }
+    },
+    {
+     "word": "الازدحام المروري",
+     "pron": "al-izdiḥām al-murūrī",
+     "korean": "교통 체증",
+     "example": {
+      "foreign": "تأخرت عن الاجتماع بسبب الازدحام المروري.",
+      "pron": "Ta'akhkhartu ʿan al-ijtimāʿ bi-sabab al-izdiḥām al-murūrī.",
+      "korean": "교통 체증 때문에 회의에 늦었다."
+     }
+    },
+    {
+     "word": "تلوث الهواء",
+     "pron": "talawwuth al-hawā'",
+     "korean": "대기 오염",
+     "example": {
+      "foreign": "يزداد تلوث الهواء في الشتاء.",
+      "pron": "Yazdādu talawwuth al-hawā' fī ash-shitā'.",
+      "korean": "겨울에는 대기 오염이 심해진다."
+     }
+    },
+    {
+     "word": "مزودة",
+     "pron": "muzawwada",
+     "korean": "(~을) 갖춘 (여성형, 남성형 مزود)",
+     "example": {
+      "foreign": "الغرفة مزودة بمكتب وخزانة كبيرة.",
+      "pron": "Al-ghurfa muzawwada bi-maktab wa-khizāna kabīra.",
+      "korean": "방에는 책상과 큰 옷장이 갖춰져 있다."
+     }
+    },
+    {
+     "word": "سيارة الأجرة",
+     "pron": "sayyārat al-ujra",
+     "korean": "택시",
+     "example": {
+      "foreign": "انتظرنا سيارة الأجرة أمام الفندق.",
+      "pron": "Intaẓarnā sayyārat al-ujra amāma al-funduq.",
+      "korean": "우리는 호텔 앞에서 택시를 기다렸다."
+     }
+    },
+    {
+     "word": "اشتراك شهري",
+     "pron": "ishtirāk shahrī",
+     "korean": "월 정기권, 월 회원권",
+     "example": {
+      "foreign": "لدي اشتراك شهري في النادي الرياضي.",
+      "pron": "Ladayya ishtirāk shahrī fī an-nādī ar-riyāḍī.",
+      "korean": "나는 헬스장 월 회원권이 있다."
+     }
+    },
+    {
+     "word": "مسار مخصص",
+     "pron": "masār mukhaṣṣaṣ",
+     "korean": "전용 차로",
+     "example": {
+      "foreign": "يوجد مسار مخصص للدراجات في هذا الشارع.",
+      "pron": "Yūjadu masār mukhaṣṣaṣ li-d-darrājāt fī hādhā ash-shāriʿ.",
+      "korean": "이 거리에는 자전거 전용 차로가 있다."
+     }
+    },
+    {
+     "word": "في المقابل",
+     "pron": "fī al-muqābil",
+     "korean": "반면에, 그 대신",
+     "example": {
+      "foreign": "الشقة صغيرة، لكنها في المقابل قريبة من العمل.",
+      "pron": "Ash-shaqqa ṣaghīra, lākinnahā fī al-muqābil qarība min al-ʿamal.",
+      "korean": "아파트는 작지만 대신 직장과 가깝다."
+     }
+    },
+    {
+     "word": "أوقات الذروة",
+     "pron": "awqāt adh-dhurwa",
+     "korean": "혼잡 시간대, 출퇴근 시간",
+     "example": {
+      "foreign": "تكون القطارات مزدحمة في أوقات الذروة.",
+      "pron": "Takūnu al-qiṭārāt muzdaḥima fī awqāt adh-dhurwa.",
+      "korean": "출퇴근 시간에는 기차가 붐빈다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "전기버스는 얼마 간격으로 운행하는가?",
+     "options": [
+      "5분",
+      "10분",
+      "30분",
+      "15분"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "시범 운행의 목적으로 언급된 것은?",
+     "options": [
+      "교통 체증과 대기 오염을 줄이는 것",
+      "관광객을 유치하는 것",
+      "택시 요금을 올리는 것",
+      "새 대학을 짓는 것"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "시범 운행 이후 시 당국이 결정할 일은?",
+     "options": [
+      "버스 요금을 무료로 할지",
+      "노선망을 남북 교외로 넓힐지",
+      "택시 운행을 금지할지",
+      "지하철을 새로 건설할지"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🤖",
+   "category": "과학기술",
+   "anchor": "news_m",
+   "title": "الدوحة: روبوت ينظف الألواح الشمسية من دون ماء",
+   "titlePron": "Ad-dawḥa: rūbūt yunaẓẓifu al-alwāḥ ash-shamsiyya min dūni mā'",
+   "korean": "도하, 물 없이 태양광 패널 닦는 로봇 개발",
+   "summary": "도하의 한 연구소 청년 연구팀이 물을 쓰지 않고 먼지를 털어 내는 태양광 패널 청소 로봇을 개발했다. 연구팀은 내년 초 대형 태양광 발전소에서 시험 운행을 시작할 계획이지만, 아직 비싼 가격이 과제로 남았다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "أعلن فريق من الباحثين الشباب في الدوحة، أمس، عن تطوير روبوت صغير ينظف الألواح الشمسية من الغبار من دون استخدام الماء.",
+      "pron": "Aʿlana farīq min al-bāḥithīn ash-shabāb fī ad-dawḥa, ams, ʿan taṭwīr rūbūt ṣaghīr yunaẓẓifu al-alwāḥ ash-shamsiyya min al-ghubār min dūni istikhdām al-mā'.",
+      "korean": "도하의 젊은 연구팀이 어제 물을 쓰지 않고 태양광 패널의 먼지를 닦아 내는 소형 로봇을 개발했다고 발표했다."
+     },
+     {
+      "foreign": "ويعمل الفريق في معهد الواحة للتقنيات الحديثة، وهو مركز بحثي أسس قبل خمس سنوات لدعم مشاريع الطاقة النظيفة.",
+      "pron": "Wa yaʿmalu al-farīq fī maʿhad al-wāḥa li-t-tiqniyyāt al-ḥadītha, wa huwa markaz baḥthī ussisa qabla khamsi sanawāt li-daʿm mashārīʿ aṭ-ṭāqa an-naẓīfa.",
+      "korean": "연구팀은 '오아시스 첨단기술연구소' 소속인데, 이곳은 청정에너지 사업을 지원하기 위해 5년 전에 세워진 연구 기관이다."
+     },
+     {
+      "foreign": "ويقول الباحثون إن الغبار يخفض إنتاج الألواح بنسبة تصل إلى ثلاثين في المئة خلال أسابيع قليلة.",
+      "pron": "Wa yaqūlu al-bāḥithūn inna al-ghubār yukhaffiḍu intāj al-alwāḥ bi-nisba taṣilu ilā thalāthīn fī al-mi'a khilāla asābīʿ qalīla.",
+      "korean": "연구진에 따르면 먼지는 불과 몇 주 만에 패널의 발전량을 최대 30퍼센트까지 떨어뜨린다."
+     }
+    ],
+    [
+     {
+      "foreign": "يتحرك الروبوت فوق الألواح ليلاً، ويستخدم فرشاة ناعمة وتياراً من الهواء لإزالة الرمال المتراكمة.",
+      "pron": "Yataḥarraku ar-rūbūt fawqa al-alwāḥ laylan, wa yastakhdimu furshātan nāʿima wa tayyāran min al-hawā' li-izālat ar-rimāl al-mutarākima.",
+      "korean": "로봇은 밤에 패널 위를 이동하며, 부드러운 솔과 공기 흐름을 이용해 쌓인 모래를 제거한다."
+     },
+     {
+      "foreign": "ويعتمد الجهاز على بطارية تشحن بالطاقة الشمسية نفسها، ما يجعله مستقلاً تماماً عن شبكة الكهرباء.",
+      "pron": "Wa yaʿtamidu al-jihāz ʿalā baṭṭāriyya tushḥanu bi-ṭ-ṭāqa ash-shamsiyya nafsihā, mā yajʿaluhu mustaqillan tamāman ʿan shabakat al-kahrabā'.",
+      "korean": "이 장치는 태양광 에너지로 충전되는 배터리로 작동해 전력망으로부터 완전히 독립적이다."
+     },
+     {
+      "foreign": "كما يحمل الروبوت أجهزة استشعار تكتشف الشقوق الصغيرة في الألواح وترسل تقريراً يومياً إلى المهندسين.",
+      "pron": "Kamā yaḥmilu ar-rūbūt ajhizat istishʿār taktashifu ash-shuqūq aṣ-ṣaghīra fī al-alwāḥ wa tursilu taqrīran yawmiyyan ilā al-muhandisīn.",
+      "korean": "로봇은 또 패널의 작은 균열을 찾아내 엔지니어들에게 매일 보고서를 보내는 센서도 탑재하고 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "وقالت رئيسة الفريق، الدكتورة سلمى الحمادي، إن فكرة المشروع بدأت خلال زيارة ميدانية إلى محطة في الصحراء.",
+      "pron": "Wa qālat ra'īsat al-farīq, ad-duktūra Salmā al-Ḥammādī, inna fikrat al-mashrūʿ bada'at khilāla ziyāra maydāniyya ilā maḥaṭṭa fī aṣ-ṣaḥrā'.",
+      "korean": "연구팀장 살마 알함마디 박사는 이 프로젝트의 아이디어가 사막의 한 발전소를 현장 방문했을 때 시작됐다고 말했다."
+     },
+     {
+      "foreign": "وأضافت أن تنظيف الألواح بالماء يستهلك كميات كبيرة في بلد يعاني أصلاً من ندرة المياه العذبة.",
+      "pron": "Wa aḍāfat anna tanẓīf al-alwāḥ bi-l-mā' yastahliku kammiyyāt kabīra fī balad yuʿānī aṣlan min nudrat al-miyāh al-ʿadhba.",
+      "korean": "알함마디 박사는 이미 담수 부족을 겪는 나라에서 물로 패널을 닦으면 많은 양의 물이 소비된다고 덧붙였다."
+     },
+     {
+      "foreign": "وأكدت أن النموذج الأول جرب بنجاح على مئتي لوح طوال ثلاثة أشهر من دون أي عطل كبير.",
+      "pron": "Wa akkadat anna an-namūdhaj al-awwal jurriba bi-najāḥ ʿalā mi'atay lawḥ ṭiwāla thalāthati ashhur min dūni ayyi ʿuṭl kabīr.",
+      "korean": "박사는 첫 시제품이 석 달 동안 패널 200장에서 큰 고장 없이 성공적으로 시험됐다고 강조했다."
+     }
+    ],
+    [
+     {
+      "foreign": "ويخطط الفريق لبدء تجربة واسعة في محطة كبرى للطاقة الشمسية مطلع العام المقبل.",
+      "pron": "Wa yukhaṭṭiṭu al-farīq li-bad' tajriba wāsiʿa fī maḥaṭṭa kubrā li-ṭ-ṭāqa ash-shamsiyya maṭlaʿa al-ʿām al-muqbil.",
+      "korean": "연구팀은 내년 초 대형 태양광 발전소에서 대규모 시험을 시작할 계획이다."
+     },
+     {
+      "foreign": "ويرى خبراء أن هذه التقنية قد تخفض تكاليف الصيانة بشكل ملحوظ في دول الخليج والمناطق الجافة.",
+      "pron": "Wa yarā khubarā' anna hādhihi at-tiqniyya qad tukhaffiḍu takālīf aṣ-ṣiyāna bi-shakl malḥūẓ fī duwal al-khalīj wa al-manāṭiq al-jāffa.",
+      "korean": "전문가들은 이 기술이 걸프 국가와 건조 지역에서 유지보수 비용을 눈에 띄게 줄일 수 있다고 본다."
+     },
+     {
+      "foreign": "غير أن الباحثين يعترفون بأن سعر الروبوت ما زال مرتفعاً، ويعملون حالياً على تصميم نسخة أرخص.",
+      "pron": "Ghayra anna al-bāḥithīn yaʿtarifūna bi-anna siʿr ar-rūbūt mā zāla murtafiʿan, wa yaʿmalūna ḥāliyyan ʿalā taṣmīm nuskha arkhaṣ.",
+      "korean": "하지만 연구진은 로봇 가격이 아직 비싸다는 점을 인정하며, 현재 더 저렴한 모델을 설계하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "الألواح الشمسية",
+     "pron": "al-alwāḥ ash-shamsiyya",
+     "korean": "태양광 패널",
+     "example": {
+      "foreign": "ركبت العائلة الألواح الشمسية فوق سطح البيت.",
+      "pron": "Rakkabat al-ʿā'ila al-alwāḥ ash-shamsiyya fawqa saṭḥ al-bayt.",
+      "korean": "가족은 집 지붕 위에 태양광 패널을 설치했다."
+     }
+    },
+    {
+     "word": "الغبار",
+     "pron": "al-ghubār",
+     "korean": "먼지",
+     "example": {
+      "foreign": "غطى الغبار السيارات بعد العاصفة الرملية.",
+      "pron": "Ghaṭṭā al-ghubār as-sayyārāt baʿda al-ʿāṣifa ar-ramliyya.",
+      "korean": "모래 폭풍이 지나간 뒤 먼지가 자동차들을 뒤덮었다."
+     }
+    },
+    {
+     "word": "الطاقة النظيفة",
+     "pron": "aṭ-ṭāqa an-naẓīfa",
+     "korean": "청정에너지",
+     "example": {
+      "foreign": "تستثمر المدينة في الطاقة النظيفة لتقليل التلوث.",
+      "pron": "Tastathmiru al-madīna fī aṭ-ṭāqa an-naẓīfa li-taqlīl at-talawwuth.",
+      "korean": "시는 오염을 줄이기 위해 청정에너지에 투자하고 있다."
+     }
+    },
+    {
+     "word": "شبكة الكهرباء",
+     "pron": "shabakat al-kahrabā'",
+     "korean": "전력망",
+     "example": {
+      "foreign": "انقطعت شبكة الكهرباء في الحي ساعتين.",
+      "pron": "Inqaṭaʿat shabakat al-kahrabā' fī al-ḥayy sāʿatayn.",
+      "korean": "동네 전력망이 두 시간 동안 끊겼다."
+     }
+    },
+    {
+     "word": "أجهزة استشعار",
+     "pron": "ajhizat istishʿār",
+     "korean": "센서, 감지 장치",
+     "example": {
+      "foreign": "تحتوي السيارة الجديدة على أجهزة استشعار متطورة.",
+      "pron": "Taḥtawī as-sayyāra al-jadīda ʿalā ajhizat istishʿār mutaṭawwira.",
+      "korean": "새 자동차에는 첨단 센서가 들어 있다."
+     }
+    },
+    {
+     "word": "زيارة ميدانية",
+     "pron": "ziyāra maydāniyya",
+     "korean": "현장 방문, 현장 견학",
+     "example": {
+      "foreign": "نظمت المدرسة زيارة ميدانية إلى المصنع.",
+      "pron": "Naẓẓamat al-madrasa ziyāra maydāniyya ilā al-maṣnaʿ.",
+      "korean": "학교는 공장 현장 견학을 마련했다."
+     }
+    },
+    {
+     "word": "ندرة المياه",
+     "pron": "nudrat al-miyāh",
+     "korean": "물 부족",
+     "example": {
+      "foreign": "تعاني مناطق كثيرة من ندرة المياه في الصيف.",
+      "pron": "Tuʿānī manāṭiq kathīra min nudrat al-miyāh fī aṣ-ṣayf.",
+      "korean": "여름이면 많은 지역이 물 부족을 겪는다."
+     }
+    },
+    {
+     "word": "النموذج الأول",
+     "pron": "an-namūdhaj al-awwal",
+     "korean": "첫 시제품, 1호 모델",
+     "example": {
+      "foreign": "عرضت الشركة النموذج الأول من الهاتف الجديد.",
+      "pron": "ʿAraḍat ash-sharika an-namūdhaj al-awwal min al-hātif al-jadīd.",
+      "korean": "회사는 새 휴대전화의 첫 시제품을 공개했다."
+     }
+    },
+    {
+     "word": "الصيانة",
+     "pron": "aṣ-ṣiyāna",
+     "korean": "유지보수, 정비",
+     "example": {
+      "foreign": "تحتاج المصاعد إلى الصيانة كل شهر.",
+      "pron": "Taḥtāju al-maṣāʿid ilā aṣ-ṣiyāna kulla shahr.",
+      "korean": "엘리베이터는 매달 정비가 필요하다."
+     }
+    },
+    {
+     "word": "تجربة",
+     "pron": "tajriba",
+     "korean": "시험, 실험; 경험",
+     "example": {
+      "foreign": "أجرى العلماء تجربة جديدة في المختبر.",
+      "pron": "Ajrā al-ʿulamā' tajriba jadīda fī al-mukhtabar.",
+      "korean": "과학자들은 실험실에서 새로운 실험을 했다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "로봇은 패널을 어떻게 청소하는가?",
+     "options": [
+      "물과 세제로 씻어 낸다",
+      "부드러운 솔과 공기 흐름을 이용한다",
+      "사람이 원격으로 조종해 닦는다",
+      "비가 올 때만 작동한다"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "연구진에 따르면 먼지는 패널 발전량을 최대 얼마나 떨어뜨리는가?",
+     "options": [
+      "10퍼센트",
+      "20퍼센트",
+      "50퍼센트",
+      "30퍼센트"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "연구진이 인정한 문제는 무엇인가?",
+     "options": [
+      "로봇 가격이 아직 비싸다",
+      "로봇이 낮에만 움직인다",
+      "배터리가 자주 고장 난다",
+      "균열을 찾아내지 못한다"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "🩺",
+   "category": "건강",
+   "anchor": "news_f",
+   "title": "تونس: عيادة متنقلة للكشف المبكر عن السكري في الأرياف",
+   "titlePron": "Tūnis: ʿiyāda mutanaqqila li-l-kashf al-mubakkir ʿan as-sukkarī fī al-aryāf",
+   "korean": "튀니스, 농촌 찾아가는 당뇨병 조기 검진 이동 진료소 운영",
+   "summary": "튀니스의 한 보건 협회가 낡은 버스를 개조한 이동 진료소로 농촌 마을을 돌며 당뇨병 무료 검진을 하고 있다. 첫 두 달 동안 3천 명 넘게 검사를 받았고, 협회는 내년에 버스를 한 대 더 늘리려 하지만 추가 자금이 필요하다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "أطلقت جمعية الأمل الصحية في تونس عيادة متنقلة تجوب القرى البعيدة لإجراء فحوص مجانية للكشف عن مرض السكري.",
+      "pron": "Aṭlaqat jamʿiyyat al-amal aṣ-ṣiḥḥiyya fī Tūnis ʿiyāda mutanaqqila tajūbu al-qurā al-baʿīda li-ijrā' fuḥūṣ majjāniyya li-l-kashf ʿan maraḍ as-sukkarī.",
+      "korean": "튀니스의 '희망 보건협회'가 먼 시골 마을을 돌며 당뇨병 무료 검사를 하는 이동 진료소를 선보였다."
+     },
+     {
+      "foreign": "وتتكون العيادة من حافلة قديمة جرى تجهيزها بأجهزة طبية حديثة وغرفة صغيرة لاستقبال المرضى.",
+      "pron": "Wa tatakawwanu al-ʿiyāda min ḥāfila qadīma jarā tajhīzuhā bi-ajhiza ṭibbiyya ḥadītha wa ghurfa ṣaghīra li-istiqbāl al-marḍā.",
+      "korean": "진료소는 낡은 버스에 최신 의료 장비와 환자를 맞이할 작은 진료실을 갖춰 만든 것이다."
+     },
+     {
+      "foreign": "ويعمل على متنها طبيبان وثلاث ممرضات، إلى جانب عدد من طلاب كلية الطب المتطوعين.",
+      "pron": "Wa yaʿmalu ʿalā matnihā ṭabībān wa thalāth mumarriḍāt, ilā jānib ʿadad min ṭullāb kulliyyat aṭ-ṭibb al-mutaṭawwiʿīn.",
+      "korean": "버스에는 의사 두 명과 간호사 세 명, 그리고 자원봉사에 나선 의대생 여러 명이 함께 일한다."
+     }
+    ],
+    [
+     {
+      "foreign": "وتشير الجمعية إلى أن كثيراً من سكان الأرياف مصابون بالسكري من دون أن يعرفوا ذلك.",
+      "pron": "Wa tushīru al-jamʿiyya ilā anna kathīran min sukkān al-aryāf muṣābūna bi-s-sukkarī min dūni an yaʿrifū dhālika.",
+      "korean": "협회는 농촌 주민 상당수가 자신도 모르는 채 당뇨병을 앓고 있다고 지적한다."
+     },
+     {
+      "foreign": "فأقرب مستشفى يبعد عن بعض القرى أكثر من ساعتين، ما يدفع السكان إلى تأجيل الفحص سنوات طويلة.",
+      "pron": "Fa-aqrabu mustashfan yabʿudu ʿan baʿḍ al-qurā akthara min sāʿatayn, mā yadfaʿu as-sukkān ilā ta'jīl al-faḥṣ sanawāt ṭawīla.",
+      "korean": "일부 마을에서는 가장 가까운 병원까지 두 시간 넘게 걸려 주민들이 검사를 몇 년씩 미루게 된다."
+     },
+     {
+      "foreign": "ويؤكد الأطباء أن الكشف المبكر يقلل بشكل كبير من المضاعفات الخطيرة مثل أمراض القلب وضعف البصر.",
+      "pron": "Wa yu'akkidu al-aṭibbā' anna al-kashf al-mubakkir yuqallilu bi-shakl kabīr min al-muḍāʿafāt al-khaṭīra mithla amrāḍ al-qalb wa ḍaʿf al-baṣar.",
+      "korean": "의사들은 조기 검진이 심장병이나 시력 저하 같은 심각한 합병증을 크게 줄인다고 강조한다."
+     }
+    ],
+    [
+     {
+      "foreign": "وخلال الشهرين الأولين، فحصت العيادة أكثر من ثلاثة آلاف شخص في عشرين قرية.",
+      "pron": "Wa khilāla ash-shahrayn al-awwalayn, faḥaṣat al-ʿiyāda akthara min thalāthat ālāf shakhṣ fī ʿishrīna qarya.",
+      "korean": "첫 두 달 동안 진료소는 20개 마을에서 3천 명 넘는 사람을 검사했다."
+     },
+     {
+      "foreign": "وتبين أن نحو عشرة في المئة منهم يعانون من ارتفاع نسبة السكر في الدم، فأحيلوا إلى مراكز العلاج.",
+      "pron": "Wa tabayyana anna naḥwa ʿashara fī al-mi'a minhum yuʿānūna min irtifāʿ nisbat as-sukkar fī ad-dam, fa-uḥīlū ilā marākiz al-ʿilāj.",
+      "korean": "그중 약 10퍼센트가 혈당이 높은 것으로 나타나 치료 센터로 안내됐다."
+     },
+     {
+      "foreign": "وقال الحاج منصور، وهو مزارع في الستين من عمره، إنه أجرى الفحص لأول مرة في حياته.",
+      "pron": "Wa qāla al-ḥājj Manṣūr, wa huwa muzāriʿ fī as-sittīn min ʿumrihi, innahu ajrā al-faḥṣ li-awwal marra fī ḥayātihi.",
+      "korean": "예순 살 농부 만수르 씨는 생애 처음으로 검사를 받았다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "ولا تكتفي العيادة بالفحص، بل تنظم أيضاً جلسات توعية حول التغذية الصحية وأهمية المشي اليومي.",
+      "pron": "Wa lā taktafī al-ʿiyāda bi-l-faḥṣ, bal tunaẓẓimu ayḍan jalasāt tawʿiya ḥawla at-taghdhiya aṣ-ṣiḥḥiyya wa ahammiyyat al-mashy al-yawmī.",
+      "korean": "진료소는 검사에 그치지 않고 건강한 식생활과 매일 걷기의 중요성에 관한 교육 시간도 마련한다."
+     },
+     {
+      "foreign": "وتأمل الجمعية في إضافة حافلة ثانية العام المقبل لتصل إلى المناطق الجبلية في الشمال الغربي.",
+      "pron": "Wa ta'mulu al-jamʿiyya fī iḍāfat ḥāfila thāniya al-ʿām al-muqbil li-taṣila ilā al-manāṭiq al-jabaliyya fī ash-shamāl al-gharbī.",
+      "korean": "협회는 내년에 버스를 한 대 더 늘려 북서부 산간 지역까지 찾아가기를 바라고 있다."
+     },
+     {
+      "foreign": "لكنها تحتاج إلى تمويل إضافي، وتدعو المتبرعين والبلديات إلى دعم هذه المبادرة.",
+      "pron": "Lākinnahā taḥtāju ilā tamwīl iḍāfī, wa tadʿū al-mutabarriʿīn wa al-baladiyyāt ilā daʿm hādhihi al-mubādara.",
+      "korean": "하지만 추가 자금이 필요해, 협회는 기부자와 지방자치단체에 이 사업을 지원해 달라고 호소하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "عيادة متنقلة",
+     "pron": "ʿiyāda mutanaqqila",
+     "korean": "이동 진료소",
+     "example": {
+      "foreign": "تزور عيادة متنقلة مدرستنا مرة كل شهر.",
+      "pron": "Tazūru ʿiyāda mutanaqqila madrasatanā marra kulla shahr.",
+      "korean": "이동 진료소가 한 달에 한 번 우리 학교를 찾아온다."
+     }
+    },
+    {
+     "word": "مرض السكري",
+     "pron": "maraḍ as-sukkarī",
+     "korean": "당뇨병",
+     "example": {
+      "foreign": "يمكن الوقاية من مرض السكري بالرياضة والغذاء الصحي.",
+      "pron": "Yumkinu al-wiqāya min maraḍ as-sukkarī bi-r-riyāḍa wa al-ghidhā' aṣ-ṣiḥḥī.",
+      "korean": "운동과 건강한 식사로 당뇨병을 예방할 수 있다."
+     }
+    },
+    {
+     "word": "المرضى",
+     "pron": "al-marḍā",
+     "korean": "환자들",
+     "example": {
+      "foreign": "ينتظر المرضى دورهم في قاعة الاستقبال.",
+      "pron": "Yantaẓiru al-marḍā dawrahum fī qāʿat al-istiqbāl.",
+      "korean": "환자들이 접수실에서 차례를 기다린다."
+     }
+    },
+    {
+     "word": "الأرياف",
+     "pron": "al-aryāf",
+     "korean": "농촌, 시골 지역",
+     "example": {
+      "foreign": "انتقلت عائلتي من المدينة إلى الأرياف.",
+      "pron": "Intaqalat ʿā'ilatī min al-madīna ilā al-aryāf.",
+      "korean": "우리 가족은 도시에서 시골로 이사했다."
+     }
+    },
+    {
+     "word": "الفحص",
+     "pron": "al-faḥṣ",
+     "korean": "검사, 진찰",
+     "example": {
+      "foreign": "يجب أن تصوم قبل الفحص باثنتي عشرة ساعة.",
+      "pron": "Yajibu an taṣūma qabla al-faḥṣ bi-thnatay ʿashrata sāʿa.",
+      "korean": "검사 12시간 전부터 금식해야 한다."
+     }
+    },
+    {
+     "word": "الكشف المبكر",
+     "pron": "al-kashf al-mubakkir",
+     "korean": "조기 검진, 조기 발견",
+     "example": {
+      "foreign": "الكشف المبكر ينقذ حياة كثير من الناس.",
+      "pron": "Al-kashf al-mubakkir yunqidhu ḥayāt kathīr min an-nās.",
+      "korean": "조기 검진은 많은 사람의 생명을 구한다."
+     }
+    },
+    {
+     "word": "المضاعفات",
+     "pron": "al-muḍāʿafāt",
+     "korean": "합병증",
+     "example": {
+      "foreign": "شرح الطبيب المضاعفات المحتملة للعملية.",
+      "pron": "Sharaḥa aṭ-ṭabīb al-muḍāʿafāt al-muḥtamala li-l-ʿamaliyya.",
+      "korean": "의사는 수술의 가능한 합병증을 설명했다."
+     }
+    },
+    {
+     "word": "جلسات توعية",
+     "pron": "jalasāt tawʿiya",
+     "korean": "인식 개선 교육, 계몽 강좌",
+     "example": {
+      "foreign": "تنظم البلدية جلسات توعية عن إعادة التدوير.",
+      "pron": "Tunaẓẓimu al-baladiyya jalasāt tawʿiya ʿan iʿādat at-tadwīr.",
+      "korean": "시청은 재활용에 관한 교육 시간을 연다."
+     }
+    },
+    {
+     "word": "تمويل",
+     "pron": "tamwīl",
+     "korean": "자금 지원, 재원",
+     "example": {
+      "foreign": "حصل المشروع على تمويل من البنك.",
+      "pron": "Ḥaṣala al-mashrūʿ ʿalā tamwīl min al-bank.",
+      "korean": "그 사업은 은행에서 자금을 지원받았다."
+     }
+    },
+    {
+     "word": "المبادرة",
+     "pron": "al-mubādara",
+     "korean": "(자발적) 계획, 이니셔티브",
+     "example": {
+      "foreign": "لاقت المبادرة ترحيباً واسعاً من السكان.",
+      "pron": "Lāqat al-mubādara tarḥīban wāsiʿan min as-sukkān.",
+      "korean": "그 계획은 주민들에게 큰 환영을 받았다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이동 진료소는 무엇으로 만들었는가?",
+     "options": [
+      "새로 지은 컨테이너",
+      "기차 객차",
+      "낡은 버스",
+      "대형 트럭"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "검사받은 사람 중 혈당이 높게 나온 비율은 어느 정도인가?",
+     "options": [
+      "약 10퍼센트",
+      "약 20퍼센트",
+      "약 30퍼센트",
+      "약 5퍼센트"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "협회가 내년에 하려는 일은 무엇인가?",
+     "options": [
+      "진료소를 도시로 옮긴다",
+      "검사를 유료로 바꾼다",
+      "의대생 자원봉사를 중단한다",
+      "버스를 한 대 더 늘려 산간 지역까지 간다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "🥾",
+   "category": "관광",
+   "anchor": "news_m",
+   "title": "صلالة: مسار جبلي جديد يجذب عشاق المشي في موسم الخريف",
+   "titlePron": "Ṣalāla: masār jabalī jadīd yajdhibu ʿushshāq al-mashy fī mawsim al-kharīf",
+   "korean": "살랄라, 새 산악 트레킹 코스로 '카리프' 시즌 도보 여행객 끌어모아",
+   "summary": "살랄라 인근 산지에 안개 낀 초록 언덕을 따라 걷는 35킬로미터 트레킹 코스가 새로 열려 여행객이 몰리고 있다. 주민들은 민박과 가이드 일로 소득을 얻고 있지만, 관광청은 자연 훼손을 막기 위해 하루 방문객 수를 제한하기로 했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "افتتحت هيئة السياحة المحلية في صلالة مساراً جبلياً جديداً للمشي يمتد خمسة وثلاثين كيلومتراً عبر التلال الخضراء.",
+      "pron": "Iftataḥat hay'at as-siyāḥa al-maḥalliyya fī Ṣalāla masāran jabaliyyan jadīdan li-l-mashy yamtaddu khamsa wa thalāthīna kīlūmitran ʿabra at-tilāl al-khaḍrā'.",
+      "korean": "살랄라 지역 관광청이 초록 언덕을 가로지르는 35킬로미터 길이의 새 산악 도보 코스를 개통했다."
+     },
+     {
+      "foreign": "ويتزامن افتتاح المسار مع موسم الخريف، حين تهطل الأمطار الخفيفة ويغطي الضباب الجبال من يونيو إلى سبتمبر.",
+      "pron": "Wa yatazāmanu iftitāḥ al-masār maʿa mawsim al-kharīf, ḥīna tahṭilu al-amṭār al-khafīfa wa yughaṭṭī aḍ-ḍabāb al-jibāl min yūnyū ilā sibtambar.",
+      "korean": "코스 개통은 6월부터 9월까지 가랑비가 내리고 안개가 산을 덮는 '카리프' 시즌과 때를 같이한다."
+     },
+     {
+      "foreign": "ويمر المسار بين الشلالات الصغيرة وأشجار اللبان وقرى رعاة الإبل، مع لوحات إرشادية بالعربية والإنجليزية.",
+      "pron": "Wa yamurru al-masār bayna ash-shallālāt aṣ-ṣaghīra wa ashjār al-lubān wa qurā ruʿāt al-ibil, maʿa lawḥāt irshādiyya bi-l-ʿarabiyya wa al-injlīziyya.",
+      "korean": "코스는 작은 폭포와 유향나무, 낙타 목동들의 마을 사이를 지나며, 아랍어와 영어로 된 안내판이 설치돼 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "ومنذ افتتاحه قبل ثلاثة أسابيع، سار على المسار أكثر من ستة آلاف زائر من داخل البلاد وخارجها.",
+      "pron": "Wa mundhu iftitāḥihi qabla thalāthat asābīʿ, sāra ʿalā al-masār akthara min sittat ālāf zā'ir min dākhil al-bilād wa khārijihā.",
+      "korean": "3주 전 개통한 이후 국내외에서 6천 명 넘는 방문객이 이 코스를 걸었다."
+     },
+     {
+      "foreign": "وقالت سائحة قادمة من الكويت إنها لم تتوقع أن ترى هذا اللون الأخضر في شبه الجزيرة العربية.",
+      "pron": "Wa qālat sā'iḥa qādima min al-kuwayt innahā lam tatawaqqaʿ an tarā hādhā al-lawn al-akhḍar fī shibh al-jazīra al-ʿarabiyya.",
+      "korean": "쿠웨이트에서 온 한 관광객은 아라비아반도에서 이런 초록빛을 보게 될 줄은 몰랐다고 말했다."
+     },
+     {
+      "foreign": "ويحرص كثير من الزوار على التوقف في المقاهي الريفية لتذوق الحليب الطازج والخبز المحلي.",
+      "pron": "Wa yaḥriṣu kathīr min az-zuwwār ʿalā at-tawaqquf fī al-maqāhī ar-rīfiyya li-tadhawwuq al-ḥalīb aṭ-ṭāzaj wa al-khubz al-maḥallī.",
+      "korean": "많은 방문객이 시골 찻집에 꼭 들러 신선한 우유와 지역 빵을 맛본다."
+     }
+    ],
+    [
+     {
+      "foreign": "وقد استفاد سكان القرى من هذا الإقبال، إذ حول بعضهم بيوتهم إلى نزل صغيرة لاستقبال المسافرين.",
+      "pron": "Wa qad istafāda sukkān al-qurā min hādhā al-iqbāl, idh ḥawwala baʿḍuhum buyūtahum ilā nuzul ṣaghīra li-istiqbāl al-musāfirīn.",
+      "korean": "마을 주민들은 이런 인기 덕을 보고 있는데, 일부는 집을 작은 민박으로 바꿔 여행객을 맞고 있다."
+     },
+     {
+      "foreign": "كما تدرب عشرون شاباً من المنطقة ليعملوا مرشدين سياحيين يرافقون المجموعات ويشرحون تاريخ المكان.",
+      "pron": "Kamā tadarraba ʿishrūna shābban min al-minṭaqa li-yaʿmalū murshidīna siyāḥiyyīn yurāfiqūna al-majmūʿāt wa yashraḥūna tārīkh al-makān.",
+      "korean": "또 지역 청년 20명이 교육을 받고 관광 가이드로 일하며 단체 여행객을 안내하고 이곳의 역사를 설명한다."
+     },
+     {
+      "foreign": "وقال أحد المرشدين إن دخله في شهر واحد صار يعادل ما كان يكسبه في نصف عام.",
+      "pron": "Wa qāla aḥad al-murshidīn inna dakhlahu fī shahr wāḥid ṣāra yuʿādilu mā kāna yaksibuhu fī niṣf ʿām.",
+      "korean": "한 가이드는 이제 한 달 수입이 예전에 반년 동안 벌던 것과 맞먹는다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "في المقابل، يخشى المختصون في البيئة أن يؤدي العدد الكبير من الزوار إلى إتلاف النباتات النادرة.",
+      "pron": "Fī al-muqābil, yakhshā al-mukhtaṣṣūn fī al-bī'a an yu'addiya al-ʿadad al-kabīr min az-zuwwār ilā itlāf an-nabātāt an-nādira.",
+      "korean": "반면 환경 전문가들은 많은 방문객이 희귀 식물을 훼손할까 우려한다."
+     },
+     {
+      "foreign": "لذلك قررت الهيئة تحديد عدد الزوار بألفي شخص يومياً، مع ضرورة الحجز المسبق عبر الإنترنت.",
+      "pron": "Li-dhālika qarrarat al-hay'a taḥdīd ʿadad az-zuwwār bi-alfay shakhṣ yawmiyyan, maʿa ḍarūrat al-ḥajz al-musbaq ʿabra al-intarnit.",
+      "korean": "이에 따라 관광청은 하루 방문객을 2천 명으로 제한하고 인터넷 사전 예약을 의무화하기로 했다."
+     },
+     {
+      "foreign": "كما طلبت من الزوار عدم الخروج عن المسار وحمل النفايات معهم حتى نقطة النهاية.",
+      "pron": "Kamā ṭalabat min az-zuwwār ʿadam al-khurūj ʿan al-masār wa ḥaml an-nufāyāt maʿahum ḥattā nuqṭat an-nihāya.",
+      "korean": "또 방문객들에게 코스를 벗어나지 말고 쓰레기는 도착 지점까지 직접 가지고 가 달라고 당부했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "المسار",
+     "pron": "al-masār",
+     "korean": "길, 코스",
+     "example": {
+      "foreign": "المسار سهل ومناسب للأطفال.",
+      "pron": "Al-masār sahl wa munāsib li-l-aṭfāl.",
+      "korean": "이 코스는 쉬워서 아이들에게도 알맞다."
+     }
+    },
+    {
+     "word": "موسم الخريف",
+     "pron": "mawsim al-kharīf",
+     "korean": "카리프 시즌(오만 남부의 여름 우기); 일반적으로 가을철",
+     "example": {
+      "foreign": "تمتلئ الفنادق بالسياح في موسم الخريف.",
+      "pron": "Tamtali'u al-fanādiq bi-s-suyyāḥ fī mawsim al-kharīf.",
+      "korean": "카리프 시즌에는 호텔이 관광객으로 가득 찬다."
+     }
+    },
+    {
+     "word": "الضباب",
+     "pron": "aḍ-ḍabāb",
+     "korean": "안개",
+     "example": {
+      "foreign": "أغلق الضباب الكثيف الطريق صباح اليوم.",
+      "pron": "Aghlaqa aḍ-ḍabāb al-kathīf aṭ-ṭarīq ṣabāḥa al-yawm.",
+      "korean": "오늘 아침 짙은 안개로 도로가 막혔다."
+     }
+    },
+    {
+     "word": "الشلالات",
+     "pron": "ash-shallālāt",
+     "korean": "폭포들",
+     "example": {
+      "foreign": "التقطنا صوراً جميلة قرب الشلالات.",
+      "pron": "Iltaqaṭnā ṣuwaran jamīla qurba ash-shallālāt.",
+      "korean": "우리는 폭포 근처에서 멋진 사진을 찍었다."
+     }
+    },
+    {
+     "word": "لوحات إرشادية",
+     "pron": "lawḥāt irshādiyya",
+     "korean": "안내판",
+     "example": {
+      "foreign": "وضعت البلدية لوحات إرشادية في وسط المدينة.",
+      "pron": "Waḍaʿat al-baladiyya lawḥāt irshādiyya fī wasaṭ al-madīna.",
+      "korean": "시청은 도심에 안내판을 설치했다."
+     }
+    },
+    {
+     "word": "الزوار",
+     "pron": "az-zuwwār",
+     "korean": "방문객들",
+     "example": {
+      "foreign": "يستقبل المتحف الزوار من التاسعة صباحاً.",
+      "pron": "Yastaqbilu al-matḥaf az-zuwwār min at-tāsiʿa ṣabāḥan.",
+      "korean": "박물관은 오전 9시부터 방문객을 받는다."
+     }
+    },
+    {
+     "word": "الإقبال",
+     "pron": "al-iqbāl",
+     "korean": "인기, 호응(사람들이 몰림)",
+     "example": {
+      "foreign": "شهد المعرض الإقبال الأكبر في عطلة نهاية الأسبوع.",
+      "pron": "Shahida al-maʿraḍ al-iqbāl al-akbar fī ʿuṭlat nihāyat al-usbūʿ.",
+      "korean": "전시회는 주말에 관람객이 가장 많이 몰렸다."
+     }
+    },
+    {
+     "word": "مرشدين سياحيين",
+     "pron": "murshidīna siyāḥiyyīn",
+     "korean": "관광 가이드들",
+     "example": {
+      "foreign": "تبحث الشركة عن مرشدين سياحيين يتكلمون الكورية.",
+      "pron": "Tabḥathu ash-sharika ʿan murshidīna siyāḥiyyīn yatakallamūna al-kūriyya.",
+      "korean": "그 회사는 한국어를 하는 관광 가이드를 찾고 있다."
+     }
+    },
+    {
+     "word": "النباتات النادرة",
+     "pron": "an-nabātāt an-nādira",
+     "korean": "희귀 식물",
+     "example": {
+      "foreign": "تحمي الحديقة النباتات النادرة من الانقراض.",
+      "pron": "Taḥmī al-ḥadīqa an-nabātāt an-nādira min al-inqirāḍ.",
+      "korean": "이 공원은 희귀 식물이 멸종하지 않도록 보호한다."
+     }
+    },
+    {
+     "word": "الحجز المسبق",
+     "pron": "al-ḥajz al-musbaq",
+     "korean": "사전 예약",
+     "example": {
+      "foreign": "الدخول إلى المطعم يتطلب الحجز المسبق.",
+      "pron": "Ad-dukhūl ilā al-maṭʿam yataṭallabu al-ḥajz al-musbaq.",
+      "korean": "그 식당에 들어가려면 사전 예약이 필요하다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "새 도보 코스의 길이는 얼마인가?",
+     "options": [
+      "15킬로미터",
+      "25킬로미터",
+      "35킬로미터",
+      "45킬로미터"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "지역 청년 20명은 어떤 일을 하게 됐는가?",
+     "options": [
+      "관광 가이드",
+      "민박 운영",
+      "찻집 종업원",
+      "코스 청소"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "관광청이 자연 보호를 위해 내린 조치는 무엇인가?",
+     "options": [
+      "코스를 겨울에만 연다",
+      "입장료를 두 배로 올린다",
+      "외국인 방문을 금지한다",
+      "하루 방문객을 2천 명으로 제한하고 사전 예약을 받는다"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🪸",
+   "category": "환경",
+   "anchor": "news_f",
+   "title": "العقبة: غواصون متطوعون يزرعون المرجان لإنقاذ الشعاب",
+   "titlePron": "Al-ʿaqaba: ghawwāṣūn mutaṭawwiʿūn yazraʿūna al-marjān li-inqādh ash-shiʿāb",
+   "korean": "아카바, 자원봉사 잠수부들이 산호 심어 산호초 살리기 나서",
+   "summary": "아카바 앞바다에서 자원봉사 잠수부들이 수중 양묘장에서 기른 산호 조각을 손상된 산호초에 옮겨 심고 있다. 1년 동안 4천 개가 넘는 조각을 심었지만, 과학자들은 바닷물 수온 상승이 여전히 가장 큰 위협이라고 경고했다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "يشارك أكثر من مئة غواص متطوع في العقبة في مشروع لإعادة زراعة الشعاب المرجانية التي تضررت في السنوات الأخيرة.",
+      "pron": "Yushāriku akthara min mi'at ghawwāṣ mutaṭawwiʿ fī al-ʿaqaba fī mashrūʿ li-iʿādat zirāʿat ash-shiʿāb al-marjāniyya allatī taḍarrarat fī as-sanawāt al-akhīra.",
+      "korean": "아카바에서 100명이 넘는 자원봉사 잠수부가 최근 몇 년 사이 손상된 산호초를 다시 심는 사업에 참여하고 있다."
+     },
+     {
+      "foreign": "ويشرف على المشروع مركز المرجان الأزرق لعلوم البحار، بالتعاون مع نادي غوص محلي.",
+      "pron": "Wa yushrifu ʿalā al-mashrūʿ markaz al-marjān al-azraq li-ʿulūm al-biḥār, bi-t-taʿāwun maʿa nādī ghawṣ maḥallī.",
+      "korean": "사업은 '푸른 산호 해양과학센터'가 지역 다이빙 클럽과 함께 맡고 있다."
+     },
+     {
+      "foreign": "ويقول القائمون عليه إن الشعاب في خليج العقبة من أكثر الشعاب قدرة على تحمل الحرارة في العالم.",
+      "pron": "Wa yaqūlu al-qā'imūna ʿalayhi inna ash-shiʿāb fī khalīj al-ʿaqaba min akthar ash-shiʿāb qudratan ʿalā taḥammul al-ḥarāra fī al-ʿālam.",
+      "korean": "사업 관계자들은 아카바만의 산호초가 세계에서 열에 가장 강한 산호초 가운데 하나라고 말한다."
+     }
+    ],
+    [
+     {
+      "foreign": "تبدأ العملية في مشاتل تحت الماء، حيث تعلق قطع صغيرة من المرجان على هياكل معدنية لتنمو بأمان.",
+      "pron": "Tabda'u al-ʿamaliyya fī mashātil taḥta al-mā', ḥaythu tuʿallaqu qiṭaʿ ṣaghīra min al-marjān ʿalā hayākil maʿdaniyya li-tanmuwa bi-amān.",
+      "korean": "작업은 수중 양묘장에서 시작되는데, 이곳에서 작은 산호 조각을 금속 틀에 매달아 안전하게 자라게 한다."
+     },
+     {
+      "foreign": "وبعد ستة إلى ثمانية أشهر، ينقل الغواصون القطع إلى الأجزاء المتضررة من الشعاب ويثبتونها بعناية.",
+      "pron": "Wa baʿda sittati ilā thamāniyati ashhur, yanqulu al-ghawwāṣūn al-qiṭaʿ ilā al-ajzā' al-mutaḍarrira min ash-shiʿāb wa yuthabbitūnahā bi-ʿināya.",
+      "korean": "6~8개월이 지나면 잠수부들이 조각들을 산호초의 손상된 부분으로 옮겨 조심스럽게 고정한다."
+     },
+     {
+      "foreign": "ويخضع كل متطوع لتدريب خاص مدته أسبوعان قبل أن يسمح له بالمشاركة في الغوص.",
+      "pron": "Wa yakhḍaʿu kullu mutaṭawwiʿ li-tadrīb khāṣṣ muddatuhu usbūʿān qabla an yusmaḥa lahu bi-l-mushāraka fī al-ghawṣ.",
+      "korean": "자원봉사자는 모두 잠수에 참여하기 전에 2주간 특별 교육을 받는다."
+     }
+    ],
+    [
+     {
+      "foreign": "وخلال العام الماضي، زرع الفريق أكثر من أربعة آلاف قطعة، وبقي سبعون في المئة منها على قيد الحياة.",
+      "pron": "Wa khilāla al-ʿām al-māḍī, zaraʿa al-farīq akthara min arbaʿat ālāf qiṭʿa, wa baqiya sabʿūna fī al-mi'a minhā ʿalā qayd al-ḥayāh.",
+      "korean": "지난 1년 동안 팀은 4천 개가 넘는 조각을 심었고, 그중 70퍼센트가 살아남았다."
+     },
+     {
+      "foreign": "وعادت أسراب من الأسماك الملونة إلى المواقع المزروعة، وهو مؤشر واضح على تعافي النظام البيئي.",
+      "pron": "Wa ʿādat asrāb min al-asmāk al-mulawwana ilā al-mawāqiʿ al-mazrūʿa, wa huwa mu'ashshir wāḍiḥ ʿalā taʿāfī an-niẓām al-bī'ī.",
+      "korean": "산호를 심은 곳에는 형형색색의 물고기 떼가 돌아왔는데, 이는 생태계가 회복되고 있다는 뚜렷한 신호다."
+     },
+     {
+      "foreign": "وقالت الغواصة ريم ناصر إن رؤية الأسماك وهي تعود إلى الشعاب تمنحها شعوراً لا يوصف.",
+      "pron": "Wa qālat al-ghawwāṣa Rīm Nāṣir inna ru'yat al-asmāk wa hiya taʿūdu ilā ash-shiʿāb tamnaḥuhā shuʿūran lā yūṣaf.",
+      "korean": "잠수부 림 나세르는 물고기들이 산호초로 돌아오는 모습을 보면 말로 다 할 수 없는 기분이 든다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "ومع ذلك، يحذر العلماء من أن ارتفاع درجة حرارة مياه البحر ما زال أكبر خطر يهدد المرجان.",
+      "pron": "Wa maʿa dhālika, yuḥadhdhiru al-ʿulamā' min anna irtifāʿ darajat ḥarārat miyāh al-baḥr mā zāla akbar khaṭar yuhaddidu al-marjān.",
+      "korean": "그럼에도 과학자들은 바닷물 수온 상승이 여전히 산호를 위협하는 가장 큰 위험이라고 경고한다."
+     },
+     {
+      "foreign": "كما تسبب المراسي ونفايات القوارب والبلاستيك أضراراً كبيرة للشعاب القريبة من الشاطئ.",
+      "pron": "Kamā tusabbibu al-marāsī wa nufāyāt al-qawārib wa al-blāstīk aḍrāran kabīra li-sh-shiʿāb al-qarība min ash-shāṭi'.",
+      "korean": "또 닻과 배에서 나오는 쓰레기, 플라스틱도 해안 가까운 산호초에 큰 피해를 준다."
+     },
+     {
+      "foreign": "ولهذا يطالب المركز بتوسيع المحمية البحرية ومنع رمي المراسي في المناطق الحساسة.",
+      "pron": "Wa li-hādhā yuṭālibu al-markaz bi-tawsīʿ al-maḥmiyya al-baḥriyya wa manʿ ramy al-marāsī fī al-manāṭiq al-ḥassāsa.",
+      "korean": "그래서 센터는 해양 보호구역을 넓히고 민감한 구역에서는 닻을 내리지 못하게 해 달라고 요구하고 있다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "الشعاب المرجانية",
+     "pron": "ash-shiʿāb al-marjāniyya",
+     "korean": "산호초",
+     "example": {
+      "foreign": "تجذب الشعاب المرجانية آلاف الغواصين كل عام.",
+      "pron": "Tajdhibu ash-shiʿāb al-marjāniyya ālāf al-ghawwāṣīn kulla ʿām.",
+      "korean": "산호초는 해마다 수천 명의 잠수부를 끌어모은다."
+     }
+    },
+    {
+     "word": "المرجان",
+     "pron": "al-marjān",
+     "korean": "산호",
+     "example": {
+      "foreign": "يتأثر المرجان بسرعة بتلوث المياه.",
+      "pron": "Yata'aththaru al-marjān bi-surʿa bi-talawwuth al-miyāh.",
+      "korean": "산호는 수질 오염에 금방 영향을 받는다."
+     }
+    },
+    {
+     "word": "الغواصون",
+     "pron": "al-ghawwāṣūn",
+     "korean": "잠수부들",
+     "example": {
+      "foreign": "نزل الغواصون إلى عمق عشرين متراً.",
+      "pron": "Nazala al-ghawwāṣūn ilā ʿumq ʿishrīna mitran.",
+      "korean": "잠수부들은 수심 20미터까지 내려갔다."
+     }
+    },
+    {
+     "word": "تضررت",
+     "pron": "taḍarrarat",
+     "korean": "(그것이) 피해를 입었다, 손상됐다",
+     "example": {
+      "foreign": "تضررت بعض البيوت بسبب السيول.",
+      "pron": "Taḍarrarat baʿḍ al-buyūt bi-sabab as-suyūl.",
+      "korean": "홍수로 일부 주택이 피해를 입었다."
+     }
+    },
+    {
+     "word": "مشاتل",
+     "pron": "mashātil",
+     "korean": "양묘장, 묘목장(어린 생물을 기르는 곳)",
+     "example": {
+      "foreign": "تبيع مشاتل المدينة أشجاراً صغيرة بأسعار رخيصة.",
+      "pron": "Tabīʿu mashātil al-madīna ashjāran ṣaghīra bi-asʿār rakhīṣa.",
+      "korean": "시의 묘목장들은 어린 나무를 싼값에 판다."
+     }
+    },
+    {
+     "word": "هياكل معدنية",
+     "pron": "hayākil maʿdaniyya",
+     "korean": "금속 구조물, 금속 틀",
+     "example": {
+      "foreign": "بنى العمال هياكل معدنية لحماية السوق من الشمس.",
+      "pron": "Banā al-ʿummāl hayākil maʿdaniyya li-ḥimāyat as-sūq min ash-shams.",
+      "korean": "인부들은 시장을 햇볕에서 보호하려고 금속 구조물을 세웠다."
+     }
+    },
+    {
+     "word": "مؤشر",
+     "pron": "mu'ashshir",
+     "korean": "지표, 신호",
+     "example": {
+      "foreign": "انخفاض البطالة مؤشر إيجابي على تحسن الاقتصاد.",
+      "pron": "Inkhifāḍ al-baṭāla mu'ashshir ījābī ʿalā taḥassun al-iqtiṣād.",
+      "korean": "실업률 하락은 경제가 좋아지고 있다는 긍정적 지표다."
+     }
+    },
+    {
+     "word": "النظام البيئي",
+     "pron": "an-niẓām al-bī'ī",
+     "korean": "생태계",
+     "example": {
+      "foreign": "يلعب النحل دوراً مهماً في النظام البيئي.",
+      "pron": "Yalʿabu an-naḥl dawran muhimman fī an-niẓām al-bī'ī.",
+      "korean": "벌은 생태계에서 중요한 역할을 한다."
+     }
+    },
+    {
+     "word": "درجة حرارة",
+     "pron": "darajat ḥarāra",
+     "korean": "온도",
+     "example": {
+      "foreign": "وصلت درجة حرارة الجو إلى خمس وأربعين درجة.",
+      "pron": "Waṣalat darajat ḥarārat al-jaww ilā khamsin wa arbaʿīna daraja.",
+      "korean": "기온이 45도까지 올랐다."
+     }
+    },
+    {
+     "word": "المحمية البحرية",
+     "pron": "al-maḥmiyya al-baḥriyya",
+     "korean": "해양 보호구역",
+     "example": {
+      "foreign": "يمنع الصيد داخل المحمية البحرية.",
+      "pron": "Yumnaʿu aṣ-ṣayd dākhila al-maḥmiyya al-baḥriyya.",
+      "korean": "해양 보호구역 안에서는 낚시가 금지된다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "산호 조각은 처음에 어디에서 기르는가?",
+     "options": [
+      "실험실 수조",
+      "수중 양묘장의 금속 틀",
+      "해안가 모래밭",
+      "배 위의 탱크"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "심은 산호 조각 가운데 살아남은 비율은?",
+     "options": [
+      "70퍼센트",
+      "40퍼센트",
+      "50퍼센트",
+      "90퍼센트"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "과학자들이 꼽은 가장 큰 위협은 무엇인가?",
+     "options": [
+      "관광객 증가",
+      "물고기 남획",
+      "바닷물 수온 상승",
+      "새 항구 공사"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "💻",
+   "category": "교육",
+   "anchor": "news_m",
+   "title": "الرباط تطلق برنامجاً صيفياً لتعليم البرمجة لطلاب المدارس الثانوية",
+   "titlePron": "Ar-Ribāṭ tuṭliqu barnāmajan ṣayfiyyan li-taʿlīm al-barmaja li-ṭullāb al-madāris ath-thānawiyya",
+   "korean": "라바트, 고등학생 대상 무료 여름 코딩 교육 프로그램 시작",
+   "summary": "라바트시 교육청이 고등학생 1,200여 명을 대상으로 6주간의 무료 여름 코딩 교육 프로그램을 시작했다. 우수 프로젝트에는 장학금이 주어지며, 정원이 부족하다는 지적에 따라 내년에는 인근 농촌 지역까지 확대할 계획이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "أطلقت مديرية التعليم في مدينة الرباط يوم الأحد الماضي برنامجاً صيفياً مجانياً لتعليم البرمجة لطلاب المدارس الثانوية.",
+      "pron": "Aṭlaqat mudīriyyat at-taʿlīm fī madīnat ar-Ribāṭ yawm al-aḥad al-māḍī barnāmajan ṣayfiyyan majjāniyyan li-taʿlīm al-barmaja li-ṭullāb al-madāris ath-thānawiyya.",
+      "korean": "라바트시 교육청이 지난 일요일 고등학생을 위한 무료 여름 코딩 교육 프로그램을 시작했다."
+     },
+     {
+      "foreign": "ويستمر البرنامج ستة أسابيع، ويشارك فيه أكثر من ألف ومئتي طالب وطالبة من أحياء المدينة المختلفة.",
+      "pron": "Wa-yastamirru al-barnāmaj sittat asābīʿ, wa-yushāriku fīhi akthar min alf wa-mi'atay ṭālib wa-ṭāliba min aḥyā' al-madīna al-mukhtalifa.",
+      "korean": "프로그램은 6주간 진행되며, 시내 여러 지역의 남녀 학생 1,200여 명이 참가한다."
+     },
+     {
+      "foreign": "وتُعقد الدروس في عشرين مدرسة مجهزة بقاعات حاسوب حديثة، بإشراف أساتذة تلقوا تدريباً خاصاً.",
+      "pron": "Wa-tuʿqadu ad-durūs fī ʿishrīn madrasa mujahhaza bi-qāʿāt ḥāsūb ḥadītha, bi-ishrāf asātidha talaqqaw tadrīban khāṣṣan.",
+      "korean": "수업은 최신 컴퓨터실을 갖춘 20개 학교에서 특별 연수를 받은 교사들의 지도로 진행된다."
+     }
+    ],
+    [
+     {
+      "foreign": "وقالت مديرة البرنامج، السيدة نادية بنسالم، إن الهدف هو إعداد الشباب لدخول سوق العمل الرقمي.",
+      "pron": "Wa-qālat mudīrat al-barnāmaj, as-sayyida Nādiya Bensālim, inna al-hadaf huwa iʿdād ash-shabāb li-dukhūl sūq al-ʿamal ar-raqmī.",
+      "korean": "프로그램 책임자인 나디아 벤살렘 씨는 목표가 젊은이들이 디지털 일자리 시장에 진출하도록 준비시키는 것이라고 말했다."
+     },
+     {
+      "foreign": "وأضافت أن المهارات الرقمية أصبحت ضرورية في كل المهن تقريباً، وليس في مجال التكنولوجيا وحده.",
+      "pron": "Wa-aḍāfat anna al-mahārāt ar-raqmiyya aṣbaḥat ḍarūriyya fī kull al-mihan taqrīban, wa-laysa fī majāl at-tiknūlūjiyā waḥdah.",
+      "korean": "그녀는 디지털 역량이 기술 분야뿐 아니라 거의 모든 직업에서 필수가 되었다고 덧붙였다."
+     },
+     {
+      "foreign": "ويتعلم المشاركون أساسيات البرمجة، ثم يعملون في مجموعات صغيرة لتصميم تطبيقات تخدم حيّهم.",
+      "pron": "Wa-yataʿallamu al-mushārikūn asāsiyyāt al-barmaja, thumma yaʿmalūn fī majmūʿāt ṣaghīra li-taṣmīm taṭbīqāt takhdimu ḥayyahum.",
+      "korean": "참가자들은 코딩 기초를 배운 뒤 소그룹으로 나뉘어 자기 동네에 도움이 되는 앱을 설계한다."
+     }
+    ],
+    [
+     {
+      "foreign": "وفي ختام البرنامج، ستُعرض أفضل المشاريع في معرض كبير أمام لجنة من الخبراء والأساتذة الجامعيين.",
+      "pron": "Wa-fī khitām al-barnāmaj, satuʿraḍu afḍal al-mashārīʿ fī maʿraḍ kabīr amāma lajna min al-khubarā' wa-l-asātidha al-jāmiʿiyyīn.",
+      "korean": "프로그램 마지막에는 우수 프로젝트가 대규모 전시회에서 전문가와 대학 교수들로 구성된 심사위원단 앞에 공개된다."
+     },
+     {
+      "foreign": "وسيحصل أصحاب المشاريع الثلاثة الفائزة على منح دراسية ودورات تدريبية إضافية في الجامعة.",
+      "pron": "Wa-sa-yaḥṣulu aṣḥāb al-mashārīʿ ath-thalātha al-fā'iza ʿalā minaḥ dirāsiyya wa-dawrāt tadrībiyya iḍāfiyya fī al-jāmiʿa.",
+      "korean": "우승한 세 프로젝트의 학생들은 장학금과 함께 대학의 추가 연수 과정을 받게 된다."
+     },
+     {
+      "foreign": "وقال الطالب يوسف، البالغ من العمر ستة عشر عاماً، إنه صمم تطبيقاً لتنظيم مواعيد المكتبة المدرسية.",
+      "pron": "Wa-qāla aṭ-ṭālib Yūsuf, al-bāligh min al-ʿumr sittata ʿashara ʿāman, innahu ṣammama taṭbīqan li-tanẓīm mawāʿīd al-maktaba al-madrasiyya.",
+      "korean": "16세 학생 유수프는 학교 도서관 이용 시간을 관리하는 앱을 설계했다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "غير أن بعض أولياء الأمور أشاروا إلى أن عدد المقاعد ما زال محدوداً مقارنة بالطلب الكبير.",
+      "pron": "Ghayra anna baʿḍ awliyā' al-umūr ashārū ilā anna ʿadad al-maqāʿid mā zāla maḥdūdan muqāranatan bi-ṭ-ṭalab al-kabīr.",
+      "korean": "그러나 일부 학부모들은 높은 수요에 비해 정원이 여전히 제한적이라고 지적했다."
+     },
+     {
+      "foreign": "وردّت المديرية بأنها تعمل على توسيع البرنامج العام المقبل ليشمل المدارس في المناطق القروية المجاورة.",
+      "pron": "Wa-raddat al-mudīriyya bi-annahā taʿmalu ʿalā tawsīʿ al-barnāmaj al-ʿām al-muqbil li-yashmala al-madāris fī al-manāṭiq al-qarawiyya al-mujāwira.",
+      "korean": "교육청은 내년에 인근 농촌 지역 학교까지 포함하도록 프로그램 확대를 추진하고 있다고 답했다."
+     },
+     {
+      "foreign": "ويأمل المنظمون أن يصبح البرنامج نموذجاً تحتذي به مدن مغربية أخرى في السنوات القادمة.",
+      "pron": "Wa-ya'mulu al-munaẓẓimūn an yuṣbiḥa al-barnāmaj namūdhajan taḥtadhī bihi mudun maghribiyya ukhrā fī as-sanawāt al-qādima.",
+      "korean": "주최 측은 이 프로그램이 앞으로 모로코의 다른 도시들이 본받는 모델이 되기를 바란다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "البرمجة",
+     "pron": "al-barmaja",
+     "korean": "프로그래밍, 코딩",
+     "example": {
+      "foreign": "أصبحت البرمجة مادة أساسية في كثير من المدارس.",
+      "pron": "Aṣbaḥat al-barmaja mādda asāsiyya fī kathīr min al-madāris.",
+      "korean": "코딩은 많은 학교에서 기본 과목이 되었다."
+     }
+    },
+    {
+     "word": "مجانياً",
+     "pron": "majjāniyyan",
+     "korean": "무료로",
+     "example": {
+      "foreign": "يقدم المركز دروس اللغة مجانياً لكل سكان الحي.",
+      "pron": "Yuqaddimu al-markaz durūs al-lugha majjāniyyan li-kull sukkān al-ḥayy.",
+      "korean": "센터는 동네 주민 모두에게 언어 수업을 무료로 제공한다."
+     }
+    },
+    {
+     "word": "مجهزة",
+     "pron": "mujahhaza",
+     "korean": "(설비를) 갖춘",
+     "example": {
+      "foreign": "القاعة الجديدة مجهزة بأحدث أجهزة العرض.",
+      "pron": "Al-qāʿa al-jadīda mujahhaza bi-aḥdath ajhizat al-ʿarḍ.",
+      "korean": "새 강당은 최신 영상 장비를 갖추고 있다."
+     }
+    },
+    {
+     "word": "الهدف",
+     "pron": "al-hadaf",
+     "korean": "목표",
+     "example": {
+      "foreign": "الهدف من المشروع هو مساعدة الأسر الصغيرة في الحي.",
+      "pron": "Al-hadaf min al-mashrūʿ huwa musāʿadat al-usar aṣ-ṣaghīra fī al-ḥayy.",
+      "korean": "이 사업의 목표는 동네의 소규모 가정을 돕는 것이다."
+     }
+    },
+    {
+     "word": "سوق العمل",
+     "pron": "sūq al-ʿamal",
+     "korean": "노동 시장, 일자리 시장",
+     "example": {
+      "foreign": "يحتاج سوق العمل اليوم إلى مهارات جديدة ومتنوعة.",
+      "pron": "Yaḥtāju sūq al-ʿamal al-yawm ilā mahārāt jadīda wa-mutanawwiʿa.",
+      "korean": "오늘날 노동 시장은 새롭고 다양한 역량을 필요로 한다."
+     }
+    },
+    {
+     "word": "المهارات",
+     "pron": "al-mahārāt",
+     "korean": "기술, 역량",
+     "example": {
+      "foreign": "تساعد الرياضة الأطفال على تطوير المهارات الاجتماعية.",
+      "pron": "Tusāʿidu ar-riyāḍa al-aṭfāl ʿalā taṭwīr al-mahārāt al-ijtimāʿiyya.",
+      "korean": "운동은 아이들이 사회성을 기르는 데 도움이 된다."
+     }
+    },
+    {
+     "word": "ضرورية",
+     "pron": "ḍarūriyya",
+     "korean": "필수적인, 꼭 필요한",
+     "example": {
+      "foreign": "القراءة اليومية ضرورية لتعلم أي لغة أجنبية.",
+      "pron": "Al-qirā'a al-yawmiyya ḍarūriyya li-taʿallum ayy lugha ajnabiyya.",
+      "korean": "매일 읽기는 어떤 외국어를 배우든 꼭 필요하다."
+     }
+    },
+    {
+     "word": "منح دراسية",
+     "pron": "minaḥ dirāsiyya",
+     "korean": "장학금",
+     "example": {
+      "foreign": "حصلت عشر طالبات على منح دراسية هذا العام.",
+      "pron": "Ḥaṣalat ʿashr ṭālibāt ʿalā minaḥ dirāsiyya hādhā al-ʿām.",
+      "korean": "올해 여학생 10명이 장학금을 받았다."
+     }
+    },
+    {
+     "word": "أولياء الأمور",
+     "pron": "awliyā' al-umūr",
+     "korean": "학부모, 보호자",
+     "example": {
+      "foreign": "اجتمع المدير مع أولياء الأمور مساء الخميس.",
+      "pron": "Ijtamaʿa al-mudīr maʿa awliyā' al-umūr masā' al-khamīs.",
+      "korean": "교장은 목요일 저녁 학부모들과 만났다."
+     }
+    },
+    {
+     "word": "توسيع",
+     "pron": "tawsīʿ",
+     "korean": "확대, 넓히기",
+     "example": {
+      "foreign": "قررت البلدية توسيع الشارع الرئيسي قرب السوق.",
+      "pron": "Qarrarat al-baladiyya tawsīʿ ash-shāriʿ ar-ra'īsī qurba as-sūq.",
+      "korean": "시청은 시장 근처의 큰길을 넓히기로 했다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "프로그램은 얼마 동안 진행되는가?",
+     "options": [
+      "2주",
+      "4주",
+      "6주",
+      "3개월"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "학생 유수프가 만든 앱은 무엇을 위한 것인가?",
+     "options": [
+      "학교 도서관 이용 시간 관리",
+      "숙제 제출",
+      "버스 시간 안내",
+      "급식 메뉴 안내"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "일부 학부모들이 지적한 문제는 무엇인가?",
+     "options": [
+      "수업료가 비싸다",
+      "수요에 비해 정원이 부족하다",
+      "교사가 부족하다",
+      "수업 시간이 너무 길다"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "🏃",
+   "category": "스포츠",
+   "anchor": "news_f",
+   "title": "الإسكندرية تستضيف أول ماراثون على طول الكورنيش بمشاركة آلاف العدائين",
+   "titlePron": "Al-Iskandariyya tastaḍīfu awwal mārāthūn ʿalā ṭūl al-kūrnīsh bi-mushārakat ālāf al-ʿaddā'īn",
+   "korean": "알렉산드리아, 수천 명 참가한 첫 해안도로 마라톤 개최",
+   "summary": "알렉산드리아에서 30개국 주자 약 5,000명이 참가한 첫 해안도로 국제 마라톤이 열렸다. 조직위원회는 대회를 매년 열 계획이며, 지역 업계는 한산한 겨울철 관광이 활기를 띨 것으로 기대하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "شهدت مدينة الإسكندرية صباح الجمعة أول ماراثون دولي يُنظم على طول كورنيش البحر المتوسط.",
+      "pron": "Shahidat madīnat al-Iskandariyya ṣabāḥ al-jumʿa awwal mārāthūn duwalī yunaẓẓamu ʿalā ṭūl kūrnīsh al-baḥr al-mutawassiṭ.",
+      "korean": "알렉산드리아에서 금요일 아침 지중해 해안도로를 따라 달리는 첫 국제 마라톤이 열렸다."
+     },
+     {
+      "foreign": "وشارك في السباق نحو خمسة آلاف عداء وعداءة من ثلاثين دولة، إلى جانب مئات الهواة من سكان المدينة.",
+      "pron": "Wa-shāraka fī as-sibāq naḥwa khamsat ālāf ʿaddā' wa-ʿaddā'a min thalāthīn dawla, ilā jānib mi'āt al-huwāt min sukkān al-madīna.",
+      "korean": "대회에는 30개국 남녀 주자 약 5,000명과 함께 수백 명의 시민 아마추어 선수가 참가했다."
+     },
+     {
+      "foreign": "وانطلق العداؤون في السادسة صباحاً لتجنب حرارة الشمس، وامتد المسار مسافة اثنين وأربعين كيلومتراً.",
+      "pron": "Wa-inṭalaqa al-ʿaddā'ūn fī as-sādisa ṣabāḥan li-tajannub ḥarārat ash-shams, wa-imtadda al-masār masāfat ithnayn wa-arbaʿīn kīlūmitran.",
+      "korean": "주자들은 뜨거운 햇볕을 피하기 위해 오전 6시에 출발했으며, 코스는 42km에 걸쳐 이어졌다."
+     }
+    ],
+    [
+     {
+      "foreign": "وفاز بالمركز الأول العداء المصري كريم عبد الصبور، بعد أن قطع المسافة في ساعتين وتسع دقائق.",
+      "pron": "Wa-fāza bi-l-markaz al-awwal al-ʿaddā' al-miṣrī Karīm ʿAbd aṣ-Ṣabūr, baʿda an qaṭaʿa al-masāfa fī sāʿatayn wa-tisʿ daqā'iq.",
+      "korean": "1위는 이집트의 카림 압드 알사부르 선수가 차지했으며, 그는 2시간 9분 만에 완주했다."
+     },
+     {
+      "foreign": "أما في فئة السيدات، فقد حققت العداءة سلمى فؤاد أفضل زمن في مسيرتها رغم الرياح القوية.",
+      "pron": "Ammā fī fi'at as-sayyidāt, fa-qad ḥaqqaqat al-ʿaddā'a Salmā Fu'ād afḍal zaman fī masīratihā raghma ar-riyāḥ al-qawiyya.",
+      "korean": "여자부에서는 살마 푸아드 선수가 강한 바람에도 불구하고 개인 최고 기록을 세웠다."
+     },
+     {
+      "foreign": "وقالت سلمى بعد وصولها إلى خط النهاية إن تشجيع الجمهور منحها طاقة كبيرة في الكيلومترات الأخيرة.",
+      "pron": "Wa-qālat Salmā baʿda wuṣūlihā ilā khaṭṭ an-nihāya inna tashjīʿ al-jumhūr manaḥahā ṭāqa kabīra fī al-kīlūmitrāt al-akhīra.",
+      "korean": "살마는 결승선에 들어온 뒤 관중의 응원이 마지막 몇 km에서 큰 힘이 되었다고 말했다."
+     }
+    ],
+    [
+     {
+      "foreign": "وأغلقت السلطات المحلية الطريق الساحلي أمام السيارات لمدة سبع ساعات لضمان سلامة المشاركين.",
+      "pron": "Wa-aghlaqat as-sulṭāt al-maḥalliyya aṭ-ṭarīq as-sāḥilī amāma as-sayyārāt li-muddat sabʿ sāʿāt li-ḍamān salāmat al-mushārikīn.",
+      "korean": "지방 당국은 참가자들의 안전을 위해 해안도로의 차량 통행을 7시간 동안 막았다."
+     },
+     {
+      "foreign": "كما انتشر أكثر من ثمانمئة متطوع على طول المسار لتوزيع المياه وتقديم الإسعافات الأولية.",
+      "pron": "Kamā intashara akthar min thamānimi'at mutaṭawwiʿ ʿalā ṭūl al-masār li-tawzīʿ al-miyāh wa-taqdīm al-isʿāfāt al-awwaliyya.",
+      "korean": "또한 800명이 넘는 자원봉사자가 코스 곳곳에 배치되어 물을 나눠 주고 응급 처치를 했다."
+     },
+     {
+      "foreign": "واصطف آلاف المتفرجين على الأرصفة، ورفع كثير منهم لافتات ملونة لتشجيع أقاربهم وأصدقائهم.",
+      "pron": "Wa-iṣṭaffa ālāf al-mutafarrijīn ʿalā al-arṣifa, wa-rafaʿa kathīr minhum lāfitāt mulawwana li-tashjīʿ aqāribihim wa-aṣdiqā'ihim.",
+      "korean": "수천 명의 관중이 인도에 늘어섰고, 많은 이들이 가족과 친구를 응원하려고 알록달록한 현수막을 들었다."
+     }
+    ],
+    [
+     {
+      "foreign": "وأكدت اللجنة المنظمة أن السباق سيقام سنوياً، مع إضافة مسافة قصيرة للأطفال في النسخة المقبلة.",
+      "pron": "Wa-akkadat al-lajna al-munaẓẓima anna as-sibāq sa-yuqāmu sanawiyyan, maʿa iḍāfat masāfa qaṣīra li-l-aṭfāl fī an-nuskha al-muqbila.",
+      "korean": "조직위원회는 대회가 매년 열릴 것이며 다음 대회에는 어린이를 위한 단축 코스가 추가된다고 밝혔다."
+     },
+     {
+      "foreign": "ويتوقع أصحاب الفنادق والمطاعم أن يسهم الحدث في تنشيط السياحة خلال موسم الشتاء الهادئ.",
+      "pron": "Wa-yatawaqqaʿu aṣḥāb al-fanādiq wa-l-maṭāʿim an yushima al-ḥadath fī tanshīṭ as-siyāḥa khilāl mawsim ash-shitā' al-hādi'.",
+      "korean": "호텔과 식당 업주들은 이 행사가 한산한 겨울철 관광 활성화에 도움이 될 것으로 기대한다."
+     },
+     {
+      "foreign": "وقال أحد المشاركين الهواة إنه يتدرب منذ عام كامل، وإن مجرد الوصول إلى النهاية كان حلماً تحقق.",
+      "pron": "Wa-qāla aḥad al-mushārikīn al-huwāt innahu yatadarrabu mundhu ʿām kāmil, wa-inna mujarrad al-wuṣūl ilā an-nihāya kāna ḥulman taḥaqqaqa.",
+      "korean": "한 아마추어 참가자는 꼬박 1년 전부터 훈련해 왔으며 완주한 것만으로도 꿈이 이루어진 것이라고 말했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "السباق",
+     "pron": "as-sibāq",
+     "korean": "경주, 레이스",
+     "example": {
+      "foreign": "انتهى السباق قبل الظهر بقليل.",
+      "pron": "Intahā as-sibāq qabla aẓ-ẓuhr bi-qalīl.",
+      "korean": "경주는 정오 조금 전에 끝났다."
+     }
+    },
+    {
+     "word": "المسار",
+     "pron": "al-masār",
+     "korean": "코스, 경로",
+     "example": {
+      "foreign": "يمر المسار بجانب الميناء القديم.",
+      "pron": "Yamurru al-masār bi-jānib al-mīnā' al-qadīm.",
+      "korean": "코스는 옛 항구 옆을 지나간다."
+     }
+    },
+    {
+     "word": "الهواة",
+     "pron": "al-huwāt",
+     "korean": "아마추어들",
+     "example": {
+      "foreign": "يشارك الهواة في البطولة إلى جانب اللاعبين المحترفين.",
+      "pron": "Yushāriku al-huwāt fī al-buṭūla ilā jānib al-lāʿibīn al-muḥtarifīn.",
+      "korean": "아마추어들도 프로 선수들과 함께 대회에 참가한다."
+     }
+    },
+    {
+     "word": "خط النهاية",
+     "pron": "khaṭṭ an-nihāya",
+     "korean": "결승선",
+     "example": {
+      "foreign": "وصل العداء إلى خط النهاية وهو يبتسم.",
+      "pron": "Waṣala al-ʿaddā' ilā khaṭṭ an-nihāya wa-huwa yabtasim.",
+      "korean": "그 주자는 웃으며 결승선에 들어왔다."
+     }
+    },
+    {
+     "word": "تشجيع",
+     "pron": "tashjīʿ",
+     "korean": "응원, 격려",
+     "example": {
+      "foreign": "كان تشجيع الأطفال رائعاً طوال المباراة.",
+      "pron": "Kāna tashjīʿ al-aṭfāl rā'iʿan ṭiwāl al-mubārāh.",
+      "korean": "경기 내내 아이들의 응원이 대단했다."
+     }
+    },
+    {
+     "word": "الجمهور",
+     "pron": "al-jumhūr",
+     "korean": "관중, 대중",
+     "example": {
+      "foreign": "جاء الجمهور مبكراً إلى الملعب.",
+      "pron": "Jā'a al-jumhūr mubakkiran ilā al-malʿab.",
+      "korean": "관중이 일찍 경기장에 왔다."
+     }
+    },
+    {
+     "word": "متطوع",
+     "pron": "mutaṭawwiʿ",
+     "korean": "자원봉사자",
+     "example": {
+      "foreign": "يعمل في المهرجان أكثر من مئة متطوع.",
+      "pron": "Yaʿmalu fī al-mahrajān akthar min mi'at mutaṭawwiʿ.",
+      "korean": "축제에서는 100명이 넘는 자원봉사자가 일한다."
+     }
+    },
+    {
+     "word": "الإسعافات الأولية",
+     "pron": "al-isʿāfāt al-awwaliyya",
+     "korean": "응급 처치",
+     "example": {
+      "foreign": "تعلم الطلاب الإسعافات الأولية في درس خاص.",
+      "pron": "Taʿallama aṭ-ṭullāb al-isʿāfāt al-awwaliyya fī dars khāṣṣ.",
+      "korean": "학생들은 특별 수업에서 응급 처치를 배웠다."
+     }
+    },
+    {
+     "word": "سنوياً",
+     "pron": "sanawiyyan",
+     "korean": "매년, 해마다",
+     "example": {
+      "foreign": "يقام المهرجان سنوياً في شهر أبريل.",
+      "pron": "Yuqāmu al-mahrajān sanawiyyan fī shahr abrīl.",
+      "korean": "축제는 해마다 4월에 열린다."
+     }
+    },
+    {
+     "word": "تنشيط السياحة",
+     "pron": "tanshīṭ as-siyāḥa",
+     "korean": "관광 활성화",
+     "example": {
+      "foreign": "تسعى المدينة إلى تنشيط السياحة في فصل الصيف.",
+      "pron": "Tasʿā al-madīna ilā tanshīṭ as-siyāḥa fī faṣl aṣ-ṣayf.",
+      "korean": "시는 여름철 관광 활성화에 힘쓰고 있다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "주자들이 오전 6시에 출발한 이유는 무엇인가?",
+     "options": [
+      "교통 체증을 피하려고",
+      "뜨거운 햇볕을 피하려고",
+      "TV 생중계 시간에 맞추려고",
+      "바람이 약한 시간이라서"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "해안도로의 차량 통행은 몇 시간 동안 막혔는가?",
+     "options": [
+      "3시간",
+      "5시간",
+      "6시간",
+      "7시간"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "다음 대회에 추가될 것은 무엇인가?",
+     "options": [
+      "야간 경주",
+      "자전거 경주",
+      "어린이를 위한 단축 코스",
+      "휠체어 부문"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "🌪️",
+   "category": "날씨",
+   "anchor": "news_m",
+   "title": "الكويت: عاصفة ترابية متوقعة غداً وتحذيرات من انخفاض مستوى الرؤية",
+   "titlePron": "Al-Kuwayt: ʿāṣifa turābiyya mutawaqqaʿa ghadan wa-taḥdhīrāt min inkhifāḍ mustawā ar-ru'ya",
+   "korean": "쿠웨이트, 내일 모래폭풍 예상… 가시거리 저하 경보",
+   "summary": "쿠웨이트 기상청이 내일부터 목요일 저녁까지 강한 모래폭풍으로 가시거리가 크게 떨어질 것이라고 경고했다. 수요일에는 휴교가 결정되었으며, 금요일부터 날씨가 점차 맑아질 전망이다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "توقعت إدارة الأرصاد الجوية في الكويت أن تهب على البلاد غداً عاصفة ترابية قوية تستمر حتى مساء الخميس.",
+      "pron": "Tawaqqaʿat idārat al-arṣād al-jawwiyya fī al-Kuwayt an tahubba ʿalā al-bilād ghadan ʿāṣifa turābiyya qawiyya tastamirru ḥattā masā' al-khamīs.",
+      "korean": "쿠웨이트 기상청은 내일 강한 모래폭풍이 불어 목요일 저녁까지 이어질 것으로 예보했다."
+     },
+     {
+      "foreign": "وأوضح المتنبئ الجوي خالد البدر أن رياحاً شمالية غربية نشطة ستثير الغبار، بسرعة قد تتجاوز خمسين كيلومتراً في الساعة.",
+      "pron": "Wa-awḍaḥa al-mutanabbi' al-jawwī Khālid al-Badr anna riyāḥan shamāliyya gharbiyya nashiṭa sa-tuthīru al-ghubār, bi-surʿa qad tatajāwazu khamsīn kīlūmitran fī as-sāʿa.",
+      "korean": "기상 예보관 칼리드 알바드르는 강한 북서풍이 먼지를 일으킬 것이며 풍속이 시속 50km를 넘을 수 있다고 설명했다."
+     },
+     {
+      "foreign": "ومن المتوقع أن ينخفض مدى الرؤية الأفقية إلى أقل من خمسمئة متر في بعض المناطق المفتوحة.",
+      "pron": "Wa-min al-mutawaqqaʿ an yankhafiḍa madā ar-ru'ya al-ufuqiyya ilā aqall min khamsimi'at mitr fī baʿḍ al-manāṭiq al-maftūḥa.",
+      "korean": "일부 개활지에서는 수평 가시거리가 500m 미만으로 떨어질 것으로 예상된다."
+     }
+    ],
+    [
+     {
+      "foreign": "ودعت الإدارة السائقين إلى القيادة بحذر وتجنب السفر على الطرق الصحراوية إلا عند الضرورة.",
+      "pron": "Wa-daʿat al-idāra as-sā'iqīn ilā al-qiyāda bi-ḥadhar wa-tajannub as-safar ʿalā aṭ-ṭuruq aṣ-ṣaḥrāwiyya illā ʿinda aḍ-ḍarūra.",
+      "korean": "기상청은 운전자들에게 조심해서 운전하고 꼭 필요한 경우가 아니면 사막 도로 운행을 피하라고 당부했다."
+     },
+     {
+      "foreign": "كما نصحت الأشخاص المصابين بأمراض الجهاز التنفسي بالبقاء في منازلهم وإغلاق النوافذ جيداً.",
+      "pron": "Kamā naṣaḥat al-ashkhāṣ al-muṣābīn bi-amrāḍ al-jihāz at-tanaffusī bi-l-baqā' fī manāzilihim wa-ighlāq an-nawāfidh jayyidan.",
+      "korean": "또한 호흡기 질환이 있는 사람들에게 집에 머물며 창문을 꼭 닫으라고 권고했다."
+     },
+     {
+      "foreign": "وأعلنت وزارة التربية تعليق الدراسة في المدارس يوم الأربعاء حرصاً على صحة الطلاب والمعلمين.",
+      "pron": "Wa-aʿlanat wizārat at-tarbiya taʿlīq ad-dirāsa fī al-madāris yawm al-arbiʿā' ḥirṣan ʿalā ṣiḥḥat aṭ-ṭullāb wa-l-muʿallimīn.",
+      "korean": "교육부는 학생과 교사의 건강을 위해 수요일에 학교 수업을 중단한다고 발표했다."
+     }
+    ],
+    [
+     {
+      "foreign": "وفي ميناء الشويخ، قررت السلطات تأجيل حركة السفن الصغيرة بسبب ارتفاع الأمواج المتوقع.",
+      "pron": "Wa-fī mīnā' ash-Shuwaykh, qarrarat as-sulṭāt ta'jīl ḥarakat as-sufun aṣ-ṣaghīra bi-sabab irtifāʿ al-amwāj al-mutawaqqaʿ.",
+      "korean": "슈와이크 항에서는 파도가 높아질 것으로 예상됨에 따라 당국이 소형 선박 운항을 연기하기로 했다."
+     },
+     {
+      "foreign": "أما حركة الطيران، فمن المرجح أن تتأثر بشكل محدود، مع احتمال تأخير بعض الرحلات الصباحية.",
+      "pron": "Ammā ḥarakat aṭ-ṭayarān, fa-min al-murajjaḥ an tata'aththara bi-shakl maḥdūd, maʿa iḥtimāl ta'khīr baʿḍ ar-riḥlāt aṣ-ṣabāḥiyya.",
+      "korean": "항공편은 제한적인 영향만 받을 것으로 보이나, 일부 오전 항공편이 지연될 가능성이 있다."
+     },
+     {
+      "foreign": "وتشهد المنطقة عادة مثل هذه العواصف في أواخر الربيع، عندما ترتفع درجات الحرارة بسرعة.",
+      "pron": "Wa-tashhadu al-minṭaqa ʿādatan mithla hādhihi al-ʿawāṣif fī awākhir ar-rabīʿ, ʿindamā tartafiʿu darajāt al-ḥarāra bi-surʿa.",
+      "korean": "이 지역에는 보통 기온이 빠르게 오르는 늦봄에 이런 폭풍이 찾아온다."
+     }
+    ],
+    [
+     {
+      "foreign": "وتشير التوقعات إلى أن الطقس سيصبح صافياً تدريجياً يوم الجمعة، مع انخفاض طفيف في درجات الحرارة.",
+      "pron": "Wa-tushīru at-tawaqquʿāt ilā anna aṭ-ṭaqs sa-yuṣbiḥu ṣāfiyan tadrījiyyan yawm al-jumʿa, maʿa inkhifāḍ ṭafīf fī darajāt al-ḥarāra.",
+      "korean": "예보에 따르면 금요일에는 날씨가 점차 맑아지고 기온도 조금 내려갈 것으로 보인다."
+     },
+     {
+      "foreign": "ويُتوقع أن تتراوح درجة الحرارة العظمى بين ستة وثلاثين وثمانية وثلاثين درجة مئوية.",
+      "pron": "Wa-yutawaqqaʿu an tatarāwaḥa darajat al-ḥarāra al-ʿuẓmā bayna sitta wa-thalāthīn wa-thamāniya wa-thalāthīn daraja mi'awiyya.",
+      "korean": "최고 기온은 섭씨 36~38도 사이가 될 것으로 예상된다."
+     },
+     {
+      "foreign": "وطلبت الإدارة من المواطنين والمقيمين متابعة النشرات الجوية الرسمية وعدم تداول الشائعات.",
+      "pron": "Wa-ṭalabat al-idāra min al-muwāṭinīn wa-l-muqīmīn mutābaʿat an-nasharāt al-jawwiyya ar-rasmiyya wa-ʿadam tadāwul ash-shā'iʿāt.",
+      "korean": "기상청은 국민과 거주자들에게 공식 기상 예보를 확인하고 소문을 퍼뜨리지 말라고 요청했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "عاصفة ترابية",
+     "pron": "ʿāṣifa turābiyya",
+     "korean": "모래폭풍",
+     "example": {
+      "foreign": "ضربت عاصفة ترابية المدينة صباح أمس.",
+      "pron": "Ḍarabat ʿāṣifa turābiyya al-madīna ṣabāḥ ams.",
+      "korean": "어제 아침 모래폭풍이 도시를 덮쳤다."
+     }
+    },
+    {
+     "word": "الأرصاد الجوية",
+     "pron": "al-arṣād al-jawwiyya",
+     "korean": "기상 (관측), 기상청",
+     "example": {
+      "foreign": "حذرت الأرصاد الجوية من أمطار غزيرة في المساء.",
+      "pron": "Ḥadhdharat al-arṣād al-jawwiyya min amṭār ghazīra fī al-masā'.",
+      "korean": "기상청은 저녁에 폭우가 내릴 것이라고 경고했다."
+     }
+    },
+    {
+     "word": "الغبار",
+     "pron": "al-ghubār",
+     "korean": "먼지",
+     "example": {
+      "foreign": "غطى الغبار السيارات في الشارع.",
+      "pron": "Ghaṭṭā al-ghubār as-sayyārāt fī ash-shāriʿ.",
+      "korean": "먼지가 거리의 차들을 뒤덮었다."
+     }
+    },
+    {
+     "word": "الرؤية",
+     "pron": "ar-ru'ya",
+     "korean": "시야, 가시거리",
+     "example": {
+      "foreign": "كانت الرؤية ضعيفة على الطريق السريع.",
+      "pron": "Kānat ar-ru'ya ḍaʿīfa ʿalā aṭ-ṭarīq as-sarīʿ.",
+      "korean": "고속도로의 시야가 좋지 않았다."
+     }
+    },
+    {
+     "word": "بحذر",
+     "pron": "bi-ḥadhar",
+     "korean": "조심해서",
+     "example": {
+      "foreign": "يجب أن تقود بحذر عندما تمطر.",
+      "pron": "Yajibu an taqūda bi-ḥadhar ʿindamā tumṭir.",
+      "korean": "비가 올 때는 조심해서 운전해야 한다."
+     }
+    },
+    {
+     "word": "الجهاز التنفسي",
+     "pron": "al-jihāz at-tanaffusī",
+     "korean": "호흡기",
+     "example": {
+      "foreign": "يؤثر الغبار في الجهاز التنفسي بشكل مباشر.",
+      "pron": "Yu'aththiru al-ghubār fī al-jihāz at-tanaffusī bi-shakl mubāshir.",
+      "korean": "먼지는 호흡기에 직접 영향을 준다."
+     }
+    },
+    {
+     "word": "تعليق الدراسة",
+     "pron": "taʿlīq ad-dirāsa",
+     "korean": "휴교, 수업 중단",
+     "example": {
+      "foreign": "أعلنت الجامعة تعليق الدراسة ليوم واحد.",
+      "pron": "Aʿlanat al-jāmiʿa taʿlīq ad-dirāsa li-yawm wāḥid.",
+      "korean": "대학은 하루 동안 수업을 중단한다고 발표했다."
+     }
+    },
+    {
+     "word": "الأمواج",
+     "pron": "al-amwāj",
+     "korean": "파도",
+     "example": {
+      "foreign": "كانت الأمواج عالية صباح اليوم.",
+      "pron": "Kānat al-amwāj ʿāliya ṣabāḥ al-yawm.",
+      "korean": "오늘 아침에는 파도가 높았다."
+     }
+    },
+    {
+     "word": "تدريجياً",
+     "pron": "tadrījiyyan",
+     "korean": "점차, 서서히",
+     "example": {
+      "foreign": "تتحسن حالة الطقس تدريجياً بعد الظهر.",
+      "pron": "Tataḥassanu ḥālat aṭ-ṭaqs tadrījiyyan baʿda aẓ-ẓuhr.",
+      "korean": "오후에는 날씨가 점차 좋아진다."
+     }
+    },
+    {
+     "word": "الشائعات",
+     "pron": "ash-shā'iʿāt",
+     "korean": "소문, 루머",
+     "example": {
+      "foreign": "لا تصدق الشائعات قبل التأكد منها.",
+      "pron": "Lā tuṣaddiq ash-shā'iʿāt qabla at-ta'akkud minhā.",
+      "korean": "확인하기 전에는 소문을 믿지 마라."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "모래폭풍은 언제까지 이어질 것으로 예상되는가?",
+     "options": [
+      "수요일 아침",
+      "목요일 저녁",
+      "금요일 저녁",
+      "주말 내내"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "호흡기 질환이 있는 사람들에게 권고된 것은?",
+     "options": [
+      "병원에 미리 가라",
+      "바닷가로 피하라",
+      "집에 머물며 창문을 꼭 닫아라",
+      "사막 도로로 이동하라"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "예상되는 최고 기온은 어느 정도인가?",
+     "options": [
+      "섭씨 36~38도",
+      "섭씨 30~32도",
+      "섭씨 40도 이상",
+      "섭씨 33~35도"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🖌️",
+   "category": "국제 교류",
+   "anchor": "news_f",
+   "title": "الشارقة وبوسان تفتتحان معرضاً مشتركاً للخط العربي والخط الكوري",
+   "titlePron": "Ash-Shāriqa wa-Būsān taftatiḥāni maʿriḍan mushtarakan li-l-khaṭṭ al-ʿarabī wa-l-khaṭṭ al-kūrī",
+   "korean": "샤르자·부산, 아랍 서예·한국 서예 공동 전시회 개막",
+   "summary": "샤르자에서 양국 작가 40명이 참가한 아랍 서예·한국 서예 공동 전시회가 개막해 이름 쓰기 워크숍 등이 큰 호응을 얻고 있다. 전시는 내년 봄 부산으로 옮겨 가며, 양측은 젊은 예술가 교류 프로그램도 계획하고 있다.",
+   "paragraphs": [
+    [
+     {
+      "foreign": "افتُتح مساء أمس في الشارقة معرض مشترك للخط العربي والخط الكوري، بمشاركة أربعين فناناً من البلدين.",
+      "pron": "Uftutiḥa masā' ams fī ash-Shāriqa maʿriḍ mushtarak li-l-khaṭṭ al-ʿarabī wa-l-khaṭṭ al-kūrī, bi-mushārakat arbaʿīn fannānan min al-baladayn.",
+      "korean": "어제 저녁 샤르자에서 양국 작가 40명이 참가한 아랍 서예·한국 서예 공동 전시회가 개막했다."
+     },
+     {
+      "foreign": "ويأتي المعرض ثمرة اتفاقية تعاون ثقافي وقعتها دار القلم للفنون في الشارقة مع مركز فني في مدينة بوسان.",
+      "pron": "Wa-ya'tī al-maʿriḍ thamarat ittifāqiyyat taʿāwun thaqāfī waqqaʿathā Dār al-Qalam li-l-Funūn fī ash-Shāriqa maʿa markaz fannī fī madīnat Būsān.",
+      "korean": "이번 전시는 샤르자의 '다르 알칼람 예술원'이 부산의 한 예술 센터와 맺은 문화 협력 협약의 결실이다."
+     },
+     {
+      "foreign": "وتضم القاعة أكثر من مئة وعشرين عملاً، تجمع بين الحروف العربية والحروف الكورية في لوحات واحدة.",
+      "pron": "Wa-taḍummu al-qāʿa akthar min mi'a wa-ʿishrīn ʿamalan, tajmaʿu bayna al-ḥurūf al-ʿarabiyya wa-l-ḥurūf al-kūriyya fī lawḥāt wāḥida.",
+      "korean": "전시장에는 아랍 문자와 한글을 한 화폭에 담은 작품 120여 점이 걸려 있다."
+     }
+    ],
+    [
+     {
+      "foreign": "وقالت مديرة الدار، السيدة مريم الكعبي، إن الخط فن يعبّر عن روح الثقافة في كلا البلدين.",
+      "pron": "Wa-qālat mudīrat ad-dār, as-sayyida Maryam al-Kaʿbī, inna al-khaṭṭ fann yuʿabbiru ʿan rūḥ ath-thaqāfa fī kilā al-baladayn.",
+      "korean": "예술원 원장 마리암 알카비 씨는 서예가 두 나라 모두에서 문화의 정신을 표현하는 예술이라고 말했다."
+     },
+     {
+      "foreign": "وأضافت أن الزوار سيكتشفون تشابهاً مدهشاً بين الفنانين في الاهتمام بالتوازن والمساحات الفارغة.",
+      "pron": "Wa-aḍāfat anna az-zuwwār sa-yaktashifūn tashābuhan mudhishan bayna al-fannānīn fī al-ihtimām bi-t-tawāzun wa-l-masāḥāt al-fārigha.",
+      "korean": "그녀는 관람객들이 균형과 여백을 중시한다는 점에서 양국 작가들의 놀라운 공통점을 발견하게 될 것이라고 덧붙였다."
+     },
+     {
+      "foreign": "ومن جانبه، أوضح الخطاط الكوري بارك مين سو أنه يتعلم الخط العربي منذ خمس سنوات.",
+      "pron": "Wa-min jānibihi, awḍaḥa al-khaṭṭāṭ al-kūrī Bārk Mīn Sū annahu yataʿallamu al-khaṭṭ al-ʿarabī mundhu khams sanawāt.",
+      "korean": "한편 한국 서예가 박민수 씨는 5년 전부터 아랍 서예를 배우고 있다고 밝혔다."
+     }
+    ],
+    [
+     {
+      "foreign": "ويتضمن برنامج المعرض ورش عمل يومية يتعلم فيها الزوار كتابة أسمائهم بالحروف العربية والكورية.",
+      "pron": "Wa-yataḍammanu barnāmaj al-maʿriḍ wirash ʿamal yawmiyya yataʿallamu fīhā az-zuwwār kitābat asmā'ihim bi-l-ḥurūf al-ʿarabiyya wa-l-kūriyya.",
+      "korean": "전시 프로그램에는 관람객이 아랍 문자와 한글로 자기 이름을 써 보는 워크숍이 매일 포함되어 있다."
+     },
+     {
+      "foreign": "وقد شهدت الورشة الأولى إقبالاً كبيراً من طلاب الجامعات والعائلات، ونفدت مقاعدها خلال ساعات.",
+      "pron": "Wa-qad shahidat al-warsha al-ūlā iqbālan kabīran min ṭullāb al-jāmiʿāt wa-l-ʿā'ilāt, wa-nafidat maqāʿiduhā khilāl sāʿāt.",
+      "korean": "첫 워크숍에는 대학생과 가족 단위 관람객이 대거 몰려 몇 시간 만에 자리가 동났다."
+     },
+     {
+      "foreign": "كما تُعرض في الزاوية الأخيرة أدوات تقليدية مثل أقلام القصب والفرش الكورية وأنواع الورق المختلفة.",
+      "pron": "Kamā tuʿraḍu fī az-zāwiya al-akhīra adawāt taqlīdiyya mithl aqlām al-qaṣab wa-l-furash al-kūriyya wa-anwāʿ al-waraq al-mukhtalifa.",
+      "korean": "마지막 코너에는 갈대 펜과 한국 붓, 여러 종류의 종이 같은 전통 도구도 전시된다."
+     }
+    ],
+    [
+     {
+      "foreign": "وسيستمر المعرض في الشارقة حتى نهاية الشهر، ثم ينتقل إلى بوسان في الربيع المقبل.",
+      "pron": "Wa-sa-yastamirru al-maʿriḍ fī ash-Shāriqa ḥattā nihāyat ash-shahr, thumma yantaqilu ilā Būsān fī ar-rabīʿ al-muqbil.",
+      "korean": "전시는 이달 말까지 샤르자에서 이어진 뒤 내년 봄 부산으로 옮겨 간다."
+     },
+     {
+      "foreign": "ويخطط الطرفان أيضاً لبرنامج تبادل يستضيف فيه كل جانب خمسة فنانين شباب لمدة شهر كامل.",
+      "pron": "Wa-yukhaṭṭiṭu aṭ-ṭarafān ayḍan li-barnāmaj tabādul yastaḍīfu fīhi kull jānib khamsat fannānīn shabāb li-muddat shahr kāmil.",
+      "korean": "양측은 또 각자 젊은 예술가 5명을 한 달 동안 초청하는 교류 프로그램도 계획하고 있다."
+     },
+     {
+      "foreign": "وعبّر الزوار عن أملهم في أن تفتح هذه المبادرة الباب أمام مزيد من التعاون بين الشعبين.",
+      "pron": "Wa-ʿabbara az-zuwwār ʿan amalihim fī an taftaḥa hādhihi al-mubādara al-bāb amāma mazīd min at-taʿāwun bayna ash-shaʿbayn.",
+      "korean": "관람객들은 이번 시도가 두 나라 국민 사이에 더 많은 협력의 문을 열어 주기를 바란다고 말했다."
+     }
+    ]
+   ],
+   "vocab": [
+    {
+     "word": "معرض مشترك",
+     "pron": "maʿriḍ mushtarak",
+     "korean": "공동 전시회",
+     "example": {
+      "foreign": "سيقام معرض مشترك للصور في الربيع المقبل.",
+      "pron": "Sa-yuqāmu maʿriḍ mushtarak li-ṣ-ṣuwar fī ar-rabīʿ al-muqbil.",
+      "korean": "내년 봄에 공동 사진전이 열린다."
+     }
+    },
+    {
+     "word": "اتفاقية",
+     "pron": "ittifāqiyya",
+     "korean": "협약, 협정",
+     "example": {
+      "foreign": "وقعت الجامعتان اتفاقية لتبادل الطلاب.",
+      "pron": "Waqqaʿat al-jāmiʿatān ittifāqiyya li-tabādul aṭ-ṭullāb.",
+      "korean": "두 대학은 학생 교류 협약을 맺었다."
+     }
+    },
+    {
+     "word": "الخط العربي",
+     "pron": "al-khaṭṭ al-ʿarabī",
+     "korean": "아랍 서예",
+     "example": {
+      "foreign": "بدأت أختي تتعلم الخط العربي هذا الصيف.",
+      "pron": "Bada'at ukhtī tataʿallamu al-khaṭṭ al-ʿarabī hādhā aṣ-ṣayf.",
+      "korean": "언니(누나)는 올여름 아랍 서예를 배우기 시작했다."
+     }
+    },
+    {
+     "word": "الزوار",
+     "pron": "az-zuwwār",
+     "korean": "방문객, 관람객",
+     "example": {
+      "foreign": "استقبل المتحف آلاف الزوار في العطلة.",
+      "pron": "Istaqbala al-matḥaf ālāf az-zuwwār fī al-ʿuṭla.",
+      "korean": "박물관은 연휴 동안 수천 명의 관람객을 맞았다."
+     }
+    },
+    {
+     "word": "تشابهاً",
+     "pron": "tashābuhan",
+     "korean": "유사성, 비슷한 점",
+     "example": {
+      "foreign": "لاحظ الباحثون تشابهاً كبيراً بين اللغتين.",
+      "pron": "Lāḥaẓa al-bāḥithūn tashābuhan kabīran bayna al-lughatayn.",
+      "korean": "연구자들은 두 언어 사이에 큰 유사성이 있다는 것을 발견했다."
+     }
+    },
+    {
+     "word": "الخطاط",
+     "pron": "al-khaṭṭāṭ",
+     "korean": "서예가",
+     "example": {
+      "foreign": "كتب الخطاط اسم العروس على لوحة جميلة.",
+      "pron": "Kataba al-khaṭṭāṭ ism al-ʿarūs ʿalā lawḥa jamīla.",
+      "korean": "서예가가 신부의 이름을 아름다운 판에 써 주었다."
+     }
+    },
+    {
+     "word": "ورش عمل",
+     "pron": "wirash ʿamal",
+     "korean": "워크숍 (복수)",
+     "example": {
+      "foreign": "تقدم المكتبة ورش عمل للأطفال كل يوم سبت.",
+      "pron": "Tuqaddimu al-maktaba wirash ʿamal li-l-aṭfāl kull yawm sabt.",
+      "korean": "도서관은 매주 토요일 어린이 워크숍을 연다."
+     }
+    },
+    {
+     "word": "إقبالاً",
+     "pron": "iqbālan",
+     "korean": "호응, (사람이) 몰림",
+     "example": {
+      "foreign": "شهد المطعم الجديد إقبالاً كبيراً في أسبوعه الأول.",
+      "pron": "Shahida al-maṭʿam al-jadīd iqbālan kabīran fī usbūʿihi al-awwal.",
+      "korean": "새 식당은 첫 주에 손님이 크게 몰렸다."
+     }
+    },
+    {
+     "word": "تبادل",
+     "pron": "tabādul",
+     "korean": "교류, 교환",
+     "example": {
+      "foreign": "يشارك ثلاثون طالباً في برنامج تبادل مع اليابان.",
+      "pron": "Yushāriku thalāthūn ṭāliban fī barnāmaj tabādul maʿa al-Yābān.",
+      "korean": "학생 30명이 일본과의 교류 프로그램에 참가한다."
+     }
+    },
+    {
+     "word": "المبادرة",
+     "pron": "al-mubādara",
+     "korean": "이니셔티브, (새로운) 시도",
+     "example": {
+      "foreign": "لقيت المبادرة ترحيباً واسعاً من السكان.",
+      "pron": "Laqiyat al-mubādara tarḥīban wāsiʿan min as-sukkān.",
+      "korean": "이 시도는 주민들에게 폭넓은 환영을 받았다."
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": "이번 전시에 걸린 작품 수는?",
+     "options": [
+      "약 40점",
+      "약 80점",
+      "200여 점",
+      "120여 점"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "박민수 씨는 언제부터 아랍 서예를 배워 왔는가?",
+     "options": [
+      "5년 전부터",
+      "1년 전부터",
+      "10년 전부터",
+      "어린 시절부터"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "전시가 샤르자 다음에 옮겨 가는 곳과 시기는?",
+     "options": [
+      "서울, 올여름",
+      "부산, 내년 봄",
+      "부산, 올가을",
+      "아부다비, 내년 봄"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

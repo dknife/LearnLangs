@@ -1,7 +1,7 @@
 # LearnLangs - 외국어 생활회화 학습 웹서비스
 
 ## 프로젝트 개요
-한국어 사용자를 위한 다국어 생활회화 학습 SPA. 8개 언어 × 25단계. GitHub Pages(https://dknife.github.io/LearnLangs/)로 배포되는 백엔드·빌드 없는 정적 사이트.
+한국어 사용자를 위한 다국어 생활회화 학습 SPA. 7개 언어 × 25단계. GitHub Pages(https://dknife.github.io/LearnLangs/)로 배포되는 백엔드·빌드 없는 정적 사이트.
 
 | 코드 | 언어 | 외국어 필드 | 발음 필드 | 제목 필드 | TTS |
 |---|---|---|---|---|---|
@@ -10,7 +10,6 @@
 | fr | 프랑스어 | `french` | `pronunciation` | `titleFr` | fr-FR |
 | ja | 일본어 | `japanese` | `reading` | `titleJa` | ja-JP |
 | ar | 아랍어 | `arabic` | `romanization` | `titleAr` | ar-SA |
-| th | 태국어 | `thai` | `pronunciation` | `titleTh` | th-TH |
 | vi | 베트남어 | `vietnamese` | `pronunciation` | `titleVi` | vi-VN |
 | la | 라틴어 | `latin` | `pronunciation` | `titleLa` | la |
 
@@ -31,12 +30,12 @@ data/{lang}/
   meta.json          ← totalLevels, 레벨별 한국어 제목
   level01~25.json    ← 레벨별 대화·어휘
   vocab.json         ← 단어장 (한글 초성 색인용)
-  patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh, es, ja, fr, la)
-  pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh, es, ja, fr, la)
-  dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh, es, ja, fr, la)
-  drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh, es, ja, fr, la)
-  news.json          ← 고급 회화 코스 뉴스 보도 읽기 데이터 (zh, es, ja, fr, la)
-  news-audio/        ← 뉴스 문장·주요 단어 mp3 클립 + manifest.json (zh, es, ja, fr, la)
+  patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh, es, ja, fr, la, vi, ar)
+  pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh, es, ja, fr, la, vi, ar)
+  dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh, es, ja, fr, la, vi, ar)
+  drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh, es, ja, fr, la, vi, ar)
+  news.json          ← 고급 회화 코스 뉴스 보도 읽기 데이터 (zh, es, ja, fr, la, vi, ar)
+  news-audio/        ← 뉴스 문장·주요 단어 mp3 클립 + manifest.json (zh, es, ja, fr, la, vi, ar)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
 tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (macOS 전용, 배포되지 않음)
@@ -66,14 +65,14 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 |---|---|
 | `#/` | 언어 선택 (`renderLangSelect`) |
 | `#/{lang}` | 언어 소개 (`renderLangIntro`) — 상단 학습 모드 롤링 픽커(`renderCoursePicker`/`initCoursePicker`) |
-| `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh', 'es', 'ja', 'fr', 'la']`만 노출) |
-| `#/{lang}/intermediate` | 중급 회화 코스(유형별) — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh', 'es', 'ja', 'fr', 'la']`만) |
+| `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar']`만 노출) |
+| `#/{lang}/intermediate` | 중급 회화 코스(유형별) — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar']`만) |
 | `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
 | `#/{lang}/dramas` | 중급 회화 코스(대본) — 작품 목록 (`renderDramaCourse`) |
 | `#/{lang}/drama/{작품id}/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
 | `#/{lang}/drama/{작품id}/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
 | `#/{lang}/drama/N(/watch)` | 예전 주소 → `shanghai` 작품으로 리다이렉트 |
-| `#/{lang}/advanced` | 고급 회화 코스(뉴스 보도) — 기사 목록 (`renderAdvanced`, `ADVANCED_LANGS = ['zh', 'es', 'ja', 'fr', 'la']`만) |
+| `#/{lang}/advanced` | 고급 회화 코스(뉴스 보도) — 기사 목록 (`renderAdvanced`, `ADVANCED_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar']`만) |
 | `#/{lang}/news/N` | 뉴스 기사 읽기 (`renderNewsArticle`) |
 | `#/{lang}/news/N/vocab` | 기사 주요 단어 학습: 단어 카드 → 확인 퀴즈 (`renderNewsVocab`) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
@@ -102,16 +101,18 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 통과 기준: 8문제 이상 (`PASS_THRESHOLD = 8`)
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
 
-### 중급·고급 코스 공통 (zh, es, ja, fr, la)
-- 중국어·스페인어·일본어·프랑스어·라틴어가 같은 구성: 유형별 12개, 드라마 5편(28화), 뉴스 12편, 자동재생. 화면 코드는 언어 공통이고 데이터·오디오만 언어별
-- 발음 표기: zh는 병음, es·ja·fr·la는 한글 발음(기존 레벨 데이터와 같은 방식). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
+### 중급·고급 코스 공통 (zh, es, ja, fr, la, vi, ar)
+- 모든 언어(중국어·스페인어·일본어·프랑스어·라틴어·베트남어·아랍어)가 같은 구성: 유형별 12개, 드라마 5편(28화), 뉴스 12편, 자동재생. 화면 코드는 언어 공통이고 데이터·오디오만 언어별
+- 발음 표기: zh는 병음, ar은 로마자(기존 레벨 데이터처럼, 단어 안 함자는 '), es·ja·fr·la·vi는 한글 발음(기존 레벨 데이터와 같은 방식). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
 - es 드라마: `madrid`(일상, 8화)·`oficina`(직장)·`viaje`(여행)·`detective`(추리)·`telenovela`(텔레노벨라). 배역 id 접두어 `md_`/`of_`/`vj_`/`dt_`/`tn_`
 - ja 드라마: `tokyo`(일상, 8화)·`office`(직장, 오사카)·`travel`(규슈 여행)·`detective`(가마쿠라 추리)·`jidaigeki`(사극). 일본어 음성은 Keita(남)·Nanami(여) 둘뿐이라 배역은 pitch·rate로 구분(작품 안에서 같은 조합 금지)
 - fr 드라마: `paris`(일상, 8화)·`bureau`(리옹 직장)·`voyage`(남프랑스 여행)·`detective`(브르타뉴 추리)·`epee`(17세기 검객 활극). 배역 id 접두어 `pa_`/`bu_`/`vo_`/`dt_`/`ep_`. `fr-CH-FabriceNeural`은 edge-tts에서 생성이 실패해 쓰지 않음
 - la 드라마: `roma`(현대 로마 라틴어 여름학교, 8화)·`pompeii`(폼페이 분식집 직장)·`iter`(아피아 가도 여행)·`detective`(수부라 추리)·`gladiator`(카푸아 검투사 활극). 배역 id 접두어 `rm_`/`pm_`/`it_`/`dt_`/`gl_`. 라틴어 고전 발음 한글 표기(c=ㅋ, v=ㅂ, ae=아에)
+- vi 드라마: `hanoi`(일상, 8화)·`congty`(호찌민 직장)·`mientrung`(중부 여행)·`detective`(메콩 델타 추리)·`kiemhiep`(무협). 접두어 `hn_`/`ct_`/`mt_`/`dt_`/`kh_`. 베트남어 음성은 NamMinh(남)·HoaiMy(여) 둘뿐이라 pitch·rate로 구분
+- ar 드라마(표준 아랍어): `amman`(일상, 8화)·`sharika`(두바이 직장)·`rihla`(모로코 여행)·`detective`(알렉산드리아 추리)·`sahra`(사막 활극). 접두어 `am_`/`sh_`/`rh_`/`dt_`/`sa_`. 아랍어 문장은 `style.css`의 `unicode-bidi: plaintext` 규칙으로 오른쪽→왼쪽 표시
 - **라틴어 음성**: edge-tts에 라틴어 음성이 없어 이탈리아어 `it-IT-DiegoNeural`(남)·`it-IT-IsabellaNeural`(여)만 사용(배역은 pitch·rate로 구분). 생성 스크립트들이 `tools/spoken_text.py`의 `spoken()`으로 합성 입력만 이탈리아어 철자로 바꿔(ce→che, ge→ghe, ph→f, ch→c 등) 고전 발음에 가깝게 읽힘. 매니페스트 키는 원문 그대로
-- 뉴스 주요 단어 강조(`newsMarkVocab`)는 한자·가나가 든 단어는 부분 일치, 그 외(띄어쓰기 언어)는 단어 경계로만 찾음
-- 남자 목소리 통일: 자동재생 남자 화자(B) = 그 언어 드라마 남자 주인공 목소리 (zh `zh-CN-YunxiNeural`, es `es-ES-AlvaroNeural`, ja `ja-JP-KeitaNeural`, fr `fr-FR-HenriNeural`, la `it-IT-DiegoNeural`)
+- 뉴스 주요 단어 강조(`newsMarkVocab`)는 한자·가나가 든 단어는 부분 일치, 그 외(띄어쓰기 언어)는 단어 경계로만 찾음(대소문자 무시). 아랍어는 접두사(و·ب·ل·ال)가 붙은 형태와 일치하지 않으므로 `word`를 본문 토큰 그대로 씀
+- 남자 목소리 통일: 자동재생 남자 화자(B) = 그 언어 드라마 남자 주인공 목소리 (zh `zh-CN-YunxiNeural`, es `es-ES-AlvaroNeural`, ja `ja-JP-KeitaNeural`, fr `fr-FR-HenriNeural`, la `it-IT-DiegoNeural`, vi `vi-VN-NamMinhNeural`, ar `ar-SA-HamedNeural`)
 - 언어 추가 시: `data/{lang}/patterns.json`·`dramas.json`·`news.json` 생성, 세 `*_LANGS`에 코드 추가, 4개 생성 스크립트의 언어별 음성 설정(`LANG_CONFIG`/`EXPR_VOICE`/`VOCAB_VOICE`) 추가 후 오디오 생성
 
 ### 학습 모드 롤링 픽커 (언어 소개 페이지)
@@ -165,5 +166,5 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 1. `data/{lang}/`에 `meta.json`, `level01~25.json`, `vocab.json` 생성
 2. `app.js`의 `LANGS`, `LANG_INTROS`, `LANG_ALPHABETS`, `GRAMMAR_DATA`에 항목 추가
 3. `grammar-data.js`의 `GRAMMAR_EXTRA`에 레벨 2~10 추가
-4. `handleRoute()`의 라우트 정규식들(`(zh|es|fr|ja|ar|th|vi|la)`)에 언어 코드 추가 — 여러 곳에 하드코딩되어 있음
+4. `handleRoute()`의 라우트 정규식들(`(zh|es|fr|ja|ar|vi|la)`)에 언어 코드 추가 — 여러 곳에 하드코딩되어 있음
 5. `index.html`의 description 등 언어 수 표기 확인

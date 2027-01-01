@@ -92,23 +92,6 @@ const LANGS = {
       kr_to_foreign: '한국어 → 아랍어',
     },
   },
-  th: {
-    code: 'th',
-    name: 'ภาษาไทย',
-    nameKr: '태국어',
-    emoji: '🇹🇭',
-    progressKey: 'learnThai_progress',
-    ttsLang: 'th-TH',
-    ttsRate: 0.85,
-    foreignField: 'thai',
-    pronField: 'pronunciation',
-    titleField: 'titleTh',
-    quizLabels: {
-      vocab: '단어 시험',
-      foreign_to_kr: '태국어 → 한국어',
-      kr_to_foreign: '한국어 → 태국어',
-    },
-  },
   vi: {
     code: 'vi',
     name: 'Tiếng Việt',
@@ -297,36 +280,6 @@ const LANG_INTROS = {
       { pattern: '주어 + 명사 (명사문)', example: 'أنا كوري (Anā Kūrī)', meaning: '나는 한국인입니다' },
       { pattern: '동사 + 주어 + 목적어 (동사문)', example: 'أشرب القهوة (Ashrabu al-qahwa)', meaning: '나는 커피를 마신다' },
       { pattern: '명사 + 형용사', example: 'الطقس جميل (Aṭ-ṭaqsu jamīl)', meaning: '날씨가 좋다' }
-    ]
-  },
-  th: {
-    countries: '태국',
-    countriesEmoji: '🇹🇭',
-    speakers: '약 6,900만 명',
-    features: [
-      '성조 언어: 5개의 성조(평성·저성·하강·고성·상승)로 의미가 구별됩니다',
-      '태국 고유 문자: 44개 자음자와 32개 모음 기호로 구성된 독자적 문자를 사용합니다',
-      '단어 사이 띄어쓰기 없음: 문장 내 단어 경계를 표시하지 않아 읽기 연습이 필요합니다',
-      '고립어적 특성: 동사 변화나 어미 변화가 없으며 어순과 보조어로 문법 관계를 표현합니다'
-    ],
-    reading: [
-      '자음은 저자음·중자음·고자음 세 그룹으로 나뉘며 성조 규칙에 영향을 줍니다',
-      '모음은 자음의 위·아래·앞·뒤 등 다양한 위치에 표기됩니다',
-      '성조 부호: ่(마이엑), ้(마이토), ๊(마이뜨리), ๋(마이짜따와) 등으로 성조를 표시합니다',
-      '장모음과 단모음의 길이 차이가 의미를 구별하므로 정확한 발음이 중요합니다'
-    ],
-    basicWords: [
-      { word: 'สวัสดี', pron: 'sawatdii / 싸왓디', meaning: '안녕하세요' },
-      { word: 'ขอบคุณ', pron: 'khɔ̀ɔp khun / 컵쿤', meaning: '감사합니다' },
-      { word: 'ขอโทษ', pron: 'khɔ̌ɔ thôot / 커톳', meaning: '죄송합니다' },
-      { word: 'ลาก่อน', pron: 'laa kɔ̀ɔn / 라꼰', meaning: '안녕히 가세요' },
-      { word: 'ใช่', pron: 'châi / 차이', meaning: '네' },
-      { word: 'ไม่', pron: 'mâi / 마이', meaning: '아니오' }
-    ],
-    sentenceStructure: [
-      { pattern: '주어 + เป็น + 명사', example: 'ฉันเป็นคนเกาหลี (Chǎn pen khon Kaolǐi)', meaning: '나는 한국인입니다' },
-      { pattern: '주어 + 동사 + 목적어', example: 'ฉันดื่มกาแฟ (Chǎn dùum kaafɛɛ)', meaning: '나는 커피를 마신다' },
-      { pattern: '명사 + 형용사', example: 'อากาศดี (Aakàat dii)', meaning: '날씨가 좋다' }
     ]
   },
   vi: {
@@ -640,40 +593,6 @@ const LANG_ALPHABETS = {
     ],
     tips: ['오른쪽에서 왼쪽으로 읽고 씁니다', '글자는 어두·어중·어말·독립형 4가지 형태가 있습니다', '강조음(ص, ض, ط, ظ)은 혀를 뒤로 말아 발음합니다', '일상 텍스트에는 모음 부호를 생략하는 경우가 많습니다']
   },
-  th: {
-    title: '태국어 자모',
-    description: '태국어는 44개의 자음과 다양한 모음 기호를 사용합니다. 자음은 중자음·고자음·저자음 3그룹으로 나뉩니다.',
-    sections: [
-      { name: '중자음 (9자)', chars: [
-        { char: 'ก', pron: '꼬 까이', note: 'k/g, 닭' }, { char: 'จ', pron: '쩌 짠', note: 'j/ch, 접시' }, { char: 'ฎ', pron: '도 차다', note: 'd/t, 왕관' },
-        { char: 'ฏ', pron: '또 빠딱', note: 't, 창' }, { char: 'ด', pron: '도 덱', note: 'd/t, 어린이' }, { char: 'ต', pron: '또 따오', note: 't, 거북이' },
-        { char: 'บ', pron: '보 바이마이', note: 'b/p, 잎' }, { char: 'ป', pron: '뽀 쁠라', note: 'p, 물고기' }, { char: 'อ', pron: '어 앙', note: '성문음/묵음, 대야' }
-      ]},
-      { name: '고자음 (11자)', chars: [
-        { char: 'ข', pron: '커 카이', note: 'kh, 달걀' }, { char: 'ฃ', pron: '커 쿠앗', note: 'kh (미사용)' }, { char: 'ฉ', pron: '처 칭', note: 'ch, 심벌즈' },
-        { char: 'ฐ', pron: '터 탄', note: 'th, 받침대' }, { char: 'ถ', pron: '터 퉁', note: 'th, 자루' }, { char: 'ผ', pron: '퍼 픙', note: 'ph, 벌' },
-        { char: 'ฝ', pron: '퍼 파', note: 'f, 뚜껑' }, { char: 'ศ', pron: '서 살라', note: 's, 정자' }, { char: 'ษ', pron: '서 르시', note: 's, 은둔자' },
-        { char: 'ส', pron: '서 스아', note: 's, 호랑이' }, { char: 'ห', pron: '허 힙', note: 'h, 상자' }
-      ]},
-      { name: '저자음 (24자)', chars: [
-        { char: 'ค', pron: '커 콰이', note: 'kh, 물소' }, { char: 'ฅ', pron: '커 콘', note: 'kh (미사용)' }, { char: 'ฆ', pron: '커 라캉', note: 'kh, 종' },
-        { char: 'ง', pron: '응어 응우', note: 'ng, 뱀' }, { char: 'ช', pron: '처 창', note: 'ch, 코끼리' }, { char: 'ซ', pron: '서 소', note: 's, 쇠사슬' },
-        { char: 'ฌ', pron: '처 끄쩡', note: 'ch, 나무' }, { char: 'ญ', pron: '여 잉', note: 'y, 여인' }, { char: 'ฑ', pron: '터 몬토', note: 'th' },
-        { char: 'ฒ', pron: '터 푸타오', note: 'th, 노인' }, { char: 'ณ', pron: '너 넨', note: 'n, 사미승' }, { char: 'ท', pron: '터 타한', note: 'th, 군인' },
-        { char: 'ธ', pron: '터 통', note: 'th, 깃발' }, { char: 'น', pron: '너 누', note: 'n, 쥐' }, { char: 'พ', pron: '퍼 판', note: 'ph, 쟁반' },
-        { char: 'ฟ', pron: '퍼 판', note: 'f, 이빨' }, { char: 'ภ', pron: '퍼 삼파오', note: 'ph, 범선' }, { char: 'ม', pron: '머 마', note: 'm, 말' },
-        { char: 'ย', pron: '여 약', note: 'y, 거인' }, { char: 'ร', pron: '러 르아', note: 'r, 배' }, { char: 'ล', pron: '러 링', note: 'l, 원숭이' },
-        { char: 'ว', pron: '워 왠', note: 'w, 반지' }, { char: 'ฬ', pron: '러 쭐라', note: 'l, 연' }, { char: 'ฮ', pron: '허 녹훅', note: 'h, 부엉이' }
-      ]},
-      { name: '기본 모음', chars: [
-        { char: '-า', pron: '아:', note: '장모음 [아]' }, { char: '-ะ', pron: '아', note: '단모음 [아]' }, { char: '-ิ', pron: '이', note: '단모음 [이]' }, { char: '-ี', pron: '이:', note: '장모음 [이]' },
-        { char: '-ุ', pron: '우', note: '단모음 [우]' }, { char: '-ู', pron: '우:', note: '장모음 [우]' }, { char: '-ึ', pron: '으', note: '단모음 [으]' }, { char: '-ื', pron: '으:', note: '장모음 [으]' },
-        { char: 'เ-', pron: '에:', note: '장모음 [에]' }, { char: 'แ-', pron: '애:', note: '장모음 [애]' }, { char: 'โ-', pron: '오:', note: '장모음 [오]' },
-        { char: 'เ-อ', pron: '어:', note: '장모음 [어]' }, { char: 'ไ-', pron: '아이', note: '이중모음' }, { char: 'ใ-', pron: '아이', note: '이중모음 (20개 단어만)' }
-      ]}
-    ],
-    tips: ['자음 그룹(중·고·저)에 따라 성조 규칙이 달라집니다', '모음은 자음의 위·아래·앞·뒤에 붙으며 위치가 다양합니다', '장모음과 단모음의 길이 차이가 의미를 구별합니다', '받침(종성)으로 쓰일 때 자음 소리가 달라질 수 있습니다']
-  },
   vi: {
     title: '베트남어 알파벳',
     description: '베트남어는 29개의 라틴 알파벳을 사용하며, 6개의 성조 부호가 있습니다.',
@@ -900,33 +819,6 @@ const GRAMMAR_DATA = {
       { foreign: 'هل أنتَ طالبٌ؟', pron: '할 안타 탈리분', korean: '당신은 학생입니까?' },
       { foreign: 'هل تتكلّمُ العربيةَ؟', pron: '할 타타칼라무 알아라비야', korean: '아랍어를 말합니까?' },
       { foreign: 'هل يأكلُ الأرزَ؟', pron: '할 야쿨루 알아루자', korean: '그는 밥을 먹습니까?' }
-    ]}
-  ]}},
-  th: { 1: { title: '기본 문장 구조', sections: [
-    { name: '기본 어순 (SVO)', explanation: '태국어는 SVO 어순입니다. 동사는 시제, 인칭, 수에 따라 변하지 않습니다. 시제는 보조사(จะ 미래, แล้ว 과거)로 표현합니다.', examples: [
-      { foreign: 'ผมเรียนภาษาไทย', pron: '폼 리안 파사 타이', korean: '나는 태국어를 공부한다.' },
-      { foreign: 'เขากินข้าว', pron: '카오 낀 카오', korean: '그는 밥을 먹는다.' },
-      { foreign: 'เราอ่านหนังสือ', pron: '라오 안 낭스', korean: '우리는 책을 읽는다.' }
-    ]},
-    { name: '"~이다" 표현 (เป็น)', explanation: 'เป็น(뻰)은 명사 연결에만 사용합니다. 형용사 술어문에서는 쓰지 않고 형용사를 직접 씁니다.', examples: [
-      { foreign: 'ผมเป็นนักเรียน', pron: '폼 뻰 낙리안', korean: '나는 학생이다.' },
-      { foreign: 'เขาเป็นครู', pron: '카오 뻰 크루', korean: '그는 선생님이다.' },
-      { foreign: 'เราเป็นคนเกาหลี', pron: '라오 뻰 콘 까올리', korean: '우리는 한국 사람이다.' }
-    ]},
-    { name: '기본 동작문', explanation: '동사는 활용이 없어 원형을 그대로 사용합니다. 존칭은 ครับ(크랍, 남성)이나 ค่ะ(카, 여성)를 문장 끝에 붙입니다.', examples: [
-      { foreign: 'ผมดื่มกาแฟ', pron: '폼 듬 까페', korean: '나는 커피를 마신다.' },
-      { foreign: 'เขาเขียนจดหมาย', pron: '카오 키안 졷마이', korean: '그는 편지를 쓴다.' },
-      { foreign: 'เธอซื้อของ', pron: '터 쓰 콩', korean: '그녀는 물건을 산다.' }
-    ]},
-    { name: '부정문 (ไม่)', explanation: '동사 앞에 ไม่(마이)를 놓습니다. "~이 아니다"는 ไม่ใช่(마이 차이)를 사용합니다.', examples: [
-      { foreign: 'ผมไม่ใช่ครู', pron: '폼 마이차이 크루', korean: '나는 선생님이 아니다.' },
-      { foreign: 'เขาไม่กินเนื้อ', pron: '카오 마이 낀 느아', korean: '그는 고기를 먹지 않는다.' },
-      { foreign: 'ฉันไม่มีเงิน', pron: '찬 마이 미 응은', korean: '나는 돈이 없다.' }
-    ]},
-    { name: '의문문 (ไหม)', explanation: '평서문 끝에 ไหม(마이)를 붙입니다. 대답: ใช่(차이, 네) / ไม่ใช่(마이차이, 아니오).', examples: [
-      { foreign: 'คุณเป็นนักเรียนไหม', pron: '쿤 뻰 낙리안 마이', korean: '당신은 학생입니까?' },
-      { foreign: 'คุณพูดภาษาไทยไหม', pron: '쿤 풋 파사 타이 마이', korean: '태국어를 말합니까?' },
-      { foreign: 'คุณมีพี่น้องไหม', pron: '쿤 미 피농 마이', korean: '형제가 있습니까?' }
     ]}
   ]}},
   vi: { 1: { title: '기본 문장 구조', sections: [
@@ -1331,7 +1223,7 @@ async function handleRoute() {
   stopDramaWatch();
 
   // Language-prefixed routes: #/zh/... or #/es/...
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/result\/(\d+)\??(.*)?$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/result\/(\d+)\??(.*)?$/);
   if (match) {
     currentLang = match[1];
     const level = parseInt(match[2]);
@@ -1340,14 +1232,14 @@ async function handleRoute() {
     return;
   }
 
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/quiz\/(\d+)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/quiz\/(\d+)$/);
   if (match) {
     currentLang = match[1];
     await renderQuiz(parseInt(match[2]));
     return;
   }
 
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/lesson\/(\d+)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/lesson\/(\d+)$/);
   if (match) {
     currentLang = match[1];
     await renderLesson(parseInt(match[2]));
@@ -1355,7 +1247,7 @@ async function handleRoute() {
   }
 
   // Language grammar page: #/zh/grammar/1, etc.
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/grammar\/(\d+)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/grammar\/(\d+)$/);
   if (match) {
     currentLang = match[1];
     renderGrammar(match[1], parseInt(match[2]));
@@ -1363,7 +1255,7 @@ async function handleRoute() {
   }
 
   // Language alphabet page: #/es/alphabet, etc.
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/alphabet$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/alphabet$/);
   if (match) {
     currentLang = match[1];
     renderAlphabet(match[1]);
@@ -1371,7 +1263,7 @@ async function handleRoute() {
   }
 
   // Language vocab page: #/zh/vocab, #/zh/vocab/ㄱ, etc.
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/vocab(?:\/(.+))?$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/vocab(?:\/(.+))?$/);
   if (match) {
     currentLang = match[1];
     const jaumParam = match[2] ? decodeURIComponent(match[2]) : 'ㄱ';
@@ -1380,7 +1272,7 @@ async function handleRoute() {
   }
 
   // Intermediate course home: #/zh/intermediate
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/intermediate$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/intermediate$/);
   if (match) {
     currentLang = match[1];
     await renderIntermediate(match[1]);
@@ -1388,7 +1280,7 @@ async function handleRoute() {
   }
 
   // Pattern drill (유형별 연습): #/zh/pattern/1
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/pattern\/(\d+)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/pattern\/(\d+)$/);
   if (match) {
     currentLang = match[1];
     await renderPatternDrill(match[1], parseInt(match[2]));
@@ -1396,13 +1288,13 @@ async function handleRoute() {
   }
 
   // Advanced course (고급 회화 코스 — 뉴스 보도): #/zh/advanced, #/zh/news/1, #/zh/news/1/vocab
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/advanced$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/advanced$/);
   if (match) {
     currentLang = match[1];
     await renderAdvanced(match[1]);
     return;
   }
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/news\/(\d+)(\/vocab)?$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/news\/(\d+)(\/vocab)?$/);
   if (match) {
     currentLang = match[1];
     if (match[3]) await renderNewsVocab(match[1], parseInt(match[2]));
@@ -1411,7 +1303,7 @@ async function handleRoute() {
   }
 
   // Drama course home (중급 회화 코스 — 대본): #/zh/dramas
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/dramas$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/dramas$/);
   if (match) {
     currentLang = match[1];
     await renderDramaCourse(match[1]);
@@ -1419,7 +1311,7 @@ async function handleRoute() {
   }
 
   // Drama watch mode (자막 재생): #/zh/drama/shanghai/1/watch, 다음 화 자동 진행 시 ?auto=1
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)\/watch(?:\?.*)?$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)\/watch(?:\?.*)?$/);
   if (match) {
     currentLang = match[1];
     await renderDramaWatch(match[1], match[2], parseInt(match[3]));
@@ -1427,7 +1319,7 @@ async function handleRoute() {
   }
 
   // Drama script reading (드라마 대본 읽기): #/zh/drama/shanghai/1
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/drama\/([a-z][a-z0-9_-]*)\/(\d+)$/);
   if (match) {
     currentLang = match[1];
     await renderDramaEpisode(match[1], match[2], parseInt(match[3]));
@@ -1435,7 +1327,7 @@ async function handleRoute() {
   }
 
   // 예전 주소(작품이 하나뿐이던 때): #/zh/drama/1(/watch) → 첫 작품(shanghai)으로
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/drama\/(\d+)(\/watch)?$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/drama\/(\d+)(\/watch)?$/);
   if (match) {
     history.replaceState(null, '', `#/${match[1]}/drama/shanghai/${match[2]}${match[3] || ''}`);
     await handleRoute();
@@ -1443,14 +1335,14 @@ async function handleRoute() {
   }
 
   // Language levels page: #/zh/levels, #/es/levels, etc.
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/autoplay$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/autoplay$/);
   if (match) {
     currentLang = match[1];
     await renderAutoPlay(match[1]);
     return;
   }
 
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)\/levels$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)\/levels$/);
   if (match) {
     currentLang = match[1];
     await renderHome();
@@ -1458,7 +1350,7 @@ async function handleRoute() {
   }
 
   // Language intro page: #/zh, #/es, etc.
-  match = hash.match(/^#\/(zh|es|fr|ja|ar|th|vi|la)$/);
+  match = hash.match(/^#\/(zh|es|fr|ja|ar|vi|la)$/);
   if (match) {
     currentLang = match[1];
     Trophies.recordLangVisit(match[1]);
@@ -1467,7 +1359,7 @@ async function handleRoute() {
   }
 
   // Legacy name aliases
-  const legacyMap = { '#/chinese': 'zh', '#/spanish': 'es', '#/french': 'fr', '#/japanese': 'ja', '#/arabic': 'ar', '#/thai': 'th', '#/vietnamese': 'vi', '#/latin': 'la' };
+  const legacyMap = { '#/chinese': 'zh', '#/spanish': 'es', '#/french': 'fr', '#/japanese': 'ja', '#/arabic': 'ar', '#/vietnamese': 'vi', '#/latin': 'la' };
   if (legacyMap[hash]) {
     currentLang = legacyMap[hash];
     await renderLangIntro(currentLang);
@@ -2054,7 +1946,7 @@ async function renderLangIntro(langCode) {
 //   2) "회화를 들려드립니다..." 후 원문 대화(variant[0])를 외국어로만 재생
 //   3) "다음 레벨은 ○○ 상황입니다." 안내 후 다음 레벨로 진행
 // ------------------------------------------------------------
-const AUTOPLAY_LANGS = ['zh', 'es', 'ja', 'fr', 'la'];
+const AUTOPLAY_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar'];
 
 // ------------------------------------------------------------
 // 학습 모드 롤링 픽커 (언어 소개 페이지)
@@ -2154,9 +2046,9 @@ function initCoursePicker(langCode) {
 }
 
 // 중급 회화 코스(유형별 연습)가 준비된 언어 — data/{lang}/patterns.json 필요
-const INTERMEDIATE_LANGS = ['zh', 'es', 'ja', 'fr', 'la'];
+const INTERMEDIATE_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar'];
 // 고급 회화 코스(뉴스 보도)가 준비된 언어 — data/{lang}/news.json 필요
-const ADVANCED_LANGS = ['zh', 'es', 'ja', 'fr', 'la'];
+const ADVANCED_LANGS = ['zh', 'es', 'ja', 'fr', 'la', 'vi', 'ar'];
 // 중급·고급 코스 화면의 발음 표기 이름 (중국어만 병음)
 const pronLabel = langCode => langCode === 'zh' ? '병음' : '발음';
 
@@ -3667,7 +3559,7 @@ function newsAudioBtn(langCode, manifest, speaker, text) {
 // 띄어쓰기가 있는 언어는 단어 경계에서만 찾는다 (예: 'red'가 'redes' 안에서 걸리지 않게)
 function newsFindWord(text, w) {
   const esc = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const re = /[\u3040-\u30ff\u3400-\u9fff]/.test(w) ? new RegExp(esc, 'g') : new RegExp(`(?<![\\p{L}\\p{M}])${esc}(?![\\p{L}\\p{M}])`, 'gu');
+  const re = /[\u3040-\u30ff\u3400-\u9fff]/.test(w) ? new RegExp(esc, 'g') : new RegExp(`(?<![\\p{L}\\p{M}])${esc}(?![\\p{L}\\p{M}])`, 'giu');
   return re;
 }
 function newsMarkVocab(text, vocab) {

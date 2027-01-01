@@ -39,6 +39,8 @@ EXPR_VOICE = {
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'vi': {'voice': 'vi-VN-HoaiMyNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'ar': {'voice': 'ar-SA-ZariyahNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'la': {'voice': 'it-IT-IsabellaNeural', 'rate': '-15%', 'pitch': '+0Hz'},  # 이탈리아어 음성 + 철자 변환
 }
 
