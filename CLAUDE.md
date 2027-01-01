@@ -33,12 +33,12 @@ data/{lang}/
   meta.json          ← totalLevels, 레벨별 한국어 제목
   level01~25.json    ← 레벨별 대화·어휘
   vocab.json         ← 단어장 (한글 초성 색인용)
-  patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh, es, ja)
-  pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh, es, ja)
-  dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh, es, ja)
-  drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh, es, ja)
-  news.json          ← 고급 회화 코스 뉴스 보도 읽기 데이터 (zh, es, ja)
-  news-audio/        ← 뉴스 문장·주요 단어 mp3 클립 + manifest.json (zh, es, ja)
+  patterns.json      ← 중급 회화 코스 유형별 연습 데이터 (zh, es, ja, fr)
+  pattern-audio/     ← 유형별 연습 mp3 클립 + manifest.json (zh, es, ja, fr)
+  dramas.json        ← 중급 회화 코스 드라마 대본 읽기 데이터 (zh, es, ja, fr)
+  drama-audio/       ← 드라마 대사·핵심 표현 mp3 클립 + manifest.json (zh, es, ja, fr)
+  news.json          ← 고급 회화 코스 뉴스 보도 읽기 데이터 (zh, es, ja, fr)
+  news-audio/        ← 뉴스 문장·주요 단어 mp3 클립 + manifest.json (zh, es, ja, fr)
   images/            ← 레슨/퀴즈 배경 이미지 (zh, es, fr, ja만 있음)
 .github/workflows/deploy.yml
 tools/gen_autoplay_audio.py ← 자동재생용 오디오 생성 스크립트 (macOS 전용, 배포되지 않음)
@@ -67,14 +67,14 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 |---|---|
 | `#/` | 언어 선택 (`renderLangSelect`) |
 | `#/{lang}` | 언어 소개 (`renderLangIntro`) — 상단 학습 모드 롤링 픽커(`renderCoursePicker`/`initCoursePicker`) |
-| `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh', 'es', 'ja']`만 노출) |
-| `#/{lang}/intermediate` | 중급 회화 코스(유형별) — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh', 'es', 'ja']`만) |
+| `#/{lang}/autoplay` | 자동재생 회화 학습 (`renderAutoPlay`, 현재 `AUTOPLAY_LANGS = ['zh', 'es', 'ja', 'fr']`만 노출) |
+| `#/{lang}/intermediate` | 중급 회화 코스(유형별) — 유형 목록 (`renderIntermediate`, `INTERMEDIATE_LANGS = ['zh', 'es', 'ja', 'fr']`만) |
 | `#/{lang}/pattern/N` | 유형별 연습 드릴 (`renderPatternDrill`) |
 | `#/{lang}/dramas` | 중급 회화 코스(대본) — 작품 목록 (`renderDramaCourse`) |
 | `#/{lang}/drama/{작품id}/N` | 드라마 대본 읽기 N화 (`renderDramaEpisode`) |
 | `#/{lang}/drama/{작품id}/N/watch` | 드라마 자막 재생 모드 (`renderDramaWatch`, `?auto=1`이면 바로 재생) |
 | `#/{lang}/drama/N(/watch)` | 예전 주소 → `shanghai` 작품으로 리다이렉트 |
-| `#/{lang}/advanced` | 고급 회화 코스(뉴스 보도) — 기사 목록 (`renderAdvanced`, `ADVANCED_LANGS = ['zh', 'es', 'ja']`만) |
+| `#/{lang}/advanced` | 고급 회화 코스(뉴스 보도) — 기사 목록 (`renderAdvanced`, `ADVANCED_LANGS = ['zh', 'es', 'ja', 'fr']`만) |
 | `#/{lang}/news/N` | 뉴스 기사 읽기 (`renderNewsArticle`) |
 | `#/{lang}/news/N/vocab` | 기사 주요 단어 학습: 단어 카드 → 확인 퀴즈 (`renderNewsVocab`) |
 | `#/{lang}/levels` | 레벨 목록 (`renderHome`) |
@@ -103,13 +103,14 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 통과 기준: 8문제 이상 (`PASS_THRESHOLD = 8`)
 - 모든 레벨 자유 접근, 통과한 레벨은 아이콘에 대각선 PASS 리본 표시
 
-### 중급·고급 코스 공통 (zh, es, ja)
-- 중국어·스페인어·일본어가 같은 구성: 유형별 12개, 드라마 5편(28화), 뉴스 12편, 자동재생. 화면 코드는 언어 공통이고 데이터·오디오만 언어별
-- 발음 표기: zh는 병음, es·ja는 한글 발음(기존 레벨 데이터와 같은 방식). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
+### 중급·고급 코스 공통 (zh, es, ja, fr)
+- 중국어·스페인어·일본어·프랑스어가 같은 구성: 유형별 12개, 드라마 5편(28화), 뉴스 12편, 자동재생. 화면 코드는 언어 공통이고 데이터·오디오만 언어별
+- 발음 표기: zh는 병음, es·ja·fr는 한글 발음(기존 레벨 데이터와 같은 방식). 화면 라벨은 `pronLabel(langCode)`. 유형 데이터의 발음 필드는 `pron`(예전 zh 데이터는 `pinyin`, 둘 다 지원)
 - es 드라마: `madrid`(일상, 8화)·`oficina`(직장)·`viaje`(여행)·`detective`(추리)·`telenovela`(텔레노벨라). 배역 id 접두어 `md_`/`of_`/`vj_`/`dt_`/`tn_`
 - ja 드라마: `tokyo`(일상, 8화)·`office`(직장, 오사카)·`travel`(규슈 여행)·`detective`(가마쿠라 추리)·`jidaigeki`(사극). 일본어 음성은 Keita(남)·Nanami(여) 둘뿐이라 배역은 pitch·rate로 구분(작품 안에서 같은 조합 금지)
+- fr 드라마: `paris`(일상, 8화)·`bureau`(리옹 직장)·`voyage`(남프랑스 여행)·`detective`(브르타뉴 추리)·`epee`(17세기 검객 활극). 배역 id 접두어 `pa_`/`bu_`/`vo_`/`dt_`/`ep_`. `fr-CH-FabriceNeural`은 edge-tts에서 생성이 실패해 쓰지 않음
 - 뉴스 주요 단어 강조(`newsMarkVocab`)는 한자·가나가 든 단어는 부분 일치, 그 외(띄어쓰기 언어)는 단어 경계로만 찾음
-- 남자 목소리 통일: 자동재생 남자 화자(B) = 그 언어 드라마 남자 주인공 목소리 (zh `zh-CN-YunxiNeural`, es `es-ES-AlvaroNeural`, ja `ja-JP-KeitaNeural`)
+- 남자 목소리 통일: 자동재생 남자 화자(B) = 그 언어 드라마 남자 주인공 목소리 (zh `zh-CN-YunxiNeural`, es `es-ES-AlvaroNeural`, ja `ja-JP-KeitaNeural`, fr `fr-FR-HenriNeural`)
 - 언어 추가 시: `data/{lang}/patterns.json`·`dramas.json`·`news.json` 생성, 세 `*_LANGS`에 코드 추가, 4개 생성 스크립트의 언어별 음성 설정(`LANG_CONFIG`/`EXPR_VOICE`/`VOCAB_VOICE`) 추가 후 오디오 생성
 
 ### 학습 모드 롤링 픽커 (언어 소개 페이지)

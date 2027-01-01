@@ -31,6 +31,7 @@ VOCAB_VOICE = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-15%', 'pitch': '+0Hz'},
 }
 
 CONCURRENCY = 4

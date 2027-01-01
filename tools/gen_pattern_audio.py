@@ -29,6 +29,7 @@ LANG_CONFIG = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-15%'},
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-10%'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-10%'},
+    'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-10%'},
 }
 
 CONCURRENCY = 4

@@ -47,6 +47,12 @@ LANG_CONFIG = {
                    'B': {'voice': 'ja-JP-KeitaNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
         'rate': 150,
     },
+    'fr': {
+        'field': 'french',
+        'voices': {'A': {'voice': 'fr-FR-DeniseNeural', 'rate': '-10%', 'pitch': '+0Hz'},
+                   'B': {'voice': 'fr-FR-HenriNeural', 'rate': '-10%', 'pitch': '+0Hz'}},
+        'rate': 150,
+    },
 }
 KO_VOICE = 'Yuna'
 KO_RATE = 185

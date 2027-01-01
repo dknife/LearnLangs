@@ -1,0 +1,618 @@
+{
+ "title": "유형별 연습",
+ "description": "일정한 유형의 표현을 다양한 단어로 바꿔 가며 연습합니다.",
+ "patterns": [
+  {
+   "id": 1,
+   "icon": "🙏",
+   "pattern": "J'aimerais + 동사원형",
+   "pron": "제므레",
+   "korean": "~하고 싶어요 (정중한 희망)",
+   "structure": "J'aimerais + 동사원형 (+ 목적어)",
+   "explanation": "aimer의 조건법 현재형으로, je veux(~원해요)보다 훨씬 부드럽고 정중하게 바람을 나타냅니다. 가게·식당·호텔 등에서 부탁할 때 특히 많이 쓰이며, 뒤에는 동사원형이 바로 옵니다. 다른 인칭은 tu aimerais, vous aimeriez처럼 변합니다.",
+   "examples": [
+    {
+     "foreign": "J'aimerais réserver une table pour deux personnes.",
+     "pron": "제므레 레제르베 윈 따블 뿌르 되 뻬르손.",
+     "korean": "두 명 자리를 예약하고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais essayer cette veste, s'il vous plaît.",
+     "pron": "제므레 에세이에 세뜨 베스뜨, 실 부 쁠레.",
+     "korean": "이 재킷을 입어 보고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais apprendre à jouer de la guitare.",
+     "pron": "제므레 아쁘랑드르 아 주에 드 라 기따르.",
+     "korean": "기타 치는 걸 배우고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais visiter le Mont-Saint-Michel cet été.",
+     "pron": "제므레 비지떼 르 몽 생 미셸 세 떼떼.",
+     "korean": "이번 여름에 몽생미셸에 가 보고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais parler au directeur, s'il vous plaît.",
+     "pron": "제므레 빠를레 오 디렉뙤르, 실 부 쁠레.",
+     "korean": "책임자분과 이야기하고 싶습니다."
+    },
+    {
+     "foreign": "J'aimerais changer de l'argent en euros.",
+     "pron": "제므레 샹제 드 라르장 앙 뇌로.",
+     "korean": "돈을 유로로 환전하고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais savoir à quelle heure part le train.",
+     "pron": "제므레 사부아르 아 껠 뢰르 빠르 르 뜨렝.",
+     "korean": "기차가 몇 시에 출발하는지 알고 싶어요."
+    },
+    {
+     "foreign": "J'aimerais prendre un café avant de partir.",
+     "pron": "제므레 쁘랑드르 엉 까페 아방 드 빠르띠르.",
+     "korean": "떠나기 전에 커피 한잔하고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "icon": "❗",
+   "pattern": "Il faut + 동사원형 / Il faut que + 접속법",
+   "pron": "일 포 / 일 포 끄",
+   "korean": "~해야 한다",
+   "structure": "Il faut + 동사원형 / Il faut que + 주어 + 접속법",
+   "explanation": "'~해야 한다'는 의무·필요를 나타내는 비인칭 표현으로, 주어가 늘 il이고 일반적인 의무는 동사원형을 바로 붙입니다. 특정한 사람의 의무를 말할 때는 Il faut que 뒤에 접속법을 씁니다(tu manges, je parte, nous finissions). 부정형 Il ne faut pas는 '~하면 안 된다'는 뜻입니다.",
+   "examples": [
+    {
+     "foreign": "Il faut réserver à l'avance en été.",
+     "pron": "일 포 레제르베 아 라방스 앙 네떼.",
+     "korean": "여름에는 미리 예약해야 해요."
+    },
+    {
+     "foreign": "Il faut prendre le métro pour aller au centre-ville.",
+     "pron": "일 포 쁘랑드르 르 메뜨로 뿌르 알레 오 상뜨르 빌.",
+     "korean": "시내에 가려면 지하철을 타야 해요."
+    },
+    {
+     "foreign": "Il faut que tu manges plus de légumes.",
+     "pron": "일 포 끄 뛰 망주 쁠뤼 드 레귐.",
+     "korean": "너는 채소를 더 먹어야 해."
+    },
+    {
+     "foreign": "Il faut que je parte avant huit heures.",
+     "pron": "일 포 끄 쥬 빠르뜨 아방 위 뙤르.",
+     "korean": "저는 8시 전에 떠나야 해요."
+    },
+    {
+     "foreign": "Il faut que nous finissions ce projet aujourd'hui.",
+     "pron": "일 포 끄 누 피니시옹 스 쁘로제 오주르뒤.",
+     "korean": "우리는 오늘 이 프로젝트를 끝내야 해요."
+    },
+    {
+     "foreign": "Il faut boire beaucoup d'eau quand il fait chaud.",
+     "pron": "일 포 부아르 보꾸 도 깡 띨 페 쇼.",
+     "korean": "더울 때는 물을 많이 마셔야 해요."
+    },
+    {
+     "foreign": "Il faut que vous remplissiez ce formulaire.",
+     "pron": "일 포 끄 부 랑쁠리시에 스 포르뮐레르.",
+     "korean": "이 서류를 작성하셔야 합니다."
+    },
+    {
+     "foreign": "Il ne faut pas oublier ton passeport.",
+     "pron": "일 느 포 빠 우블리에 똥 빠스뽀르.",
+     "korean": "여권을 잊으면 안 돼."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "icon": "⏱️",
+   "pattern": "Venir de + 동사원형",
+   "pron": "브니르 드",
+   "korean": "방금 ~했다",
+   "structure": "주어 + venir(현재형) + de + 동사원형",
+   "explanation": "'오다'라는 뜻의 venir를 현재형으로 쓰고 de + 동사원형을 붙이면 '방금 막 ~했다'는 가까운 과거가 됩니다. venir는 je viens, tu viens, il vient, nous venons, vous venez, ils viennent로 변하며, 모음 앞에서 de는 d'로 줄어듭니다.",
+   "examples": [
+    {
+     "foreign": "Je viens de finir mes devoirs.",
+     "pron": "쥬 비엥 드 피니르 메 드부아르.",
+     "korean": "방금 숙제를 끝냈어요."
+    },
+    {
+     "foreign": "Elle vient d'arriver à la gare.",
+     "pron": "엘 비엥 다리베 아 라 가르.",
+     "korean": "그녀는 방금 역에 도착했어요."
+    },
+    {
+     "foreign": "Nous venons de déménager à Lyon.",
+     "pron": "누 브농 드 데메나제 아 리옹.",
+     "korean": "우리는 얼마 전에 리옹으로 이사했어요."
+    },
+    {
+     "foreign": "Le train vient de partir, il faut attendre le prochain.",
+     "pron": "르 뜨렝 비엥 드 빠르띠르, 일 포 따땅드르 르 쁘로셍.",
+     "korean": "기차가 방금 떠났어요, 다음 걸 기다려야 해요."
+    },
+    {
+     "foreign": "Je viens de recevoir ton message.",
+     "pron": "쥬 비엥 드 르스부아르 똥 메사주.",
+     "korean": "방금 네 메시지를 받았어."
+    },
+    {
+     "foreign": "Ils viennent d'acheter une nouvelle voiture.",
+     "pron": "일 비엔 다슈떼 윈 누벨 부아뛰르.",
+     "korean": "그들은 막 새 차를 샀어요."
+    },
+    {
+     "foreign": "Tu viens de manger ? Tu n'as pas faim ?",
+     "pron": "뛰 비엥 드 망제? 뛰 나 빠 펭?",
+     "korean": "방금 먹었어? 배 안 고파?"
+    },
+    {
+     "foreign": "Mon frère vient de trouver un travail à Paris.",
+     "pron": "몽 프레르 비엥 드 뜨루베 엉 뜨라바이 아 빠리.",
+     "korean": "제 형이 얼마 전에 파리에서 일자리를 구했어요."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "icon": "📅",
+   "pattern": "Ça fait + 기간 + que …",
+   "pron": "사 페 … 끄",
+   "korean": "~한 지 ~ 되었다",
+   "structure": "Ça fait + 기간 + que + 주어 + 동사(현재형)",
+   "explanation": "어떤 일이 시작된 뒤 지금까지 이어지고 있는 기간을 말할 때 씁니다. 지금도 계속되는 일이므로 que 뒤의 동사는 보통 현재형을 쓰는 점이 한국어와 다릅니다. 부정문(je ne fume plus)과 함께 쓰면 '~하지 않은 지 ~ 되었다'가 됩니다.",
+   "examples": [
+    {
+     "foreign": "Ça fait trois ans que j'habite en France.",
+     "pron": "사 페 뜨루아 장 끄 자비뜨 앙 프랑스.",
+     "korean": "프랑스에 산 지 3년 됐어요."
+    },
+    {
+     "foreign": "Ça fait une heure que je t'attends !",
+     "pron": "사 페 위 뇌르 끄 쥬 따땅!",
+     "korean": "너 기다린 지 한 시간이나 됐어!"
+    },
+    {
+     "foreign": "Ça fait longtemps qu'on ne s'est pas vus.",
+     "pron": "사 페 롱땅 꽁 느 세 빠 뷔.",
+     "korean": "우리 못 본 지 오래됐네요."
+    },
+    {
+     "foreign": "Ça fait deux semaines que je suis malade.",
+     "pron": "사 페 되 스멘 끄 쥬 쉬 말라드.",
+     "korean": "아픈 지 2주 됐어요."
+    },
+    {
+     "foreign": "Ça fait six mois que j'apprends le français.",
+     "pron": "사 페 시 무아 끄 자쁘랑 르 프랑세.",
+     "korean": "프랑스어를 배운 지 6개월 됐어요."
+    },
+    {
+     "foreign": "Ça fait dix minutes que le bus est en retard.",
+     "pron": "사 페 디 미뉘뜨 끄 르 뷔스 에 땅 르따르.",
+     "korean": "버스가 늦은 지 10분이 됐어요."
+    },
+    {
+     "foreign": "Ça fait combien de temps que tu travailles ici ?",
+     "pron": "사 페 꽁비엥 드 땅 끄 뛰 뜨라바이 이시?",
+     "korean": "여기서 일한 지 얼마나 됐어?"
+    },
+    {
+     "foreign": "Ça fait un mois que je ne fume plus.",
+     "pron": "사 페 엉 무아 끄 쥬 느 퓜 쁠뤼.",
+     "korean": "담배를 끊은 지 한 달 됐어요."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "icon": "🔀",
+   "pattern": "Si + 현재, 미래/현재",
+   "pron": "시",
+   "korean": "만약 ~하면",
+   "structure": "Si + 주어 + 현재형, 주어 + 미래형/현재형/명령형",
+   "explanation": "실제로 일어날 수 있는 조건을 말할 때 si 뒤에는 미래형이 아니라 현재형을 씁니다. 뒤 문장에는 미래형(on restera), 현재형(on peut), 명령형(va)이 올 수 있습니다. si는 il·ils 앞에서만 s'il, s'ils로 줄어듭니다.",
+   "examples": [
+    {
+     "foreign": "S'il pleut demain, on restera à la maison.",
+     "pron": "실 쁠뢰 드멩, 옹 레스뜨라 아 라 메종.",
+     "korean": "내일 비가 오면 집에 있을 거예요."
+    },
+    {
+     "foreign": "Si tu as le temps, on peut aller au cinéma.",
+     "pron": "시 뛰 아 르 땅, 옹 뾔 딸레 오 시네마.",
+     "korean": "시간 있으면 영화 보러 갈 수 있어."
+    },
+    {
+     "foreign": "Si vous avez des questions, n'hésitez pas.",
+     "pron": "시 부 자베 데 께스띠옹, 네지떼 빠.",
+     "korean": "질문이 있으시면 주저하지 마세요."
+    },
+    {
+     "foreign": "Si je gagne au loto, j'achèterai une maison.",
+     "pron": "시 쥬 간뉴 오 로또, 자셰뜨레 윈 메종.",
+     "korean": "복권에 당첨되면 집을 살 거예요."
+    },
+    {
+     "foreign": "Si tu es fatigué, va te coucher.",
+     "pron": "시 뛰 에 파띠게, 바 뜨 꾸셰.",
+     "korean": "피곤하면 가서 자."
+    },
+    {
+     "foreign": "Si on part maintenant, on arrivera à l'heure.",
+     "pron": "시 옹 빠르 멩뜨낭, 옹 나리브라 아 뢰르.",
+     "korean": "지금 출발하면 제시간에 도착할 거예요."
+    },
+    {
+     "foreign": "Si le magasin est fermé, je reviendrai demain.",
+     "pron": "시 르 마가젱 에 페르메, 쥬 르비엥드레 드멩.",
+     "korean": "가게가 문을 닫았으면 내일 다시 올게요."
+    },
+    {
+     "foreign": "Si tu veux, je peux t'aider à porter ton sac.",
+     "pron": "시 뛰 뵈, 쥬 뾔 떼데 아 뽀르떼 똥 삭.",
+     "korean": "원하면 가방 드는 거 도와줄 수 있어."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "icon": "🌂",
+   "pattern": "Même si … / Bien que + 접속법",
+   "pron": "멤 시 / 비엥 끄",
+   "korean": "비록 ~지만 / ~라 해도",
+   "structure": "Même si + 직설법, … / Bien que + 접속법, …",
+   "explanation": "두 표현 모두 '~이지만, ~라 해도'라는 양보를 나타냅니다. même si 뒤에는 보통의 직설법을 쓰지만, bien que 뒤에는 반드시 접속법을 씁니다(il soit, ce soit, nous ayons). bien que는 조금 더 격식 있는 느낌이며 il·elle 앞에서 bien qu'로 줄어듭니다.",
+   "examples": [
+    {
+     "foreign": "Même s'il pleut, je vais courir ce matin.",
+     "pron": "멤 실 쁠뢰, 쥬 베 꾸리르 스 마뗑.",
+     "korean": "비가 와도 오늘 아침에 달리러 갈 거예요."
+    },
+    {
+     "foreign": "Même si c'est cher, ce restaurant vaut le coup.",
+     "pron": "멤 시 세 셰르, 스 레스또랑 보 르 꾸.",
+     "korean": "비싸긴 해도 이 식당은 갈 만해요."
+    },
+    {
+     "foreign": "Je vais sortir même si je suis un peu fatigué.",
+     "pron": "쥬 베 소르띠르 멤 시 쥬 쉬 정 뾔 파띠게.",
+     "korean": "조금 피곤하지만 나갈 거예요."
+    },
+    {
+     "foreign": "Même si elle est occupée, elle m'aide toujours.",
+     "pron": "멤 시 엘 레 또뀌뻬, 엘 메드 뚜주르.",
+     "korean": "그녀는 바빠도 항상 저를 도와줘요."
+    },
+    {
+     "foreign": "Bien qu'il soit tard, il travaille encore.",
+     "pron": "비엥 낄 수아 따르, 일 뜨라바이 앙꼬르.",
+     "korean": "늦은 시간인데도 그는 아직 일하고 있어요."
+    },
+    {
+     "foreign": "Bien que ce soit difficile, j'aime apprendre le français.",
+     "pron": "비엥 끄 스 수아 디피실, 젬 아쁘랑드르 르 프랑세.",
+     "korean": "어렵긴 하지만 프랑스어 배우는 게 좋아요."
+    },
+    {
+     "foreign": "Bien qu'elle soit malade, elle est venue au travail.",
+     "pron": "비엥 껠 수아 말라드, 엘 레 브뉘 오 뜨라바이.",
+     "korean": "그녀는 아픈데도 출근했어요."
+    },
+    {
+     "foreign": "Bien que nous ayons peu de temps, visitons le musée.",
+     "pron": "비엥 끄 누 제이옹 뾔 드 땅, 비지똥 르 뮈제.",
+     "korean": "시간은 별로 없지만 박물관을 구경합시다."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "icon": "📈",
+   "pattern": "De plus en plus …",
+   "pron": "드 쁠뤼 장 쁠뤼",
+   "korean": "점점 더 ~",
+   "structure": "de plus en plus + 형용사/부사 · de plus en plus de + 명사",
+   "explanation": "상태나 정도가 '점점 더' 커지는 것을 나타냅니다. 형용사·부사 앞에는 그대로 쓰고, 명사 앞에는 de를 붙여 de plus en plus de gens(점점 더 많은 사람)처럼 씁니다. plus en은 연음되어 '쁠뤼 장'으로 발음하며, 반대말은 de moins en moins(점점 덜)입니다.",
+   "examples": [
+    {
+     "foreign": "Il fait de plus en plus froid.",
+     "pron": "일 페 드 쁠뤼 장 쁠뤼 프루아.",
+     "korean": "날씨가 점점 추워져요."
+    },
+    {
+     "foreign": "Mon français est de plus en plus naturel.",
+     "pron": "몽 프랑세 에 드 쁠뤼 장 쁠뤼 나뛰렐.",
+     "korean": "제 프랑스어가 점점 자연스러워지고 있어요."
+    },
+    {
+     "foreign": "Les loyers sont de plus en plus chers à Paris.",
+     "pron": "레 루아이에 송 드 쁠뤼 장 쁠뤼 셰르 아 빠리.",
+     "korean": "파리는 월세가 점점 비싸지고 있어요."
+    },
+    {
+     "foreign": "De plus en plus de gens travaillent à la maison.",
+     "pron": "드 쁠뤼 장 쁠뤼 드 장 뜨라바이 아 라 메종.",
+     "korean": "점점 더 많은 사람들이 재택근무를 해요."
+    },
+    {
+     "foreign": "Mon fils devient de plus en plus grand.",
+     "pron": "몽 피스 드비엥 드 쁠뤼 장 쁠뤼 그랑.",
+     "korean": "제 아들이 점점 커 가요."
+    },
+    {
+     "foreign": "Je me lève de plus en plus tôt.",
+     "pron": "쥬 므 레브 드 쁠뤼 장 쁠뤼 또.",
+     "korean": "저는 점점 더 일찍 일어나요."
+    },
+    {
+     "foreign": "Ce quartier est de plus en plus animé le soir.",
+     "pron": "스 까르띠에 에 드 쁠뤼 장 쁠뤼 자니메 르 수아르.",
+     "korean": "이 동네는 저녁에 점점 더 활기차져요."
+    },
+    {
+     "foreign": "Les jours sont de plus en plus longs en été.",
+     "pron": "레 주르 송 드 쁠뤼 장 쁠뤼 롱 앙 네떼.",
+     "korean": "여름에는 낮이 점점 길어져요."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "icon": "🔄",
+   "pattern": "Être en train de + 동사원형",
+   "pron": "에뜨르 앙 뜨렝 드",
+   "korean": "~하는 중이다",
+   "structure": "주어 + être + en train de + 동사원형",
+   "explanation": "프랑스어에는 영어의 진행형이 따로 없어서, 지금 한창 하고 있는 동작을 강조할 때 이 표현을 씁니다. être는 je suis, tu es, il est, nous sommes, vous êtes, ils sont으로 변하고, 과거에 하던 중이었다면 반과거 j'étais를 씁니다. est en, sont en은 연음되어 '에 땅', '송 땅'으로 발음합니다.",
+   "examples": [
+    {
+     "foreign": "Je suis en train de préparer le dîner.",
+     "pron": "쥬 쉬 장 뜨렝 드 쁘레빠레 르 디네.",
+     "korean": "저녁을 준비하는 중이에요."
+    },
+    {
+     "foreign": "Elle est en train de téléphoner à sa mère.",
+     "pron": "엘 레 땅 뜨렝 드 뗄레포네 아 사 메르.",
+     "korean": "그녀는 어머니와 통화하는 중이에요."
+    },
+    {
+     "foreign": "Nous sommes en train de regarder un film.",
+     "pron": "누 솜 장 뜨렝 드 르가르데 엉 필름.",
+     "korean": "우리는 영화를 보는 중이에요."
+    },
+    {
+     "foreign": "Il est en train de réparer son vélo.",
+     "pron": "일 레 땅 뜨렝 드 레빠레 송 벨로.",
+     "korean": "그는 자전거를 고치는 중이에요."
+    },
+    {
+     "foreign": "Tu es en train de travailler ? Je te rappelle plus tard.",
+     "pron": "뛰 에 앙 뜨렝 드 뜨라바이예? 쥬 뜨 라뻴 쁠뤼 따르.",
+     "korean": "일하는 중이야? 나중에 다시 전화할게."
+    },
+    {
+     "foreign": "Les enfants sont en train de jouer dans le jardin.",
+     "pron": "레 장팡 송 땅 뜨렝 드 주에 당 르 자르뎅.",
+     "korean": "아이들은 정원에서 노는 중이에요."
+    },
+    {
+     "foreign": "J'étais en train de dormir quand tu as appelé.",
+     "pron": "제떼 장 뜨렝 드 도르미르 깡 뛰 아 아쁠레.",
+     "korean": "네가 전화했을 때 나는 자는 중이었어."
+    },
+    {
+     "foreign": "Ils sont en train de chercher un appartement.",
+     "pron": "일 송 땅 뜨렝 드 셰르셰 어 나빠르뜨망.",
+     "korean": "그들은 아파트를 찾는 중이에요."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "icon": "🧰",
+   "pattern": "Avoir besoin de …",
+   "pron": "아부아르 브주엥 드",
+   "korean": "~가 필요하다",
+   "structure": "주어 + avoir + besoin de + 명사/동사원형",
+   "explanation": "'~가 필요하다'는 뜻으로 de 뒤에 명사나 동사원형이 모두 올 수 있습니다. avoir는 j'ai, tu as, il a, nous avons, vous avez, ils ont으로 변하며, 부정문은 je n'ai pas besoin de가 됩니다. 모음 앞에서 de는 d'로 줄어듭니다(d'aide, d'un peu).",
+   "examples": [
+    {
+     "foreign": "J'ai besoin d'un peu de repos.",
+     "pron": "제 브주엥 덩 뾔 드 르뽀.",
+     "korean": "좀 쉬어야겠어요."
+    },
+    {
+     "foreign": "Tu as besoin d'aide pour porter ça ?",
+     "pron": "뛰 아 브주엥 데드 뿌르 뽀르떼 사?",
+     "korean": "그거 드는 데 도움 필요해?"
+    },
+    {
+     "foreign": "Nous avons besoin de deux billets pour Marseille.",
+     "pron": "누 자봉 브주엥 드 되 비예 뿌르 마르세유.",
+     "korean": "마르세유행 표가 두 장 필요해요."
+    },
+    {
+     "foreign": "Elle a besoin de dormir plus longtemps.",
+     "pron": "엘 라 브주엥 드 도르미르 쁠뤼 롱땅.",
+     "korean": "그녀는 잠을 더 오래 자야 해요."
+    },
+    {
+     "foreign": "J'ai besoin de ton avis sur ce projet.",
+     "pron": "제 브주엥 드 또 나비 쉬르 스 쁘로제.",
+     "korean": "이 프로젝트에 대한 네 의견이 필요해."
+    },
+    {
+     "foreign": "On a besoin de pain et de lait.",
+     "pron": "오 나 브주엥 드 뼁 에 드 레.",
+     "korean": "우리 빵이랑 우유가 필요해."
+    },
+    {
+     "foreign": "Vous avez besoin d'autre chose ?",
+     "pron": "부 자베 브주엥 도뜨르 쇼즈?",
+     "korean": "다른 것도 필요하세요?"
+    },
+    {
+     "foreign": "Je n'ai pas besoin de sac, merci.",
+     "pron": "쥬 네 빠 브주엥 드 삭, 메르시.",
+     "korean": "봉투는 필요 없어요, 감사합니다."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "icon": "💭",
+   "pattern": "Je trouve que / Il me semble que …",
+   "pron": "쥬 뜨루브 끄 / 일 므 상블 끄",
+   "korean": "내 생각엔 ~인 것 같다",
+   "structure": "Je trouve que + 직설법 / Il me semble que + 직설법",
+   "explanation": "Je trouve que는 '내가 보기엔 ~하다'처럼 개인적인 평가나 의견을 말할 때, Il me semble que는 '~인 것 같다'처럼 조심스럽게 추측할 때 씁니다. 긍정문에서는 두 표현 모두 뒤에 직설법을 씁니다. que는 모음 앞에서 qu'로 줄어듭니다(qu'il).",
+   "examples": [
+    {
+     "foreign": "Je trouve que ce film est un peu long.",
+     "pron": "쥬 뜨루브 끄 스 필름 에 떵 뾔 롱.",
+     "korean": "이 영화는 좀 긴 것 같아요."
+    },
+    {
+     "foreign": "Je trouve que tu as raison.",
+     "pron": "쥬 뜨루브 끄 뛰 아 레종.",
+     "korean": "내 생각엔 네 말이 맞아."
+    },
+    {
+     "foreign": "Je trouve que cette couleur te va bien.",
+     "pron": "쥬 뜨루브 끄 세뜨 꿀뢰르 뜨 바 비엥.",
+     "korean": "이 색이 너한테 잘 어울리는 것 같아."
+    },
+    {
+     "foreign": "Je trouve que le français est une belle langue.",
+     "pron": "쥬 뜨루브 끄 르 프랑세 에 뛴 벨 랑그.",
+     "korean": "프랑스어는 아름다운 언어라고 생각해요."
+    },
+    {
+     "foreign": "Il me semble que le magasin ferme à vingt heures.",
+     "pron": "일 므 상블 끄 르 마가젱 페름 아 벵 뙤르.",
+     "korean": "가게가 저녁 8시에 닫는 것 같아요."
+    },
+    {
+     "foreign": "Il me semble que nous nous sommes déjà rencontrés.",
+     "pron": "일 므 상블 끄 누 누 솜 데자 랑꽁뜨레.",
+     "korean": "우리 전에 만난 적 있는 것 같아요."
+    },
+    {
+     "foreign": "Il me semble qu'il va pleuvoir cet après-midi.",
+     "pron": "일 므 상블 낄 바 쁠뢰부아르 세 따쁘레 미디.",
+     "korean": "오늘 오후에 비가 올 것 같아요."
+    },
+    {
+     "foreign": "Il me semble que tu as l'air fatigué aujourd'hui.",
+     "pron": "일 므 상블 끄 뛰 아 레르 파띠게 오주르뒤.",
+     "korean": "너 오늘 피곤해 보이는 것 같아."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "icon": "🎯",
+   "pattern": "Pour + 동사원형 / Pour que + 접속법",
+   "pron": "뿌르 / 뿌르 끄",
+   "korean": "~하기 위해 / ~하도록",
+   "structure": "Pour + 동사원형 / Pour que + 주어 + 접속법",
+   "explanation": "목적을 나타낼 때 주어가 같으면 pour + 동사원형을, 주어가 다르면 pour que + 접속법을 씁니다(tu m'appelles, la chambre soit, vous compreniez). 부정 목적은 pour ne pas + 동사원형으로 ne pas를 동사원형 앞에 둡니다.",
+   "examples": [
+    {
+     "foreign": "Je me lève tôt pour faire du sport.",
+     "pron": "쥬 므 레브 또 뿌르 페르 뒤 스뽀르.",
+     "korean": "운동하려고 일찍 일어나요."
+    },
+    {
+     "foreign": "J'économise pour voyager au Japon.",
+     "pron": "제꼬노미즈 뿌르 부아이아제 오 자뽕.",
+     "korean": "일본 여행을 가려고 돈을 모으고 있어요."
+    },
+    {
+     "foreign": "Elle étudie beaucoup pour réussir son examen.",
+     "pron": "엘 레뛰디 보꾸 뿌르 레위시르 소 네그자멩.",
+     "korean": "그녀는 시험에 합격하려고 열심히 공부해요."
+    },
+    {
+     "foreign": "Il faut partir tôt pour ne pas rater le train.",
+     "pron": "일 포 빠르띠르 또 뿌르 느 빠 라떼 르 뜨렝.",
+     "korean": "기차를 놓치지 않으려면 일찍 출발해야 해요."
+    },
+    {
+     "foreign": "Je te donne mon numéro pour que tu m'appelles.",
+     "pron": "쥬 뜨 돈 몽 뉘메로 뿌르 끄 뛰 마뻴.",
+     "korean": "나한테 전화하라고 내 번호 줄게."
+    },
+    {
+     "foreign": "Parle plus fort pour que tout le monde t'entende.",
+     "pron": "빠를 쁠뤼 포르 뿌르 끄 뚤 르 몽드 땅땅드.",
+     "korean": "모두가 들을 수 있게 더 크게 말해."
+    },
+    {
+     "foreign": "J'ouvre la fenêtre pour que la chambre soit plus fraîche.",
+     "pron": "주브르 라 프네뜨르 뿌르 끄 라 샹브르 수아 쁠뤼 프레슈.",
+     "korean": "방이 더 시원해지도록 창문을 열게요."
+    },
+    {
+     "foreign": "Nous parlons lentement pour que vous compreniez bien.",
+     "pron": "누 빠를롱 랑뜨망 뿌르 끄 부 꽁쁘르니에 비엥.",
+     "korean": "잘 이해하시도록 천천히 말할게요."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "icon": "🍀",
+   "pattern": "J'espère que …",
+   "pron": "제스뻬르 끄",
+   "korean": "~하면 좋겠다 / ~하길 바란다",
+   "structure": "J'espère que + 직설법(현재/미래/복합과거)",
+   "explanation": "상대에게 좋은 일을 바라거나 기대를 나타낼 때 쓰는 표현입니다. '바라다'라는 뜻이지만 souhaiter que와 달리 뒤에 접속법이 아닌 직설법을 쓰며, 앞으로의 일은 주로 미래형(il fera, tu réussiras)으로 말합니다. que는 모음 앞에서 qu'로 줄어듭니다.",
+   "examples": [
+    {
+     "foreign": "J'espère que tu vas bien.",
+     "pron": "제스뻬르 끄 뛰 바 비엥.",
+     "korean": "잘 지내고 있길 바라."
+    },
+    {
+     "foreign": "J'espère qu'il fera beau ce week-end.",
+     "pron": "제스뻬르 낄 프라 보 스 위껜드.",
+     "korean": "이번 주말에 날씨가 좋으면 좋겠어요."
+    },
+    {
+     "foreign": "J'espère que le train ne sera pas en retard.",
+     "pron": "제스뻬르 끄 르 뜨렝 느 스라 빠 장 르따르.",
+     "korean": "기차가 늦지 않으면 좋겠어요."
+    },
+    {
+     "foreign": "J'espère que vous avez passé de bonnes vacances.",
+     "pron": "제스뻬르 끄 부 자베 빠세 드 본 바깡스.",
+     "korean": "즐거운 휴가 보내셨길 바랍니다."
+    },
+    {
+     "foreign": "J'espère qu'on se reverra bientôt.",
+     "pron": "제스뻬르 꽁 스 르베라 비엥또.",
+     "korean": "곧 다시 만나면 좋겠어요."
+    },
+    {
+     "foreign": "J'espère que le repas vous plaira.",
+     "pron": "제스뻬르 끄 르 르빠 부 쁠레라.",
+     "korean": "식사가 마음에 드시면 좋겠어요."
+    },
+    {
+     "foreign": "J'espère que tu réussiras ton examen.",
+     "pron": "제스뻬르 끄 뛰 레위시라 또 네그자멩.",
+     "korean": "네가 시험에 합격하길 바라."
+    },
+    {
+     "foreign": "J'espère que ton frère va mieux.",
+     "pron": "제스뻬르 끄 똥 프레르 바 미외.",
+     "korean": "네 형이 좀 나아졌으면 좋겠다."
+    }
+   ]
+  }
+ ]
+}

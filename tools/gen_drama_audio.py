@@ -35,6 +35,7 @@ EXPR_VOICE = {
     'zh': {'voice': 'zh-CN-XiaoxiaoNeural', 'rate': '-20%', 'pitch': '+0Hz'},
     'es': {'voice': 'es-ES-ElviraNeural', 'rate': '-15%', 'pitch': '+0Hz'},
     'ja': {'voice': 'ja-JP-NanamiNeural', 'rate': '-15%', 'pitch': '+0Hz'},
+    'fr': {'voice': 'fr-FR-DeniseNeural', 'rate': '-15%', 'pitch': '+0Hz'},
 }
 
 CONCURRENCY = 4
@@ -54,7 +55,14 @@ async def render(sem, cfg, text, out):
         return False
     async with sem:
         tmp = out + '.tmp.mp3'
-        await edge_tts.Communicate(text, cfg['voice'], rate=cfg['rate'], pitch=cfg['pitch']).save(tmp)
+        for attempt in range(5):  # 서비스가 가끔 연결을 끊으므로 재시도
+            try:
+                await edge_tts.Communicate(text, cfg['voice'], rate=cfg['rate'], pitch=cfg['pitch']).save(tmp)
+                break
+            except Exception:
+                if attempt == 4:
+                    raise
+                await asyncio.sleep(3 * (attempt + 1))
         os.replace(tmp, out)
     return True
 
