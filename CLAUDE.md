@@ -1,7 +1,7 @@
 # LearnLangs - 외국어 생활회화 학습 웹서비스
 
 ## 프로젝트 개요
-한국어 사용자를 위한 다국어 생활회화 학습 SPA. 10개 언어 × 25단계. GitHub Pages(https://dknife.github.io/LearnLangs/)로 배포되는 백엔드·빌드 없는 정적 사이트.
+한국어 사용자를 위한 다국어 생활회화 학습 SPA. 8개 언어 × 25단계. GitHub Pages(https://dknife.github.io/LearnLangs/)로 배포되는 백엔드·빌드 없는 정적 사이트.
 
 | 코드 | 언어 | 외국어 필드 | 발음 필드 | 제목 필드 | TTS |
 |---|---|---|---|---|---|
@@ -9,11 +9,9 @@
 | es | 스페인어 | `spanish` | `pronunciation` | `titleEs` | es-ES |
 | fr | 프랑스어 | `french` | `pronunciation` | `titleFr` | fr-FR |
 | ja | 일본어 | `japanese` | `reading` | `titleJa` | ja-JP |
-| sw | 스와힐리어 | `swahili` | `pronunciation` | `titleSw` | sw |
 | ar | 아랍어 | `arabic` | `romanization` | `titleAr` | ar-SA |
 | th | 태국어 | `thai` | `pronunciation` | `titleTh` | th-TH |
 | vi | 베트남어 | `vietnamese` | `pronunciation` | `titleVi` | vi-VN |
-| ru | 러시아어 | `russian` | `pronunciation` | `titleRu` | ru-RU |
 | la | 라틴어 | `latin` | `pronunciation` | `titleLa` | la |
 
 ## 기술 스택
@@ -167,5 +165,5 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 1. `data/{lang}/`에 `meta.json`, `level01~25.json`, `vocab.json` 생성
 2. `app.js`의 `LANGS`, `LANG_INTROS`, `LANG_ALPHABETS`, `GRAMMAR_DATA`에 항목 추가
 3. `grammar-data.js`의 `GRAMMAR_EXTRA`에 레벨 2~10 추가
-4. `handleRoute()`의 라우트 정규식들(`(zh|es|fr|...|la)`)에 언어 코드 추가 — 여러 곳에 하드코딩되어 있음
+4. `handleRoute()`의 라우트 정규식들(`(zh|es|fr|ja|ar|th|vi|la)`)에 언어 코드 추가 — 여러 곳에 하드코딩되어 있음
 5. `index.html`의 description 등 언어 수 표기 확인
