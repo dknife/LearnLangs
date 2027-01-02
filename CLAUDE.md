@@ -18,6 +18,7 @@
 - Web Speech API (TTS)
 - localStorage (진도·통계·설정)
 - GitHub Pages + GitHub Actions 배포
+- PWA (설치형 웹 앱, 오프라인 지원): `manifest.webmanifest` + 서비스 워커 `sw.js`
 
 ## 파일 구조
 ```
@@ -25,6 +26,9 @@ index.html           ← 엔트리 포인트 (헤더, <main id="app">, 푸터)
 app.js               ← 설정·라우팅·렌더링·퀴즈 로직 전체
 grammar-data.js      ← 문법 레벨 2~10 데이터 (GRAMMAR_EXTRA, 자동 생성된 한 줄 파일)
 style.css            ← 전체 스타일
+manifest.webmanifest ← PWA 앱 정보 (이름·아이콘·standalone)
+sw.js                ← 서비스 워커 (오프라인 캐시, 아래 "PWA" 참고)
+icons/               ← 앱 아이콘 (icon-192/512.png, apple-touch-icon.png)
 images/              ← 마스코트(Louis.png, Harry.jpg), 페이지 랜덤 사진(img001~031.jpg)
 data/{lang}/
   meta.json          ← totalLevels, 레벨별 한국어 제목
@@ -156,6 +160,14 @@ WORKLOG.md           ← 과거 작업 기록 (일부 내용은 현재 구조와
 - 한 번에 한 곳에서만 재생(BroadcastChannel로 다른 탭 재생 중지), 탭을 닫으면(pagehide) 정지
 - 일시정지/재개, 다음 레벨 건너뛰기, 그만하기 지원. 라우트가 바뀌면 `handleRoute()`에서 `AutoPlay.stop()`
 - 다른 언어에도 켜려면 `AUTOPLAY_LANGS`에 코드 추가 + 생성 스크립트 `LANG_CONFIG`에 음성 설정 추가 후 오디오 생성
+
+### PWA (설치·오프라인)
+- `index.html`이 `sw.js`를 등록. 헤더 "📲 앱 설치" 버튼은 `beforeinstallprompt`가 올 때만 보임(`initInstallButton`), iOS는 언어 소개의 오프라인 카드에 "공유 → 홈 화면에 추가" 안내
+- 캐시 전략(`sw.js`): 앱 코드(html/js/css)·데이터 JSON은 네트워크 우선(4초 넘거나 실패하면 캐시), mp3·이미지는 캐시 우선(한 번 들은 문장은 자동 저장). `<audio>`의 Range 요청은 캐시 파일을 잘라 206으로 응답(Safari 필수). 설치 시 앱 코드와 7개 언어 `meta.json`을 미리 저장 → 첫 화면은 항상 오프라인에서 열림
+- 캐시 이름: `ll-shell-{VERSION}`(앱 코드, 배포마다 교체), `ll-data`(JSON), `ll-media`(mp3·이미지), `ll-fonts`. 키는 쿼리 없는 절대 URL. `VERSION`의 `__VERSION__`은 `deploy.yml`이 타임스탬프로 치환
+- 언어 전체 내려받기(`Offline`, 언어 소개 페이지 `#offlineCard`): 매니페스트 4개에서 mp3 목록을 만들어 `ll-data`/`ll-media`에 직접 저장(요청에 `X-LL-Offline` 헤더 → 서비스 워커는 통과). 기록은 `learnLangs_offline`. 언어당 약 41~50MB. "업데이트"는 빠진 파일만 받고 JSON은 새로 받음
+- 데이터를 못 불러오면(오프라인인데 저장 안 된 언어) `routeSafely()`가 안내 화면 표시. 드라마·뉴스 로더는 네트워크 오류를 던지고, 오디오 매니페스트는 오프라인 실패를 캐시하지 않음
+- 새 언어를 추가하면 `sw.js`의 `LANG_CODES`에도 추가. 새 최상위 파일은 `SHELL_FILES`와 `deploy.yml`에 추가
 
 ## 주의사항
 - 변경은 `app.js`, `style.css`, `grammar-data.js`, `data/` JSON을 직접 수정

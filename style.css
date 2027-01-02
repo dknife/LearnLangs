@@ -3669,3 +3669,58 @@ mark.news-word:hover { background: #fef3c7; }
 .drama-speaker-name {
   unicode-bidi: plaintext;
 }
+
+/* ----------------------------------------------------------
+   PWA — 앱 설치 버튼, 오프라인 저장 카드
+   ---------------------------------------------------------- */
+.header-actions { display: flex; align-items: center; gap: 0.35rem; }
+.header-install {
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+.header-install:hover { background: rgba(250, 93, 41, 0.18); }
+.header-install[hidden] { display: none; }
+
+.offline-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1rem 1.1rem;
+  margin: 0 0 1.5rem;
+}
+.offline-card[hidden] { display: none; }
+.offline-head { display: flex; align-items: center; gap: 0.5rem; }
+.offline-icon { font-size: 1.15rem; }
+.offline-title { font-weight: 700; font-size: 0.98rem; color: var(--text-primary); }
+.offline-desc { margin: 0.45rem 0 0; font-size: 0.85rem; line-height: 1.55; color: var(--text-secondary); }
+.offline-hint { margin: 0.6rem 0 0; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
+.offline-error { margin: 0.45rem 0 0; font-size: 0.85rem; color: var(--red-600); }
+.offline-actions { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
+.offline-btn {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--text-primary);
+  border: 1px solid var(--text-primary);
+  border-radius: var(--radius-xl);
+  padding: 0.55rem 1.1rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.offline-btn:hover { background: var(--accent); border-color: var(--accent); }
+.offline-btn.ghost { color: var(--text-secondary); background: transparent; border-color: var(--border-strong); }
+.offline-btn.ghost:hover { color: var(--text-primary); background: rgba(34,34,34,0.05); border-color: var(--border-strong); }
+.offline-btn:disabled { opacity: 0.5; cursor: default; }
+.offline-bar { height: 8px; margin-top: 0.7rem; background: var(--bg-secondary); border-radius: 999px; overflow: hidden; }
+.offline-bar-fill { height: 100%; background: var(--accent); border-radius: 999px; transition: width 0.25s ease; }
+.load-error { margin-top: 1rem; }
+a.offline-btn { text-decoration: none; display: inline-block; }

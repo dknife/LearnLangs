@@ -20,6 +20,13 @@
   <meta name="twitter:image" content="https://dknife.github.io/LearnLangs/images/Louis.png">
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#F8F8F8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="LearnLangs">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,12 +42,20 @@
           <p class="header-subtitle">외국어 생활회화</p>
         </div>
       </a>
-      <a href="#/" class="header-home">🏠 홈</a>
+      <div class="header-actions">
+        <button type="button" class="header-install" id="installBtn" hidden>📲 앱 설치</button>
+        <a href="#/" class="header-home">🏠 홈</a>
+      </div>
     </div>
   </header>
   <main id="app" class="main-content"></main>
   <footer class="site-footer">Vibe-Coded by Y.-M. Kang</footer>
   <script src="grammar-data.js?v=3"></script>
   <script src="app.js?v=3"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+  </script>
 </body>
 </html>

@@ -1,0 +1,18 @@
+{
+  "name": "LearnLangs - 외국어 생활회화",
+  "short_name": "LearnLangs",
+  "description": "7개 언어 생활회화 학습: 초급 기초·자동 재생, 중급 유형별·드라마 대본, 고급 뉴스",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F8F8",
+  "theme_color": "#F8F8F8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

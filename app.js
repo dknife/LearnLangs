@@ -948,7 +948,7 @@ const DataLoader = {
     try {
       const resp = await fetch(`data/${langCode}/pattern-audio/manifest.json`);
       if (resp.ok) manifest = await resp.json();
-    } catch {}
+    } catch { return null; } // 오프라인이면 기억하지 않음 → 연결되면 다시 불러옴
     this._patternManifestCache[langCode] = manifest;
     return manifest;
   },
@@ -957,10 +957,8 @@ const DataLoader = {
   async loadDramas(langCode) {
     if (langCode in this._dramaCache) return this._dramaCache[langCode];
     let data = null;
-    try {
-      const resp = await fetch(`data/${langCode}/dramas.json`);
-      if (resp.ok) data = await resp.json();
-    } catch {}
+    const resp = await fetch(`data/${langCode}/dramas.json`); // 네트워크 오류(오프라인)는 그대로 던짐
+    if (resp.ok) data = await resp.json();
     this._dramaCache[langCode] = data;
     return data;
   },
@@ -972,7 +970,7 @@ const DataLoader = {
     try {
       const resp = await fetch(`data/${langCode}/drama-audio/manifest.json`);
       if (resp.ok) manifest = await resp.json();
-    } catch {}
+    } catch { return null; } // 오프라인이면 기억하지 않음 → 연결되면 다시 불러옴
     this._dramaManifestCache[langCode] = manifest;
     return manifest;
   },
@@ -981,10 +979,8 @@ const DataLoader = {
   async loadNews(langCode) {
     if (langCode in this._newsCache) return this._newsCache[langCode];
     let data = null;
-    try {
-      const resp = await fetch(`data/${langCode}/news.json`);
-      if (resp.ok) data = await resp.json();
-    } catch {}
+    const resp = await fetch(`data/${langCode}/news.json`); // 네트워크 오류(오프라인)는 그대로 던짐
+    if (resp.ok) data = await resp.json();
     this._newsCache[langCode] = data;
     return data;
   },
@@ -996,7 +992,7 @@ const DataLoader = {
     try {
       const resp = await fetch(`data/${langCode}/news-audio/manifest.json`);
       if (resp.ok) manifest = await resp.json();
-    } catch {}
+    } catch { return null; } // 오프라인이면 기억하지 않음 → 연결되면 다시 불러옴
     this._newsManifestCache[langCode] = manifest;
     return manifest;
   },
@@ -1211,7 +1207,7 @@ function navigate(path) {
 
 function randomPhotoHTML() {
   const n = Math.floor(Math.random() * 31) + 1;
-  return `<div class="page-photo"><img src="images/img${String(n).padStart(3, '0')}.jpg" alt=""></div>`;
+  return `<div class="page-photo"><img src="images/img${String(n).padStart(3, '0')}.jpg" alt="" onerror="this.parentNode.remove()"></div>`;
 }
 
 async function handleRoute() {
@@ -1392,13 +1388,34 @@ async function handleRoute() {
 }
 
 // Page transition wrapper
+// 데이터를 불러오지 못하면(오프라인 등) 안내 화면 표시
+async function routeSafely() {
+  try {
+    await handleRoute();
+  } catch (e) {
+    console.error(e);
+    const lang = location.hash.replace(/^#\/?/, '').split('/')[0];
+    const app = document.getElementById('app');
+    const offline = !navigator.onLine || (e && e.name === 'TypeError');
+    app.innerHTML = `
+      <div class="offline-card load-error">
+        <div class="offline-head"><span class="offline-icon">${offline ? '📡' : '⚠️'}</span><span class="offline-title">${offline ? '인터넷에 연결되어 있지 않아요' : '화면을 불러오지 못했어요'}</span></div>
+        <p class="offline-desc">${offline ? `이 내용은 아직 기기에 저장되지 않았어요. 인터넷에 연결한 뒤 다시 열거나, 언어 소개 화면에서 <b>이 언어 전체 내려받기</b>로 미리 저장해 두세요.` : '잠시 후 다시 시도해 주세요.'}</p>
+        <div class="offline-actions">
+          <button type="button" class="offline-btn" onclick="routeSafely()">다시 시도</button>
+          <a class="offline-btn ghost" href="#/${LANGS[lang] ? lang : ''}">${LANGS[lang] ? '언어 소개로' : '홈으로'}</a>
+        </div>
+      </div>`;
+  }
+}
+
 async function handleRouteWithTransition() {
   const app = document.getElementById('app');
   // Exit: slide left
   app.classList.add('page-exit');
   await new Promise(r => setTimeout(r, 250));
   // Route change (new content)
-  await handleRoute();
+  await routeSafely();
   app.classList.remove('page-exit');
   // Enter: children drop in with random delay & duration
   const children = app.querySelectorAll(':scope > *, :scope > * > .intro-section, :scope > * > .alpha-section, :scope > * > .alpha-tips');
@@ -1884,6 +1901,7 @@ async function renderLangIntro(langCode) {
   app.innerHTML = `
     <div class="intro-page">
       ${renderCoursePicker(langCode)}
+      <div class="offline-card" id="offlineCard" hidden></div>
       <div class="intro-header">
         <span class="intro-emoji">${lang.emoji}</span>
         <h1 class="intro-title">${lang.name}</h1>
@@ -1922,6 +1940,7 @@ async function renderLangIntro(langCode) {
     </div>
   `;
   initCoursePicker(langCode);
+  renderOfflineCard(langCode);
 
   // TTS on word card click
   app.querySelectorAll('.intro-word-card[data-tts]').forEach(card => {
@@ -1936,6 +1955,240 @@ async function renderLangIntro(langCode) {
       e.stopPropagation();
       if (btn.dataset.tts) speakForeign(btn.dataset.tts);
     });
+  });
+}
+
+// ------------------------------------------------------------
+// Offline — PWA 오프라인 저장 ("이 언어 전체 내려받기")
+// 언어 하나의 데이터 JSON과 음성 mp3 전체를 Cache Storage에 저장한다.
+// 캐시 이름과 키(쿼리 없는 절대 URL)는 sw.js와 같아야 함: JSON → ll-data, mp3·이미지 → ll-media
+// 저장 기록은 localStorage learnLangs_offline = { lang: { files, bytes, at } }
+// ------------------------------------------------------------
+const OFFLINE_KEY = 'learnLangs_offline';
+const OFFLINE_DATA_CACHE = 'll-data';
+const OFFLINE_MEDIA_CACHE = 'll-media';
+const OFFLINE_CONCURRENCY = 6;
+
+const Offline = {
+  job: null, // { lang, done, total, bytes, failed, cancelled }
+
+  supported() {
+    return 'caches' in window && 'serviceWorker' in navigator && window.isSecureContext;
+  },
+
+  _all() {
+    try { return JSON.parse(localStorage.getItem(OFFLINE_KEY)) || {}; } catch { return {}; }
+  },
+  status(lang) { return this._all()[lang] || null; },
+  _setStatus(lang, v) {
+    const all = this._all();
+    if (v) all[lang] = v; else delete all[lang];
+    try { localStorage.setItem(OFFLINE_KEY, JSON.stringify(all)); } catch {}
+  },
+
+  _key(url) {
+    const u = new URL(url, location.href);
+    u.search = '';
+    u.hash = '';
+    return u.href;
+  },
+
+  async _json(url) {
+    const r = await fetch(url, { cache: 'no-cache' });
+    if (!r.ok) throw new Error(`${url}: ${r.status}`);
+    return r.json();
+  },
+
+  // 언어 하나에 필요한 파일 목록 (데이터 JSON + 음성 mp3 + 레슨 배경 이미지)
+  async fileList(lang) {
+    const base = `data/${lang}/`;
+    const json = [`${base}meta.json`, `${base}vocab.json`];
+    const media = [];
+    const meta = await this._json(`${base}meta.json`);
+    for (let i = 1; i <= (meta.totalLevels || 25); i++) json.push(`${base}level${String(i).padStart(2, '0')}.json`);
+    if (INTERMEDIATE_LANGS.includes(lang)) json.push(`${base}patterns.json`, `${base}dramas.json`);
+    if (ADVANCED_LANGS.includes(lang)) json.push(`${base}news.json`);
+    const audioDirs = [];
+    if (AUTOPLAY_LANGS.includes(lang)) audioDirs.push('audio');
+    if (INTERMEDIATE_LANGS.includes(lang)) audioDirs.push('pattern-audio', 'drama-audio');
+    if (ADVANCED_LANGS.includes(lang)) audioDirs.push('news-audio');
+    for (const dir of audioDirs) {
+      const url = `${base}${dir}/manifest.json`;
+      let m;
+      try { m = await this._json(url); } catch { continue; }
+      json.push(url);
+      for (const id of new Set(Object.values(m))) media.push(`${base}${dir}/${id}.mp3`);
+    }
+    // 레슨 배경 이미지(일부 언어만 있음 — 없으면 건너뜀)
+    const optional = [1, 2, 3, 4, 5].map(n => `${base}images/${String(n).padStart(3, '0')}.jpg`);
+    return { json, media, optional };
+  },
+
+  async download(lang, onProgress) {
+    if (this.job) return;
+    const job = this.job = { lang, done: 0, total: 0, bytes: 0, failed: 0, skipped: 0, cancelled: false, error: '' };
+    const notify = () => { try { onProgress && onProgress(job); } catch {} if (this.onProgress) this.onProgress(job); };
+    try {
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+      const { json, media, optional } = await this.fileList(lang);
+      const dataCache = await caches.open(OFFLINE_DATA_CACHE);
+      const mediaCache = await caches.open(OFFLINE_MEDIA_CACHE);
+      const tasks = [
+        ...json.map(u => ({ u, cache: dataCache, fresh: true })),
+        ...media.map(u => ({ u, cache: mediaCache })),
+        ...optional.map(u => ({ u, cache: mediaCache, optional: true })),
+      ];
+      job.total = tasks.length;
+      notify();
+      let next = 0;
+      const worker = async () => {
+        while (!job.cancelled && next < tasks.length) {
+          const t = tasks[next++];
+          const key = this._key(t.u);
+          try {
+            let hit = t.fresh ? null : await t.cache.match(key);
+            if (hit) {
+              job.bytes += Number(hit.headers.get('Content-Length')) || 0;
+            } else {
+              const res = await fetch(t.u, { cache: t.fresh ? 'no-cache' : 'default', headers: { 'X-LL-Offline': '1' } });
+              if (res.ok) {
+                const blob = await res.clone().blob();
+                await t.cache.put(key, res);
+                job.bytes += blob.size;
+              } else if (!t.optional) {
+                job.failed++;
+              } else {
+                job.skipped++;
+              }
+            }
+          } catch {
+            if (!t.optional) job.failed++; else job.skipped++;
+          }
+          job.done++;
+          notify();
+        }
+      };
+      await Promise.all(Array.from({ length: OFFLINE_CONCURRENCY }, worker));
+      if (!job.cancelled) {
+        this._setStatus(lang, { files: job.total - job.failed - job.skipped, failed: job.failed, bytes: job.bytes, at: Date.now() });
+      }
+    } catch (e) {
+      job.error = (e && e.name === 'QuotaExceededError') ? '기기 저장 공간이 부족해요.' : '내려받지 못했어요. 인터넷 연결을 확인해 주세요.';
+    }
+    this.job = null;
+    job.finished = true;
+    notify();
+  },
+
+  cancel() { if (this.job) this.job.cancelled = true; },
+
+  async remove(lang) {
+    const marker = `/data/${lang}/`;
+    for (const name of [OFFLINE_DATA_CACHE, OFFLINE_MEDIA_CACHE]) {
+      try {
+        const cache = await caches.open(name);
+        const keys = await cache.keys();
+        await Promise.all(keys.filter(r => new URL(r.url).pathname.includes(marker)).map(r => cache.delete(r)));
+      } catch {}
+    }
+    this._setStatus(lang, null);
+  },
+};
+
+function formatMB(bytes) {
+  return `${(bytes / 1048576).toFixed(bytes >= 10 * 1048576 ? 0 : 1)}MB`;
+}
+
+function isIOS() {
+  return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+
+function isStandalone() {
+  return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+}
+
+// 언어 소개 페이지의 "오프라인 저장" 카드
+function renderOfflineCard(langCode) {
+  const el = document.getElementById('offlineCard');
+  if (!el) return;
+  if (!Offline.supported()) { el.hidden = true; return; }
+  el.hidden = false;
+  const lang = LANGS[langCode];
+  const job = Offline.job;
+  const iosHint = (isIOS() && !isStandalone())
+    ? `<p class="offline-hint">iPhone·iPad: Safari의 공유 버튼 → <b>홈 화면에 추가</b>로 앱처럼 설치할 수 있어요.</p>` : '';
+
+  if (job && job.lang === langCode) {
+    const pct = job.total ? Math.floor(job.done / job.total * 100) : 0;
+    el.innerHTML = `
+      <div class="offline-head"><span class="offline-icon">📥</span><span class="offline-title">${lang.nameKr} 내려받는 중… ${pct}%</span></div>
+      <div class="offline-bar"><div class="offline-bar-fill" style="width:${pct}%"></div></div>
+      <p class="offline-desc">${job.done.toLocaleString()} / ${job.total ? job.total.toLocaleString() : '…'}개 · ${formatMB(job.bytes)} — 다른 화면으로 가도 계속 받아요.</p>
+      <div class="offline-actions"><button type="button" class="offline-btn ghost" data-off="cancel">취소</button></div>`;
+  } else if (job) {
+    el.innerHTML = `
+      <div class="offline-head"><span class="offline-icon">📥</span><span class="offline-title">오프라인 저장</span></div>
+      <p class="offline-desc">${LANGS[job.lang].nameKr}를 내려받는 중이에요. 끝나면 이 언어도 받을 수 있어요.</p>`;
+  } else {
+    const st = Offline.status(langCode);
+    if (st) {
+      const d = new Date(st.at);
+      el.innerHTML = `
+        <div class="offline-head"><span class="offline-icon">✅</span><span class="offline-title">오프라인 저장됨</span></div>
+        <p class="offline-desc">${lang.nameKr}의 대본·음성 ${st.files.toLocaleString()}개(${formatMB(st.bytes)})를 이 기기에 저장했어요 (${d.getMonth() + 1}/${d.getDate()}). 인터넷 없이도 공부할 수 있어요.${st.failed ? ` 받지 못한 파일 ${st.failed}개는 "업데이트"로 다시 받을 수 있어요.` : ''}</p>
+        <div class="offline-actions">
+          <button type="button" class="offline-btn" data-off="download">업데이트</button>
+          <button type="button" class="offline-btn ghost" data-off="remove">삭제</button>
+        </div>${iosHint}`;
+    } else {
+      el.innerHTML = `
+        <div class="offline-head"><span class="offline-icon">📥</span><span class="offline-title">오프라인 저장</span></div>
+        <p class="offline-desc">${lang.nameKr}의 모든 코스 대본과 음성(약 50MB)을 기기에 저장해, 비행기·지하철처럼 인터넷이 없는 곳에서도 공부해요. 저장하지 않아도 한 번 들은 문장은 자동으로 저장돼요.</p>
+        ${Offline._lastError ? `<p class="offline-error">${Offline._lastError}</p>` : ''}
+        <div class="offline-actions"><button type="button" class="offline-btn" data-off="download">이 언어 전체 내려받기</button></div>${iosHint}`;
+    }
+  }
+
+  el.querySelectorAll('[data-off]').forEach(btn => btn.addEventListener('click', async () => {
+    const act = btn.dataset.off;
+    if (act === 'download') {
+      Offline._lastError = '';
+      let last = 0;
+      Offline.download(langCode, j => {
+        if (j.finished) Offline._lastError = j.error || '';
+        const now = Date.now();
+        if (!j.finished && now - last < 250) return; // 화면 갱신은 0.25초에 한 번
+        last = now;
+        if (document.getElementById('offlineCard') && location.hash.replace(/^#\/?/, '').split('/')[0] === langCode) renderOfflineCard(langCode);
+      });
+      renderOfflineCard(langCode);
+    } else if (act === 'cancel') {
+      Offline.cancel();
+    } else if (act === 'remove') {
+      btn.disabled = true;
+      await Offline.remove(langCode);
+      renderOfflineCard(langCode);
+    }
+  }));
+}
+
+// 헤더의 "앱 설치" 버튼 (Chrome·Edge·Android의 beforeinstallprompt)
+let _installPrompt = null;
+function initInstallButton() {
+  const btn = document.getElementById('installBtn');
+  if (!btn) return;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    _installPrompt = e;
+    btn.hidden = false;
+  });
+  window.addEventListener('appinstalled', () => { _installPrompt = null; btn.hidden = true; });
+  btn.addEventListener('click', async () => {
+    if (!_installPrompt) return;
+    _installPrompt.prompt();
+    try { await _installPrompt.userChoice; } catch {}
+    _installPrompt = null;
+    btn.hidden = true;
   });
 }
 
@@ -2174,7 +2427,7 @@ const AutoPlay = {
     try {
       const r = await fetch(`data/${langCode}/audio/manifest.json`);
       if (r.ok) m = await r.json();
-    } catch {}
+    } catch { return null; } // 오프라인이면 기억하지 않음
     this._manifests[langCode] = m;
     return m;
   },
@@ -4654,7 +4907,8 @@ function hideLessonBg() {
 // Init on DOMContentLoaded
 // ------------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
-  handleRoute();
+  routeSafely();
+  initInstallButton();
 
   // Global TTS click delegation — data-clip(mp3)이 있으면 클립 재생, 없으면 브라우저 TTS
   document.addEventListener('click', (e) => {
